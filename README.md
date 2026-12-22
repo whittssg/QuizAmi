@@ -13,9 +13,9 @@ Put **QuizAmi** on your living-room TV or projector. Friends, families, and team
 [![License: MIT](https://img.shields.io/badge/license-MIT-4338ca)](LICENSE)
 [![Fork of Lawndlwd/quizz](https://img.shields.io/badge/fork%20of-Lawndlwd%2Fquizz-15803d?logo=github)](https://github.com/Lawndlwd/quizz)
 
-[**Quick Start**](#quick-start) · [**See It in Action**](#see-it-in-action) · [**30s HD Demo Video**](.github/media/quizami-demo.mp4) · [**Question Types**](#question-types) · [**Generate with AI**](#generate-quizzes-with-ai)
+[**Quick Start**](#quick-start) · [**See It in Action**](#see-it-in-action) · [**30s HD Demo Video**](.github/media/quizami-demo-v2.mp4) · [**Question Types**](#question-types) · [**Generate with AI**](#generate-quizzes-with-ai)
 
-<img src=".github/media/quizami-demo.gif" width="100%" alt="QuizAmi 30-second live demo: TV lobby with phones joining in EN & FR-QC, bilingual audio & trivia questions, 3D Space Zoom over Montréal, multi-select, put in order, match pairs, live themes, and podium awards" />
+<img src=".github/media/quizami-demo-v2.gif" width="100%" alt="QuizAmi 30-second live demo: TV lobby with phones joining in EN & FR-QC, bilingual audio & trivia questions, 3D Space Zoom over Montréal, Geo Map Pin drop, Closest Number year stepper, and podium awards" />
 
 </div>
 
@@ -47,15 +47,18 @@ Built on top of [Lawndlwd/quizz](https://github.com/Lawndlwd/quizz), **QuizAmi**
 </tr>
 <tr>
 <td><img src=".github/media/quizami-space-zoom.png" alt="Real 3D WebGL Space Zoom diving from NASA Earth orbit into Montréal while a player races to guess on their phone" /><br /><b>3D Space Zoom.</b> Real Three.js 2K NASA Earth plunges into satellite imagery—fastest city guess wins!</td>
-<td><img src=".github/media/quizami-results.png" alt="Theme-native celebratory answer reveal with fastest player and streak callouts" /><br /><b>Theme-Native Reveals.</b> Friendly, colorful answer breakdowns with fastest-player and hot-streak callouts.</td>
+<td><img src=".github/media/quizami-results-v2.png" alt="Clean, calm answer reveal with fastest player and streak callouts" /><br /><b>Clean Answer Reveals.</b> Friendly, crisp answer breakdowns with fastest-player and hot-streak callouts.</td>
 </tr>
 <tr>
-<td><img src=".github/media/quizami-types-themes.png" alt="Multi-Select, Put in Order, Match Pairs, Closest Number, and Geo Map Pins across live themes" /><br /><b>All Question Types + 10 Live Themes.</b> Multi-Select, Put in Order, Match Pairs, Closest Number, Geo Map Pins, and instant theme switching.</td>
-<td><img src=".github/media/quizami-podium.png" alt="Final podium with superlative awards like Speed Demon, Hot Streak, and Map Sniper" /><br /><b>Podium &amp; Superlatives.</b> Final podium celebration plus fun trophies (Speed Demon, Hot Streak, Map Sniper).</td>
+<td><img src=".github/media/quizami-geo-map.png" alt="Geo Map Pin question on the TV with player pins around Québec City and phone pin lock-in" /><br /><b>Geo Map Pin Drop.</b> Players drop a pin on their phone and watch every guess appear live on the TV map.</td>
+<td><img src=".github/media/quizami-closest.png" alt="Closest Number year stepper question for Expo 67 on TV and phone" /><br /><b>Closest Number &amp; Year Steppers.</b> Mobile-friendly <code>− / +</code> steppers make number and year rounds effortless.</td>
+</tr>
+<tr>
+<td colspan="2"><img src=".github/media/quizami-podium.png" alt="Final podium with superlative awards like Speed Demon, Hot Streak, and Map Sniper" /><br /><b>Podium &amp; Superlatives.</b> Final podium celebration plus fun trophies (Speed Demon, Hot Streak, Map Sniper).</td>
 </tr>
 </table>
 
-> Want the full 1080p video with sound? Watch [`.github/media/quizami-demo.mp4`](.github/media/quizami-demo.mp4).
+> Want the full 1080p video with sound? Watch [`.github/media/quizami-demo-v2.mp4`](.github/media/quizami-demo-v2.mp4).
 
 ---
 

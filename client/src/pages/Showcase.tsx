@@ -1,13 +1,13 @@
 import {
-  ArrowRight,
   Check,
   Flame,
   Globe,
   Hash,
   Languages,
   MapPin,
+  Minus,
   Music,
-  Palette,
+  Plus,
   Smartphone,
   Sparkles,
   Trophy,
@@ -16,6 +16,7 @@ import {
   Zap,
 } from 'lucide-react';
 import { useEffect, useState } from 'react';
+import { MapReveal } from '@/components/GeoMap';
 import { QuadGlyph } from '@/components/game/QuadGlyph';
 import { QuestionReveal } from '@/components/game/QuestionReveal';
 import { SpaceZoomViewer } from '@/components/game/SpaceZoomViewer';
@@ -25,12 +26,32 @@ import type { ThemeId } from '@/types';
 
 const TOTAL_MS = 30_000;
 const MONTREAL_GEO = { lat: 45.5017, lng: -73.5673 };
-
-const THEME_SEQUENCE: Array<{ id: ThemeId; label: string }> = [
-  { id: 'indigo-light', label: 'Indigo' },
-  { id: 'sunset', label: 'Sunset' },
-  { id: 'christmas', label: 'Christmas' },
-  { id: 'neon', label: 'Party Neon' },
+const QUEBEC_GEO = { lat: 46.8123, lng: -71.2049 };
+const GEO_GUESSES = [
+  {
+    playerId: 1,
+    username: 'Sarah',
+    avatar: '🦊',
+    point: { lat: 46.85, lng: -71.25 },
+    distanceKm: 6,
+    isMine: true,
+  },
+  {
+    playerId: 2,
+    username: 'Marc',
+    avatar: '🐻',
+    point: { lat: 46.55, lng: -71.65 },
+    distanceKm: 44,
+    isMine: false,
+  },
+  {
+    playerId: 3,
+    username: 'Chloé',
+    avatar: '🦄',
+    point: { lat: 47.02, lng: -70.92 },
+    distanceKm: 31,
+    isMine: false,
+  },
 ];
 
 function applyTheme(id: ThemeId) {
@@ -156,23 +177,14 @@ export default function Showcase() {
   // Scene timeline:
   // 0.0 - 3.0s  : Intro Hook
   // 3.0 - 8.0s  : Living-Room TV Lobby + Phones Joining (FR-QC & EN + Teams)
-  // 8.0 - 14.0s : TV + Phones Live Gameplay (Bilingual Multiple Choice + Audio + Reactions + Reveal)
+  // 8.0 - 14.0s : TV + Phones Live Gameplay (Bilingual Audio & Multiple Choice + Reveal)
   // 14.0 - 19.5s: Real 3D Space Zoom on TV + Phone Racing to Guess Montréal
-  // 19.5 - 25.0s: All Other Question Types (Multi-Select, Put in Order, Match Pairs, Closest # & Geo Map) + Live Theme Morph
-  // 25.0 - 28.0s: Final Podium & Superlative Awards (TV + Phones)
+  // 19.5 - 22.3s: TV + Phone Geo Map Pin Drop (Québec City)
+  // 22.3 - 25.0s: TV + Phone Closest Number Year Stepper (Expo 67)
+  // 25.0 - 28.0s: Final Podium & Superlative Awards (TV)
   // 28.0 - 30.0s: Clean Outro
 
-  let activeTheme: ThemeId = 'indigo-light';
-  let activeThemeLabel = 'Indigo';
-  if (t >= 22.0 && t < 25.0) {
-    const idx = Math.min(3, Math.floor((t - 22.0) / 0.75));
-    activeTheme = THEME_SEQUENCE[idx]?.id ?? 'indigo-light';
-    activeThemeLabel = THEME_SEQUENCE[idx]?.label ?? 'Indigo';
-  }
-
-  useEffect(() => {
-    applyTheme(activeTheme);
-  }, [activeTheme]);
+  const s5ClosestPicked = t >= 23.8;
 
   // Scene 2: Players joining lobby progressively
   const lobbyPlayers = [
@@ -381,12 +393,7 @@ export default function Showcase() {
             <TvFrame label={`${s3AnsweredCount}/4 ANSWERED`}>
               {!s3Revealed ? (
                 <div className="space-y-4">
-                  <TimerBar
-                    timeLeft={s3TimeLeft}
-                    totalSec={15}
-                    questionIndex={0}
-                    totalQuestions={20}
-                  />
+                  <TimerBar timeLeft={s3TimeLeft} totalSec={15} />
                   <div className="rounded-3xl border border-border/60 bg-[var(--surface2)] p-5 shadow-sm">
                     <div className="mb-2 flex items-center justify-between">
                       <span
@@ -473,6 +480,7 @@ export default function Showcase() {
                           'Giselle',
                         ],
                         correctIndex: 1,
+                        correctAnswer: 'Swan Lake · Le Lac des cygnes',
                       }}
                       myChosenIndex={1}
                       animate
@@ -615,8 +623,6 @@ export default function Showcase() {
                 <TimerBar
                   timeLeft={Math.ceil(s4TimeLeft)}
                   totalSec={Math.ceil(s4TotalSec)}
-                  questionIndex={5}
-                  totalQuestions={20}
                 />
                 <div className="h-[430px] w-full overflow-hidden rounded-2xl shadow-lg ring-1 ring-border/50">
                   <SpaceZoomViewer
@@ -681,183 +687,168 @@ export default function Showcase() {
         </>
       )}
 
-      {/* SCENE 5: ALL OTHER QUESTION TYPES + LIVE THEME MORPH (19.5 - 25.0s) */}
-      {t >= 19.5 && t < 25.0 && (
+      {/* SCENE 5A: TV + PHONE GEO MAP PIN DROP (19.5 - 22.3s) */}
+      {t >= 19.5 && t < 22.3 && (
         <>
           <CaptionPill
-            icon={<Palette className="size-3.5" />}
-            tag={t >= 22.0 ? `Live Theme: ${activeThemeLabel}` : '8 Question Types'}
-            title="Multi-Select · Put in Order · Match Pairs · Closest Number · Geo Map Pins"
+            icon={<MapPin className="size-3.5" />}
+            tag="Geo Map Pin"
+            title="Drop a pin on your phone — everyone's guesses appear live on the TV map"
           />
 
-          <div className="relative z-10 grid w-full max-w-[1380px] grid-cols-2 gap-5 animate-in fade-in duration-300">
-            {/* 1. Multi-Select */}
-            <div className="overflow-hidden rounded-[26px] border border-border/60 bg-[var(--surface2)]/95 shadow-xl">
-              <div
-                className="flex items-center justify-between px-5 py-3"
-                style={{
-                  background: 'linear-gradient(135deg, var(--accent) 0%, var(--accent2) 100%)',
-                  color: 'var(--primary-foreground)',
-                }}
-              >
-                <span className="text-sm font-black">Multi-Select · Choix multiples</span>
-                <span className="rounded-full bg-[var(--surface2)] px-2.5 py-0.5 text-[11px] font-extrabold text-foreground">
-                  Lobes du cortex cérébral
-                </span>
+          <div className="relative z-10 grid w-full max-w-[1440px] grid-cols-[1.8fr_0.85fr] items-center gap-7 animate-in fade-in duration-300">
+            <TvFrame label="GEO MAP · CLOSEST PIN WINS">
+              <div className="space-y-3">
+                <div className="flex items-center justify-between rounded-2xl border border-border/60 bg-[var(--surface2)] px-5 py-3 shadow-2xs">
+                  <div>
+                    <div className="text-lg font-black tracking-tight">
+                      Où se trouve le Château Frontenac ?
+                    </div>
+                    <div className="text-xs font-bold text-muted-foreground">
+                      Where is the iconic Château Frontenac located?
+                    </div>
+                  </div>
+                  <span
+                    className="rounded-full px-3.5 py-1 text-xs font-extrabold text-white"
+                    style={{ background: 'var(--success)' }}
+                  >
+                    🎯 Sarah: 6 km away!
+                  </span>
+                </div>
+                <div className="overflow-hidden rounded-2xl border border-border/60 shadow-sm">
+                  <MapReveal
+                    correct={QUEBEC_GEO}
+                    guess={GEO_GUESSES[0].point}
+                    guesses={GEO_GUESSES}
+                    height={390}
+                  />
+                </div>
               </div>
-              <div className="p-4">
-                <QuestionReveal
-                  results={{
-                    questionType: 'multi_select',
-                    options: ['Frontal lobe', 'Parietal lobe', 'Occipital lobe', 'Ventral lobe'],
-                    correctIndices: [0, 1, 2],
-                  }}
-                  myChosenIndices={[1, 2, 3]}
-                />
-              </div>
-            </div>
+            </TvFrame>
 
-            {/* 2. Put in Order */}
-            <div className="overflow-hidden rounded-[26px] border border-border/60 bg-[var(--surface2)]/95 shadow-xl">
-              <div
-                className="flex items-center justify-between px-5 py-3"
-                style={{
-                  background: 'linear-gradient(135deg, var(--accent) 0%, var(--accent2) 100%)',
-                  color: 'var(--primary-foreground)',
-                }}
-              >
-                <span className="text-sm font-black">Put in Order · Remettre en ordre</span>
-                <span className="rounded-full bg-[var(--surface2)] px-2.5 py-0.5 text-[11px] font-extrabold text-foreground">
-                  Geological Eras
-                </span>
-              </div>
-              <div className="p-4">
-                <QuestionReveal
-                  results={{
-                    questionType: 'ordering',
-                    options: ['Paleozoic', 'Mesozoic', 'Cenozoic'],
-                    correctOrder: ['Paleozoic', 'Mesozoic', 'Cenozoic'],
-                  }}
-                  myChosenOrder={['Paleozoic', 'Cenozoic', 'Mesozoic']}
-                />
-              </div>
+            <div className="flex justify-center">
+              <PhoneFrame playerName="Sarah" langBadge="EN / FR">
+                <div className="flex flex-1 flex-col justify-between gap-3 py-1">
+                  <div className="rounded-xl bg-muted/60 px-3 py-2 text-center text-xs font-extrabold">
+                    Tap the map to drop your pin
+                    <div className="text-[11px] font-semibold text-muted-foreground">
+                      Touchez la carte pour placer votre repère
+                    </div>
+                  </div>
+                  <div className="relative flex flex-1 flex-col items-center justify-center rounded-2xl border border-border/60 bg-emerald-500/8 p-4 text-center">
+                    <div
+                      className="mb-2 flex size-14 items-center justify-center rounded-2xl text-white shadow-md"
+                      style={{ background: 'var(--success)' }}
+                    >
+                      <MapPin className="size-8" />
+                    </div>
+                    <div className="text-sm font-black">Québec City</div>
+                    <div className="mt-0.5 text-xs font-bold text-muted-foreground">
+                      6 km from target · +980 pts
+                    </div>
+                    <span
+                      className="mt-4 inline-flex items-center gap-1.5 rounded-full px-4 py-1.5 text-xs font-extrabold text-white shadow-sm"
+                      style={{ background: 'var(--success)' }}
+                    >
+                      <Check className="size-3.5 stroke-[3]" /> Pin Locked In
+                    </span>
+                  </div>
+                </div>
+              </PhoneFrame>
             </div>
+          </div>
+        </>
+      )}
 
-            {/* 3. Match Pairs */}
-            <div className="overflow-hidden rounded-[26px] border border-border/60 bg-[var(--surface2)]/95 shadow-xl">
-              <div
-                className="flex items-center justify-between px-5 py-3"
-                style={{
-                  background: 'linear-gradient(135deg, var(--accent) 0%, var(--accent2) 100%)',
-                  color: 'var(--primary-foreground)',
-                }}
-              >
-                <span className="text-sm font-black">Match Pairs · Associer les paires</span>
-                <span className="rounded-full bg-[var(--surface2)] px-2.5 py-0.5 text-[11px] font-extrabold text-foreground">
-                  Drag &amp; Match
-                </span>
+      {/* SCENE 5B: TV + PHONE CLOSEST NUMBER YEAR STEPPER (22.3 - 25.0s) */}
+      {t >= 22.3 && t < 25.0 && (
+        <>
+          <CaptionPill
+            icon={<Hash className="size-3.5" />}
+            tag="Closest Number"
+            title="Guess the year or number with mobile steppers — closest player scores big"
+          />
+
+          <div className="relative z-10 grid w-full max-w-[1440px] grid-cols-[1.6fr_0.95fr] items-center gap-7 animate-in fade-in duration-300">
+            <TvFrame label={s5ClosestPicked ? 'EXACT ANSWER: 1967' : 'CLOSEST GUESS WINS'}>
+              <div className="space-y-4 py-2">
+                <TimerBar timeLeft={s5ClosestPicked ? 0 : 7} totalSec={15} />
+                <div className="rounded-3xl border border-border/60 bg-[var(--surface2)] p-7 text-center shadow-sm">
+                  <div className="text-2xl font-black tracking-tight sm:text-3xl">
+                    En quelle année a eu lieu l&apos;Expo 67 à Montréal ?
+                  </div>
+                  <div className="mt-1 text-base font-bold text-muted-foreground">
+                    In what year did Montreal host Expo 67?
+                  </div>
+
+                  {s5ClosestPicked ? (
+                    <div className="mt-6 flex flex-col items-center gap-3 animate-in zoom-in-95 duration-200">
+                      <div
+                        className="rounded-3xl px-10 py-4 text-6xl font-black tracking-tight tabular-nums shadow-lg"
+                        style={{
+                          background:
+                            'linear-gradient(135deg, var(--accent) 0%, var(--accent2) 100%)',
+                          color: 'var(--primary-foreground)',
+                        }}
+                      >
+                        1967
+                      </div>
+                      <div className="flex gap-3 text-xs font-extrabold">
+                        <span
+                          className="rounded-full px-3.5 py-1 text-white"
+                          style={{ background: 'var(--success)' }}
+                        >
+                          ✓ Marc: 1967 (Exact! +1,000 pts)
+                        </span>
+                        <span className="rounded-full bg-muted px-3.5 py-1 text-foreground">
+                          Sarah: 1968 (+890 pts)
+                        </span>
+                      </div>
+                    </div>
+                  ) : (
+                    <div className="mt-6 flex items-center justify-center gap-4 text-sm font-bold text-muted-foreground">
+                      <span className="rounded-full bg-muted px-4 py-1.5">Range: 1950 – 1990</span>
+                      <span className="rounded-full bg-emerald-500/15 px-4 py-1.5 text-emerald-700">
+                        3 / 4 players locked in
+                      </span>
+                    </div>
+                  )}
+                </div>
               </div>
-              <div className="space-y-2.5 p-4">
-                {[
-                  { left: 'Québec', right: 'Château Frontenac', ok: true },
-                  { left: 'Montréal', right: 'Oratoire Saint-Joseph', ok: true },
-                  { left: 'Ottawa', right: 'Parliament Hill', ok: false },
-                ].map((pair) => (
+            </TvFrame>
+
+            <div className="flex justify-center">
+              <PhoneFrame playerName="Marc" langBadge="FR-QC">
+                <div className="flex flex-1 flex-col items-center justify-center gap-4 py-4 text-center">
+                  <div className="text-xs font-extrabold text-muted-foreground">
+                    Année de l&apos;Expo 67 ?
+                  </div>
+                  <div className="flex items-center gap-3">
+                    <span className="flex size-11 items-center justify-center rounded-2xl border border-border bg-muted text-foreground">
+                      <Minus className="size-5" />
+                    </span>
+                    <span
+                      className="min-w-[96px] text-4xl font-black tabular-nums"
+                      style={{ color: 'var(--accent)' }}
+                    >
+                      1967
+                    </span>
+                    <span className="flex size-11 items-center justify-center rounded-2xl border border-border bg-muted text-foreground">
+                      <Plus className="size-5" />
+                    </span>
+                  </div>
                   <div
-                    key={pair.left}
-                    className="flex items-center gap-2.5 rounded-2xl px-4 py-2.5 text-sm font-black shadow-sm"
+                    className="w-full rounded-2xl py-2.5 text-xs font-extrabold shadow-sm"
                     style={
-                      pair.ok
-                        ? {
-                            background:
-                              'linear-gradient(135deg, color-mix(in srgb, var(--success) 92%, #000) 0%, color-mix(in srgb, var(--success) 78%, var(--accent)) 100%)',
-                            color: '#ffffff',
-                          }
-                        : {
-                            background:
-                              'linear-gradient(135deg, var(--accent) 0%, var(--accent2) 100%)',
-                            color: 'var(--primary-foreground)',
-                          }
+                      s5ClosestPicked
+                        ? { background: 'var(--success)', color: '#ffffff' }
+                        : { background: 'var(--accent)', color: 'var(--primary-foreground)' }
                     }
                   >
-                    <span className="rounded-lg bg-white/22 px-2.5 py-0.5 text-xs">
-                      {pair.left}
-                    </span>
-                    <ArrowRight className="size-3.5 shrink-0" />
-                    <span className="flex-1 truncate">{pair.right}</span>
-                    {pair.ok && (
-                      <span
-                        className="rounded-full bg-[var(--surface2)] px-2.5 py-0.5 text-[11px] font-extrabold"
-                        style={{ color: 'var(--success)' }}
-                      >
-                        ✓ Matched
-                      </span>
-                    )}
+                    {s5ClosestPicked ? '✓ Réponse exacte ! +1 000 pts' : 'Valider 1967 →'}
                   </div>
-                ))}
-              </div>
-            </div>
-
-            {/* 4. Closest Number + Geo Map Pin */}
-            <div className="grid grid-cols-2 gap-4">
-              <div className="flex flex-col justify-between overflow-hidden rounded-[26px] border border-border/60 bg-[var(--surface2)]/95 shadow-xl">
-                <div
-                  className="px-4 py-3 text-sm font-black"
-                  style={{
-                    background: 'linear-gradient(135deg, var(--accent) 0%, var(--accent2) 100%)',
-                    color: 'var(--primary-foreground)',
-                  }}
-                >
-                  <Hash className="mr-1 inline size-4" /> Closest Number
                 </div>
-                <div className="flex flex-1 flex-col items-center justify-center p-4 text-center">
-                  <div className="text-xs font-bold text-muted-foreground">
-                    Expo 67 — Montréal
-                  </div>
-                  <div
-                    className="my-2 text-5xl font-black tabular-nums"
-                    style={{ color: 'var(--accent)' }}
-                  >
-                    1967
-                  </div>
-                  <span
-                    className="rounded-full px-3 py-1 text-xs font-extrabold text-white"
-                    style={{ background: 'var(--success)' }}
-                  >
-                    Sarah guessed 1968!
-                  </span>
-                </div>
-              </div>
-
-              <div className="flex flex-col justify-between overflow-hidden rounded-[26px] border border-border/60 bg-[var(--surface2)]/95 shadow-xl">
-                <div
-                  className="px-4 py-3 text-sm font-black"
-                  style={{
-                    background: 'linear-gradient(135deg, var(--accent) 0%, var(--accent2) 100%)',
-                    color: 'var(--primary-foreground)',
-                  }}
-                >
-                  <MapPin className="mr-1 inline size-4" /> Geo Map Pin
-                </div>
-                <div className="flex flex-1 flex-col items-center justify-center p-4 text-center">
-                  <div
-                    className="mb-2 flex size-14 items-center justify-center rounded-2xl shadow-inner"
-                    style={{
-                      background: 'color-mix(in srgb, var(--accent) 16%, transparent)',
-                      color: 'var(--accent)',
-                    }}
-                  >
-                    <MapPin className="size-8" />
-                  </div>
-                  <div className="text-sm font-black">Drop a pin anywhere on Earth</div>
-                  <span
-                    className="mt-2 rounded-full px-3 py-1 text-xs font-extrabold text-white"
-                    style={{ background: 'var(--success)' }}
-                  >
-                    🎯 12 km from target!
-                  </span>
-                </div>
-              </div>
+              </PhoneFrame>
             </div>
           </div>
         </>

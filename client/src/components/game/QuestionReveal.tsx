@@ -8,27 +8,11 @@ import { QuestionExplanation } from '@/components/QuestionExplanation';
 import { optionLetter } from '@/helpers';
 import type { QuestionResults } from '@/types';
 
-const THEME_TILE_STYLE = {
+const HERO_ACCENT_STYLE = {
   background: 'linear-gradient(135deg, var(--accent) 0%, var(--accent2) 100%)',
   color: 'var(--primary-foreground)',
   boxShadow:
-    '0 10px 24px -10px color-mix(in srgb, var(--accent) 55%, transparent), inset 0 1px 0 rgba(255, 255, 255, 0.3)',
-};
-
-const SUCCESS_TILE_STYLE = {
-  background:
-    'linear-gradient(135deg, color-mix(in srgb, var(--success) 92%, #000) 0%, color-mix(in srgb, var(--success) 78%, var(--accent)) 100%)',
-  color: '#ffffff',
-  boxShadow:
-    '0 12px 28px -10px color-mix(in srgb, var(--success) 55%, transparent), inset 0 1px 0 rgba(255, 255, 255, 0.32)',
-};
-
-const WARN_TILE_STYLE = {
-  background:
-    'linear-gradient(135deg, color-mix(in srgb, var(--warn) 92%, #000) 0%, color-mix(in srgb, var(--warn) 78%, var(--accent)) 100%)',
-  color: '#ffffff',
-  boxShadow:
-    '0 10px 24px -10px color-mix(in srgb, var(--warn) 50%, transparent), inset 0 1px 0 rgba(255, 255, 255, 0.28)',
+    '0 12px 28px -12px color-mix(in srgb, var(--accent) 45%, transparent), inset 0 1px 0 rgba(255, 255, 255, 0.25)',
 };
 
 interface Props {
@@ -86,10 +70,10 @@ export function QuestionReveal({
     <>
       {isFillBlank ? (
         <div
-          className="result-reveal-correct rounded-[24px] p-5"
-          style={THEME_TILE_STYLE}
+          className="result-reveal-correct rounded-[22px] p-5"
+          style={HERO_ACCENT_STYLE}
         >
-          <p className="mb-3 flex items-center gap-1.5 text-xs font-black tracking-wider opacity-85 uppercase">
+          <p className="mb-3 flex items-center gap-1.5 text-xs font-extrabold tracking-wider opacity-85 uppercase">
             <Sparkles className="size-4" /> Winning Answers
           </p>
           <div className="flex flex-wrap gap-2">
@@ -97,7 +81,7 @@ export function QuestionReveal({
               <span
                 // biome-ignore lint/suspicious/noArrayIndexKey: positional blanks
                 key={i}
-                className="inline-flex items-center gap-2 rounded-2xl bg-white/20 px-4 py-2 text-base font-black backdrop-blur-xs"
+                className="inline-flex items-center gap-2 rounded-2xl bg-white/20 px-4 py-2 text-base font-extrabold backdrop-blur-xs"
               >
                 <span className="flex size-6 items-center justify-center rounded-lg bg-white/25 text-xs font-black">
                   {i + 1}
@@ -116,20 +100,24 @@ export function QuestionReveal({
             : 0;
           const isPerfect = hasMine && exactMatches === correctList.length;
           return (
-            <div className="space-y-3.5">
+            <div className="space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2">
-                <span className="inline-flex items-center gap-1.5 text-xs font-black tracking-wider text-muted-foreground uppercase">
-                  <Trophy className="size-4 text-primary" /> Winning Order
+                <span className="inline-flex items-center gap-1.5 text-xs font-extrabold tracking-wider text-muted-foreground uppercase">
+                  <Trophy className="size-3.5 text-primary" /> Winning Order
                 </span>
                 {hasMine && (
                   <span
-                    className="inline-flex items-center gap-1.5 rounded-full px-3.5 py-1 text-xs font-extrabold shadow-sm"
+                    className="inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-extrabold"
                     style={
                       isPerfect
-                        ? { background: 'var(--success)', color: '#ffffff' }
-                        : exactMatches > 0
-                          ? { background: 'var(--warn)', color: '#ffffff' }
-                          : { background: 'var(--accent)', color: 'var(--primary-foreground)' }
+                        ? {
+                            background: 'color-mix(in srgb, var(--success) 14%, transparent)',
+                            color: 'var(--success)',
+                          }
+                        : {
+                            background: 'var(--accent-soft)',
+                            color: 'var(--on-soft)',
+                          }
                     }
                   >
                     {isPerfect ? (
@@ -137,49 +125,63 @@ export function QuestionReveal({
                         <Check className="size-3.5 stroke-[3]" /> Perfect order!
                       </>
                     ) : exactMatches > 0 ? (
-                      `So close! ${exactMatches}/${correctList.length} spot on`
+                      `${exactMatches} of ${correctList.length} in the right spot`
                     ) : (
-                      'Here’s the winning order!'
+                      'Here’s the winning order'
                     )}
                   </span>
                 )}
               </div>
-              <div className="flex flex-col gap-3">
+              <div className="flex flex-col gap-2.5">
                 {correctList.map((item, i) => {
                   const myItem = hasMine ? myChosenOrder?.[i] : undefined;
                   const isSpotRight = hasMine && myItem === item;
                   const isSpotWrong = hasMine && myItem !== item;
-                  const tileStyle = isSpotRight ? SUCCESS_TILE_STYLE : THEME_TILE_STYLE;
                   return (
                     <div
                       // biome-ignore lint/suspicious/noArrayIndexKey: positional order
                       key={i}
-                      className={`flex flex-wrap items-center gap-3.5 rounded-[22px] px-4 py-3.5 transition-all ${
+                      className={`flex flex-wrap items-center gap-3 rounded-2xl border px-4 py-3 transition-all ${
                         animate ? 'result-reveal' : ''
                       }`}
                       style={{
-                        ...tileStyle,
-                        ...(animate ? { animationDelay: `${i * 0.06}s` } : {}),
+                        borderColor: isSpotRight
+                          ? 'color-mix(in srgb, var(--success) 45%, transparent)'
+                          : 'color-mix(in srgb, var(--border) 75%, transparent)',
+                        background: isSpotRight
+                          ? 'color-mix(in srgb, var(--success) 10%, var(--surface2))'
+                          : 'var(--surface2)',
+                        ...(animate ? { animationDelay: `${i * 0.05}s` } : {}),
                       }}
                     >
-                      <span className="flex size-10 shrink-0 items-center justify-center rounded-2xl bg-white/22 text-base font-black tabular-nums shadow-inner backdrop-blur-xs">
+                      <span
+                        className="flex size-8 shrink-0 items-center justify-center rounded-xl text-sm font-black tabular-nums"
+                        style={
+                          isSpotRight
+                            ? { background: 'var(--success)', color: '#ffffff' }
+                            : { background: 'var(--accent-soft)', color: 'var(--on-soft)' }
+                        }
+                      >
                         {i + 1}
                       </span>
-                      <div className="min-w-0 flex-1 text-base leading-snug font-black tracking-tight sm:text-lg">
+                      <div className="min-w-0 flex-1 text-sm leading-snug font-extrabold text-foreground sm:text-base">
                         <OptionText value={item} imgClassName="option-img-sm" />
                       </div>
                       {isSpotRight && (
                         <span
-                          className="ml-auto inline-flex shrink-0 items-center gap-1 rounded-full bg-[var(--surface2)] px-3.5 py-1 text-xs font-extrabold shadow-sm"
-                          style={{ color: 'var(--success)' }}
+                          className="ml-auto inline-flex shrink-0 items-center gap-1 rounded-full px-3 py-1 text-xs font-extrabold"
+                          style={{
+                            background: 'color-mix(in srgb, var(--success) 16%, transparent)',
+                            color: 'var(--success)',
+                          }}
                         >
                           <Check className="size-3.5 stroke-[3]" /> Spot on!
                         </span>
                       )}
                       {isSpotWrong && myItem && (
-                        <span className="ml-auto inline-flex shrink-0 items-center gap-1.5 rounded-full bg-[var(--surface2)] px-3.5 py-1 text-xs font-extrabold text-foreground shadow-sm">
-                          <span className="font-semibold text-muted-foreground">You put:</span>
-                          <span>{myItem}</span>
+                        <span className="ml-auto inline-flex shrink-0 items-center gap-1.5 rounded-full bg-muted px-3 py-1 text-xs font-bold text-muted-foreground">
+                          <span>You put:</span>
+                          <span className="font-extrabold text-foreground">{myItem}</span>
                         </span>
                       )}
                     </div>
@@ -198,65 +200,85 @@ export function QuestionReveal({
             : 0;
           const isPerfect = hasMine && matchedCount === pairs.length;
           return (
-            <div className="space-y-3.5">
+            <div className="space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2">
-                <span className="inline-flex items-center gap-1.5 text-xs font-black tracking-wider text-muted-foreground uppercase">
-                  <Trophy className="size-4 text-primary" /> Winning Pairs
+                <span className="inline-flex items-center gap-1.5 text-xs font-extrabold tracking-wider text-muted-foreground uppercase">
+                  <Trophy className="size-3.5 text-primary" /> Winning Pairs
                 </span>
                 {hasMine && (
                   <span
-                    className="inline-flex items-center gap-1.5 rounded-full px-3.5 py-1 text-xs font-extrabold shadow-sm"
+                    className="inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-extrabold"
                     style={
                       isPerfect
-                        ? { background: 'var(--success)', color: '#ffffff' }
-                        : matchedCount > 0
-                          ? { background: 'var(--warn)', color: '#ffffff' }
-                          : { background: 'var(--accent)', color: 'var(--primary-foreground)' }
+                        ? {
+                            background: 'color-mix(in srgb, var(--success) 14%, transparent)',
+                            color: 'var(--success)',
+                          }
+                        : {
+                            background: 'var(--accent-soft)',
+                            color: 'var(--on-soft)',
+                          }
                     }
                   >
                     {isPerfect
                       ? 'Perfect matches!'
                       : matchedCount > 0
-                        ? `Nice! ${matchedCount}/${pairs.length} matched`
-                        : 'Here are the winning matches!'}
+                        ? `${matchedCount} of ${pairs.length} matched`
+                        : 'Here are the winning matches'}
                   </span>
                 )}
               </div>
-              <div className="flex flex-col gap-3">
+              <div className="flex flex-col gap-2.5">
                 {pairs.map((p, i) => {
                   const myRight = hasMine ? myChosenPairs?.[i]?.right : undefined;
                   const isRight = hasMine && myRight === p.right;
                   const isWrong = hasMine && myRight !== p.right;
-                  const tileStyle = isRight ? SUCCESS_TILE_STYLE : THEME_TILE_STYLE;
                   return (
                     <div
                       // biome-ignore lint/suspicious/noArrayIndexKey: left items may repeat text
                       key={`pair-${i}`}
-                      className={`flex flex-wrap items-center gap-3 rounded-[22px] px-4 py-3.5 ${
+                      className={`flex flex-wrap items-center gap-2.5 rounded-2xl border px-4 py-3 ${
                         animate ? 'result-reveal' : ''
                       }`}
                       style={{
-                        ...tileStyle,
-                        ...(animate ? { animationDelay: `${i * 0.06}s` } : {}),
+                        borderColor: isRight
+                          ? 'color-mix(in srgb, var(--success) 45%, transparent)'
+                          : 'color-mix(in srgb, var(--border) 75%, transparent)',
+                        background: isRight
+                          ? 'color-mix(in srgb, var(--success) 10%, var(--surface2))'
+                          : 'var(--surface2)',
+                        ...(animate ? { animationDelay: `${i * 0.05}s` } : {}),
                       }}
                     >
-                      <span className="rounded-xl bg-white/22 px-3 py-1.5 text-xs font-black backdrop-blur-xs sm:text-sm">
+                      <span
+                        className="rounded-xl px-2.5 py-1 text-xs font-extrabold"
+                        style={
+                          isRight
+                            ? { background: 'var(--success)', color: '#ffffff' }
+                            : { background: 'var(--accent-soft)', color: 'var(--on-soft)' }
+                        }
+                      >
                         {p.left}
                       </span>
-                      <ArrowRight className="size-4 shrink-0 opacity-85" />
-                      <span className="min-w-0 flex-1 text-base font-black">{p.right}</span>
+                      <ArrowRight className="size-4 shrink-0 text-muted-foreground" />
+                      <span className="min-w-0 flex-1 text-sm font-extrabold text-foreground sm:text-base">
+                        {p.right}
+                      </span>
                       {isRight && (
                         <span
-                          className="ml-auto inline-flex items-center gap-1 rounded-full bg-[var(--surface2)] px-3.5 py-1 text-xs font-extrabold shadow-sm"
-                          style={{ color: 'var(--success)' }}
+                          className="ml-auto inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-extrabold"
+                          style={{
+                            background: 'color-mix(in srgb, var(--success) 16%, transparent)',
+                            color: 'var(--success)',
+                          }}
                         >
-                          <Check className="size-3.5 stroke-[3]" /> Matched!
+                          <Check className="size-3.5 stroke-[3]" /> Matched
                         </span>
                       )}
                       {isWrong && (
-                        <span className="ml-auto inline-flex items-center gap-1.5 rounded-full bg-[var(--surface2)] px-3.5 py-1 text-xs font-extrabold text-foreground shadow-sm">
-                          <span className="font-semibold text-muted-foreground">You picked:</span>
-                          <span>{myRight ?? 'none'}</span>
+                        <span className="ml-auto inline-flex items-center gap-1.5 rounded-full bg-muted px-3 py-1 text-xs font-bold text-muted-foreground">
+                          <span>You picked:</span>
+                          <span className="font-extrabold text-foreground">{myRight ?? 'none'}</span>
                         </span>
                       )}
                     </div>
@@ -268,13 +290,13 @@ export function QuestionReveal({
         })()
       ) : isGeo ? (
         <div
-          className="result-reveal-correct rounded-[24px] border p-4 shadow-sm"
+          className="result-reveal-correct rounded-[22px] border p-4 shadow-2xs"
           style={{
-            borderColor: 'color-mix(in srgb, var(--accent) 35%, transparent)',
-            background: 'color-mix(in srgb, var(--accent) 8%, transparent)',
+            borderColor: 'color-mix(in srgb, var(--accent) 28%, transparent)',
+            background: 'var(--surface2)',
           }}
         >
-          <p className="mb-2.5 flex items-center gap-1.5 text-xs font-black tracking-wider text-primary uppercase">
+          <p className="mb-2.5 flex items-center gap-1.5 text-xs font-extrabold tracking-wider text-primary uppercase">
             <MapPin className="size-4" /> Winning Location
           </p>
           {results.geo ? (
@@ -291,7 +313,7 @@ export function QuestionReveal({
             <Check className="size-3.5 text-ok stroke-[3]" /> Correct spot
             {myChosenPoint ? (
               <>
-                · <MapPin className="size-3.5 text-warn" /> Your pin
+                · <MapPin className="size-3.5 text-primary" /> Your pin
               </>
             ) : null}
             {mapGuesses?.length ? (
@@ -303,10 +325,10 @@ export function QuestionReveal({
         </div>
       ) : isClosestTo ? (
         <div
-          className="result-reveal-correct rounded-[24px] px-6 py-5 text-center"
-          style={THEME_TILE_STYLE}
+          className="result-reveal-correct rounded-[22px] px-6 py-5 text-center"
+          style={HERO_ACCENT_STYLE}
         >
-          <p className="mb-1 text-xs font-black tracking-wider opacity-85 uppercase">
+          <p className="mb-1 text-xs font-extrabold tracking-wider opacity-85 uppercase">
             Exact Answer
           </p>
           <p className="text-4xl font-black tracking-tight tabular-nums sm:text-5xl">
@@ -318,10 +340,10 @@ export function QuestionReveal({
         </div>
       ) : isOpenText ? (
         <div
-          className="result-reveal-correct rounded-[24px] px-6 py-5 text-center"
-          style={THEME_TILE_STYLE}
+          className="result-reveal-correct rounded-[22px] px-6 py-5 text-center"
+          style={HERO_ACCENT_STYLE}
         >
-          <p className="mb-1 text-xs font-black tracking-wider opacity-85 uppercase">
+          <p className="mb-1 text-xs font-extrabold tracking-wider opacity-85 uppercase">
             Winning Answer
           </p>
           <p className="text-2xl font-black tracking-tight sm:text-3xl">
@@ -346,7 +368,7 @@ export function QuestionReveal({
               />
             </div>
           )}
-          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+          <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
             {results.options.map((opt, i) => {
               const isCorrect = isMultiSelect
                 ? (results.correctIndices ?? []).includes(i)
@@ -367,55 +389,72 @@ export function QuestionReveal({
               return (
                 <div
                   key={optionLetter(i)}
-                  className={`flex items-center gap-3 rounded-[22px] px-4 py-3.5 transition-all ${
+                  className={`flex items-center gap-3 rounded-2xl border px-3.5 py-3 transition-all ${
                     animate ? 'result-reveal' : ''
                   } ${
-                    isGotIt || isWrongPick || isPoll
-                      ? ''
-                      : isMissed
-                        ? 'border-2 text-foreground shadow-xs'
-                        : 'border border-border/50 bg-muted/45 text-muted-foreground opacity-55'
+                    !isGotIt && !isMissed && !isWrongPick && !isPoll
+                      ? 'border-border/50 bg-muted/40 text-muted-foreground opacity-60'
+                      : 'text-foreground'
                   }`}
                   style={{
-                    ...(isGotIt ? SUCCESS_TILE_STYLE : {}),
-                    ...(isMissed
+                    ...(isGotIt
                       ? {
-                          borderColor: 'color-mix(in srgb, var(--success) 65%, transparent)',
-                          background: 'color-mix(in srgb, var(--success) 13%, transparent)',
+                          borderColor: 'color-mix(in srgb, var(--success) 55%, transparent)',
+                          background: 'color-mix(in srgb, var(--success) 12%, var(--surface2))',
                         }
                       : {}),
-                    ...(isWrongPick ? WARN_TILE_STYLE : {}),
-                    ...(isPoll ? THEME_TILE_STYLE : {}),
-                    ...(animate ? { animationDelay: `${i * 0.06}s` } : {}),
+                    ...(isMissed
+                      ? {
+                          borderColor: 'color-mix(in srgb, var(--success) 38%, transparent)',
+                          background: 'color-mix(in srgb, var(--success) 6%, var(--surface2))',
+                        }
+                      : {}),
+                    ...(isWrongPick
+                      ? {
+                          borderColor: 'color-mix(in srgb, var(--border) 90%, transparent)',
+                          background: 'var(--surface2)',
+                        }
+                      : {}),
+                    ...(isPoll
+                      ? {
+                          borderColor: 'color-mix(in srgb, var(--accent) 30%, transparent)',
+                          background: 'var(--surface2)',
+                        }
+                      : {}),
+                    ...(animate ? { animationDelay: `${i * 0.05}s` } : {}),
                   }}
                 >
                   <span
-                    className={`flex size-10 shrink-0 items-center justify-center rounded-2xl ${
-                      isGotIt || isWrongPick || isPoll
-                        ? 'bg-white/22 shadow-inner backdrop-blur-xs'
-                        : isMissed
-                          ? 'text-white shadow-xs'
+                    className={`flex size-9 shrink-0 items-center justify-center rounded-xl ${
+                      isGotIt || isMissed
+                        ? 'text-white'
+                        : isWrongPick
+                          ? 'bg-muted text-foreground'
                           : 'bg-background/70 text-muted-foreground'
                     }`}
-                    style={isMissed ? { background: 'var(--success)' } : undefined}
+                    style={
+                      isGotIt
+                        ? { background: 'var(--success)' }
+                        : isMissed
+                          ? {
+                              background: 'color-mix(in srgb, var(--success) 75%, transparent)',
+                            }
+                          : undefined
+                    }
                   >
-                    <QuadGlyph index={i} size={18} />
+                    <QuadGlyph index={i} size={17} />
                   </span>
                   <div
                     className={`min-w-0 flex-1 text-sm leading-snug sm:text-base ${
-                      isGotIt || isWrongPick || isPoll
-                        ? 'font-black'
-                        : isMissed
-                          ? 'font-extrabold text-foreground'
-                          : 'font-semibold'
+                      isGotIt || isMissed ? 'font-extrabold text-foreground' : 'font-semibold'
                     }`}
                   >
                     <OptionText value={opt} imgClassName="option-img-sm" />
                   </div>
                   {isGotIt && (
                     <span
-                      className="ml-auto inline-flex shrink-0 items-center gap-1 rounded-full bg-[var(--surface2)] px-3 py-1 text-xs font-extrabold shadow-sm"
-                      style={{ color: 'var(--success)' }}
+                      className="ml-auto inline-flex shrink-0 items-center gap-1 rounded-full px-3 py-1 text-xs font-extrabold text-white"
+                      style={{ background: 'var(--success)' }}
                     >
                       <Check className="size-3.5 stroke-[3]" />{' '}
                       {isMultiSelect && myChoice ? 'Nailed it!' : 'Correct'}
@@ -423,19 +462,17 @@ export function QuestionReveal({
                   )}
                   {isMissed && (
                     <span
-                      className="ml-auto inline-flex shrink-0 items-center gap-1 rounded-full px-3 py-1 text-xs font-extrabold text-white shadow-xs"
+                      className="ml-auto inline-flex shrink-0 items-center gap-1 rounded-full px-3 py-1 text-xs font-extrabold"
                       style={{
-                        background: 'color-mix(in srgb, var(--success) 90%, #000)',
+                        background: 'color-mix(in srgb, var(--success) 15%, transparent)',
+                        color: 'var(--success)',
                       }}
                     >
                       <Star className="size-3 fill-current" /> Also right
                     </span>
                   )}
                   {isWrongPick && (
-                    <span
-                      className="ml-auto inline-flex shrink-0 items-center gap-1 rounded-full bg-[var(--surface2)] px-3 py-1 text-xs font-extrabold shadow-sm"
-                      style={{ color: 'var(--warn)' }}
-                    >
+                    <span className="ml-auto inline-flex shrink-0 items-center gap-1 rounded-full bg-muted px-3 py-1 text-xs font-bold text-muted-foreground">
                       Your pick
                     </span>
                   )}
