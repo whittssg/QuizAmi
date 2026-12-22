@@ -13,7 +13,9 @@ Put QuizAmi on a living-room TV or projector. Friends, families, and teams join 
 [![License: MIT](https://img.shields.io/badge/license-MIT-4338ca)](LICENSE)
 [![Upstream: Lawndlwd/quizz](https://img.shields.io/badge/fork%20of-Lawndlwd%2Fquizz-15803d?logo=github)](https://github.com/Lawndlwd/quizz)
 
-[**Quick start**](#quick-start) · [**What's new in QuizAmi**](#whats-new-in-quizami) · [**Features**](#features) · [**Generate quizzes with AI**](#generate-quizzes-with-ai)
+[**Quick start**](#quick-start) · [**What's new in QuizAmi**](#whats-new-in-quizami) · [**Full 30s demo video**](.github/media/demo.mp4) · [**Features**](#features) · [**Generate quizzes with AI**](#generate-quizzes-with-ai)
+
+<img src=".github/media/demo.gif" width="100%" alt="QuizAmi 30-second demo: TV lobby with phones joining in EN & FR-QC, bilingual audio & trivia questions, 3D Space Zoom over Montréal, multi-select, ordering, matching, live themes, and podium awards" />
 
 </div>
 
@@ -152,33 +154,20 @@ All settings live in `.env`. See [`.env.example`](.env.example) for details.
 
 ## See it in action
 
-### The big screen
+### Big screen TV + phones in real time
 
 <table>
 <tr>
-<td width="50%"><img src=".github/media/screen-lobby.png" alt="Big screen lobby with QR code, game PIN and players joining" /><br /><b>Scan and join.</b> QR code, PIN and players appearing live.</td>
-<td width="50%"><img src=".github/media/screen-results.png" alt="Big screen results with votes per answer and standings" /><br /><b>Instant results.</b> Votes, the right answer, an explanation and live standings.</td>
+<td width="50%"><img src=".github/media/screen-lobby.png" alt="Living room TV lobby with game PIN and players joining from phones in English and French" /><br /><b>TV Lobby + Phones.</b> Scan QR or enter the PIN—players &amp; teams join in English or Québécois French.</td>
+<td width="50%"><img src=".github/media/phones.png" alt="Bilingual live audio question on the TV while players answer on their phones in FR-QC and EN" /><br /><b>Bilingual Live Play.</b> Auto-play audio, images, and trivia on the TV while phones answer in EN or FR-QC.</td>
 </tr>
 <tr>
-<td><img src=".github/media/screen-map.png" alt="World map with every player's avatar pinned where they guessed" /><br /><b>Map questions.</b> See where every player dropped their pin.</td>
-<td><img src=".github/media/screen-podium.png" alt="Final podium with the next quiz maker picker below" /><br /><b>A big finish.</b> Podium, confetti and a game to pick the next quiz maker.</td>
-</tr>
-</table>
-
-### On every phone
-
-<img src=".github/media/phones.png" alt="Phone screens: multiple choice, sorting, map pin and personal results" />
-
-### For the host
-
-<table>
-<tr>
-<td width="50%"><img src=".github/media/editor-bank.png" alt="Question bank with filters by topic and level" /><br /><b>Question bank.</b> Filter by topic and level, tick what you like or pick 10 at random.</td>
-<td width="50%"><img src=".github/media/editor.png" alt="Slide-style quiz editor" /><br /><b>Slide-style editor.</b> Images, GIFs, YouTube audio or video, code blocks and more.</td>
+<td><img src=".github/media/screen-space-zoom.png" alt="Real 3D WebGL Space Zoom diving from NASA Earth orbit into Montréal while a player races to guess on their phone" /><br /><b>3D Space Zoom.</b> Real Three.js 2K NASA Earth plunges into satellite imagery—fastest city guess wins!</td>
+<td><img src=".github/media/screen-results.png" alt="Theme-native celebratory answer reveal with fastest player and streak callouts" /><br /><b>Theme-Native Reveals.</b> Warm, friendly answer breakdowns with fastest-player and hot-streak callouts.</td>
 </tr>
 <tr>
-<td><img src=".github/media/host-control.png" alt="Host view with the private answer key and screen status" /><br /><b>Private host controls.</b> The answer key stays on your screen. Press N or → to advance.</td>
-<td><img src=".github/media/dashboard.png" alt="Dashboard listing quizzes" /><br /><b>All your quizzes.</b> Start, preview or edit in a click.</td>
+<td><img src=".github/media/screen-types-themes.png" alt="Multi-Select, Put in Order, Match Pairs, Closest Number, and Geo Map Pins across live themes" /><br /><b>All Question Types + 10 Live Themes.</b> Multi-Select, Put in Order, Match Pairs, Closest Number, Geo Map Pins, and instant theme switching.</td>
+<td><img src=".github/media/screen-podium.png" alt="Final podium with superlative awards like Speed Demon, Hot Streak, and Map Sniper" /><br /><b>Podium &amp; Superlatives.</b> Final podium celebration plus fun trophies (Speed Demon, Hot Streak, Map Sniper).</td>
 </tr>
 </table>
 
