@@ -1,0 +1,1832 @@
+{
+  "source": "Wikimedia Commons & Quizz Media Pack",
+  "sourceUrl": "https://commons.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "questions": [
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Name this iconic Québec City landmark.",
+      "textFr": "Nommez ce monument emblématique de la ville de Québec.",
+      "correct": "Château Frontenac",
+      "incorrect": [
+        "Hôtel du Parlement",
+        "Château Laurier",
+        "Manoir Richelieu"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chateau_Frontenac_Quebec_City.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "quebec-city",
+        "old-quebec",
+        "landmarks"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "soundEffect": "heartbeat",
+      "correctFr": "Château Frontenac",
+      "incorrectFr": [
+        "Hôtel du Parlement",
+        "Château-Laurier",
+        "Manoir Richelieu"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Identify this famous waterfall just east of Québec City.",
+      "textFr": "Identifiez cette célèbre chute située juste à l’est de Québec.",
+      "correct": "Montmorency Falls",
+      "incorrect": [
+        "Chaudière Falls",
+        "Niagara Falls",
+        "Sainte-Anne Falls"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chute_Montmorency_2009.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "quebec-city",
+        "nature",
+        "waterfalls"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 4,
+      "correctFr": "Chute Montmorency",
+      "incorrectFr": [
+        "Chutes de la Chaudière",
+        "Chutes du Niagara",
+        "Chutes Sainte-Anne"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What famous Québec City building is shown here?",
+      "textFr": "Quel célèbre édifice de Québec est illustré ici ?",
+      "correct": "Parliament Building (Hôtel du Parlement)",
+      "incorrect": [
+        "Hôtel de Ville",
+        "Palais Montcalm",
+        "Édifice Price"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hotel_du_Parlement_Quebec.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "zoom",
+        "quebec-city",
+        "parliament",
+        "architecture"
+      ],
+      "imageReveal": "zoom",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "medium",
+      "correctFr": "Édifice du Parlement (Hôtel du Parlement)",
+      "incorrectFr": [
+        "Hôtel de Ville",
+        "Palais Montcalm",
+        "Prix Édifice"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which charming cobblestone street in Lower Town Québec City is this?",
+      "textFr": "Quelle charmante rue pavée de la Basse-Ville de Québec est illustrée ici ?",
+      "correct": "Rue du Petit-Champlain",
+      "incorrect": [
+        "Grande Allée",
+        "Rue Saint-Jean",
+        "Avenue Cartier"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rue_du_Petit-Champlain%2C_Quebec_City.jpg?width=900",
+      "tags": [
+        "picture",
+        "quebec-city",
+        "old-quebec",
+        "streets"
+      ],
+      "correctFr": "Rue du Petit Champlain",
+      "incorrectFr": [
+        "Grande Allée",
+        "Rue Saint-Jean",
+        "Avenue Cartier"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which famous outdoor square in Lower Town Québec City is shown?",
+      "textFr": "Quelle célèbre place de la Basse-Ville de Québec est illustrée ici ?",
+      "correct": "Place Royale",
+      "incorrect": [
+        "Place d’Armes",
+        "Place d’Youville",
+        "Place Jacques-Cartier"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Place_Royale_Quebec_City.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "quebec-city",
+        "old-quebec",
+        "history"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 12,
+      "imageRevealTiles": 3,
+      "correctFr": "Place Royale",
+      "incorrectFr": [
+        "Place d'Armes",
+        "Place d'Youville",
+        "Place Jacques-Cartier"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Name this historic church standing on Place Royale.",
+      "textFr": "Nommez cette église historique située sur la place Royale.",
+      "correct": "Église Notre-Dame-des-Victoires",
+      "incorrect": [
+        "Notre-Dame de Québec",
+        "Sainte-Anne-de-Beaupré",
+        "Saint-Patrick’s Basilica"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eglise_Notre-Dame-des-Victoires_Quebec.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "quebec-city",
+        "old-quebec",
+        "religion"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "medium",
+      "correctFr": "Église Notre-Dame-des-Victoires",
+      "incorrectFr": [
+        "Notre-Dame de Québec",
+        "Sainte-Anne-de-Beaupré",
+        "Basilique Saint-Patrick"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which world-record cantilever bridge crosses the St. Lawrence at Québec City?",
+      "textFr": "Quel pont cantilever record traverse le Saint-Laurent à Québec ?",
+      "correct": "Québec Bridge (Pont de Québec)",
+      "incorrect": [
+        "Pierre Laporte Bridge",
+        "Victoria Bridge",
+        "Confederation Bridge"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pont_de_Quebec_02.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "zoom",
+        "quebec-city",
+        "bridges",
+        "engineering"
+      ],
+      "imageReveal": "zoom",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Pont de Québec (Pont de Québec)",
+      "incorrectFr": [
+        "Pont Pierre-Laporte",
+        "Pont Victoria",
+        "Pont de la Confédération"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which suspension bridge sits right next to the Québec Bridge?",
+      "textFr": "Quel pont suspendu se trouve juste à côté du pont de Québec ?",
+      "correct": "Pierre Laporte Bridge",
+      "incorrect": [
+        "Jacques Cartier Bridge",
+        "Champlain Bridge",
+        "Laviolette Bridge"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pont_Pierre-Laporte.jpg?width=900",
+      "tags": [
+        "picture",
+        "quebec-city",
+        "bridges",
+        "transport"
+      ],
+      "correctFr": "Pont Pierre-Laporte",
+      "incorrectFr": [
+        "Pont Jacques-Cartier",
+        "Pont Champlain",
+        "Pont Laviolette"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Identify this massive fortress overlooking the St. Lawrence in Québec City.",
+      "textFr": "Identifiez cette immense forteresse surplombant le Saint-Laurent à Québec.",
+      "correct": "La Citadelle de Québec",
+      "incorrect": [
+        "Fort Chambly",
+        "Fort Henry",
+        "Fort No. 1"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Citadelle_de_Quebec.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "quebec-city",
+        "military",
+        "citadelle"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 18,
+      "imageRevealTiles": 6,
+      "correctFr": "La Citadelle de Québec",
+      "incorrectFr": [
+        "Fort-Chambly",
+        "Fort Henri",
+        "Fort n°1"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Name this ornate fountain in front of the Québec Parliament Building.",
+      "textFr": "Nommez cette fontaine ornée devant l’Hôtel du Parlement du Québec.",
+      "correct": "Fontaine de Tourny",
+      "incorrect": [
+        "Fontaine de Champlain",
+        "Fontaine Frontenac",
+        "Fontaine de la Paix"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fontaine_de_Tourny_Quebec.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "quebec-city",
+        "landmarks",
+        "art"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 12,
+      "imageRevealIntensity": "medium",
+      "correctFr": "Fontaine de Tourny",
+      "incorrectFr": [
+        "Fontaine de Champlain",
+        "Fontaine Frontenac",
+        "Fontaine de la Paix"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which historic train station in downtown Québec City is pictured?",
+      "textFr": "Quelle gare ferroviaire historique du centre-ville de Québec est illustrée ici ?",
+      "correct": "Gare du Palais",
+      "incorrect": [
+        "Gare Centrale",
+        "Gare de Sainte-Foy",
+        "Gare Champlain"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gare_du_Palais_Quebec.jpg?width=900",
+      "tags": [
+        "picture",
+        "quebec-city",
+        "transport",
+        "architecture"
+      ],
+      "correctFr": "Gare du Palais",
+      "incorrectFr": [
+        "Gare Centrale",
+        "Gare de Sainte-Foy",
+        "Gare Champlain"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Name this famous wall mural located near Place Royale in Old Québec.",
+      "textFr": "Nommez cette célèbre fresque murale située près de la place Royale.",
+      "correct": "La Fresque des Québécois",
+      "incorrect": [
+        "La Fresque du Petit-Champlain",
+        "La Murale de Champlain",
+        "La Fresque de la Rivière"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fresque_des_Quebecois.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "quebec-city",
+        "art",
+        "old-quebec"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 4,
+      "correctFr": "La Fresque des Québécois",
+      "incorrectFr": [
+        "La Fresque du Petit-Champlain",
+        "La Murale de Champlain",
+        "La Fresque de la Rivière"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which famous pilgrimage basilica northeast of Québec City is shown?",
+      "textFr": "Quelle célèbre basilique de pèlerinage au nord-est de Québec est illustrée ici ?",
+      "correct": "Sainte-Anne-de-Beaupré",
+      "incorrect": [
+        "Notre-Dame de Québec",
+        "Notre-Dame-des-Victoires",
+        "Saint-Joseph’s Oratory"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Basilique_Sainte-Anne-de-Beaupre.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "zoom",
+        "quebec-city",
+        "beaupre",
+        "religion"
+      ],
+      "imageReveal": "zoom",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "medium",
+      "correctFr": "Sainte-Anne-de-Beaupré",
+      "incorrectFr": [
+        "Notre-Dame de Québec",
+        "Notre-Dame-des-Victoires",
+        "L'Oratoire Saint-Joseph"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Identify this Art Deco skyscraper inside the walls of Old Québec.",
+      "textFr": "Identifiez ce gratte-ciel Art déco situé à l’intérieur des murs du Vieux-Québec.",
+      "correct": "Édifice Price",
+      "incorrect": [
+        "Édifice Marie-Guyart",
+        "Château Frontenac",
+        "Hôtel Le Concorde"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Edifice_Price_Quebec.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "quebec-city",
+        "old-quebec",
+        "architecture"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 18,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Prix Édifice",
+      "incorrectFr": [
+        "Édifice Marie-Guyart",
+        "Château Frontenac",
+        "Hôtel Le Concorde"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Name this fortified gate at the top of Grande Allée in Québec City.",
+      "textFr": "Nommez cette porte fortifiée en haut de la Grande Allée à Québec.",
+      "correct": "Porte Saint-Louis",
+      "incorrect": [
+        "Porte Saint-Jean",
+        "Porte Kent",
+        "Porte Prescott"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Porte_Saint-Louis_Quebec.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "quebec-city",
+        "fortifications",
+        "old-quebec"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 4,
+      "correctFr": "Porte Saint-Louis",
+      "incorrectFr": [
+        "Porte Saint-Jean",
+        "Porte Kent",
+        "Porte Prescott"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which museum near the Old Port of Québec City is shown here?",
+      "textFr": "Quel musée près du Vieux-Port de Québec est illustré ici ?",
+      "correct": "Musée de la civilisation",
+      "incorrect": [
+        "MNBAQ",
+        "Pointe-à-Callière",
+        "Musée McCord"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Musee_de_la_civilisation_Quebec.jpg?width=900",
+      "tags": [
+        "picture",
+        "quebec-city",
+        "museums",
+        "old-port"
+      ],
+      "correctFr": "Musée de la civilisation",
+      "incorrectFr": [
+        "MNBAQ",
+        "Pointe-à-Callière",
+        "Musée McCord"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Name this iconic Toronto landmark.",
+      "textFr": "Nommez ce monument emblématique de Toronto.",
+      "correct": "CN Tower",
+      "incorrect": [
+        "Calgary Tower",
+        "Peace Tower",
+        "Skylon Tower"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/CN_Tower_Toronto.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "zoom",
+        "canada",
+        "toronto",
+        "landmarks"
+      ],
+      "imageReveal": "zoom",
+      "imageRevealSec": 12,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Tour CN",
+      "incorrectFr": [
+        "Tour de Calgary",
+        "Tour de la Paix",
+        "Tour Skylon"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Identify these world-famous waterfalls on the Canada–U.S. border.",
+      "textFr": "Identifiez ces chutes célèbres à la frontière canado-américaine.",
+      "correct": "Niagara Falls",
+      "incorrect": [
+        "Montmorency Falls",
+        "Victoria Falls",
+        "Athabasca Falls"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Niagara_Falls_from_Skylon_Tower.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "canada",
+        "ontario",
+        "waterfalls"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "medium",
+      "correctFr": "Chutes du Niagara",
+      "incorrectFr": [
+        "Chute Montmorency",
+        "Chutes Victoria",
+        "Chutes Athabasca"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which famous building in Ottawa is pictured here?",
+      "textFr": "Quel célèbre édifice d’Ottawa est illustré ici ?",
+      "correct": "Parliament Hill (Centre Block)",
+      "incorrect": [
+        "Château Laurier",
+        "Supreme Court of Canada",
+        "Rideau Hall"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Parliament_Hill_Ottawa.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "canada",
+        "ottawa",
+        "politics"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 4,
+      "correctFr": "Colline du Parlement (édifice du Centre)",
+      "incorrectFr": [
+        "Château-Laurier",
+        "Cour suprême du Canada",
+        "Rideau-Hall"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which turquoise glacial lake in Banff National Park is shown?",
+      "textFr": "Quel lac glaciaire turquoise du parc national Banff est illustré ici ?",
+      "correct": "Lake Louise",
+      "incorrect": [
+        "Moraine Lake",
+        "Emerald Lake",
+        "Peyto Lake"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Louise_Alberta.jpg?width=900",
+      "tags": [
+        "picture",
+        "canada",
+        "alberta",
+        "nature"
+      ],
+      "correctFr": "Lac Louise",
+      "incorrectFr": [
+        "Lac Moraine",
+        "Lac Émeraude",
+        "Lac Peyto"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Identify this famous mountain peak in Banff National Park.",
+      "textFr": "Identifiez ce célèbre sommet du parc national Banff.",
+      "correct": "Moraine Lake & Valley of the Ten Peaks",
+      "incorrect": [
+        "Maligne Lake",
+        "Lake Abraham",
+        "Waterton Lake"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Moraine_Lake_17092005.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "canada",
+        "alberta",
+        "mountains"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Lac Moraine et vallée des Dix Pics",
+      "incorrectFr": [
+        "Lac Maligne",
+        "Lac Abraham",
+        "Lac-Waterton"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Name this historic Montréal landmark perched atop Mount Royal.",
+      "textFr": "Nommez ce monument emblématique de Montréal perché sur le mont Royal.",
+      "correct": "Saint Joseph’s Oratory",
+      "incorrect": [
+        "Notre-Dame Basilica",
+        "Habitat 67",
+        "Olympic Stadium"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Oratoire_Saint-Joseph_Montreal.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "canada",
+        "montreal",
+        "landmarks"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 4,
+      "correctFr": "Oratoire Saint-Joseph",
+      "incorrectFr": [
+        "Basilique Notre-Dame",
+        "Habitat 67",
+        "Stade olympique"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which bridge linking New Brunswick and Prince Edward Island is shown?",
+      "textFr": "Quel pont reliant le Nouveau-Brunswick et l’Île-du-Prince-Édouard est illustré ici ?",
+      "correct": "Confederation Bridge",
+      "incorrect": [
+        "Lions Gate Bridge",
+        "Québec Bridge",
+        "Ambassador Bridge"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Confederation_Bridge.jpg?width=900",
+      "tags": [
+        "picture",
+        "canada",
+        "maritimes",
+        "bridges"
+      ],
+      "correctFr": "Pont de la Confédération",
+      "incorrectFr": [
+        "Pont Lions Gate",
+        "Pont de Québec",
+        "Pont Ambassadeur"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Identify this iconic lighthouse in Nova Scotia.",
+      "textFr": "Identifiez ce phare emblématique de Nouvelle-Écosse.",
+      "correct": "Peggy’s Cove Lighthouse",
+      "incorrect": [
+        "Cape Spear Lighthouse",
+        "Point Prim Lighthouse",
+        "Bonavista Lighthouse"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Peggys_Cove_Lighthouse.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "zoom",
+        "canada",
+        "nova-scotia",
+        "maritimes"
+      ],
+      "imageReveal": "zoom",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "medium",
+      "correctFr": "Phare de Peggy's Cove",
+      "incorrectFr": [
+        "Phare du Cap Spear",
+        "Phare de Point Prim",
+        "Phare de Bonavista"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Name this famous residential complex built for Expo 67 in Montréal.",
+      "textFr": "Nommez ce célèbre complexe résidentiel construit pour l’Expo 67 à Montréal.",
+      "correct": "Habitat 67",
+      "incorrect": [
+        "Place Ville Marie",
+        "Olympic Village",
+        "Biosphère"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Habitat_67_Montreal.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "canada",
+        "montreal",
+        "architecture"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "medium",
+      "correctFr": "Habitat 67",
+      "incorrectFr": [
+        "Place Ville-Marie",
+        "Village olympique",
+        "Biosphère"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Identify the famous geodesic dome on Île Sainte-Hélène in Montréal.",
+      "textFr": "Identifiez le célèbre dôme géodésique sur l’île Sainte-Hélène à Montréal.",
+      "correct": "Montréal Biosphère",
+      "incorrect": [
+        "Science World Vancouver",
+        "Biodôme",
+        "Planetarium Rio Tinto"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Biosphere_Montreal.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "canada",
+        "montreal",
+        "architecture"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 6,
+      "correctFr": "Biosphère de Montréal",
+      "incorrectFr": [
+        "Monde scientifique de Vancouver",
+        "Biodôme",
+        "Planétarium Rio Tinto"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Name this famous New York Harbor landmark.",
+      "textFr": "Nommez ce célèbre monument du port de New York.",
+      "correct": "Statue of Liberty",
+      "incorrect": [
+        "Ellis Island",
+        "Empire State Building",
+        "Washington Monument"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Statue_of_Liberty_7.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "usa",
+        "new-york",
+        "landmarks"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 12,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Statue de la Liberté",
+      "incorrectFr": [
+        "Île Ellis",
+        "Empire State Building",
+        "Monument de Washington"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Identify this iconic suspension bridge in San Francisco.",
+      "textFr": "Identifiez ce pont suspendu emblématique de San Francisco.",
+      "correct": "Golden Gate Bridge",
+      "incorrect": [
+        "Brooklyn Bridge",
+        "Bay Bridge",
+        "Mackinac Bridge"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/GoldenGateBridge-001.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "usa",
+        "california",
+        "bridges"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 4,
+      "correctFr": "Pont du Golden Gate",
+      "incorrectFr": [
+        "Pont de Brooklyn",
+        "Pont de la Baie",
+        "Pont Mackinac"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which famous natural wonder in Arizona is shown?",
+      "textFr": "Quelle célèbre merveille naturelle d’Arizona est illustrée ici ?",
+      "correct": "Grand Canyon",
+      "incorrect": [
+        "Bryce Canyon",
+        "Zion Canyon",
+        "Monument Valley"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Grand_Canyon_view_from_Pima_Point_2010.jpg?width=900",
+      "tags": [
+        "picture",
+        "usa",
+        "arizona",
+        "nature"
+      ],
+      "correctFr": "Grand Canyon",
+      "incorrectFr": [
+        "Bryce Canyon",
+        "Canyon de Sion",
+        "Vallée des Monuments"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Name this famous presidential sculpture in South Dakota.",
+      "textFr": "Nommez cette célèbre sculpture présidentielle du Dakota du Sud.",
+      "correct": "Mount Rushmore",
+      "incorrect": [
+        "Stone Mountain",
+        "Crazy Horse Memorial",
+        "Lincoln Memorial"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Rushmore_detail_view_(100MP).jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "zoom",
+        "usa",
+        "south-dakota",
+        "landmarks"
+      ],
+      "imageReveal": "zoom",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Mont Rushmore",
+      "incorrectFr": [
+        "Montagne de pierre",
+        "Mémorial du Cheval Fou",
+        "Mémorial de Lincoln"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Identify this iconic skyscraper in Manhattan.",
+      "textFr": "Identifiez ce gratte-ciel emblématique de Manhattan.",
+      "correct": "Empire State Building",
+      "incorrect": [
+        "Chrysler Building",
+        "Flatiron Building",
+        "Willis Tower"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Empire_State_Building_(aerial_view).jpg?width=900",
+      "tags": [
+        "picture",
+        "usa",
+        "new-york",
+        "architecture"
+      ],
+      "correctFr": "Empire State Building",
+      "incorrectFr": [
+        "Bâtiment Chrysler",
+        "Bâtiment Flatiron",
+        "Tour Willis"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which famous landmark sits at the heart of Washington, D.C.?",
+      "textFr": "Quel célèbre monument se dresse au cœur de Washington, D.C. ?",
+      "correct": "United States Capitol",
+      "incorrect": [
+        "The White House",
+        "Supreme Court",
+        "Jefferson Memorial"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/US_Capitol_west_side.JPG?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "usa",
+        "washington",
+        "politics"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "medium",
+      "correctFr": "Capitole des États-Unis",
+      "incorrectFr": [
+        "La Maison Blanche",
+        "Cour suprême",
+        "Mémorial de Jefferson"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Identify this iconic observation tower in Seattle.",
+      "textFr": "Identifiez cette tour d’observation emblématique de Seattle.",
+      "correct": "Space Needle",
+      "incorrect": [
+        "CN Tower",
+        "Stratosphere Tower",
+        "Reunion Tower"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Space_Needle_2011-07-04.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "usa",
+        "washington-state",
+        "landmarks"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 12,
+      "imageRevealTiles": 3,
+      "correctFr": "Aiguille spatiale",
+      "incorrectFr": [
+        "Tour CN",
+        "Tour Stratosphère",
+        "Tour de la Réunion"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which famous Chicago public sculpture is shown here?",
+      "textFr": "Quelle célèbre sculpture publique de Chicago est illustrée ici ?",
+      "correct": "Cloud Gate (The Bean)",
+      "incorrect": [
+        "Millennium Mirror",
+        "Silver Drop",
+        "Sky Arc"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cloud_Gate_(The_Bean)_from_east'.jpg?width=900",
+      "tags": [
+        "picture",
+        "usa",
+        "chicago",
+        "art"
+      ],
+      "correctFr": "Cloud Gate (Le haricot)",
+      "incorrectFr": [
+        "Miroir du millénaire",
+        "Goutte d'argent",
+        "Arc du ciel"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Name this famous historic bridge connecting Manhattan and Brooklyn.",
+      "textFr": "Nommez ce pont historique reliant Manhattan et Brooklyn.",
+      "correct": "Brooklyn Bridge",
+      "incorrect": [
+        "Manhattan Bridge",
+        "Williamsburg Bridge",
+        "Queensboro Bridge"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Brooklyn_Bridge_Manhattan.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "zoom",
+        "usa",
+        "new-york",
+        "bridges"
+      ],
+      "imageReveal": "zoom",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "medium",
+      "correctFr": "Pont de Brooklyn",
+      "incorrectFr": [
+        "Pont de Manhattan",
+        "Pont de Williamsburg",
+        "Pont de Queensboro"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Identify this famous triangular building in New York City.",
+      "textFr": "Identifiez cet immeuble triangulaire célèbre à New York.",
+      "correct": "Flatiron Building",
+      "incorrect": [
+        "Woolworth Building",
+        "Chrysler Building",
+        "MetLife Tower"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Flatiron_Building_crop.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "usa",
+        "new-york",
+        "architecture"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 6,
+      "correctFr": "Bâtiment Flatiron",
+      "incorrectFr": [
+        "Bâtiment Woolworth",
+        "Bâtiment Chrysler",
+        "Tour MetLife"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Listen carefully — which country’s national anthem is playing?",
+      "textFr": "Écoutez bien — quel est l’hymne national joué ici ?",
+      "correct": "United States",
+      "incorrect": [
+        "Canada",
+        "United Kingdom",
+        "Australia"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=AUiX11zRbck",
+      "mediaType": "audio",
+      "tags": [
+        "audio",
+        "usa",
+        "anthems",
+        "music"
+      ],
+      "soundEffect": "drumroll",
+      "correctFr": "États-Unis",
+      "incorrectFr": [
+        "Canada",
+        "Royaume-Uni",
+        "Australie"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Name this iconic landmark in Paris.",
+      "textFr": "Nommez ce monument emblématique de Paris.",
+      "correct": "Eiffel Tower",
+      "incorrect": [
+        "Arc de Triomphe",
+        "Tour Montparnasse",
+        "Notre-Dame Cathedral"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tour_Eiffel_Wikimedia_Commons.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "zoom",
+        "europe",
+        "france",
+        "landmarks"
+      ],
+      "imageReveal": "zoom",
+      "imageRevealSec": 12,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Tour Eiffel",
+      "incorrectFr": [
+        "Arc de Triomphe",
+        "Tour Montparnasse",
+        "Cathédrale Notre-Dame"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Identify this ancient Roman amphitheatre in Italy.",
+      "textFr": "Identifiez cet amphithéâtre romain antique en Italie.",
+      "correct": "Colosseum",
+      "incorrect": [
+        "Pantheon",
+        "Verona Arena",
+        "Circus Maximus"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Colosseum_in_Rome%2C_Italy_-_April_2007.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "europe",
+        "italy",
+        "landmarks"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Colisée",
+      "incorrectFr": [
+        "Panthéon",
+        "Arènes de Vérone",
+        "Cirque Maxime"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which famous clock tower stands beside Parliament in London?",
+      "textFr": "Quelle célèbre tour d’horloge se dresse près du Parlement à Londres ?",
+      "correct": "Elizabeth Tower (Big Ben)",
+      "incorrect": [
+        "Tower Bridge",
+        "Westminster Tower",
+        "Victoria Clock"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Clock_Tower_-_Palace_of_Westminster%2C_London_-_May_2007.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "europe",
+        "uk",
+        "london"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 4,
+      "correctFr": "Tour Elizabeth (Big Ben)",
+      "incorrectFr": [
+        "Pont de la tour",
+        "Tour de Westminster",
+        "Horloge Victoria"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Name this famous leaning tower in Italy.",
+      "textFr": "Nommez cette célèbre tour penchée en Italie.",
+      "correct": "Leaning Tower of Pisa",
+      "incorrect": [
+        "Torre del Mangia",
+        "Giotto’s Bell Tower",
+        "Garisenda Tower"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Leaning_Tower_of_Pisa_2.jpg?width=900",
+      "tags": [
+        "picture",
+        "europe",
+        "italy",
+        "landmarks"
+      ],
+      "correctFr": "Tour penchée de Pise",
+      "incorrectFr": [
+        "Tour de la Mangia",
+        "Le clocher de Giotto",
+        "Tour Garisenda"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Identify this famous neoclassical monument in Berlin.",
+      "textFr": "Identifiez ce célèbre monument néoclassique à Berlin.",
+      "correct": "Brandenburg Gate",
+      "incorrect": [
+        "Victory Column",
+        "Reichstag Building",
+        "Checkpoint Charlie"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Brandenburger_Tor_abends.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "europe",
+        "germany",
+        "landmarks"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "medium",
+      "correctFr": "Porte de Brandebourg",
+      "incorrectFr": [
+        "Colonne de la Victoire",
+        "Bâtiment du Reichstag",
+        "Poste de contrôle Charlie"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Antoni Gaudí basilica in Barcelona is shown here?",
+      "textFr": "Quelle basilique d’Antoni Gaudí à Barcelone est illustrée ici ?",
+      "correct": "Sagrada Família",
+      "incorrect": [
+        "Park Güell",
+        "Casa Milà",
+        "Barcelona Cathedral"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sagrada_Familia_01.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "europe",
+        "spain",
+        "architecture"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 4,
+      "correctFr": "Sagrada Familia",
+      "incorrectFr": [
+        "Parc Güell",
+        "Casa Milà",
+        "Cathédrale de Barcelone"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Name this ancient citadel overlooking Athens, Greece.",
+      "textFr": "Nommez cette citadelle antique surplombant Athènes en Grèce.",
+      "correct": "Acropolis (Parthenon)",
+      "incorrect": [
+        "Temple of Zeus",
+        "Delphi Sanctuary",
+        "Epidaurus"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Parthenon_in_Athens.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "zoom",
+        "europe",
+        "greece",
+        "history"
+      ],
+      "imageReveal": "zoom",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "medium",
+      "correctFr": "Acropole (Parthénon)",
+      "incorrectFr": [
+        "Temple de Zeus",
+        "Sanctuaire de Delphes",
+        "Épidaure"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Identify this fairytale castle in Bavaria, Germany.",
+      "textFr": "Identifiez ce château de conte de fées en Bavière, en Allemagne.",
+      "correct": "Neuschwanstein Castle",
+      "incorrect": [
+        "Hohenzollern Castle",
+        "Heidelberg Castle",
+        "Eltz Castle"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Schloss_Neuschwanstein_2013.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "europe",
+        "germany",
+        "castles"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Château de Neuschwanstein",
+      "incorrectFr": [
+        "Château de Hohenzollern",
+        "Château d'Heidelberg",
+        "Château d'Eltz"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Name this famous stone circle in southern England.",
+      "textFr": "Nommez ce célèbre cercle de pierres dans le sud de l’Angleterre.",
+      "correct": "Stonehenge",
+      "incorrect": [
+        "Avebury",
+        "Carnac Stones",
+        "Newgrange"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Stonehenge2007_07_30.jpg?width=900",
+      "tags": [
+        "picture",
+        "europe",
+        "uk",
+        "history"
+      ],
+      "correctFr": "Stonehenge",
+      "incorrectFr": [
+        "Avebury",
+        "Pierres de Carnac",
+        "Newgrange"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which famous island abbey sits in Normandy, France?",
+      "textFr": "Quelle célèbre abbaye insulaire se dresse en Normandie, en France ?",
+      "correct": "Mont-Saint-Michel",
+      "incorrect": [
+        "Château de Chambord",
+        "Château de Chenonceau",
+        "Citadelle de Bonifacio"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mont-Saint-Michel_vu_du_ciel.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "europe",
+        "france",
+        "landmarks"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 4,
+      "correctFr": "Mont Saint Michel",
+      "incorrectFr": [
+        "Château de Chambord",
+        "Château de Chenonceau",
+        "Citadelle de Bonifacio"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Identify this Moorish palace complex overlooking Granada, Spain.",
+      "textFr": "Identifiez ce palais maure surplombant Grenade, en Espagne.",
+      "correct": "Alhambra",
+      "incorrect": [
+        "Alcázar of Seville",
+        "Mezquita",
+        "El Escorial"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alhambra_Granada_Spain.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "zoom",
+        "europe",
+        "spain",
+        "architecture"
+      ],
+      "imageReveal": "zoom",
+      "imageRevealSec": 18,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Alhambra",
+      "incorrectFr": [
+        "Alcazar de Séville",
+        "Mezquita",
+        "L'Escurial"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Name this iconic bridge across the Thames in London.",
+      "textFr": "Nommez ce pont emblématique sur la Tamise à Londres.",
+      "correct": "Tower Bridge",
+      "incorrect": [
+        "London Bridge",
+        "Millennium Bridge",
+        "Westminster Bridge"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tower_Bridge_London_Feb_2006.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "europe",
+        "uk",
+        "bridges"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 6,
+      "correctFr": "Pont de la tour",
+      "incorrectFr": [
+        "Pont de Londres",
+        "Pont du Millénaire",
+        "Pont de Westminster"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Name this white marble mausoleum in Agra, India.",
+      "textFr": "Nommez ce mausolée en marbre blanc à Agra, en Inde.",
+      "correct": "Taj Mahal",
+      "incorrect": [
+        "Red Fort",
+        "Lotus Temple",
+        "Hawa Mahal"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Taj_Mahal_in_March_2004.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "world",
+        "india",
+        "landmarks"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 12,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Taj Mahal",
+      "incorrectFr": [
+        "Fort Rouge",
+        "Temple du Lotus",
+        "Hawa Mahal"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Identify this ancient wonder on the Giza plateau in Egypt.",
+      "textFr": "Identifiez cette merveille antique sur le plateau de Gizeh en Égypte.",
+      "correct": "Great Pyramid of Giza",
+      "incorrect": [
+        "Pyramid of Djoser",
+        "Bent Pyramid",
+        "Valley of the Kings"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/All_Gizah_Pyramids.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "world",
+        "egypt",
+        "history"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 4,
+      "correctFr": "Grande Pyramide de Gizeh",
+      "incorrectFr": [
+        "Pyramide de Djéser",
+        "Pyramide courbée",
+        "Vallée des Rois"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Name this famous Inca citadel high in the Peruvian Andes.",
+      "textFr": "Nommez cette célèbre citadelle inca perchée dans les Andes péruviennes.",
+      "correct": "Machu Picchu",
+      "incorrect": [
+        "Chichén Itzá",
+        "Tikal",
+        "Cusco Fortress"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Machu_Picchu%2C_Peru.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "zoom",
+        "world",
+        "peru",
+        "landmarks"
+      ],
+      "imageReveal": "zoom",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Machu Picchu",
+      "incorrectFr": [
+        "Chichén Itzá",
+        "Tikal",
+        "Forteresse de Cuzco"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Identify this iconic sail-shaped building in Australia.",
+      "textFr": "Identifiez ce célèbre édifice en forme de voiles en Australie.",
+      "correct": "Sydney Opera House",
+      "incorrect": [
+        "Melbourne Arts Centre",
+        "Brisbane Performing Arts",
+        "Auckland Sky Tower"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sydney_Opera_House_Sails.jpg?width=900",
+      "tags": [
+        "picture",
+        "world",
+        "australia",
+        "architecture"
+      ],
+      "correctFr": "Opéra de Sydney",
+      "incorrectFr": [
+        "Centre des arts de Melbourne",
+        "Arts du spectacle de Brisbane",
+        "Tour aérienne d'Auckland"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Name this giant statue overlooking Rio de Janeiro, Brazil.",
+      "textFr": "Nommez cette statue géante surplombant Rio de Janeiro, au Brésil.",
+      "correct": "Christ the Redeemer",
+      "incorrect": [
+        "Statue of Liberty",
+        "Motherland Calls",
+        "Angel of Independence"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cristo_Redentor_-_Rio_de_Janeiro%2C_Brasil.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "world",
+        "brazil",
+        "landmarks"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "medium",
+      "correctFr": "Christ Rédempteur",
+      "incorrectFr": [
+        "Statue de la Liberté",
+        "Appels à la patrie",
+        "Ange de l'indépendance"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Identify this ancient rose-red rock-cut city in Jordan.",
+      "textFr": "Identifiez cette cité antique taillée dans la roche rose en Jordanie.",
+      "correct": "Petra (Al-Khazneh)",
+      "incorrect": [
+        "Palmyra",
+        "Jerash",
+        "Luxor Temple"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Al_Khazneh_Petra_edit_2.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "world",
+        "middle-east",
+        "history"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 4,
+      "correctFr": "Pétra (Al-Khazneh)",
+      "incorrectFr": [
+        "Palmyre",
+        "Jérash",
+        "Temple de Louxor"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Name this iconic snow-capped volcano in Japan.",
+      "textFr": "Nommez ce célèbre volcan enneigé au Japon.",
+      "correct": "Mount Fuji",
+      "incorrect": [
+        "Mount Aso",
+        "Mount Kita",
+        "Mount Etna"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Fuji_from_Lake_Kawaguchi.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "zoom",
+        "world",
+        "japan",
+        "nature"
+      ],
+      "imageReveal": "zoom",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "medium",
+      "correctFr": "Mont Fuji",
+      "incorrectFr": [
+        "Mont Aso",
+        "Mont Kita",
+        "Mont Etna"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which massive ancient temple complex in Cambodia is pictured?",
+      "textFr": "Quel immense temple antique du Cambodge est illustré ici ?",
+      "correct": "Angkor Wat",
+      "incorrect": [
+        "Borobudur",
+        "Bagan",
+        "Prambanan"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Angkor_Wat_temple.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "world",
+        "asia",
+        "history"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Angkor Vat",
+      "incorrectFr": [
+        "Borobudur",
+        "Bagan",
+        "Prambanan"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Name this famous Mayan pyramid in Mexico.",
+      "textFr": "Nommez cette célèbre pyramide maya au Mexique.",
+      "correct": "Chichén Itzá (El Castillo)",
+      "incorrect": [
+        "Teotihuacan",
+        "Palenque",
+        "Tikal"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chichen_Itza_3.jpg?width=900",
+      "tags": [
+        "picture",
+        "world",
+        "mexico",
+        "history"
+      ],
+      "correctFr": "Chichén Itzá (El Castillo)",
+      "incorrectFr": [
+        "Teotihuacan",
+        "Palenque",
+        "Tikal"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Identify the tallest freestanding skyscraper in the world, located in Dubai.",
+      "textFr": "Identifiez le plus haut gratte-ciel du monde, situé à Dubaï.",
+      "correct": "Burj Khalifa",
+      "incorrect": [
+        "Shanghai Tower",
+        "One World Trade Center",
+        "Taipei 101"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Burj_Khalifa.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "world",
+        "architecture",
+        "records"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 6,
+      "correctFr": "Burj Khalifa",
+      "incorrectFr": [
+        "Tour de Shanghai",
+        "Un centre de commerce mondial",
+        "Taïpei 101"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Name this ancient monolithic stone statue site on Easter Island (Chile).",
+      "textFr": "Nommez ces statues monolithiques célèbres de l’île de Pâques (Chili).",
+      "correct": "Moai (Easter Island)",
+      "incorrect": [
+        "Olmec Heads",
+        "Carnac Menhirs",
+        "Göbekli Tepe"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Moai_Rano_raraku.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "zoom",
+        "world",
+        "chile",
+        "history"
+      ],
+      "imageReveal": "zoom",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "medium",
+      "correctFr": "Moaï (Île de Pâques)",
+      "incorrectFr": [
+        "Têtes Olmèques",
+        "Menhirs de Carnac",
+        "Göbekli Tepe"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Identify this massive Great Wall section winding across northern China.",
+      "textFr": "Identifiez ce célèbre tronçon de la Grande Muraille dans le nord de la Chine.",
+      "correct": "Great Wall of China",
+      "incorrect": [
+        "Hadrian’s Wall",
+        "Kumbhalgarh Wall",
+        "Walls of Dubrovnik"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Great_Wall_of_China_at_Jinshanling-edit.jpg?width=900",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "world",
+        "china",
+        "landmarks"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 18,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Grande Muraille de Chine",
+      "incorrectFr": [
+        "Le mur d'Hadrien",
+        "Mur de Kumbhalgarh",
+        "Murs de Dubrovnik"
+      ]
+    }
+  ]
+}

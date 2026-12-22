@@ -1,0 +1,2033 @@
+{
+  "source": "Wikimedia Commons & Quizz Brands Pack",
+  "sourceUrl": "https://commons.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "questions": [
+    {
+      "category": "Brands",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which fast-food chain uses these golden arches as its logo?",
+      "textFr": "Quelle chaîne de restauration rapide utilise ces arches dorées comme logo ?",
+      "correct": "McDonald’s",
+      "incorrect": [
+        "Burger King",
+        "Wendy’s",
+        "A&W"
+      ],
+      "tags": [
+        "brands",
+        "picture",
+        "reveal",
+        "blur",
+        "food",
+        "fast-food",
+        "logos"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/McDonald's_Golden_Arches.svg",
+      "imageReveal": "blur",
+      "imageRevealSec": 12,
+      "imageRevealIntensity": "intense",
+      "correctFr": "McDonald's",
+      "incorrectFr": [
+        "Burger King",
+        "Wendy's",
+        "A&W"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which sportswear brand is represented by this Swoosh logo?",
+      "textFr": "Quelle marque de sport est représentée par ce logo « Swoosh » ?",
+      "correct": "Nike",
+      "incorrect": [
+        "Adidas",
+        "Puma",
+        "Reebok"
+      ],
+      "tags": [
+        "brands",
+        "picture",
+        "reveal",
+        "zoom",
+        "clothing",
+        "sports",
+        "logos"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_NIKE.svg",
+      "imageReveal": "zoom",
+      "imageRevealSec": 12,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Nike",
+      "incorrectFr": [
+        "Adidas",
+        "Puma",
+        "Reebok"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which tech company uses this bitten fruit logo?",
+      "textFr": "Quelle entreprise technologique utilise ce logo de fruit croqué ?",
+      "correct": "Apple",
+      "incorrect": [
+        "Samsung",
+        "Google",
+        "Huawei"
+      ],
+      "tags": [
+        "brands",
+        "picture",
+        "reveal",
+        "tiles",
+        "tech",
+        "logos"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Apple_logo_black.svg",
+      "imageReveal": "tiles",
+      "imageRevealSec": 12,
+      "imageRevealTiles": 4,
+      "correctFr": "Pomme",
+      "incorrectFr": [
+        "Samsung",
+        "Google",
+        "Huawei"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which German car manufacturer is represented by these four interlocking rings?",
+      "textFr": "Quel constructeur automobile allemand est représenté par ces quatre anneaux entrelacés ?",
+      "correct": "Audi",
+      "incorrect": [
+        "BMW",
+        "Mercedes-Benz",
+        "Volkswagen"
+      ],
+      "tags": [
+        "brands",
+        "picture",
+        "reveal",
+        "blur",
+        "cars",
+        "germany",
+        "logos"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Audi-Logo_2016.svg",
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "medium",
+      "correctFr": "Audi",
+      "incorrectFr": [
+        "BMW",
+        "Mercedes-Benz",
+        "Volkswagen"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which coffeehouse chain uses this green siren logo?",
+      "textFr": "Quelle chaîne de cafés utilise cette sirène verte comme logo ?",
+      "correct": "Starbucks",
+      "incorrect": [
+        "Tim Hortons",
+        "Second Cup",
+        "Dunkin’"
+      ],
+      "tags": [
+        "brands",
+        "picture",
+        "reveal",
+        "tiles",
+        "food",
+        "coffee",
+        "logos"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Starbucks_Corporation_Logo_2011.svg",
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 4,
+      "correctFr": "Starbucks",
+      "incorrectFr": [
+        "Tim Hortons",
+        "Deuxième Coupe",
+        "Dunkin'"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which German automaker has this blue-and-white circular roundel logo?",
+      "textFr": "Quel constructeur automobile allemand possède ce logo circulaire bleu et blanc ?",
+      "correct": "BMW",
+      "incorrect": [
+        "Porsche",
+        "Audi",
+        "Opel"
+      ],
+      "tags": [
+        "brands",
+        "picture",
+        "reveal",
+        "zoom",
+        "cars",
+        "germany",
+        "logos"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/BMW.svg",
+      "imageReveal": "zoom",
+      "imageRevealSec": 12,
+      "imageRevealIntensity": "intense",
+      "correctFr": "BMW",
+      "incorrectFr": [
+        "Porsche",
+        "Audi",
+        "Opel"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which sportswear brand is known for its three stripes logo?",
+      "textFr": "Quelle marque de sport est célèbre pour ses trois bandes ?",
+      "correct": "Adidas",
+      "incorrect": [
+        "Nike",
+        "Under Armour",
+        "New Balance"
+      ],
+      "tags": [
+        "brands",
+        "picture",
+        "reveal",
+        "tiles",
+        "clothing",
+        "sports",
+        "logos"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Adidas_Logo.svg",
+      "imageReveal": "tiles",
+      "imageRevealSec": 12,
+      "imageRevealTiles": 3,
+      "correctFr": "Adidas",
+      "incorrectFr": [
+        "Nike",
+        "Sous Armure",
+        "Nouvel équilibre"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which soda brand uses this famous red-and-white script logo?",
+      "textFr": "Quelle marque de boisson gazeuse utilise ce célèbre logo cursif rouge et blanc ?",
+      "correct": "Coca-Cola",
+      "incorrect": [
+        "Pepsi",
+        "Dr Pepper",
+        "Fanta"
+      ],
+      "tags": [
+        "brands",
+        "picture",
+        "reveal",
+        "blur",
+        "food",
+        "drinks",
+        "logos"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Coca-Cola_logo.svg",
+      "imageReveal": "blur",
+      "imageRevealSec": 12,
+      "imageRevealIntensity": "medium",
+      "correctFr": "Coca Cola",
+      "incorrectFr": [
+        "Pepsi",
+        "Dr Poivre",
+        "Fantaisie"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which electric car company uses this sleek \"T\" emblem?",
+      "textFr": "Quelle marque de voitures électriques utilise cet emblème « T » ?",
+      "correct": "Tesla",
+      "incorrect": [
+        "Rivian",
+        "Lucid",
+        "Polestar"
+      ],
+      "tags": [
+        "brands",
+        "picture",
+        "reveal",
+        "zoom",
+        "cars",
+        "tech",
+        "logos"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla_T_symbol.svg",
+      "imageReveal": "zoom",
+      "imageRevealSec": 12,
+      "imageRevealIntensity": "medium",
+      "correctFr": "Tesla",
+      "incorrectFr": [
+        "Rivien",
+        "Lucide",
+        "Étoile polaire"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which video streaming giant is represented by this red \"N\" logo?",
+      "textFr": "Quel géant du streaming vidéo est représenté par ce « N » rouge ?",
+      "correct": "Netflix",
+      "incorrect": [
+        "Nintendo",
+        "NBC",
+        "Nokia"
+      ],
+      "tags": [
+        "brands",
+        "picture",
+        "reveal",
+        "tiles",
+        "entertainment",
+        "tech",
+        "logos"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Netflix_2015_N_logo.svg",
+      "imageReveal": "tiles",
+      "imageRevealSec": 10,
+      "imageRevealTiles": 4,
+      "correctFr": "Netflix",
+      "incorrectFr": [
+        "Nintendo",
+        "BNC",
+        "Nokia"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Swedish furniture giant uses this blue-and-yellow logo?",
+      "textFr": "Quel géant suédois du meuble utilise ce logo bleu et jaune ?",
+      "correct": "IKEA",
+      "incorrect": [
+        "Jysk",
+        "Structube",
+        "H&M"
+      ],
+      "tags": [
+        "brands",
+        "picture",
+        "reveal",
+        "blur",
+        "home",
+        "sweden",
+        "logos"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ikea_logo.svg",
+      "imageReveal": "blur",
+      "imageRevealSec": 12,
+      "imageRevealIntensity": "intense",
+      "correctFr": "IKEA",
+      "incorrectFr": [
+        "Jysk",
+        "Structure",
+        "H&M"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Japanese automaker uses this three-oval emblem?",
+      "textFr": "Quel constructeur automobile japonais utilise cet emblème à trois ovales ?",
+      "correct": "Toyota",
+      "incorrect": [
+        "Honda",
+        "Mazda",
+        "Subaru"
+      ],
+      "tags": [
+        "brands",
+        "picture",
+        "reveal",
+        "tiles",
+        "cars",
+        "japan",
+        "logos"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Toyota_carlogo.svg",
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 4,
+      "correctFr": "Toyota",
+      "incorrectFr": [
+        "Honda",
+        "Mazda",
+        "Subaru"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which German luxury car brand uses this three-pointed star?",
+      "textFr": "Quelle marque allemande de voitures de luxe utilise cette étoile à trois branches ?",
+      "correct": "Mercedes-Benz",
+      "incorrect": [
+        "BMW",
+        "Porsche",
+        "Maybach"
+      ],
+      "tags": [
+        "brands",
+        "picture",
+        "reveal",
+        "zoom",
+        "cars",
+        "germany",
+        "logos"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mercedes-Logo.svg",
+      "imageReveal": "zoom",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Mercedes-Benz",
+      "incorrectFr": [
+        "BMW",
+        "Porsche",
+        "Maybach"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which famous online retailer has a smile arrow from A to Z?",
+      "textFr": "Quel célèbre détaillant en ligne affiche une flèche en sourire de A à Z ?",
+      "correct": "Amazon",
+      "incorrect": [
+        "eBay",
+        "Alibaba",
+        "Shopify"
+      ],
+      "tags": [
+        "brands",
+        "picture",
+        "reveal",
+        "blur",
+        "tech",
+        "retail",
+        "logos"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Amazon_logo.svg",
+      "imageReveal": "blur",
+      "imageRevealSec": 12,
+      "imageRevealIntensity": "medium",
+      "correctFr": "Amazone",
+      "incorrectFr": [
+        "eBay",
+        "Alibaba",
+        "Shopify"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which music streaming platform uses this green sound-wave circle?",
+      "textFr": "Quelle plateforme de streaming musical utilise ce cercle vert à ondes sonores ?",
+      "correct": "Spotify",
+      "incorrect": [
+        "SoundCloud",
+        "Tidal",
+        "Deezer"
+      ],
+      "tags": [
+        "brands",
+        "picture",
+        "reveal",
+        "tiles",
+        "tech",
+        "music",
+        "logos"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Spotify_logo_without_text.svg",
+      "imageReveal": "tiles",
+      "imageRevealSec": 12,
+      "imageRevealTiles": 4,
+      "correctFr": "Spotify",
+      "incorrectFr": [
+        "SoundCloud",
+        "Marée",
+        "Deezer"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which French luxury fashion house uses these interlocking \"C\"s?",
+      "textFr": "Quelle maison de luxe française utilise ces deux « C » entrelacés ?",
+      "correct": "Chanel",
+      "incorrect": [
+        "Cartier",
+        "Coach",
+        "Celine"
+      ],
+      "tags": [
+        "brands",
+        "picture",
+        "reveal",
+        "zoom",
+        "clothing",
+        "luxury",
+        "france",
+        "logos"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chanel_logo_interlocking_cs.svg",
+      "imageReveal": "zoom",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "medium",
+      "correctFr": "Chanel",
+      "incorrectFr": [
+        "Cartier",
+        "Entraîneur",
+        "Céline"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which French fashion brand is famous for its green crocodile emblem?",
+      "textFr": "Quelle marque française de vêtements est célèbre pour son crocodile vert ?",
+      "correct": "Lacoste",
+      "incorrect": [
+        "Ralph Lauren",
+        "Fred Perry",
+        "Tommy Hilfiger"
+      ],
+      "tags": [
+        "brands",
+        "picture",
+        "reveal",
+        "blur",
+        "clothing",
+        "france",
+        "logos"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lacoste_logo.svg",
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Lacoste",
+      "incorrectFr": [
+        "Ralph Lauren",
+        "Fred Perry",
+        "Tommy Hilfiger"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which German automaker’s logo literally spells \"VW\"?",
+      "textFr": "Quel constructeur automobile allemand a pour logo les lettres « VW » ?",
+      "correct": "Volkswagen",
+      "incorrect": [
+        "Volvo",
+        "Vauxhall",
+        "Bugatti"
+      ],
+      "tags": [
+        "brands",
+        "picture",
+        "reveal",
+        "tiles",
+        "cars",
+        "germany",
+        "logos"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Volkswagen_logo_2019.svg",
+      "imageReveal": "tiles",
+      "imageRevealSec": 12,
+      "imageRevealTiles": 3,
+      "correctFr": "Volkswagen",
+      "incorrectFr": [
+        "Volvo",
+        "Vauxhall",
+        "Bugatti"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which American sportswear brand uses a stylized leaping big cat?",
+      "textFr": "Quelle marque de sport utilise ce félin bondissant stylisé ?",
+      "correct": "Puma",
+      "incorrect": [
+        "Jaguar",
+        "Le Coq Sportif",
+        "Slazenger"
+      ],
+      "tags": [
+        "brands",
+        "picture",
+        "reveal",
+        "blur",
+        "clothing",
+        "sports",
+        "logos"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Puma_complete_logo.svg",
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "medium",
+      "correctFr": "Puma",
+      "incorrectFr": [
+        "Jaguar",
+        "Le Coq Sportif",
+        "Slazenger"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which iconic Italian sports car brand features a prancing black horse on yellow?",
+      "textFr": "Quelle marque italienne de voitures de sport arbore un cheval cabré noir sur fond jaune ?",
+      "correct": "Ferrari",
+      "incorrect": [
+        "Lamborghini",
+        "Porsche",
+        "Maserati"
+      ],
+      "tags": [
+        "brands",
+        "picture",
+        "reveal",
+        "tiles",
+        "cars",
+        "italy",
+        "luxury",
+        "logos"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ferrari-Logo.svg",
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 6,
+      "correctFr": "Ferrari",
+      "incorrectFr": [
+        "Lamborghini",
+        "Porsche",
+        "Maserati"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Canadian athletic apparel brand uses this stylized \"A\" / omega-like mark?",
+      "textFr": "Quelle marque canadienne de vêtements de sport utilise ce logo stylisé ?",
+      "correct": "Lululemon",
+      "incorrect": [
+        "Arc’teryx",
+        "Canada Goose",
+        "Aritzia"
+      ],
+      "tags": [
+        "brands",
+        "picture",
+        "reveal",
+        "zoom",
+        "clothing",
+        "canada",
+        "sports",
+        "logos"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lululemon_Athletica_logo.svg",
+      "imageReveal": "zoom",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Lululémon",
+      "incorrectFr": [
+        "Arc'teryx",
+        "Bernache du Canada",
+        "Aritzia"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which famous Swiss watchmaker uses a five-pointed crown logo?",
+      "textFr": "Quel célèbre horloger suisse utilise une couronne à cinq branches comme logo ?",
+      "correct": "Rolex",
+      "incorrect": [
+        "Omega",
+        "TAG Heuer",
+        "Patek Philippe"
+      ],
+      "tags": [
+        "brands",
+        "picture",
+        "reveal",
+        "blur",
+        "luxury",
+        "fashion",
+        "switzerland",
+        "logos"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rolex_logo.svg",
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "medium",
+      "correctFr": "Rolex",
+      "incorrectFr": [
+        "Oméga",
+        "TAG Heuer",
+        "Patek Philippe"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which energy drink logo shows two red charging bulls?",
+      "textFr": "Quelle boisson énergisante arbore deux taureaux rouges face à face ?",
+      "correct": "Red Bull",
+      "incorrect": [
+        "Monster Energy",
+        "Rockstar",
+        "5-hour Energy"
+      ],
+      "tags": [
+        "brands",
+        "picture",
+        "reveal",
+        "tiles",
+        "food",
+        "drinks",
+        "sports",
+        "logos"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Red_Bull_logo.svg",
+      "imageReveal": "tiles",
+      "imageRevealSec": 12,
+      "imageRevealTiles": 4,
+      "correctFr": "Taureau Rouge",
+      "incorrectFr": [
+        "Énergie Monstre",
+        "Étoile de roche",
+        "5 heures d'énergie"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which gaming company uses this classic red oval logo?",
+      "textFr": "Quelle entreprise de jeux vidéo utilise ce logo ovale rouge classique ?",
+      "correct": "Nintendo",
+      "incorrect": [
+        "Sony PlayStation",
+        "Xbox",
+        "Sega"
+      ],
+      "tags": [
+        "brands",
+        "picture",
+        "reveal",
+        "blur",
+        "tech",
+        "gaming",
+        "japan",
+        "logos"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nintendo.svg",
+      "imageReveal": "blur",
+      "imageRevealSec": 12,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Nintendo",
+      "incorrectFr": [
+        "Sony PlayStation",
+        "Xbox",
+        "Séga"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which Japanese car brand’s logo features six stars representing the Pleiades cluster?",
+      "textFr": "Quel constructeur automobile japonais arbore six étoiles représentant les Pléiades ?",
+      "correct": "Subaru",
+      "incorrect": [
+        "Mazda",
+        "Mitsubishi",
+        "Suzuki"
+      ],
+      "tags": [
+        "brands",
+        "picture",
+        "reveal",
+        "tiles",
+        "cars",
+        "japan",
+        "logos"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Subaru_logo.svg",
+      "imageReveal": "tiles",
+      "imageRevealSec": 18,
+      "imageRevealTiles": 6,
+      "correctFr": "Subaru",
+      "incorrectFr": [
+        "Mazda",
+        "Mitsubishi",
+        "Suzuki"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which Italian luxury car brand uses Neptune’s trident as its emblem?",
+      "textFr": "Quelle marque italienne de voitures de luxe utilise le trident de Neptune comme emblème ?",
+      "correct": "Maserati",
+      "incorrect": [
+        "Alfa Romeo",
+        "Ferrari",
+        "Lancia"
+      ],
+      "tags": [
+        "brands",
+        "picture",
+        "reveal",
+        "zoom",
+        "cars",
+        "italy",
+        "luxury",
+        "logos"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maserati_logo.svg",
+      "imageReveal": "zoom",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Maserati",
+      "incorrectFr": [
+        "Alfa Roméo",
+        "Ferrari",
+        "Lancia"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which French luxury fashion house uses this famous \"LV\" monogram?",
+      "textFr": "Quelle maison de luxe française utilise ce célèbre monogramme « LV » ?",
+      "correct": "Louis Vuitton",
+      "incorrect": [
+        "Dior",
+        "Hermès",
+        "Givenchy"
+      ],
+      "tags": [
+        "brands",
+        "picture",
+        "reveal",
+        "blur",
+        "clothing",
+        "luxury",
+        "france",
+        "logos"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Louis_Vuitton_logo_and_wordmark.svg",
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "medium",
+      "correctFr": "Louis Vuitton",
+      "incorrectFr": [
+        "Dior",
+        "Hermès",
+        "Givenchy"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which iconic Italian supercar maker features a charging golden bull?",
+      "textFr": "Quel constructeur italien de supercars arbore un taureau doré chargeant ?",
+      "correct": "Lamborghini",
+      "incorrect": [
+        "Ferrari",
+        "Pagani",
+        "Bugatti"
+      ],
+      "tags": [
+        "brands",
+        "picture",
+        "reveal",
+        "tiles",
+        "cars",
+        "italy",
+        "luxury",
+        "logos"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lamborghini_Logo.svg",
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 4,
+      "correctFr": "Lamborghini",
+      "incorrectFr": [
+        "Ferrari",
+        "Pagani",
+        "Bugatti"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which Japanese automaker’s emblem shows three red diamonds?",
+      "textFr": "Quel constructeur automobile japonais a pour emblème trois losanges rouges ?",
+      "correct": "Mitsubishi",
+      "incorrect": [
+        "Mazda",
+        "Nissan",
+        "Honda"
+      ],
+      "tags": [
+        "brands",
+        "picture",
+        "reveal",
+        "zoom",
+        "cars",
+        "japan",
+        "logos"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mitsubishi_logo.svg",
+      "imageReveal": "zoom",
+      "imageRevealSec": 12,
+      "imageRevealIntensity": "medium",
+      "correctFr": "Mitsubishi",
+      "incorrectFr": [
+        "Mazda",
+        "Nissan",
+        "Honda"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which luxury sports car brand combines the Stuttgart horse with Württemberg stripes?",
+      "textFr": "Quelle marque de voitures de sport associe le cheval de Stuttgart aux rayures du Wurtemberg ?",
+      "correct": "Porsche",
+      "incorrect": [
+        "Ferrari",
+        "Audi",
+        "Mercedes-Benz"
+      ],
+      "tags": [
+        "brands",
+        "picture",
+        "reveal",
+        "tiles",
+        "cars",
+        "germany",
+        "luxury",
+        "logos"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Porsche_Wappen.svg",
+      "imageReveal": "tiles",
+      "imageRevealSec": 18,
+      "imageRevealTiles": 6,
+      "correctFr": "Porsche",
+      "incorrectFr": [
+        "Ferrari",
+        "Audi",
+        "Mercedes-Benz"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which country is the home of LEGO?",
+      "textFr": "De quel pays vient la marque LEGO ?",
+      "correct": "Denmark",
+      "incorrect": [
+        "Sweden",
+        "Germany",
+        "Netherlands"
+      ],
+      "tags": [
+        "brands",
+        "toys",
+        "europe",
+        "denmark"
+      ],
+      "correctFr": "Danemark",
+      "incorrectFr": [
+        "Suède",
+        "Allemagne",
+        "Pays-Bas"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "In which country was the car brand Volvo founded?",
+      "textFr": "Dans quel pays la marque automobile Volvo a-t-elle été fondée ?",
+      "correct": "Sweden",
+      "incorrect": [
+        "Norway",
+        "Germany",
+        "Finland"
+      ],
+      "tags": [
+        "brands",
+        "cars",
+        "sweden"
+      ],
+      "correctFr": "Suède",
+      "incorrectFr": [
+        "Norvège",
+        "Allemagne",
+        "Finlande"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which fast-food chain is famous for the Whopper burger?",
+      "textFr": "Quelle chaîne de restauration rapide est célèbre pour le Whopper ?",
+      "correct": "Burger King",
+      "incorrect": [
+        "McDonald’s",
+        "Wendy’s",
+        "Five Guys"
+      ],
+      "tags": [
+        "brands",
+        "food",
+        "fast-food"
+      ],
+      "correctFr": "Burger King",
+      "incorrectFr": [
+        "McDonald's",
+        "Wendy's",
+        "Cinq gars"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which coffee chain originated in Hamilton, Ontario in 1964?",
+      "textFr": "Quelle chaîne de cafés est née à Hamilton en Ontario en 1964 ?",
+      "correct": "Tim Hortons",
+      "incorrect": [
+        "Starbucks",
+        "Second Cup",
+        "Bridgehead"
+      ],
+      "tags": [
+        "brands",
+        "food",
+        "coffee",
+        "canada"
+      ],
+      "correctFr": "Tim Hortons",
+      "incorrectFr": [
+        "Starbucks",
+        "Deuxième Coupe",
+        "Tête de pont"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which brand makes the iPhone and MacBook?",
+      "textFr": "Quelle marque fabrique l’iPhone et le MacBook ?",
+      "correct": "Apple",
+      "incorrect": [
+        "Microsoft",
+        "Dell",
+        "Google"
+      ],
+      "tags": [
+        "brands",
+        "tech"
+      ],
+      "correctFr": "Pomme",
+      "incorrectFr": [
+        "Microsoft",
+        "Dell",
+        "Google"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which clothing brand is famous for inventing blue jeans in 1873?",
+      "textFr": "Quelle marque de vêtements est célèbre pour avoir inventé le blue-jean en 1873 ?",
+      "correct": "Levi’s",
+      "incorrect": [
+        "Wrangler",
+        "Lee",
+        "Diesel"
+      ],
+      "tags": [
+        "brands",
+        "clothing",
+        "history"
+      ],
+      "correctFr": "Levi's",
+      "incorrectFr": [
+        "Wrangler",
+        "Lee",
+        "Diesel"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which brand’s slogan is \"Just Do It\"?",
+      "textFr": "Quelle marque a pour slogan « Just Do It » ?",
+      "correct": "Nike",
+      "incorrect": [
+        "Adidas",
+        "Reebok",
+        "Puma"
+      ],
+      "tags": [
+        "brands",
+        "clothing",
+        "sports",
+        "slogans"
+      ],
+      "correctFr": "Nike",
+      "incorrectFr": [
+        "Adidas",
+        "Reebok",
+        "Puma"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which beverage brand’s slogan is \"Red Bull gives you wings\"?",
+      "textFr": "Quelle marque de boisson a pour slogan « Red Bull donne des ailes » ?",
+      "correct": "Red Bull",
+      "incorrect": [
+        "Monster",
+        "Gatorade",
+        "Powerade"
+      ],
+      "tags": [
+        "brands",
+        "food",
+        "drinks",
+        "slogans"
+      ],
+      "correctFr": "Taureau Rouge",
+      "incorrectFr": [
+        "Monstre",
+        "Gatorade",
+        "Powerade"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which Italian chocolate spread contains hazelnuts and cocoa?",
+      "textFr": "Quelle pâte à tartiner italienne contient des noisettes et du cacao ?",
+      "correct": "Nutella",
+      "incorrect": [
+        "Biscoff",
+        "Milka",
+        "Lindt"
+      ],
+      "tags": [
+        "brands",
+        "food",
+        "italy"
+      ],
+      "correctFr": "Nutella",
+      "incorrectFr": [
+        "Biscoff",
+        "Milka",
+        "Lindt"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which car company makes the Mustang?",
+      "textFr": "Quel constructeur automobile fabrique la Mustang ?",
+      "correct": "Ford",
+      "incorrect": [
+        "Chevrolet",
+        "Dodge",
+        "Toyota"
+      ],
+      "tags": [
+        "brands",
+        "cars",
+        "usa"
+      ],
+      "correctFr": "Ford",
+      "incorrectFr": [
+        "Chevrolet",
+        "Esquiver",
+        "Toyota"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Québec-based global convenience-store giant owns Circle K?",
+      "textFr": "Quel géant québécois des dépanneurs possède la bannière Circle K ?",
+      "correct": "Alimentation Couche-Tard",
+      "incorrect": [
+        "Metro",
+        "Loblaw",
+        "Sobeys"
+      ],
+      "tags": [
+        "brands",
+        "retail",
+        "quebec",
+        "canada"
+      ],
+      "correctFr": "Alimentation Couche-Tard",
+      "incorrectFr": [
+        "Métro",
+        "Loblaw",
+        "Sobeys"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which famous outdoor parka brand was founded in Toronto in 1957?",
+      "textFr": "Quelle célèbre marque de manteaux d’hiver a été fondée à Toronto en 1957 ?",
+      "correct": "Canada Goose",
+      "incorrect": [
+        "Arc’teryx",
+        "Moose Knuckles",
+        "Nobis"
+      ],
+      "tags": [
+        "brands",
+        "clothing",
+        "canada",
+        "luxury"
+      ],
+      "correctFr": "Bernache du Canada",
+      "incorrectFr": [
+        "Arc'teryx",
+        "Jointures d'orignal",
+        "Nobis"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Québec aerospace and recreational company created the Ski-Doo snowmobile?",
+      "textFr": "Quelle entreprise québécoise a créé la motoneige Ski-Doo ?",
+      "correct": "Bombardier (BRP)",
+      "incorrect": [
+        "Pratt & Whitney",
+        "Airbus",
+        "Polaris"
+      ],
+      "tags": [
+        "brands",
+        "quebec",
+        "canada",
+        "transport"
+      ],
+      "correctFr": "Bombardier (BRP)",
+      "incorrectFr": [
+        "Pratt & Whitney",
+        "Airbus",
+        "Polaris"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which city is the headquarters of Nike?",
+      "textFr": "Dans quelle ville/État se trouve le siège social de Nike ?",
+      "correct": "Beaverton, Oregon",
+      "incorrect": [
+        "Seattle, Washington",
+        "Portland, Maine",
+        "Austin, Texas"
+      ],
+      "tags": [
+        "brands",
+        "clothing",
+        "sports",
+        "usa"
+      ],
+      "correctFr": "Beaverton, Oregon",
+      "incorrectFr": [
+        "Seattle, État de Washington",
+        "Portland, Maine",
+        "Austin, Texas"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which company owns both Instagram and WhatsApp?",
+      "textFr": "Quelle entreprise possède à la fois Instagram et WhatsApp ?",
+      "correct": "Meta",
+      "incorrect": [
+        "Alphabet",
+        "Microsoft",
+        "ByteDance"
+      ],
+      "tags": [
+        "brands",
+        "tech",
+        "social"
+      ],
+      "correctFr": "Méta",
+      "incorrectFr": [
+        "Alphabet",
+        "Microsoft",
+        "ByteDance"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Japanese company originally made playing cards in 1889 before video games?",
+      "textFr": "Quelle entreprise japonaise fabriquait des cartes à jouer en 1889 avant les jeux vidéo ?",
+      "correct": "Nintendo",
+      "incorrect": [
+        "Sony",
+        "Bandai",
+        "Konami"
+      ],
+      "tags": [
+        "brands",
+        "tech",
+        "gaming",
+        "japan",
+        "history"
+      ],
+      "correctFr": "Nintendo",
+      "incorrectFr": [
+        "Sony",
+        "Bandaï",
+        "Konami"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What does the acronym \"IKEA\" stand for (the last two letters EA)?",
+      "textFr": "Que signifient les lettres « EA » dans l’acronyme IKEA ?",
+      "correct": "Elmtaryd and Agunnaryd (founder’s farm & village)",
+      "incorrect": [
+        "Eriksson and Anders",
+        "Europe and Asia",
+        "Everyday Appliances"
+      ],
+      "tags": [
+        "brands",
+        "home",
+        "sweden",
+        "trivia"
+      ],
+      "correctFr": "Elmtaryd et Agunnaryd (ferme et village du fondateur)",
+      "incorrectFr": [
+        "Eriksson et Anders",
+        "Europe et Asie",
+        "Appareils électroménagers du quotidien"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which company owns luxury brands Louis Vuitton, Dior, and Tiffany & Co.?",
+      "textFr": "Quel groupe possède Louis Vuitton, Dior et Tiffany & Co. ?",
+      "correct": "LVMH",
+      "incorrect": [
+        "Kering",
+        "Richemont",
+        "Inditex"
+      ],
+      "tags": [
+        "brands",
+        "luxury",
+        "clothing",
+        "france"
+      ],
+      "correctFr": "LVMH",
+      "incorrectFr": [
+        "Kering",
+        "Richemont",
+        "Inditex"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Spanish fashion retail group owns Zara?",
+      "textFr": "Quel groupe espagnol de mode possède Zara ?",
+      "correct": "Inditex",
+      "incorrect": [
+        "H&M Group",
+        "Fast Retailing",
+        "Mango"
+      ],
+      "tags": [
+        "brands",
+        "clothing",
+        "spain"
+      ],
+      "correctFr": "Inditex",
+      "incorrectFr": [
+        "Groupe H&M",
+        "Vente au détail rapide",
+        "Mangue"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Japanese fashion group owns Uniqlo?",
+      "textFr": "Quel groupe japonais de mode possède Uniqlo ?",
+      "correct": "Fast Retailing",
+      "incorrect": [
+        "Inditex",
+        "Muji",
+        "Shiseido"
+      ],
+      "tags": [
+        "brands",
+        "clothing",
+        "japan"
+      ],
+      "correctFr": "Vente au détail rapide",
+      "incorrectFr": [
+        "Inditex",
+        "Muji",
+        "Shiseido"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which automotive group owns both Porsche and Lamborghini?",
+      "textFr": "Quel groupe automobile possède à la fois Porsche et Lamborghini ?",
+      "correct": "Volkswagen Group",
+      "incorrect": [
+        "Stellantis",
+        "BMW Group",
+        "General Motors"
+      ],
+      "tags": [
+        "brands",
+        "cars",
+        "germany"
+      ],
+      "correctFr": "Groupe Volkswagen",
+      "incorrectFr": [
+        "Stellantis",
+        "Groupe BMW",
+        "Moteurs généraux"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which soft drink was originally invented by pharmacist John Pemberton in Atlanta in 1886?",
+      "textFr": "Quelle boisson gazeuse a été inventée par le pharmacien John Pemberton à Atlanta en 1886 ?",
+      "correct": "Coca-Cola",
+      "incorrect": [
+        "Pepsi",
+        "Sprite",
+        "7 Up"
+      ],
+      "tags": [
+        "brands",
+        "food",
+        "drinks",
+        "history"
+      ],
+      "correctFr": "Coca Cola",
+      "incorrectFr": [
+        "Pepsi",
+        "Lutin",
+        "7 en haut"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which famous brand was founded by brothers Adolf and Rudolf Dassler before they split?",
+      "textFr": "Quelles deux marques célèbres ont été fondées par les frères Adolf et Rudolf Dassler ?",
+      "correct": "Adidas and Puma",
+      "incorrect": [
+        "Nike and New Balance",
+        "Reebok and Umbro",
+        "Fila and Kappa"
+      ],
+      "tags": [
+        "brands",
+        "clothing",
+        "sports",
+        "germany",
+        "history"
+      ],
+      "correctFr": "Adidas et Puma",
+      "incorrectFr": [
+        "Nike et New Balance",
+        "Reebok et Umbro",
+        "Fila et Kappa"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which luxury sports car brand was founded by Ettore Bugatti in Alsace (then Germany, now France)?",
+      "textFr": "Quelle marque automobile de luxe a été fondée par Ettore Bugatti en Alsace ?",
+      "correct": "Bugatti",
+      "incorrect": [
+        "Ferrari",
+        "Maserati",
+        "Bentley"
+      ],
+      "tags": [
+        "brands",
+        "cars",
+        "luxury",
+        "france",
+        "history"
+      ],
+      "correctFr": "Bugatti",
+      "incorrectFr": [
+        "Ferrari",
+        "Maserati",
+        "Bentley"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "In what year was the Canadian coffee chain Tim Hortons founded?",
+      "textFr": "En quelle année la chaîne canadienne Tim Hortons a-t-elle été fondée ?",
+      "correct": "1964",
+      "incorrect": [
+        "1958",
+        "1971",
+        "1969"
+      ],
+      "tags": [
+        "brands",
+        "food",
+        "coffee",
+        "canada",
+        "history"
+      ],
+      "correctFr": "1964",
+      "incorrectFr": [
+        "1958",
+        "1971",
+        "1969"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which famous chocolate bar brand takes its name from a Swiss Alpine peak?",
+      "textFr": "Quelle célèbre marque de chocolat tire son nom d’un sommet des Alpes suisses ?",
+      "correct": "Toblerone",
+      "incorrect": [
+        "Lindt",
+        "Ferrero",
+        "Milka"
+      ],
+      "tags": [
+        "brands",
+        "food",
+        "switzerland",
+        "history"
+      ],
+      "correctFr": "Toblerone",
+      "incorrectFr": [
+        "Lindt",
+        "Ferrero",
+        "Milka"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which car manufacturer was the first to adopt the moving assembly line in 1913?",
+      "textFr": "Quel constructeur automobile a été le premier à adopter la chaîne de montage mobile en 1913 ?",
+      "correct": "Ford",
+      "incorrect": [
+        "Toyota",
+        "General Motors",
+        "Mercedes-Benz"
+      ],
+      "tags": [
+        "brands",
+        "cars",
+        "history",
+        "usa"
+      ],
+      "correctFr": "Ford",
+      "incorrectFr": [
+        "Toyota",
+        "Moteurs généraux",
+        "Mercedes-Benz"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "Samsung is a South Korean technology company.",
+      "textFr": "Vrai ou faux : Samsung est une entreprise technologique sud-coréenne.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "brands",
+        "tech",
+        "korea"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "Ferrari and Lamborghini are both headquartered in Italy.",
+      "textFr": "Vrai ou faux : Ferrari et Lamborghini ont toutes deux leur siège en Italie.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "brands",
+        "cars",
+        "italy"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "hard",
+      "type": "boolean",
+      "text": "The original McDonald’s restaurant started in California, not Illinois.",
+      "textFr": "Vrai ou faux : Le tout premier restaurant McDonald’s a ouvert en Californie et non en Illinois.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "brands",
+        "food",
+        "fast-food",
+        "history"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which humanitarian medical organization is represented by this famous red cross?",
+      "textFr": "Quelle organisation médicale humanitaire est représentée par cette célèbre croix rouge ?",
+      "correct": "Red Cross",
+      "incorrect": [
+        "WHO",
+        "UNICEF",
+        "Doctors Without Borders"
+      ],
+      "tags": [
+        "brands",
+        "medical",
+        "symbols",
+        "picture",
+        "reveal",
+        "blur"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_Red_Cross.svg",
+      "imageReveal": "blur",
+      "imageRevealSec": 10,
+      "imageRevealIntensity": "medium",
+      "correctFr": "Croix-Rouge",
+      "incorrectFr": [
+        "OMS",
+        "UNICEF",
+        "Médecins sans frontières"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What does this single-serpent staff (Rod of Asclepius) symbolize?",
+      "textFr": "Que symbolise ce bâton à un seul serpent (bâton d’Asclépios) ?",
+      "correct": "Medicine & Healing",
+      "incorrect": [
+        "Radioactivity",
+        "Veterinary poison",
+        "Commerce"
+      ],
+      "tags": [
+        "brands",
+        "medical",
+        "symbols",
+        "picture"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rod_of_Asclepius2.svg",
+      "correctFr": "Médecine et guérison",
+      "incorrectFr": [
+        "Radioactivité",
+        "Poison vétérinaire",
+        "Commerce"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What does this three-crescent medical warning sign mean?",
+      "textFr": "Que signifie ce panneau d’avertissement médical ?",
+      "correct": "Biohazard (Biological Hazard)",
+      "incorrect": [
+        "Radioactive",
+        "Flammable",
+        "High Voltage"
+      ],
+      "tags": [
+        "brands",
+        "medical",
+        "symbols",
+        "picture",
+        "reveal",
+        "blur"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Biohazard_symbol.svg",
+      "imageReveal": "blur",
+      "imageRevealSec": 10,
+      "imageRevealIntensity": "medium",
+      "correctFr": "Risque biologique",
+      "incorrectFr": [
+        "Radioactif",
+        "Inflammable",
+        "Haute tension"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What hazard does this yellow-and-black trefoil sign warn about?",
+      "textFr": "Quel danger ce symbole trèfle jaune et noir signale-t-il ?",
+      "correct": "Radiation (X-ray / Nuclear)",
+      "incorrect": [
+        "Biohazard",
+        "Poison",
+        "Laser"
+      ],
+      "tags": [
+        "brands",
+        "medical",
+        "symbols",
+        "picture"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Radiation_warning_symbol.svg",
+      "correctFr": "Radiation (rayons X / nucléaire)",
+      "incorrectFr": [
+        "Risque biologique",
+        "Poison",
+        "Laser"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "In medicine and pharmacies, what does the \"Rx\" symbol stand for?",
+      "textFr": "En médecine et en pharmacie, que signifie le symbole « Rx » ?",
+      "correct": "Medical Prescription",
+      "incorrect": [
+        "X-Ray room",
+        "Emergency exit",
+        "Blood donation"
+      ],
+      "tags": [
+        "brands",
+        "medical",
+        "symbols",
+        "picture"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rx_symbol.svg",
+      "correctFr": "Ordonnance médicale",
+      "incorrectFr": [
+        "Salle de radiographie",
+        "Sortie de secours",
+        "Don de sang"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which international humanitarian movement uses this red crescent symbol?",
+      "textFr": "Quel mouvement humanitaire international utilise ce croissant rouge ?",
+      "correct": "Red Crescent",
+      "incorrect": [
+        "WHO",
+        "Red Cross",
+        "Doctors of the World"
+      ],
+      "tags": [
+        "brands",
+        "medical",
+        "symbols",
+        "picture"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_Red_Crescent.svg",
+      "correctFr": "Croissant-Rouge",
+      "incorrectFr": [
+        "OMS",
+        "Croix-Rouge",
+        "Médecins du Monde"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which global public health agency uses this emblem?",
+      "textFr": "Quelle agence mondiale de santé publique utilise cet emblème ?",
+      "correct": "World Health Organization (WHO)",
+      "incorrect": [
+        "Red Cross",
+        "CDC",
+        "UNESCO"
+      ],
+      "tags": [
+        "brands",
+        "medical",
+        "symbols",
+        "picture",
+        "reveal",
+        "blur"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_World_Health_Organization.svg",
+      "imageReveal": "blur",
+      "imageRevealSec": 10,
+      "imageRevealIntensity": "medium",
+      "correctFr": "Organisation mondiale de la santé (OMS)",
+      "incorrectFr": [
+        "Croix-Rouge",
+        "CDC",
+        "UNESCO"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What does this green-and-white cross sign indicate in public buildings?",
+      "textFr": "Que signifie cette croix verte et blanche dans les lieux publics ?",
+      "correct": "First Aid",
+      "incorrect": [
+        "Fire exit",
+        "Drinking water",
+        "Elevator"
+      ],
+      "tags": [
+        "brands",
+        "medical",
+        "symbols",
+        "picture"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/ISO_7010_E003.svg",
+      "correctFr": "Premiers soins",
+      "incorrectFr": [
+        "Sortie de secours",
+        "Eau potable",
+        "Ascenseur"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What life-saving device does this heart-and-lightning sign point to?",
+      "textFr": "Quel appareil vital ce panneau cœur-et-éclair indique-t-il ?",
+      "correct": "Defibrillator (AED)",
+      "incorrect": [
+        "X-ray machine",
+        "Oxygen tank",
+        "Fire alarm"
+      ],
+      "tags": [
+        "brands",
+        "medical",
+        "symbols",
+        "picture"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/ISO_7010_E010.svg",
+      "correctFr": "Défibrillateur (DEA)",
+      "incorrectFr": [
+        "Appareil à rayons X",
+        "Réservoir d'oxygène",
+        "Alarme incendie"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What does this yellow triangular warning sign indicate?",
+      "textFr": "Que signale ce triangle d’avertissement jaune ?",
+      "correct": "Toxic / Poison Material",
+      "incorrect": [
+        "Slippery floor",
+        "Cold temperature",
+        "Noise hazard"
+      ],
+      "tags": [
+        "brands",
+        "medical",
+        "symbols",
+        "picture"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/ISO_7010_W016.svg",
+      "correctFr": "Matière toxique / poison",
+      "incorrectFr": [
+        "Sol glissant",
+        "Température froide",
+        "Risque de bruit"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What does this iconic blue-and-white medical/public symbol signify?",
+      "textFr": "Que signifie ce symbole bleu et blanc universel ?",
+      "correct": "Wheelchair Accessibility",
+      "incorrect": [
+        "Emergency phone",
+        "Pharmacy",
+        "Ambulance parking only"
+      ],
+      "tags": [
+        "brands",
+        "medical",
+        "symbols",
+        "picture"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/International_Symbol_of_Access.svg",
+      "correctFr": "Accessibilité en fauteuil roulant",
+      "incorrectFr": [
+        "Téléphone d'urgence",
+        "Pharmacie",
+        "Stationnement ambulance uniquement"
+      ]
+    },
+    {
+      "category": "Brands",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What does this blue-and-white road sign featuring a large letter \"H\" indicate?",
+      "textFr": "Que signifie ce panneau routier bleu et blanc portant un grand « H » ?",
+      "correct": "Hospital",
+      "incorrect": [
+        "Helipad",
+        "Hotel",
+        "Highway exit"
+      ],
+      "tags": [
+        "brands",
+        "medical",
+        "symbols",
+        "picture"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MUTCD_D9-2.svg",
+      "correctFr": "Hôpital",
+      "incorrectFr": [
+        "Héliport",
+        "Hôtel",
+        "Sortie d'autoroute"
+      ]
+    }
+  ]
+}

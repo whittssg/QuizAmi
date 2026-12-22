@@ -1,10 +1,13 @@
-import { Check, Lock, Pencil, Smile, Target, Timer, Trash2, Upload } from 'lucide-react';
+import { Check, Lock, Palette, Pencil, Smile, Target, Timer, Trash2, Upload } from 'lucide-react';
 import { type ChangeEvent, useEffect, useState } from 'react';
 import { AppAlert } from '@/components/AppAlert';
 import { FormRow, MainContent, Page, PageLoading, Subtitle } from '@/components/layout';
+import { ThemePicker } from '@/components/ThemePicker';
 import { Button } from '@/components/ui/button';
 import { Input as FileInput } from '@/components/ui/input';
+import { useApp } from '@/context/AppContext';
 import { invalidateAvatarCache } from '@/lib/avatars';
+import { DEFAULT_THEME_ID } from '@/lib/themes';
 import { cn } from '@/lib/utils';
 import AdminNav from '../../components/AdminNav';
 import { Input, IntegerInput } from '../../components/Input';
@@ -15,6 +18,7 @@ import type { AppConfig } from '../../types';
 import { SettingsFieldGroup, SettingsSection, SettingsToggle } from './components/SettingsSection';
 
 const NAV_SECTIONS = [
+  { id: 'appearance', label: 'Appearance', icon: Palette },
   { id: 'branding', label: 'Branding', icon: Pencil },
   { id: 'gameplay', label: 'Gameplay', icon: Timer },
   { id: 'scoring', label: 'Scoring', icon: Target },
@@ -69,7 +73,7 @@ function SpeedBonusPreview({ max, min }: { max: number; min: number }) {
 
 function BrandingPreview({ appName, appSubtitle }: { appName: string; appSubtitle: string }) {
   const name = appName.trim();
-  const logo = name ? `${name} by ⚡ Quizz` : '⚡ Quizz';
+  const logo = name ? `${name} by ⚡ QuizAmi` : '⚡ QuizAmi';
 
   return (
     <div className="rounded-lg border border-border bg-muted/30 p-4 mt-4">
@@ -90,6 +94,7 @@ function BrandingPreview({ appName, appSubtitle }: { appName: string; appSubtitl
 
 export default function Settings() {
   const { isSuperAdmin, logout } = useAuth();
+  const { setDefaultTheme } = useApp();
   const { alert, confirm } = useDialog();
   const api = useAuthFetch();
   const [cfg, setCfg] = useState<Partial<AppConfig> | null>(null);
@@ -328,6 +333,22 @@ export default function Settings() {
 
           <div className="flex min-w-0 flex-col gap-6">
             <SettingsSection
+              id="appearance"
+              icon={Palette}
+              title="Appearance"
+              description="Choose the default color theme for the app. Individual quizzes can override this in Studio."
+            >
+              <ThemePicker
+                value={cfg.defaultTheme ?? DEFAULT_THEME_ID}
+                onChange={(next) => {
+                  const chosen = next ?? DEFAULT_THEME_ID;
+                  update('defaultTheme', chosen);
+                  setDefaultTheme(chosen);
+                }}
+              />
+            </SettingsSection>
+
+            <SettingsSection
               id="branding"
               icon={Pencil}
               title="Branding"
@@ -338,11 +359,11 @@ export default function Settings() {
                 placeholder="e.g. Scaleway (leave blank for default)"
                 value={cfg.appName ?? ''}
                 onChange={(e) => update('appName', e.target.value)}
-                hint='Shown as "Your Name by ⚡ Quizz" — leave blank to show just ⚡ Quizz'
+                hint='Shown as "Your Name by ⚡ QuizAmi" — leave blank to show just ⚡ QuizAmi'
               />
               <Input
                 label="Join page subtitle"
-                placeholder="e.g. Quizz of the day — Cloud Edition"
+                placeholder="e.g. QuizAmi — Family Game Night"
                 value={cfg.appSubtitle ?? ''}
                 onChange={(e) => update('appSubtitle', e.target.value)}
                 noMargin

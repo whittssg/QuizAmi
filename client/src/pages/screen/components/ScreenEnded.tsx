@@ -2,18 +2,20 @@ import { Trophy } from 'lucide-react';
 import { useState } from 'react';
 import { Confetti } from '@/components/game/Confetti';
 import { FinalLeaderboard } from '@/components/game/LeaderboardList';
+import { SuperlativeAwardsGrid } from '@/components/game/PartyWidgets';
 import { Podium } from '@/components/game/Podium';
 import { QuizMakerPicker } from '@/components/game/QuizMakerPicker';
 import { Card, CardContent } from '@/components/ui/card';
-import type { FinalLeaderboardEntry } from '@/types';
+import type { FinalLeaderboardEntry, SuperlativeAward } from '@/types';
 
 interface Props {
   title: string;
   leaderboard: FinalLeaderboardEntry[];
+  awards?: SuperlativeAward[];
   chooseQuizMaker: boolean;
 }
 
-export function ScreenEnded({ title, leaderboard, chooseQuizMaker }: Props) {
+export function ScreenEnded({ title, leaderboard, awards, chooseQuizMaker }: Props) {
   const [celebrate, setCelebrate] = useState(false);
 
   if (leaderboard.length === 0) {
@@ -32,6 +34,7 @@ export function ScreenEnded({ title, leaderboard, chooseQuizMaker }: Props) {
         <Trophy className="size-12" /> Final Podium
       </h1>
       <Podium leaderboard={leaderboard} sequenced onSequenceEnd={() => setCelebrate(true)} />
+      {celebrate && <SuperlativeAwardsGrid awards={awards} />}
       {chooseQuizMaker && <QuizMakerPicker players={leaderboard} />}
       {leaderboard.length > 3 && (
         <Card className="w-full max-w-2xl">

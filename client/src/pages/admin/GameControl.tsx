@@ -1,10 +1,14 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
+import { AmbientEffect } from '@/components/AmbientEffect';
+import { FloatingReactionsOverlay } from '@/components/game/PartyWidgets';
 import { MainContent, Page, PageLoading } from '@/components/layout';
 import { MuteToggle } from '@/components/MuteToggle';
 import { useApp } from '@/context/AppContext';
 import { useDialog } from '@/context/DialogContext';
 import { copyText, publicBaseUrl } from '@/helpers';
+import { useApplyTheme } from '@/hooks/useApplyTheme';
+import { useAuthFetch } from '@/hooks/useAuthFetch';
 import { useCountdown } from '@/hooks/useCountdown';
 import { useQuestionClock } from '@/hooks/useQuestionClock';
 import { sound } from '@/lib/sound';
@@ -56,11 +60,12 @@ type Phase = 'lobby' | 'countdown' | 'question' | 'results' | 'slide' | 'ended';
 export default function GameControl() {
   const { sessionId } = useParams<{ sessionId: string }>();
   const { token } = useAuth();
+  const api = useAuthFetch();
   const navigate = useNavigate();
   const basePath = useCreatorBase();
   const socket = getSocket();
   const { confirm } = useDialog();
-  const { publicUrl } = useApp();
+  const { publicUrl, lanIp } = useApp();
 
   const [phase, setPhase] = useState<Phase>('lobby');
   const [sessionState, setSessionState] = useState<SessionState | null>(null);
@@ -69,6 +74,8 @@ export default function GameControl() {
   const [results, setResults] = useState<QuestionResults | null>(null);
   const [slide, setSlide] = useState<SlidePayload | null>(null);
   const [finalBoard, setFinalBoard] = useState<FinalLeaderboardEntry[]>([]);
+  const [finalAwards, setFinalAwards] = useState<GameEndedPayload['awards']>(undefined);
+  const [paused, setPaused] = useState(false);
   const [countdownSec, setCountdownSec] = useState(3);
   const [answeredCount, setAnsweredCount] = useState(0);
   const [nextPreview, setNextPreview] = useState<NextPreview | null>(null);
@@ -80,21 +87,38 @@ export default function GameControl() {
 
   const presentationMode = sessionState?.session.presentation_mode === 1;
 
+  useApplyTheme(sessionState?.quizIntro?.theme, sessionState?.quizIntro?.bgStyle);
+
   // The big screen is the room's speaker; a second source here would echo.
   useEffect(() => {
     sound.setSuppressed(presentationMode);
     return () => sound.setSuppressed(false);
   }, [presentationMode]);
 
+  useEffect(() => {
+    if (phase === 'lobby' && !presentationMode) {
+      sound.startLobbyMusic();
+    } else {
+      sound.stopLobbyMusic();
+    }
+    return () => sound.stopLobbyMusic();
+  }, [phase, presentationMode]);
+
   const [modalPlayerId, setModalPlayerId] = useState<number | null>(null);
   const [modalPlayerAnswers, setModalPlayerAnswers] = useState<PlayerAnswer[]>([]);
 
   useEffect(() => {
     if (!token || !sessionId) return;
-    // Shared singleton socket: never disconnect it here — other pages use it.
-    // socket.io buffers emits until connected, so no 'connect' listener needed.
-    socket.connect();
-    socket.emit('admin:join-session', { sessionId: Number(sessionId), token });
+    const rejoin = () => {
+      socket.emit('admin:join-session', { sessionId: Number(sessionId), token });
+    };
+    // Re-join automatically if the host's Wi-Fi drops or laptop wakes from sleep.
+    socket.on('connect', rejoin);
+    if (socket.connected) rejoin();
+    else socket.connect();
+    return () => {
+      socket.off('connect', rejoin);
+    };
   }, [sessionId, token, socket]);
 
   useSocketEvent<SessionState>('session:state', (data) => {
@@ -138,9 +162,30 @@ export default function GameControl() {
     setQuestion(data);
     setAnsweredCount(0);
     setNextPreview(null);
+    setPaused(false);
     setPhase('question');
     autoAdvanceTimer.stop();
     questionTimer.begin(data);
+    sound.play(data.isDoublePoints ? 'doublePoints' : 'whoosh');
+  });
+
+  useSocketEvent<{ remainingMs: number }>('game:timer-paused', (data) => {
+    setPaused(true);
+    questionTimer.pause(Math.ceil(data.remainingMs / 1000));
+    sound.play('pause');
+  });
+
+  useSocketEvent<{ remainingMs: number }>('game:timer-resumed', (data) => {
+    setPaused(false);
+    questionTimer.resume(Math.ceil(data.remainingMs / 1000));
+    sound.play('resume');
+  });
+
+  useSocketEvent<{ remainingMs: number; paused?: boolean }>('game:timer-extended', (data) => {
+    const sec = Math.ceil(data.remainingMs / 1000);
+    if (data.paused) questionTimer.pause(sec);
+    else questionTimer.resume(sec);
+    sound.play('extend');
   });
 
   useSocketEvent<SlidePayload>('game:slide', (data) => {
@@ -149,12 +194,14 @@ export default function GameControl() {
     setPhase('slide');
     questionTimer.stop();
     autoAdvanceTimer.stop();
+    sound.play('slide');
   });
 
   useSocketEvent<{ answeredCount: number; totalPlayers: number }>(
     'game:answer-received',
     (data) => {
       setAnsweredCount(data.answeredCount);
+      sound.play('lock');
     },
   );
 
@@ -175,6 +222,8 @@ export default function GameControl() {
 
   useSocketEvent<GameEndedPayload>('game:ended', (data) => {
     setFinalBoard(data.leaderboard);
+    setFinalAwards(data.awards);
+    setPaused(false);
     setPhase('ended');
     questionTimer.stop();
     autoAdvanceTimer.stop();
@@ -237,11 +286,41 @@ export default function GameControl() {
       variant: 'danger',
     });
     if (!ok) return;
+    // Call the REST force-end endpoint directly so ending works reliably even if
+    // the socket isn't in sync, then also emit admin:end-game for instant broadcast.
     socket.emit('admin:end-game', { sessionId: Number(sessionId), token });
-  }, [sessionId, token, socket, confirm]);
+    const res = await api.post(`/api/admin/sessions/${sessionId}/force-end`);
+    if (res.ok) {
+      questionTimer.stop();
+      autoAdvanceTimer.stop();
+      setPhase((cur) => {
+        if (cur === 'lobby') {
+          navigate(basePath);
+          return cur;
+        }
+        return cur === 'ended' ? cur : 'ended';
+      });
+    }
+  }, [sessionId, token, socket, confirm, api, questionTimer, autoAdvanceTimer, navigate, basePath]);
 
   const finishQuestion = useCallback(() => {
+    setPaused(false);
     socket.emit('admin:finish-question', { sessionId: Number(sessionId), token });
+  }, [sessionId, token, socket]);
+
+  const togglePause = useCallback(() => {
+    socket.emit(paused ? 'admin:resume-question' : 'admin:pause-question', {
+      sessionId: Number(sessionId),
+      token,
+    });
+  }, [sessionId, token, socket, paused]);
+
+  const extendTime = useCallback(() => {
+    socket.emit('admin:extend-question', {
+      sessionId: Number(sessionId),
+      token,
+      seconds: 10,
+    });
   }, [sessionId, token, socket]);
 
   const removePoints = useCallback(
@@ -295,11 +374,15 @@ export default function GameControl() {
 
   const pin = sessionState.session.pin;
   const totalQ = sessionState.questionCount;
-  const baseUrl = publicBaseUrl(publicUrl);
+  const baseUrl = publicBaseUrl(publicUrl, lanIp);
   const shareUrl = `${baseUrl}/play/${pin}`;
 
   return (
-    <Page className={presentationMode ? 'pb-20 sm:pb-0' : undefined}>
+    <Page className={presentationMode ? 'relative pb-20 sm:pb-0' : 'relative'}>
+      <AmbientEffect
+        effect={sessionState.quizIntro?.ambientEffect}
+        bgImage={sessionState.quizIntro?.bgImage}
+      />
       <CreatorNav />
       {!presentationMode && phase !== 'question' && (
         <MuteToggle className="fixed left-3 bottom-3 z-50" />
@@ -334,6 +417,9 @@ export default function GameControl() {
           answeredCount={answeredCount}
           totalPlayers={players.length}
           presentationMode={presentationMode}
+          paused={paused}
+          onTogglePause={togglePause}
+          onExtendTime={extendTime}
           onEndGame={endGame}
           onFinishQuestion={finishQuestion}
         >
@@ -366,11 +452,13 @@ export default function GameControl() {
         <GameEnded
           quizTitle={sessionState.session.quiz_title ?? ''}
           leaderboard={finalBoard}
+          awards={finalAwards}
           chooseQuizMaker={sessionState.session.choose_quiz_maker === 1 && !presentationMode}
           onViewDetails={() => navigate(`${basePath}/sessions/${sessionId ?? ''}`)}
           onDashboard={() => navigate(basePath)}
         />
       )}
+      <FloatingReactionsOverlay />
       {presentationMode && (phase === 'question' || phase === 'results' || phase === 'slide') && (
         <PresentationActionBar
           phase={phase}

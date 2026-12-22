@@ -27,17 +27,29 @@ import type {
   QuestionType,
   QuizIntro,
 } from '../types';
-import { normalizeImageUrl } from '../utils';
+import {
+  normalizeAmbientEffect,
+  normalizeBgStyle,
+  normalizeImageReveal,
+  normalizeImageRevealIntensity,
+  normalizeImageRevealSec,
+  normalizeImageRevealTiles,
+  normalizeImageUrl,
+  normalizeSoundEffect,
+  normalizeSpaceZoomMode,
+  normalizeThemeId,
+} from '../utils';
 import {
   type ActiveSession,
   activeSessions,
   buildLeaderboard,
+  buildTeamLeaderboard,
   getOrCreateActiveSession,
   getOrCreateAnsweredSet,
   getStateBySessionId,
 } from './gameState';
 import { loadQuizTranslations, localizeDbQuestion } from './localization';
-import { endActiveSession, setSocketIo } from './sessionLifecycle';
+import { endActiveSession, setSocketIo, terminateSessionById } from './sessionLifecycle';
 
 /**
  * Verify a socket admin token and check that the bearer may operate on the
@@ -87,7 +99,7 @@ function listedPlayers(state: ActiveSession, players: DbPlayer[]): DbPlayer[] {
 }
 
 /** Allowed lobby reaction emojis — mirrors the client button set. */
-const REACTION_EMOJIS = ['👍', '😂', '🔥', '❤️', '🎉', '😮'];
+const REACTION_EMOJIS = ['👍', '😂', '🔥', '❤️', '🎉', '😮', '😱', '👏'];
 const REACTION_COOLDOWN_MS = 1500;
 
 export function setupSockets(httpServer: HttpServer): SocketServer {
@@ -282,6 +294,27 @@ export function setupSockets(httpServer: HttpServer): SocketServer {
           };
           state.playerJokersUsed = new Map();
           state.playerFiftyFiftyIndices = new Map();
+          const requestedTeams = Math.round(Number(data.gameSettings.teamCount ?? 0));
+          state.teamCount =
+            requestedTeams >= 2 && requestedTeams <= 4 ? requestedTeams : 0;
+        }
+
+        if (state.teamCount >= 2) {
+          const lobbyPlayers = await db.all<Array<{ id: number }>>(
+            'SELECT id FROM players WHERE session_id = ? ORDER BY id ASC',
+            data.sessionId,
+          );
+          state.playerTeams = new Map();
+          for (let i = 0; i < lobbyPlayers.length; i++) {
+            const ti = i % state.teamCount;
+            state.playerTeams.set(lobbyPlayers[i].id, ti);
+            await db.run('UPDATE players SET team_index = ? WHERE id = ?', ti, lobbyPlayers[i].id);
+          }
+          await db.run(
+            'UPDATE sessions SET team_count = ? WHERE id = ?',
+            state.teamCount,
+            data.sessionId,
+          );
         }
 
         state.status = 'active';
@@ -339,8 +372,95 @@ export function setupSockets(httpServer: HttpServer): SocketServer {
 
       const currentQ = state.questions[state.currentQuestionIndex];
       if (currentQ) {
+        state.paused = false;
+        state.pausedRemainingMs = null;
         showResults(io, state, currentQ.id);
       }
+    });
+
+    // ─── Admin: pause / resume / extend live question timer ───────────────────
+    socket.on('admin:pause-question', async (data: { sessionId: number; token: string }) => {
+      const auth = await requireAdminAuth(socket, data.token, data.sessionId);
+      if (!auth) return;
+      const state = getStateBySessionId(data.sessionId);
+      if (!state || state.status !== 'active' || state.questionPhase !== 'question' || state.paused) {
+        return;
+      }
+      const currentQ = state.questions[state.currentQuestionIndex];
+      if (!currentQ || !state.questionStartedAt) return;
+      const readSec = payloadReadSec(state.lastQuestionPayload as Record<string, unknown>);
+      const totalMs = (readSec + currentQ.time_sec) * 1000;
+      const elapsedMs = Date.now() - state.questionStartedAt;
+      const remainingMs = Math.max(1000, totalMs - elapsedMs);
+      if (state.questionTimer) {
+        clearTimeout(state.questionTimer);
+        state.questionTimer = null;
+      }
+      state.paused = true;
+      state.pausedRemainingMs = remainingMs;
+      io.to(`session:${data.sessionId}`).emit('game:timer-paused', {
+        remainingSec: Math.ceil(remainingMs / 1000),
+      });
+    });
+
+    socket.on('admin:resume-question', async (data: { sessionId: number; token: string }) => {
+      const auth = await requireAdminAuth(socket, data.token, data.sessionId);
+      if (!auth) return;
+      const state = getStateBySessionId(data.sessionId);
+      if (!state || state.status !== 'active' || state.questionPhase !== 'question' || !state.paused) {
+        return;
+      }
+      const currentQ = state.questions[state.currentQuestionIndex];
+      if (!currentQ) return;
+      const remainingMs = Math.max(1000, state.pausedRemainingMs ?? currentQ.time_sec * 1000);
+      const readSec = payloadReadSec(state.lastQuestionPayload as Record<string, unknown>);
+      state.paused = false;
+      state.pausedRemainingMs = null;
+      state.questionStartedAt = Date.now() - ((readSec + currentQ.time_sec) * 1000 - remainingMs);
+      if (state.questionTimer) clearTimeout(state.questionTimer);
+      state.questionTimer = setTimeout(() => {
+        state.questionTimer = null;
+        showResults(io, state, currentQ.id);
+      }, remainingMs);
+      io.to(`session:${data.sessionId}`).emit('game:timer-resumed', {
+        remainingSec: Math.ceil(remainingMs / 1000),
+      });
+    });
+
+    socket.on('admin:extend-question', async (data: { sessionId: number; token: string; seconds?: number }) => {
+      const auth = await requireAdminAuth(socket, data.token, data.sessionId);
+      if (!auth) return;
+      const state = getStateBySessionId(data.sessionId);
+      if (!state || state.status !== 'active' || state.questionPhase !== 'question') return;
+      const currentQ = state.questions[state.currentQuestionIndex];
+      if (!currentQ || !state.questionStartedAt) return;
+      const addSec = Math.min(30, Math.max(5, Math.round(data.seconds ?? 10)));
+      const addMs = addSec * 1000;
+      if (state.paused) {
+        const nextMs = (state.pausedRemainingMs ?? 0) + addMs;
+        state.pausedRemainingMs = nextMs;
+        io.to(`session:${data.sessionId}`).emit('game:timer-extended', {
+          addSec,
+          remainingSec: Math.ceil(nextMs / 1000),
+          paused: true,
+        });
+        return;
+      }
+      const readSec = payloadReadSec(state.lastQuestionPayload as Record<string, unknown>);
+      const totalMs = (readSec + currentQ.time_sec) * 1000;
+      const elapsedMs = Date.now() - state.questionStartedAt;
+      const remainingMs = Math.max(1000, totalMs - elapsedMs) + addMs;
+      state.questionStartedAt += addMs;
+      if (state.questionTimer) clearTimeout(state.questionTimer);
+      state.questionTimer = setTimeout(() => {
+        state.questionTimer = null;
+        showResults(io, state, currentQ.id);
+      }, remainingMs);
+      io.to(`session:${data.sessionId}`).emit('game:timer-extended', {
+        addSec,
+        remainingSec: Math.ceil(remainingMs / 1000),
+        paused: false,
+      });
     });
 
     // ─── Admin: end game ──────────────────────────────────────────────────────
@@ -349,8 +469,18 @@ export function setupSockets(httpServer: HttpServer): SocketServer {
       if (!auth) return;
 
       const state = getStateBySessionId(data.sessionId);
-      if (!state) return;
-      endGame(io, state);
+      if (state) {
+        endGame(io, state);
+        return;
+      }
+      // Fallback when the session isn't in memory (e.g. after a server restart or
+      // dev reload): still mark it finished in DB and emit game:ended so the host
+      // and any connected players exit cleanly instead of getting stuck.
+      await terminateSessionById(data.sessionId);
+      const players = await getRankedPlayers(data.sessionId);
+      const payload = { leaderboard: buildLeaderboard(players) };
+      io.to(`session:${data.sessionId}`).emit('game:ended', payload);
+      socket.emit('game:ended', payload);
     });
 
     // ─── Admin: remove points ─────────────────────────────────────────────────
@@ -770,12 +900,14 @@ export function setupSockets(httpServer: HttpServer): SocketServer {
 
           if (isCorrect) {
             const correctCount = state.correctAnswerCount.get(questionId) ?? 0;
-            score += computeSpeedBonus(
-              correctCount,
-              Math.max(state.playerSockets.size, 1),
-              config.speedBonusMax,
-              config.speedBonusMin,
-            );
+            if (!state.gameSettings.untimedMode) {
+              score += computeSpeedBonus(
+                correctCount,
+                Math.max(state.playerSockets.size, 1),
+                config.speedBonusMax,
+                config.speedBonusMin,
+              );
+            }
             state.correctAnswerCount.set(questionId, correctCount + 1);
             score += streak.bonus;
           }
@@ -808,12 +940,14 @@ export function setupSockets(httpServer: HttpServer): SocketServer {
           if (isCorrect) {
             score += currentQ.base_score;
             const correctCount = state.correctAnswerCount.get(questionId) ?? 0;
-            score += computeSpeedBonus(
-              correctCount,
-              Math.max(state.playerSockets.size, 1),
-              config.speedBonusMax,
-              config.speedBonusMin,
-            );
+            if (!state.gameSettings.untimedMode) {
+              score += computeSpeedBonus(
+                correctCount,
+                Math.max(state.playerSockets.size, 1),
+                config.speedBonusMax,
+                config.speedBonusMin,
+              );
+            }
             state.correctAnswerCount.set(questionId, correctCount + 1);
             score += streak.bonus;
           }
@@ -914,7 +1048,9 @@ export function setupSockets(httpServer: HttpServer): SocketServer {
       if (myJokers.fiftyFifty) return;
 
       const currentQ = state.questions[state.currentQuestionIndex];
-      if (currentQ.question_type !== 'multiple_choice') return;
+      if (currentQ.question_type !== 'multiple_choice' && currentQ.question_type !== 'space_zoom') {
+        return;
+      }
 
       myJokers.fiftyFifty = true;
       state.playerJokersUsed.set(playerId, myJokers);
@@ -938,10 +1074,15 @@ export function setupSockets(httpServer: HttpServer): SocketServer {
       socket.emit('player:joker-5050-applied', { eliminatedIndices });
     });
 
-    // ─── Player: lobby emoji reaction ───────────────────────────────────────────
+    // ─── Player: emoji reaction (lobby, results, and podium) ─────────────────
     socket.on('player:reaction', (data: { sessionId: number; playerId: number; emoji: string }) => {
       const state = getStateBySessionId(data.sessionId);
-      if (!state || state.status !== 'waiting') return; // lobby only
+      if (!state) return;
+      const allowed =
+        state.status === 'waiting' ||
+        state.status === 'finished' ||
+        state.questionPhase === 'results';
+      if (!allowed) return;
       if (state.socketPlayers.get(socket.id) !== data.playerId) return; // ownership
       if (!REACTION_EMOJIS.includes(data.emoji)) return; // allowlist
 
@@ -1030,7 +1171,29 @@ async function recordAnswer(opts: {
   wasPassJoker?: boolean;
   alwaysUpdateTotal?: boolean;
 }): Promise<void> {
-  const { io, socket, state, answered, sessionId, questionId, playerId, score } = opts;
+  const { io, socket, state, answered, sessionId, questionId, playerId } = opts;
+
+  // Track best streak & response time for callouts and final podium awards
+  if (opts.streak > (state.bestStreaks.get(playerId) ?? 0)) {
+    state.bestStreaks.set(playerId, opts.streak);
+  }
+  if (state.questionStartedAt) {
+    const readSec = payloadReadSec(state.lastQuestionPayload as Record<string, unknown>);
+    const openAt = state.questionStartedAt + readSec * 1000;
+    const elapsedMs = Math.max(100, Date.now() - openAt);
+    state.answerTimesMs.set(`${questionId}:${playerId}`, elapsedMs);
+  }
+
+  // Final Question 2× hype multiplier (when quiz has at least 2 real questions)
+  const realQuestions = state.questions.filter((x) => !isSlideType(x.question_type));
+  const currentQ = state.questions[state.currentQuestionIndex];
+  const isFinalDouble =
+    !opts.wasPassJoker &&
+    realQuestions.length >= 2 &&
+    currentQ != null &&
+    currentQ.id === realQuestions[realQuestions.length - 1].id &&
+    opts.score > 0;
+  const score = isFinalDouble ? opts.score * 2 : opts.score;
 
   const answerOrder = answered.size;
   await db.run(
@@ -1070,8 +1233,16 @@ async function recordAnswer(opts: {
     totalPlayers: state.playerSockets.size,
   });
 
-  // Auto advance if everyone answered
-  if (answered.size >= state.playerSockets.size) {
+  // Space Zoom "first correct wins": end the question immediately when the
+  // first player locks in the right city.
+  const isFirstCorrectWin =
+    currentQ?.question_type === 'space_zoom' &&
+    currentQ.space_zoom_mode === 'first_correct' &&
+    opts.isCorrect &&
+    !opts.wasPassJoker;
+
+  // Auto advance if everyone answered (or first correct win triggered)
+  if (isFirstCorrectWin || answered.size >= state.playerSockets.size) {
     if (state.questionTimer) {
       clearTimeout(state.questionTimer);
       state.questionTimer = null;
@@ -1221,10 +1392,11 @@ function coldRebuildQuestion(
     state.answerSeed,
   ) as Record<string, unknown>;
   state.questionPhase = 'question';
+  if (state.gameSettings.untimedMode) basePayload.untimed = true;
   state.lastQuestionPayload = basePayload;
   state.questionStartedAt = Date.now();
 
-  if (!state.questionTimer) {
+  if (!state.questionTimer && !state.gameSettings.untimedMode) {
     state.questionTimer = setTimeout(
       () => {
         state.questionTimer = null;
@@ -1356,25 +1528,30 @@ function sendQuestion(io: SocketServer, state: ActiveSession, index: number): vo
     const locale = state.playerLocales.get(playerId) ?? 'base';
     const playerPayload =
       locale === 'base'
-        ? payload
-        : buildQuestionPayload(
-            localizeDbQuestion(q, index, locale, state.translations),
-            index,
-            state.questions,
-            state.answerSeed,
-          );
+        ? { ...payload, ...(state.gameSettings.untimedMode ? { untimed: true } : {}) }
+        : {
+            ...buildQuestionPayload(
+              localizeDbQuestion(q, index, locale, state.translations),
+              index,
+              state.questions,
+              state.answerSeed,
+            ),
+            ...(state.gameSettings.untimedMode ? { untimed: true } : {}),
+          };
     io.to(`player:${playerId}`).emit('game:question', playerPayload);
   }
 
-  // Server-side timer
+  // Server-side timer (skipped in untimed pure-knowledge mode)
   if (state.questionTimer) clearTimeout(state.questionTimer);
-  state.questionTimer = setTimeout(
-    () => {
-      state.questionTimer = null;
-      showResults(io, state, q.id);
-    },
-    (payloadReadSec(payload) + q.time_sec) * 1000,
-  );
+  state.questionTimer = state.gameSettings.untimedMode
+    ? null
+    : setTimeout(
+        () => {
+          state.questionTimer = null;
+          showResults(io, state, q.id);
+        },
+        (payloadReadSec(payload) + q.time_sec) * 1000,
+      );
 }
 
 /** Reading-phase length baked into a question payload (0 when absent). */
@@ -1505,10 +1682,11 @@ function showResults(io: SocketServer, state: ActiveSession, questionId: number)
     const isOrdering = q.question_type === 'ordering';
     const isFillBlank = q.question_type === 'fill_blank';
     const isGeo = q.question_type === 'geo';
+    const isSpaceZoom = q.question_type === 'space_zoom';
     const isMatching = q.question_type === 'matching';
     const correctNumber =
       isClosestTo && q.correct_answer ? Number.parseInt(q.correct_answer, 10) : null;
-    const correctGeo = isGeo ? parseLatLng(q.geo) : null;
+    const correctGeo = isGeo || isSpaceZoom ? parseLatLng(q.geo) : null;
 
     // For ordering, translate each player's display-slot arrangement back into
     // the actual item text they placed, top to bottom.
@@ -1581,8 +1759,14 @@ function showResults(io: SocketServer, state: ActiveSession, questionId: number)
           )
       : undefined;
 
-    // Presentation games are paced by the host talking over the results.
-    const autoAdvanceSec = state.presentationMode ? 0 : (config.resultsAutoAdvanceSec ?? 5);
+    // Per-game override wins (so party hosts can auto-roll even on a TV in presentation mode).
+    // Otherwise presentation games stay manually paced by the host talking over results.
+    const autoAdvanceSec =
+      state.gameSettings.resultsAutoAdvanceSec !== undefined
+        ? Math.max(0, state.gameSettings.resultsAutoAdvanceSec)
+        : state.presentationMode
+          ? 0
+          : (config.resultsAutoAdvanceSec ?? 5);
 
     const showLeaderboard =
       state.gameSettings.showLeaderboardAfterQuestion ?? config.showLeaderboardAfterQuestion;
@@ -1603,7 +1787,8 @@ function showResults(io: SocketServer, state: ActiveSession, questionId: number)
     } else if (
       q.question_type === 'multiple_choice' ||
       q.question_type === 'true_false' ||
-      q.question_type === 'poll'
+      q.question_type === 'poll' ||
+      q.question_type === 'space_zoom'
     ) {
       answerDistribution = new Array<number>(options.length).fill(0);
       for (const a of answers) {
@@ -1612,6 +1797,46 @@ function showResults(io: SocketServer, state: ActiveSession, questionId: number)
       }
     }
 
+    const teamLeaderboard = buildTeamLeaderboard(state, players);
+
+    // Compute fun between-round callouts
+    let fastest: { username: string; avatar?: string; timeSec: number } | undefined;
+    let fastestMs = Number.MAX_SAFE_INTEGER;
+    let biggestClimb: { username: string; avatar?: string; delta: number } | undefined;
+    let hotStreak: { username: string; avatar?: string; streak: number } | undefined;
+
+    for (let i = 0; i < leaderboard.length; i++) {
+      const e = leaderboard[i];
+      const rank = i + 1;
+      const prevRank = state.prevRanks.get(e.playerId);
+      if (prevRank !== undefined) {
+        const delta = prevRank - rank;
+        if (delta > 0 && (!biggestClimb || delta > biggestClimb.delta)) {
+          biggestClimb = { username: e.username, avatar: e.avatar, delta };
+        }
+      }
+      if (e.isCorrect) {
+        const ms = state.answerTimesMs.get(`${questionId}:${e.playerId}`);
+        if (typeof ms === 'number' && ms < fastestMs) {
+          fastestMs = ms;
+          fastest = {
+            username: e.username,
+            avatar: e.avatar,
+            timeSec: Math.round(ms / 100) / 10,
+          };
+        }
+      }
+      const s = state.playerStreaks.get(e.playerId) ?? 0;
+      if (s >= 2 && (!hotStreak || s > hotStreak.streak)) {
+        hotStreak = { username: e.username, avatar: e.avatar, streak: s };
+      }
+    }
+    leaderboard.forEach((e, i) => {
+      state.prevRanks.set(e.playerId, i + 1);
+    });
+    const callouts =
+      fastest || biggestClimb || hotStreak ? { fastest, biggestClimb, hotStreak } : undefined;
+
     const resultsPayload = {
       questionId,
       questionText: q.text,
@@ -1619,9 +1844,11 @@ function showResults(io: SocketServer, state: ActiveSession, questionId: number)
       answerDistribution,
       closestRanking,
       leaderboard,
+      teamLeaderboard,
       showLeaderboard,
       isLastQuestion: state.currentQuestionIndex >= state.questions.length - 1,
       autoAdvanceSec,
+      callouts,
     };
 
     state.questionPhase = 'results';
@@ -1675,6 +1902,7 @@ function buildAnswerReveal(q: DbQuestion, answerSeed: number) {
   const options = perm ? perm.map((i) => rawOptions[i]) : rawOptions;
   const isClosestTo = q.question_type === 'closest_to';
   const isGeo = q.question_type === 'geo';
+  const isSpaceZoom = q.question_type === 'space_zoom';
 
   return {
     questionType: q.question_type,
@@ -1705,8 +1933,8 @@ function buildAnswerReveal(q: DbQuestion, answerSeed: number) {
             return rawOptions.map((left, i) => ({ left, right: rightItems[i] ?? '' }));
           })()
         : undefined,
-    geo: isGeo ? (parseLatLng(q.geo) ?? undefined) : undefined,
-    imageUrl: isGeo ? normalizeImageUrl(q.image_url) : undefined,
+    geo: isGeo || isSpaceZoom ? (parseLatLng(q.geo) ?? undefined) : undefined,
+    imageUrl: isGeo || isSpaceZoom ? normalizeImageUrl(q.image_url) : undefined,
     explanation: q.explanation?.trim() || undefined,
     rangeMin: isClosestTo ? (q.range_min ?? undefined) : undefined,
     rangeMax: isClosestTo ? (q.range_max ?? undefined) : undefined,
@@ -1759,6 +1987,10 @@ function buildQuizIntro(quiz: DbQuiz, allQuestions: DbQuestion[]): QuizIntro {
     questionCount: questions.length,
     typeCounts: [...counts.entries()],
     totalTimeSec,
+    theme: normalizeThemeId(quiz.theme),
+    bgStyle: normalizeBgStyle(quiz.bg_style),
+    bgImage: normalizeImageUrl(quiz.bg_image) ?? null,
+    ambientEffect: normalizeAmbientEffect(quiz.ambient_effect),
   };
 }
 
@@ -1771,7 +2003,13 @@ function buildQuizIntro(quiz: DbQuiz, allQuestions: DbQuestion[]): QuizIntro {
 const optionPermCache = new Map<string, number[] | null>();
 
 function optionPerm(q: DbQuestion, answerSeed: number): number[] | null {
-  if (q.question_type !== 'multiple_choice' && q.question_type !== 'multi_select') return null;
+  if (
+    q.question_type !== 'multiple_choice' &&
+    q.question_type !== 'multi_select' &&
+    q.question_type !== 'space_zoom'
+  ) {
+    return null;
+  }
   const cacheKey = `${q.id}:${answerSeed}`;
   const cached = optionPermCache.get(cacheKey);
   if (cached !== undefined) return cached;
@@ -1803,16 +2041,24 @@ function buildQuestionPayload(
   questions: DbQuestion[],
   answerSeed = 0,
 ) {
+  const qIdx = playableIndex(questions, index);
+  const qTotal = playableCount(questions);
   const payload: Record<string, unknown> = {
-    questionIndex: playableIndex(questions, index),
-    totalQuestions: playableCount(questions),
+    questionIndex: qIdx,
+    totalQuestions: qTotal,
     questionId: q.id,
+    isDoublePoints: qTotal >= 2 && !isSlideType(q.question_type) && qIdx === qTotal - 1,
     text: q.text,
     options: JSON.parse(q.options) as string[],
     timeSec: q.time_sec,
     // Reading phase: players see the question alone first, then choices + timer.
     readSec: Math.max(0, Math.min(30, Math.round(config.questionReadSec ?? 0))),
     imageUrl: normalizeImageUrl(q.image_url),
+    imageReveal: normalizeImageReveal(q.image_reveal) ?? undefined,
+    imageRevealSec: normalizeImageRevealSec(q.image_reveal_sec) ?? undefined,
+    imageRevealTiles: normalizeImageRevealTiles(q.image_reveal_tiles) ?? undefined,
+    imageRevealIntensity: normalizeImageRevealIntensity(q.image_reveal_intensity) ?? undefined,
+    soundEffect: normalizeSoundEffect(q.sound_effect) ?? undefined,
     questionType: q.question_type,
     mediaUrl: q.media_url ?? undefined,
     mediaType: (q.media_type as 'audio' | 'video' | null) ?? undefined,
@@ -1851,6 +2097,11 @@ function buildQuestionPayload(
       /* no blanks */
     }
     payload.blankCount = count;
+  }
+
+  if (q.question_type === 'space_zoom') {
+    payload.geo = parseLatLng(q.geo) ?? undefined;
+    payload.spaceZoomMode = normalizeSpaceZoomMode(q.space_zoom_mode);
   }
 
   if (q.question_type === 'matching') {

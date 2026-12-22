@@ -1,0 +1,2137 @@
+{
+  "source": "Quizz Europe Pack",
+  "sourceUrl": "https://european-union.europa.eu",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "questions": [
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the capital of France?",
+      "textFr": "Quelle est la capitale de la France ?",
+      "correct": "Paris",
+      "incorrect": [
+        "Lyon",
+        "Marseille",
+        "Nice"
+      ],
+      "tags": [
+        "europe",
+        "capitals",
+        "france"
+      ],
+      "correctFr": "Paris",
+      "incorrectFr": [
+        "Lyon",
+        "Marseille",
+        "Agréable"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "In which city is the Colosseum located?",
+      "textFr": "Dans quelle ville se trouve le Colisée ?",
+      "correct": "Rome",
+      "incorrect": [
+        "Florence",
+        "Venice",
+        "Milan"
+      ],
+      "tags": [
+        "europe",
+        "italy",
+        "landmarks",
+        "history"
+      ],
+      "correctFr": "Rome",
+      "incorrectFr": [
+        "Florence",
+        "Venise",
+        "Milan"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the capital of Germany?",
+      "textFr": "Quelle est la capitale de l’Allemagne ?",
+      "correct": "Berlin",
+      "incorrect": [
+        "Munich",
+        "Frankfurt",
+        "Hamburg"
+      ],
+      "tags": [
+        "europe",
+        "capitals",
+        "germany"
+      ],
+      "correctFr": "Berlin",
+      "incorrectFr": [
+        "Munich",
+        "Francfort",
+        "Hambourg"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the capital of Spain?",
+      "textFr": "Quelle est la capitale de l’Espagne ?",
+      "correct": "Madrid",
+      "incorrect": [
+        "Barcelona",
+        "Seville",
+        "Valencia"
+      ],
+      "tags": [
+        "europe",
+        "capitals",
+        "spain"
+      ],
+      "correctFr": "Madrid",
+      "incorrectFr": [
+        "Barcelone",
+        "Séville",
+        "Valence"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which river flows through London?",
+      "textFr": "Quel fleuve traverse Londres ?",
+      "correct": "River Thames",
+      "incorrect": [
+        "River Seine",
+        "River Danube",
+        "River Rhine"
+      ],
+      "tags": [
+        "europe",
+        "uk",
+        "rivers",
+        "geography"
+      ],
+      "correctFr": "Tamise",
+      "incorrectFr": [
+        "Seine",
+        "Danube",
+        "Rhin"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the currency used by most European Union countries?",
+      "textFr": "Quelle est la monnaie utilisée par la majorité des pays de l’Union européenne ?",
+      "correct": "Euro",
+      "incorrect": [
+        "Pound sterling",
+        "Swiss franc",
+        "Krona"
+      ],
+      "tags": [
+        "europe",
+        "economy",
+        "eu",
+        "currency"
+      ],
+      "correctFr": "euros",
+      "incorrectFr": [
+        "Livre sterling",
+        "franc suisse",
+        "Couronne"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which country is famous for its fjords and midnight sun?",
+      "textFr": "Quel pays est célèbre pour ses fjords et son soleil de minuit ?",
+      "correct": "Norway",
+      "incorrect": [
+        "Netherlands",
+        "Belgium",
+        "Portugal"
+      ],
+      "tags": [
+        "europe",
+        "nature",
+        "norway",
+        "scandinavia"
+      ],
+      "correctFr": "Norvège",
+      "incorrectFr": [
+        "Pays-Bas",
+        "Belgique",
+        "Portugal"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "In which city is the Eiffel Tower located?",
+      "textFr": "Dans quelle ville se trouve la tour Eiffel ?",
+      "correct": "Paris",
+      "incorrect": [
+        "Brussels",
+        "Geneva",
+        "Lyon"
+      ],
+      "tags": [
+        "europe",
+        "france",
+        "landmarks"
+      ],
+      "correctFr": "Paris",
+      "incorrectFr": [
+        "Bruxelles",
+        "Genève",
+        "Lyon"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the capital of Italy?",
+      "textFr": "Quelle est la capitale de l’Italie ?",
+      "correct": "Rome",
+      "incorrect": [
+        "Milan",
+        "Naples",
+        "Turin"
+      ],
+      "tags": [
+        "europe",
+        "capitals",
+        "italy"
+      ],
+      "correctFr": "Rome",
+      "incorrectFr": [
+        "Milan",
+        "Naples",
+        "Turin"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which country is shaped like a boot?",
+      "textFr": "Quel pays a la forme d’une botte ?",
+      "correct": "Italy",
+      "incorrect": [
+        "Greece",
+        "Portugal",
+        "Croatia"
+      ],
+      "tags": [
+        "europe",
+        "geography",
+        "italy"
+      ],
+      "correctFr": "Italie",
+      "incorrectFr": [
+        "Grèce",
+        "Portugal",
+        "Croatie"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the capital of the Netherlands?",
+      "textFr": "Quelle est la capitale des Pays-Bas ?",
+      "correct": "Amsterdam",
+      "incorrect": [
+        "Rotterdam",
+        "The Hague",
+        "Utrecht"
+      ],
+      "tags": [
+        "europe",
+        "capitals",
+        "netherlands"
+      ],
+      "correctFr": "Amsterdam",
+      "incorrectFr": [
+        "Rotterdam",
+        "La Haye",
+        "Utrecht"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the capital of Portugal?",
+      "textFr": "Quelle est la capitale du Portugal ?",
+      "correct": "Lisbon",
+      "incorrect": [
+        "Porto",
+        "Coimbra",
+        "Faro"
+      ],
+      "tags": [
+        "europe",
+        "capitals",
+        "portugal"
+      ],
+      "correctFr": "Lisbonne",
+      "incorrectFr": [
+        "Porto",
+        "Coïmbre",
+        "Faro"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the capital of Greece?",
+      "textFr": "Quelle est la capitale de la Grèce ?",
+      "correct": "Athens",
+      "incorrect": [
+        "Thessaloniki",
+        "Sparta",
+        "Corinth"
+      ],
+      "tags": [
+        "europe",
+        "capitals",
+        "greece"
+      ],
+      "correctFr": "Athènes",
+      "incorrectFr": [
+        "Thessalonique",
+        "Sparte",
+        "Corinthe"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which mountain range forms the natural border between France and Spain?",
+      "textFr": "Quelle chaîne de montagnes forme la frontière naturelle entre la France et l’Espagne ?",
+      "correct": "Pyrenees",
+      "incorrect": [
+        "Alps",
+        "Carpathians",
+        "Apennines"
+      ],
+      "tags": [
+        "europe",
+        "geography",
+        "mountains"
+      ],
+      "correctFr": "Pyrénées",
+      "incorrectFr": [
+        "Alpes",
+        "Carpates",
+        "Apennins"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which European city is famous for its canals and gondolas?",
+      "textFr": "Quelle ville européenne est célèbre pour ses canaux et ses gondoles ?",
+      "correct": "Venice",
+      "incorrect": [
+        "Amsterdam",
+        "Bruges",
+        "Stockholm"
+      ],
+      "tags": [
+        "europe",
+        "italy",
+        "cities",
+        "tourism"
+      ],
+      "correctFr": "Venise",
+      "incorrectFr": [
+        "Amsterdam",
+        "Bruges",
+        "Stockholm"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the capital of Ireland?",
+      "textFr": "Quelle est la capitale de l’Irlande ?",
+      "correct": "Dublin",
+      "incorrect": [
+        "Cork",
+        "Galway",
+        "Belfast"
+      ],
+      "tags": [
+        "europe",
+        "capitals",
+        "ireland"
+      ],
+      "correctFr": "Dublin",
+      "incorrectFr": [
+        "Liège",
+        "Galway",
+        "Belfast"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which European country is known for chocolate, waffles, and EU headquarters?",
+      "textFr": "Quel pays européen est connu pour son chocolat, ses gaufres et le siège de l’UE ?",
+      "correct": "Belgium",
+      "incorrect": [
+        "Switzerland",
+        "Austria",
+        "Denmark"
+      ],
+      "tags": [
+        "europe",
+        "belgium",
+        "culture",
+        "eu"
+      ],
+      "correctFr": "Belgique",
+      "incorrectFr": [
+        "Suisse",
+        "Autriche",
+        "Danemark"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the capital of Sweden?",
+      "textFr": "Quelle est la capitale de la Suède ?",
+      "correct": "Stockholm",
+      "incorrect": [
+        "Oslo",
+        "Copenhagen",
+        "Helsinki"
+      ],
+      "tags": [
+        "europe",
+        "capitals",
+        "sweden",
+        "scandinavia"
+      ],
+      "correctFr": "Stockholm",
+      "incorrectFr": [
+        "Oslo",
+        "Copenhague",
+        "Helsinki"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the capital of Austria?",
+      "textFr": "Quelle est la capitale de l’Autriche ?",
+      "correct": "Vienna",
+      "incorrect": [
+        "Salzburg",
+        "Zurich",
+        "Prague"
+      ],
+      "tags": [
+        "europe",
+        "capitals",
+        "austria"
+      ],
+      "correctFr": "Vienne",
+      "incorrectFr": [
+        "Salzbourg",
+        "Zurich",
+        "Prague"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which famous clock tower stands beside the UK Parliament in London?",
+      "textFr": "Quelle célèbre tour d’horloge jouxte le Parlement britannique à Londres ?",
+      "correct": "Elizabeth Tower (Big Ben)",
+      "incorrect": [
+        "Tower Bridge",
+        "Nelson’s Column",
+        "Victoria Tower"
+      ],
+      "tags": [
+        "europe",
+        "uk",
+        "london",
+        "landmarks"
+      ],
+      "correctFr": "Tour Elizabeth (Big Ben)",
+      "incorrectFr": [
+        "Pont de la tour",
+        "La colonne Nelson",
+        "Tour Victoria"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which country is famous for the Acropolis and Parthenon?",
+      "textFr": "Quel pays est célèbre pour l’Acropole et le Parthénon ?",
+      "correct": "Greece",
+      "incorrect": [
+        "Italy",
+        "Turkey",
+        "Cyprus"
+      ],
+      "tags": [
+        "europe",
+        "greece",
+        "history",
+        "landmarks"
+      ],
+      "correctFr": "Grèce",
+      "incorrectFr": [
+        "Italie",
+        "Turquie",
+        "Chypre"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the smallest independent country in the world, located inside Rome?",
+      "textFr": "Quel est le plus petit pays indépendant du monde, situé au cœur de Rome ?",
+      "correct": "Vatican City",
+      "incorrect": [
+        "Monaco",
+        "San Marino",
+        "Liechtenstein"
+      ],
+      "tags": [
+        "europe",
+        "records",
+        "vatican",
+        "italy"
+      ],
+      "correctFr": "Cité du Vatican",
+      "incorrectFr": [
+        "Monaco",
+        "Saint-Marin",
+        "Liechtenstein"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which Nordic country is nicknamed \"The Land of Fire and Ice\"?",
+      "textFr": "Quel pays nordique est surnommé « la terre de feu et de glace » ?",
+      "correct": "Iceland",
+      "incorrect": [
+        "Norway",
+        "Finland",
+        "Denmark"
+      ],
+      "tags": [
+        "europe",
+        "nature",
+        "iceland"
+      ],
+      "correctFr": "Islande",
+      "incorrectFr": [
+        "Norvège",
+        "Finlande",
+        "Danemark"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which European city is home to the Louvre museum?",
+      "textFr": "Quelle ville européenne abrite le musée du Louvre ?",
+      "correct": "Paris",
+      "incorrect": [
+        "Madrid",
+        "London",
+        "Vienna"
+      ],
+      "tags": [
+        "europe",
+        "france",
+        "museums",
+        "art"
+      ],
+      "correctFr": "Paris",
+      "incorrectFr": [
+        "Madrid",
+        "Londres",
+        "Vienne"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the capital of Poland?",
+      "textFr": "Quelle est la capitale de la Pologne ?",
+      "correct": "Warsaw",
+      "incorrect": [
+        "Kraków",
+        "Gdańsk",
+        "Prague"
+      ],
+      "tags": [
+        "europe",
+        "capitals",
+        "poland"
+      ],
+      "correctFr": "Varsovie",
+      "incorrectFr": [
+        "Cracovie",
+        "Gdańsk",
+        "Prague"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "The Alps stretch across eight European countries.",
+      "textFr": "Vrai ou faux : Les Alpes s’étendent sur huit pays européens.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "europe",
+        "geography",
+        "mountains"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "Barcelona is the capital city of Spain.",
+      "textFr": "Vrai ou faux : Barcelone est la capitale de l’Espagne.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "europe",
+        "spain",
+        "capitals"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "Switzerland is a member of the European Union.",
+      "textFr": "Vrai ou faux : La Suisse est membre de l’Union européenne.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "europe",
+        "switzerland",
+        "eu"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "geo",
+      "text": "Pin the Eiffel Tower in Paris.",
+      "textFr": "Placez la tour Eiffel à Paris.",
+      "geo": {
+        "lat": 48.8584,
+        "lng": 2.2945
+      },
+      "tags": [
+        "europe",
+        "france",
+        "landmarks",
+        "map"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "geo",
+      "text": "Pin the Colosseum in Rome.",
+      "textFr": "Placez le Colisée à Rome.",
+      "geo": {
+        "lat": 41.8902,
+        "lng": 12.4922
+      },
+      "tags": [
+        "europe",
+        "italy",
+        "landmarks",
+        "map"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which river flows through more countries than any other river in Europe?",
+      "textFr": "Quel fleuve traverse plus de pays que tout autre fleuve en Europe ?",
+      "correct": "Danube",
+      "incorrect": [
+        "Rhine",
+        "Elbe",
+        "Volga"
+      ],
+      "tags": [
+        "europe",
+        "geography",
+        "rivers"
+      ],
+      "correctFr": "Danube",
+      "incorrectFr": [
+        "Rhin",
+        "Elbe",
+        "Volga"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the longest river in Europe?",
+      "textFr": "Quel est le plus long fleuve d’Europe ?",
+      "correct": "Volga",
+      "incorrect": [
+        "Danube",
+        "Rhine",
+        "Dnieper"
+      ],
+      "tags": [
+        "europe",
+        "geography",
+        "rivers",
+        "records"
+      ],
+      "correctFr": "Volga",
+      "incorrectFr": [
+        "Danube",
+        "Rhin",
+        "Dniepr"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the capital of the Czech Republic?",
+      "textFr": "Quelle est la capitale de la République tchèque ?",
+      "correct": "Prague",
+      "incorrect": [
+        "Bratislava",
+        "Budapest",
+        "Vienna"
+      ],
+      "tags": [
+        "europe",
+        "capitals",
+        "czech-republic"
+      ],
+      "correctFr": "Prague",
+      "incorrectFr": [
+        "Bratislava",
+        "Budapest",
+        "Vienne"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the capital of Hungary?",
+      "textFr": "Quelle est la capitale de la Hongrie ?",
+      "correct": "Budapest",
+      "incorrect": [
+        "Bucharest",
+        "Sofia",
+        "Belgrade"
+      ],
+      "tags": [
+        "europe",
+        "capitals",
+        "hungary"
+      ],
+      "correctFr": "Budapest",
+      "incorrectFr": [
+        "Bucarest",
+        "Sophie",
+        "Belgrade"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the capital of Finland?",
+      "textFr": "Quelle est la capitale de la Finlande ?",
+      "correct": "Helsinki",
+      "incorrect": [
+        "Tallinn",
+        "Oslo",
+        "Stockholm"
+      ],
+      "tags": [
+        "europe",
+        "capitals",
+        "finland"
+      ],
+      "correctFr": "Helsinki",
+      "incorrectFr": [
+        "Tallinn",
+        "Oslo",
+        "Stockholm"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the capital of Denmark?",
+      "textFr": "Quelle est la capitale du Danemark ?",
+      "correct": "Copenhagen",
+      "incorrect": [
+        "Oslo",
+        "Helsinki",
+        "Aarhus"
+      ],
+      "tags": [
+        "europe",
+        "capitals",
+        "denmark"
+      ],
+      "correctFr": "Copenhague",
+      "incorrectFr": [
+        "Oslo",
+        "Helsinki",
+        "Århus"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the capital of Switzerland?",
+      "textFr": "Quelle est la capitale de la Suisse ?",
+      "correct": "Bern",
+      "incorrect": [
+        "Zurich",
+        "Geneva",
+        "Basel"
+      ],
+      "tags": [
+        "europe",
+        "capitals",
+        "switzerland"
+      ],
+      "correctFr": "Berne",
+      "incorrectFr": [
+        "Zurich",
+        "Genève",
+        "Bâle"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which famous unfinished basilica in Barcelona was designed by Antoni Gaudí?",
+      "textFr": "Quelle célèbre basilique inachevée de Barcelone a été conçue par Antoni Gaudí ?",
+      "correct": "Sagrada Família",
+      "incorrect": [
+        "Park Güell",
+        "Casa Batlló",
+        "La Seu"
+      ],
+      "tags": [
+        "europe",
+        "spain",
+        "architecture",
+        "landmarks"
+      ],
+      "correctFr": "Sagrada Familia",
+      "incorrectFr": [
+        "Parc Güell",
+        "Casa Batlló",
+        "La Seu"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "In what year did the Berlin Wall fall?",
+      "textFr": "En quelle année le mur de Berlin est-il tombé ?",
+      "correct": "1989",
+      "incorrect": [
+        "1987",
+        "1991",
+        "1985"
+      ],
+      "tags": [
+        "europe",
+        "germany",
+        "history",
+        "cold-war"
+      ],
+      "correctFr": "1989",
+      "incorrectFr": [
+        "1987",
+        "1991",
+        "1985"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which sea separates Europe from Africa?",
+      "textFr": "Quelle mer sépare l’Europe de l’Afrique ?",
+      "correct": "Mediterranean Sea",
+      "incorrect": [
+        "Red Sea",
+        "Black Sea",
+        "Baltic Sea"
+      ],
+      "tags": [
+        "europe",
+        "geography",
+        "seas"
+      ],
+      "correctFr": "Mer Méditerranée",
+      "incorrectFr": [
+        "Mer Rouge",
+        "Mer Noire",
+        "Mer Baltique"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which strait connects the Atlantic Ocean to the Mediterranean Sea between Spain and Morocco?",
+      "textFr": "Quel détroit relie l’océan Atlantique à la mer Méditerranée entre l’Espagne et le Maroc ?",
+      "correct": "Strait of Gibraltar",
+      "incorrect": [
+        "Bosphorus Strait",
+        "Strait of Dover",
+        "Strait of Messina"
+      ],
+      "tags": [
+        "europe",
+        "geography",
+        "straits"
+      ],
+      "correctFr": "Détroit de Gibraltar",
+      "incorrectFr": [
+        "Détroit du Bosphore",
+        "Détroit du Pas de Calais",
+        "Détroit de Messine"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which European country is known for the region of Transylvania?",
+      "textFr": "Quel pays européen abrite la région de la Transylvanie ?",
+      "correct": "Romania",
+      "incorrect": [
+        "Hungary",
+        "Bulgaria",
+        "Slovakia"
+      ],
+      "tags": [
+        "europe",
+        "romania",
+        "geography",
+        "culture"
+      ],
+      "correctFr": "Roumanie",
+      "incorrectFr": [
+        "Hongrie",
+        "Bulgarie",
+        "Slovaquie"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the capital of Croatia?",
+      "textFr": "Quelle est la capitale de la Croatie ?",
+      "correct": "Zagreb",
+      "incorrect": [
+        "Split",
+        "Dubrovnik",
+        "Ljubljana"
+      ],
+      "tags": [
+        "europe",
+        "capitals",
+        "croatia"
+      ],
+      "correctFr": "Zagreb",
+      "incorrectFr": [
+        "Diviser",
+        "Dubrovnik",
+        "Ljubljana"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the capital of Romania?",
+      "textFr": "Quelle est la capitale de la Roumanie ?",
+      "correct": "Bucharest",
+      "incorrect": [
+        "Budapest",
+        "Sofia",
+        "Chișinău"
+      ],
+      "tags": [
+        "europe",
+        "capitals",
+        "romania"
+      ],
+      "correctFr": "Bucarest",
+      "incorrectFr": [
+        "Budapest",
+        "Sophie",
+        "Chisinau"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the capital of Norway?",
+      "textFr": "Quelle est la capitale de la Norvège ?",
+      "correct": "Oslo",
+      "incorrect": [
+        "Bergen",
+        "Stockholm",
+        "Copenhagen"
+      ],
+      "tags": [
+        "europe",
+        "capitals",
+        "norway"
+      ],
+      "correctFr": "Oslo",
+      "incorrectFr": [
+        "Bergen",
+        "Stockholm",
+        "Copenhague"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which tunnel beneath the English Channel links France and the United Kingdom?",
+      "textFr": "Quel tunnel sous la Manche relie la France et le Royaume-Uni ?",
+      "correct": "Channel Tunnel (Eurotunnel)",
+      "incorrect": [
+        "Gotthard Base Tunnel",
+        "Øresund Tunnel",
+        "Mont Blanc Tunnel"
+      ],
+      "tags": [
+        "europe",
+        "france",
+        "uk",
+        "engineering"
+      ],
+      "correctFr": "Tunnel sous la Manche (Eurotunnel)",
+      "incorrectFr": [
+        "Tunnel de base du Saint-Gothard",
+        "Tunnel de l'Øresund",
+        "Tunnel du Mont-Blanc"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which European city is split into two continents by the Bosphorus Strait?",
+      "textFr": "Quelle ville européenne est divisée entre deux continents par le détroit du Bosphore ?",
+      "correct": "Istanbul",
+      "incorrect": [
+        "Athens",
+        "Baku",
+        "Odessa"
+      ],
+      "tags": [
+        "europe",
+        "geography",
+        "cities",
+        "turkey"
+      ],
+      "correctFr": "Istanbul",
+      "incorrectFr": [
+        "Athènes",
+        "Bakou",
+        "Odessa"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Dutch artist painted \"The Starry Night\"?",
+      "textFr": "Quel artiste néerlandais a peint « La Nuit étoilée » ?",
+      "correct": "Vincent van Gogh",
+      "incorrect": [
+        "Rembrandt",
+        "Johannes Vermeer",
+        "Piet Mondrian"
+      ],
+      "tags": [
+        "europe",
+        "art",
+        "netherlands"
+      ],
+      "correctFr": "Vincent van Gogh",
+      "incorrectFr": [
+        "Rembrandt",
+        "Johannes Vermeer",
+        "Piet Mondrian"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Who composed the \"Ode to Joy\" (9th Symphony), now the anthem of Europe?",
+      "textFr": "Qui a composé l’« Ode à la joie » (9e Symphonie), devenue l’hymne européen ?",
+      "correct": "Ludwig van Beethoven",
+      "incorrect": [
+        "Wolfgang Amadeus Mozart",
+        "Johann Sebastian Bach",
+        "Franz Schubert"
+      ],
+      "tags": [
+        "europe",
+        "music",
+        "germany",
+        "eu"
+      ],
+      "correctFr": "Ludwig van Beethoven",
+      "incorrectFr": [
+        "Wolfgang Amadeus Mozart",
+        "Jean-Sébastien Bach",
+        "Franz Schubert"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Renaissance artist painted the ceiling of the Sistine Chapel?",
+      "textFr": "Quel artiste de la Renaissance a peint le plafond de la chapelle Sixtine ?",
+      "correct": "Michelangelo",
+      "incorrect": [
+        "Leonardo da Vinci",
+        "Raphael",
+        "Donatello"
+      ],
+      "tags": [
+        "europe",
+        "art",
+        "italy",
+        "vatican"
+      ],
+      "correctFr": "Michel-Ange",
+      "incorrectFr": [
+        "Léonard de Vinci",
+        "Raphaël",
+        "Donatello"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which treaty established the modern European Union in 1992?",
+      "textFr": "Quel traité a officiellement créé l’Union européenne en 1992 ?",
+      "correct": "Maastricht Treaty",
+      "incorrect": [
+        "Treaty of Rome",
+        "Treaty of Lisbon",
+        "Schengen Agreement"
+      ],
+      "tags": [
+        "europe",
+        "eu",
+        "history",
+        "treaties"
+      ],
+      "correctFr": "Traité de Maastricht",
+      "incorrectFr": [
+        "Traité de Rome",
+        "Traité de Lisbonne",
+        "Accord de Schengen"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which country shares the Iberian Peninsula with Spain?",
+      "textFr": "Quel pays partage la péninsule Ibérique avec l’Espagne ?",
+      "correct": "Portugal",
+      "incorrect": [
+        "France",
+        "Italy",
+        "Morocco"
+      ],
+      "tags": [
+        "europe",
+        "geography",
+        "portugal",
+        "spain"
+      ],
+      "correctFr": "Portugal",
+      "incorrectFr": [
+        "France",
+        "Italie",
+        "Maroc"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which European country has the most islands?",
+      "textFr": "Quel pays européen compte le plus grand nombre d’îles ?",
+      "correct": "Sweden",
+      "incorrect": [
+        "Greece",
+        "Norway",
+        "Croatia"
+      ],
+      "tags": [
+        "europe",
+        "geography",
+        "records",
+        "sweden"
+      ],
+      "correctFr": "Suède",
+      "incorrectFr": [
+        "Grèce",
+        "Norvège",
+        "Croatie"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the highest mountain in Western Europe?",
+      "textFr": "Quel est le plus haut sommet d’Europe de l’Ouest ?",
+      "correct": "Mont Blanc",
+      "incorrect": [
+        "Matterhorn",
+        "Zugspitze",
+        "Mount Etna"
+      ],
+      "tags": [
+        "europe",
+        "geography",
+        "mountains",
+        "france"
+      ],
+      "correctFr": "Mont-Blanc",
+      "incorrectFr": [
+        "Cervin",
+        "Zugspitze",
+        "Mont Etna"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which famous active volcano overlooks the Bay of Naples in Italy?",
+      "textFr": "Quel célèbre volcan actif surplombe la baie de Naples en Italie ?",
+      "correct": "Mount Vesuvius",
+      "incorrect": [
+        "Mount Etna",
+        "Stromboli",
+        "Santorini"
+      ],
+      "tags": [
+        "europe",
+        "italy",
+        "nature",
+        "volcanoes"
+      ],
+      "correctFr": "Mont Vésuve",
+      "incorrectFr": [
+        "Mont Etna",
+        "Stromboli",
+        "Santorin"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the capital of Scotland?",
+      "textFr": "Quelle est la capitale de l’Écosse ?",
+      "correct": "Edinburgh",
+      "incorrect": [
+        "Glasgow",
+        "Aberdeen",
+        "Inverness"
+      ],
+      "tags": [
+        "europe",
+        "uk",
+        "scotland",
+        "capitals"
+      ],
+      "correctFr": "Édimbourg",
+      "incorrectFr": [
+        "Glasgow",
+        "Aberdeen",
+        "Inverness"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which famous museum in Amsterdam houses Rembrandt’s \"The Night Watch\"?",
+      "textFr": "Quel célèbre musée d’Amsterdam abrite « La Ronde de nuit » de Rembrandt ?",
+      "correct": "Rijksmuseum",
+      "incorrect": [
+        "Van Gogh Museum",
+        "Stedelijk Museum",
+        "Hermitage Amsterdam"
+      ],
+      "tags": [
+        "europe",
+        "netherlands",
+        "museums",
+        "art"
+      ],
+      "correctFr": "Musée du Rijksmuseum",
+      "incorrectFr": [
+        "Musée Van Gogh",
+        "Musée Stedelijk",
+        "Ermitage Amsterdam"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which European city is nicknamed \"The City of a Hundred Spires\"?",
+      "textFr": "Quelle ville européenne est surnommée « la ville aux cent clochers » ?",
+      "correct": "Prague",
+      "incorrect": [
+        "Vienna",
+        "Florence",
+        "Kraków"
+      ],
+      "tags": [
+        "europe",
+        "czech-republic",
+        "cities",
+        "nicknames"
+      ],
+      "correctFr": "Prague",
+      "incorrectFr": [
+        "Vienne",
+        "Florence",
+        "Cracovie"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Scandinavian country is home to the LEGO Group?",
+      "textFr": "Quel pays scandinave est le berceau de l’entreprise LEGO ?",
+      "correct": "Denmark",
+      "incorrect": [
+        "Sweden",
+        "Norway",
+        "Finland"
+      ],
+      "tags": [
+        "europe",
+        "denmark",
+        "culture",
+        "brands"
+      ],
+      "correctFr": "Danemark",
+      "incorrectFr": [
+        "Suède",
+        "Norvège",
+        "Finlande"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "In which city is the famous Brandenburg Gate located?",
+      "textFr": "Dans quelle ville se trouve la célèbre porte de Brandebourg ?",
+      "correct": "Berlin",
+      "incorrect": [
+        "Munich",
+        "Dresden",
+        "Cologne"
+      ],
+      "tags": [
+        "europe",
+        "germany",
+        "landmarks"
+      ],
+      "correctFr": "Berlin",
+      "incorrectFr": [
+        "Munich",
+        "Dresde",
+        "Cologne"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "Zurich is the capital city of Switzerland.",
+      "textFr": "Vrai ou faux : Zurich est la capitale de la Suisse.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "europe",
+        "switzerland",
+        "capitals"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "The Danube River flows through both Vienna and Budapest.",
+      "textFr": "Vrai ou faux : Le Danube traverse à la fois Vienne et Budapest.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "europe",
+        "rivers",
+        "austria",
+        "hungary"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "Iceland lies directly on the Mid-Atlantic Ridge.",
+      "textFr": "Vrai ou faux : L’Islande se trouve directement sur la dorsale médio-atlantique.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "europe",
+        "iceland",
+        "geology",
+        "nature"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Pin the Sagrada Família in Barcelona.",
+      "textFr": "Placez la Sagrada Família à Barcelone.",
+      "geo": {
+        "lat": 41.4036,
+        "lng": 2.1744
+      },
+      "tags": [
+        "europe",
+        "spain",
+        "landmarks",
+        "map"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Pin the Acropolis of Athens.",
+      "textFr": "Placez l’Acropole d’Athènes.",
+      "geo": {
+        "lat": 37.9715,
+        "lng": 23.7257
+      },
+      "tags": [
+        "europe",
+        "greece",
+        "landmarks",
+        "map"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which mountain in Russia is the highest peak in Europe?",
+      "textFr": "Quel sommet en Russie est le plus haut point d’Europe ?",
+      "correct": "Mount Elbrus",
+      "incorrect": [
+        "Mont Blanc",
+        "Mount Kazbek",
+        "Matterhorn"
+      ],
+      "tags": [
+        "europe",
+        "geography",
+        "mountains",
+        "records"
+      ],
+      "correctFr": "Mont Elbrouz",
+      "incorrectFr": [
+        "Mont-Blanc",
+        "Mont Kazbek",
+        "Cervin"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the capital of Slovenia?",
+      "textFr": "Quelle est la capitale de la Slovénie ?",
+      "correct": "Ljubljana",
+      "incorrect": [
+        "Zagreb",
+        "Bratislava",
+        "Sarajevo"
+      ],
+      "tags": [
+        "europe",
+        "capitals",
+        "balkans"
+      ],
+      "correctFr": "Ljubljana",
+      "incorrectFr": [
+        "Zagreb",
+        "Bratislava",
+        "Sarajevo"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the capital of Estonia?",
+      "textFr": "Quelle est la capitale de l’Estonie ?",
+      "correct": "Tallinn",
+      "incorrect": [
+        "Riga",
+        "Vilnius",
+        "Helsinki"
+      ],
+      "tags": [
+        "europe",
+        "capitals",
+        "baltic"
+      ],
+      "correctFr": "Tallinn",
+      "incorrectFr": [
+        "Riga",
+        "Vilnius",
+        "Helsinki"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the capital of Latvia?",
+      "textFr": "Quelle est la capitale de la Lettonie ?",
+      "correct": "Riga",
+      "incorrect": [
+        "Tallinn",
+        "Vilnius",
+        "Minsk"
+      ],
+      "tags": [
+        "europe",
+        "capitals",
+        "baltic"
+      ],
+      "correctFr": "Riga",
+      "incorrectFr": [
+        "Tallinn",
+        "Vilnius",
+        "Minsk"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the capital of Lithuania?",
+      "textFr": "Quelle est la capitale de la Lituanie ?",
+      "correct": "Vilnius",
+      "incorrect": [
+        "Riga",
+        "Tallinn",
+        "Kaunas"
+      ],
+      "tags": [
+        "europe",
+        "capitals",
+        "baltic"
+      ],
+      "correctFr": "Vilnius",
+      "incorrectFr": [
+        "Riga",
+        "Tallinn",
+        "Kaunas"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the capital of Albania?",
+      "textFr": "Quelle est la capitale de l’Albanie ?",
+      "correct": "Tirana",
+      "incorrect": [
+        "Skopje",
+        "Podgorica",
+        "Pristina"
+      ],
+      "tags": [
+        "europe",
+        "capitals",
+        "balkans"
+      ],
+      "correctFr": "Tirana",
+      "incorrectFr": [
+        "Skopje",
+        "Podgorica",
+        "Pristina"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the capital of Moldova?",
+      "textFr": "Quelle est la capitale de la Moldavie ?",
+      "correct": "Chișinău",
+      "incorrect": [
+        "Bucharest",
+        "Kyiv",
+        "Tbilisi"
+      ],
+      "tags": [
+        "europe",
+        "capitals",
+        "eastern-europe"
+      ],
+      "correctFr": "Chisinau",
+      "incorrectFr": [
+        "Bucarest",
+        "Kyiv",
+        "Tbilissi"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the capital of Liechtenstein?",
+      "textFr": "Quelle est la capitale du Liechtenstein ?",
+      "correct": "Vaduz",
+      "incorrect": [
+        "Andorra la Vella",
+        "San Marino",
+        "Luxembourg City"
+      ],
+      "tags": [
+        "europe",
+        "capitals",
+        "microstates"
+      ],
+      "correctFr": "Vaduz",
+      "incorrectFr": [
+        "Andorre-la-Vieille",
+        "Saint-Marin",
+        "Luxembourg-Ville"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which microstate sits in the Pyrenees between France and Spain?",
+      "textFr": "Quel micro-État se trouve dans les Pyrénées entre la France et l’Espagne ?",
+      "correct": "Andorra",
+      "incorrect": [
+        "San Marino",
+        "Liechtenstein",
+        "Monaco"
+      ],
+      "tags": [
+        "europe",
+        "microstates",
+        "geography"
+      ],
+      "correctFr": "Andorre",
+      "incorrectFr": [
+        "Saint-Marin",
+        "Liechtenstein",
+        "Monaco"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which 1648 treaties ended the Thirty Years’ War in Europe?",
+      "textFr": "Quels traités de 1648 ont mis fin à la guerre de Trente Ans en Europe ?",
+      "correct": "Peace of Westphalia",
+      "incorrect": [
+        "Treaty of Utrecht",
+        "Congress of Vienna",
+        "Treaty of Tordesillas"
+      ],
+      "tags": [
+        "europe",
+        "history",
+        "treaties"
+      ],
+      "correctFr": "Paix de Westphalie",
+      "incorrectFr": [
+        "Traité d'Utrecht",
+        "Congrès de Vienne",
+        "Traité de Tordesillas"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which historic Polish city houses Wawel Castle and was the royal capital before Warsaw?",
+      "textFr": "Quelle ville historique de Pologne abrite le château du Wawel et fut la capitale royale avant Varsovie ?",
+      "correct": "Kraków",
+      "incorrect": [
+        "Gdańsk",
+        "Wrocław",
+        "Poznań"
+      ],
+      "tags": [
+        "europe",
+        "poland",
+        "history",
+        "architecture"
+      ],
+      "correctFr": "Cracovie",
+      "incorrectFr": [
+        "Gdańsk",
+        "Wrocław",
+        "Poznan"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which European country contains the world’s longest road tunnel? (No, railway tunnel: Gotthard Base Tunnel)",
+      "textFr": "Quel pays européen abrite le plus long tunnel ferroviaire du monde, le tunnel de base du Saint-Gothard ?",
+      "correct": "Switzerland",
+      "incorrect": [
+        "Norway",
+        "Austria",
+        "Italy"
+      ],
+      "tags": [
+        "europe",
+        "engineering",
+        "records",
+        "switzerland"
+      ],
+      "correctFr": "Suisse",
+      "incorrectFr": [
+        "Norvège",
+        "Autriche",
+        "Italie"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which country has Europe’s oldest parliament still in existence, the Althing (founded 930)?",
+      "textFr": "Quel pays possède le plus ancien parlement encore existant au monde, l’Althing (fondé en 930) ?",
+      "correct": "Iceland",
+      "incorrect": [
+        "Norway",
+        "United Kingdom",
+        "Denmark"
+      ],
+      "tags": [
+        "europe",
+        "history",
+        "politics",
+        "iceland"
+      ],
+      "correctFr": "Islande",
+      "incorrectFr": [
+        "Norvège",
+        "Royaume-Uni",
+        "Danemark"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "In what year did the Euro banknotes and coins enter physical circulation?",
+      "textFr": "En quelle année les billets et pièces en euros sont-ils entrés en circulation ?",
+      "correct": "2002",
+      "incorrect": [
+        "1999",
+        "2000",
+        "2004"
+      ],
+      "tags": [
+        "europe",
+        "eu",
+        "currency",
+        "history"
+      ],
+      "correctFr": "2002",
+      "incorrectFr": [
+        "1999",
+        "2000",
+        "2004"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which famous Austrian palace served as the main summer residence of the Habsburg monarchs?",
+      "textFr": "Quel célèbre palais autrichien servait de résidence d’été principale aux Habsbourg ?",
+      "correct": "Schönbrunn Palace",
+      "incorrect": [
+        "Belvedere Palace",
+        "Hofburg Palace",
+        "Sanssouci Palace"
+      ],
+      "tags": [
+        "europe",
+        "austria",
+        "architecture",
+        "history"
+      ],
+      "correctFr": "Château de Schönbrunn",
+      "incorrectFr": [
+        "Palais du Belvédère",
+        "Palais de la Hofburg",
+        "Palais de Sanssouci"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which sea borders Estonia, Latvia, Lithuania, Sweden, and Poland?",
+      "textFr": "Quelle mer borde l’Estonie, la Lettonie, la Lituanie, la Suède et la Pologne ?",
+      "correct": "Baltic Sea",
+      "incorrect": [
+        "North Sea",
+        "Adriatic Sea",
+        "Black Sea"
+      ],
+      "tags": [
+        "europe",
+        "geography",
+        "seas"
+      ],
+      "correctFr": "Mer Baltique",
+      "incorrectFr": [
+        "Mer du Nord",
+        "Mer Adriatique",
+        "Mer Noire"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which Spanish Moorish palace complex stands on a hill above Granada?",
+      "textFr": "Quel palais maure espagnol surplombe la ville de Grenade ?",
+      "correct": "Alhambra",
+      "incorrect": [
+        "Alcázar of Seville",
+        "Mezquita",
+        "El Escorial"
+      ],
+      "tags": [
+        "europe",
+        "spain",
+        "history",
+        "architecture"
+      ],
+      "correctFr": "Alhambra",
+      "incorrectFr": [
+        "Alcazar de Séville",
+        "Mezquita",
+        "L'Escurial"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which European language is NOT an Indo-European language?",
+      "textFr": "Quelle langue européenne n’est PAS une langue indo-européenne ?",
+      "correct": "Hungarian",
+      "incorrect": [
+        "Polish",
+        "Greek",
+        "Irish"
+      ],
+      "tags": [
+        "europe",
+        "language",
+        "culture"
+      ],
+      "correctFr": "Hongrois",
+      "incorrectFr": [
+        "Polonais",
+        "grec",
+        "irlandais"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which island in the Mediterranean is divided into two separate administrative parts since 1974?",
+      "textFr": "Quelle île de la Méditerranée est divisée en deux depuis 1974 ?",
+      "correct": "Cyprus",
+      "incorrect": [
+        "Malta",
+        "Crete",
+        "Sardinia"
+      ],
+      "tags": [
+        "europe",
+        "geography",
+        "history",
+        "cyprus"
+      ],
+      "correctFr": "Chypre",
+      "incorrectFr": [
+        "Malte",
+        "Crète",
+        "Sardaigne"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which city in southern France was the seat of the Papacy for much of the 14th century?",
+      "textFr": "Quelle ville du sud de la France fut le siège de la papauté durant une grande partie du XIVe siècle ?",
+      "correct": "Avignon",
+      "incorrect": [
+        "Lyon",
+        "Marseille",
+        "Toulouse"
+      ],
+      "tags": [
+        "europe",
+        "france",
+        "history",
+        "religion"
+      ],
+      "correctFr": "Avignon",
+      "incorrectFr": [
+        "Lyon",
+        "Marseille",
+        "Toulouse"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which Nordic river marks much of the border between Finland and Sweden?",
+      "textFr": "Quelle rivière nordique trace une grande partie de la frontière entre la Finlande et la Suède ?",
+      "correct": "Torne River",
+      "incorrect": [
+        "Göta älv",
+        "Glomma",
+        "Kemijoki"
+      ],
+      "tags": [
+        "europe",
+        "geography",
+        "rivers",
+        "scandinavia"
+      ],
+      "correctFr": "Rivière Tornée",
+      "incorrectFr": [
+        "Göta älv",
+        "Glomma",
+        "Kemijoki"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "hard",
+      "type": "boolean",
+      "text": "San Marino claims to be the oldest surviving sovereign republic in the world.",
+      "textFr": "Vrai ou faux : Saint-Marin revendique le titre de plus ancienne république souveraine encore existante.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "europe",
+        "microstates",
+        "history"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "hard",
+      "type": "boolean",
+      "text": "The Schengen Area and the European Union contain the exact same member countries.",
+      "textFr": "Vrai ou faux : L’espace Schengen et l’Union européenne regroupent exactement les mêmes pays.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "europe",
+        "eu",
+        "politics"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "hard",
+      "type": "boolean",
+      "text": "Finland shares its longest land border with Russia.",
+      "textFr": "Vrai ou faux : La Finlande partage sa plus longue frontière terrestre avec la Russie.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "europe",
+        "finland",
+        "geography"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "hard",
+      "type": "geo",
+      "text": "Pin the Alhambra in Granada, Spain.",
+      "textFr": "Placez l’Alhambra à Grenade, en Espagne.",
+      "geo": {
+        "lat": 37.1761,
+        "lng": -3.5881
+      },
+      "tags": [
+        "europe",
+        "spain",
+        "landmarks",
+        "map"
+      ]
+    }
+  ]
+}

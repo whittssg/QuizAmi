@@ -1,0 +1,849 @@
+{
+  "source": "Quizz Earth Pack (EN/FR)",
+  "sourceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "questions": [
+    {
+      "category": "Earth",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What percentage of Earth’s surface is covered by water (roughly)?",
+      "textFr": "Quel pourcentage de la surface de la Terre est recouvert d’eau (environ) ?",
+      "correct": "71%",
+      "incorrect": [
+        "50%",
+        "30%",
+        "90%"
+      ],
+      "tags": [
+        "earth",
+        "oceans",
+        "science"
+      ],
+      "correctFr": "71%",
+      "incorrectFr": [
+        "50%",
+        "30%",
+        "90%"
+      ]
+    },
+    {
+      "category": "Earth",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the outermost solid layer of Earth called?",
+      "textFr": "Comment s’appelle la couche solide la plus externe de la Terre ?",
+      "correct": "Crust",
+      "incorrect": [
+        "Mantle",
+        "Outer core",
+        "Inner core"
+      ],
+      "tags": [
+        "earth",
+        "geology"
+      ],
+      "correctFr": "Croûte",
+      "incorrectFr": [
+        "Manteau",
+        "Noyau externe",
+        "Noyau interne"
+      ]
+    },
+    {
+      "category": "Earth",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What scale is commonly used to measure earthquake magnitude?",
+      "textFr": "Quelle échelle sert traditionnellement à mesurer la magnitude des séismes ?",
+      "correct": "Richter / Moment magnitude scale",
+      "incorrect": [
+        "Beaufort scale",
+        "Mohs scale",
+        "Kelvin scale"
+      ],
+      "tags": [
+        "earth",
+        "earthquakes",
+        "science"
+      ],
+      "correctFr": "Échelle de magnitude Richter / Moment",
+      "incorrectFr": [
+        "Échelle de Beaufort",
+        "Échelle de Mohs",
+        "Échelle Kelvin"
+      ]
+    },
+    {
+      "category": "Earth",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which gas makes up the largest share of Earth’s atmosphere?",
+      "textFr": "Quel gaz constitue la plus grande part de l’atmosphère terrestre ?",
+      "correct": "Nitrogen",
+      "incorrect": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Hydrogen"
+      ],
+      "tags": [
+        "earth",
+        "atmosphere",
+        "science"
+      ],
+      "correctFr": "Azote",
+      "incorrectFr": [
+        "Oxygène",
+        "Dioxyde de carbone",
+        "Hydrogène"
+      ]
+    },
+    {
+      "category": "Earth",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What causes the seasons on Earth?",
+      "textFr": "Qu’est-ce qui cause les saisons sur Terre ?",
+      "correct": "Earth’s axial tilt",
+      "incorrect": [
+        "Distance from the Sun",
+        "The Moon’s gravity",
+        "Ocean currents"
+      ],
+      "tags": [
+        "earth",
+        "climate",
+        "science"
+      ],
+      "correctFr": "L'inclinaison axiale de la Terre",
+      "incorrectFr": [
+        "Distance du Soleil",
+        "La gravité de la Lune",
+        "Courants océaniques"
+      ]
+    },
+    {
+      "category": "Earth",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which ocean is the smallest and shallowest on Earth?",
+      "textFr": "Quel est le plus petit océan de la Terre ?",
+      "correct": "Arctic Ocean",
+      "incorrect": [
+        "Indian Ocean",
+        "Atlantic Ocean",
+        "Southern Ocean"
+      ],
+      "tags": [
+        "earth",
+        "oceans"
+      ],
+      "correctFr": "Océan Arctique",
+      "incorrectFr": [
+        "Océan Indien",
+        "Océan Atlantique",
+        "Océan Austral"
+      ]
+    },
+    {
+      "category": "Earth",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is molten rock beneath Earth’s surface called?",
+      "textFr": "Comment appelle-t-on la roche en fusion sous la surface de la Terre ?",
+      "correct": "Magma",
+      "incorrect": [
+        "Lava",
+        "Basalt",
+        "Granite"
+      ],
+      "tags": [
+        "earth",
+        "volcanoes",
+        "geology"
+      ],
+      "correctFr": "Magma",
+      "incorrectFr": [
+        "Lave",
+        "Basalte",
+        "Granit"
+      ]
+    },
+    {
+      "category": "Earth",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is molten rock called once it erupts onto Earth’s surface?",
+      "textFr": "Comment appelle-t-on la roche en fusion lorsqu’elle jaillit à la surface ?",
+      "correct": "Lava",
+      "incorrect": [
+        "Magma",
+        "Pumice",
+        "Ash"
+      ],
+      "tags": [
+        "earth",
+        "volcanoes",
+        "geology"
+      ],
+      "correctFr": "Lave",
+      "incorrectFr": [
+        "Magma",
+        "Pierre ponce",
+        "Frêne"
+      ]
+    },
+    {
+      "category": "Earth",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which atmospheric layer contains most of Earth’s weather?",
+      "textFr": "Quelle couche de l’atmosphère concentre la majorité des phénomènes météo ?",
+      "correct": "Troposphere",
+      "incorrect": [
+        "Stratosphere",
+        "Mesosphere",
+        "Thermosphere"
+      ],
+      "tags": [
+        "earth",
+        "atmosphere",
+        "weather"
+      ],
+      "correctFr": "Troposphère",
+      "incorrectFr": [
+        "Stratosphère",
+        "Mésosphère",
+        "Thermosphère"
+      ]
+    },
+    {
+      "category": "Earth",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which atmospheric layer contains the protective ozone layer?",
+      "textFr": "Quelle couche de l’atmosphère contient la couche d’ozone protectrice ?",
+      "correct": "Stratosphere",
+      "incorrect": [
+        "Troposphere",
+        "Exosphere",
+        "Mesosphere"
+      ],
+      "tags": [
+        "earth",
+        "atmosphere",
+        "climate"
+      ],
+      "correctFr": "Stratosphère",
+      "incorrectFr": [
+        "Troposphère",
+        "Exosphère",
+        "Mésosphère"
+      ]
+    },
+    {
+      "category": "Earth",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the supercontinent that existed about 200–300 million years ago?",
+      "textFr": "Comment s’appelait le supercontinent qui existait il y a 200 à 300 millions d’années ?",
+      "correct": "Pangaea",
+      "incorrect": [
+        "Gondwana",
+        "Laurasia",
+        "Rodinia"
+      ],
+      "tags": [
+        "earth",
+        "geology",
+        "history"
+      ],
+      "correctFr": "Pangée",
+      "incorrectFr": [
+        "Gondwana",
+        "Laurasie",
+        "Rodinie"
+      ]
+    },
+    {
+      "category": "Earth",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which seismic boundary separates the Earth’s crust from the mantle?",
+      "textFr": "Quelle limite sépare la croûte terrestre du manteau ?",
+      "correct": "Mohorovičić discontinuity (Moho)",
+      "incorrect": [
+        "Gutenberg discontinuity",
+        "Jet stream",
+        "Tropopause"
+      ],
+      "tags": [
+        "earth",
+        "geology"
+      ],
+      "correctFr": "Discontinuité de Mohorovičić (Moho)",
+      "incorrectFr": [
+        "Discontinuité de Gutenberg",
+        "Courant-jet",
+        "Tropopause"
+      ]
+    },
+    {
+      "category": "Earth",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the name of the ring of volcanoes encircling the Pacific Ocean?",
+      "textFr": "Comment s’appelle la ceinture de volcans qui entoure l’océan Pacifique ?",
+      "correct": "Ring of Fire",
+      "incorrect": [
+        "Belt of Magma",
+        "Pacific Arc",
+        "Tectonic Rim"
+      ],
+      "tags": [
+        "earth",
+        "volcanoes",
+        "geography"
+      ],
+      "correctFr": "Cercle de feu",
+      "incorrectFr": [
+        "Ceinture de magma",
+        "Arc Pacifique",
+        "Bordure tectonique"
+      ]
+    },
+    {
+      "category": "Earth",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What natural phenomenon causes the Northern Lights (Aurora Borealis)?",
+      "textFr": "Quel phénomène provoque les aurores boréales ?",
+      "correct": "Charged solar particles hitting Earth’s atmosphere",
+      "incorrect": [
+        "Moonlight reflecting off ice",
+        "Ocean waves ionizing air",
+        "Lightning in the stratosphere"
+      ],
+      "tags": [
+        "earth",
+        "atmosphere",
+        "space"
+      ],
+      "correctFr": "Des particules solaires chargées frappent l’atmosphère terrestre",
+      "incorrectFr": [
+        "Clair de lune se reflétant sur la glace",
+        "Les vagues de l'océan ionisent l'air",
+        "Foudre dans la stratosphère"
+      ]
+    },
+    {
+      "category": "Earth",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What metal makes up most of Earth’s inner core?",
+      "textFr": "Quel métal compose majoritairement le noyau interne de la Terre ?",
+      "correct": "Iron (with nickel)",
+      "incorrect": [
+        "Copper",
+        "Aluminium",
+        "Gold"
+      ],
+      "tags": [
+        "earth",
+        "geology",
+        "core"
+      ],
+      "correctFr": "Fer (avec nickel)",
+      "incorrectFr": [
+        "Cuivre",
+        "Aluminium",
+        "Or"
+      ]
+    },
+    {
+      "category": "Earth",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which tectonic plates colliding created the Himalayas?",
+      "textFr": "La collision de quelles plaques tectoniques a créé l’Himalaya ?",
+      "correct": "Indian and Eurasian plates",
+      "incorrect": [
+        "African and Eurasian plates",
+        "Pacific and North American plates",
+        "Nazca and South American plates"
+      ],
+      "tags": [
+        "earth",
+        "geology",
+        "mountains"
+      ],
+      "correctFr": "Assiettes indiennes et eurasiennes",
+      "incorrectFr": [
+        "Plaques africaines et eurasiennes",
+        "Plaques Pacifique et Amérique du Nord",
+        "Assiettes de Nazca et sud-américaines"
+      ]
+    },
+    {
+      "category": "Earth",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the approximate circumference of Earth at the Equator?",
+      "textFr": "Quelle est la circonférence approximative de la Terre à l’équateur ?",
+      "correct": "40,075 km",
+      "incorrect": [
+        "25,000 km",
+        "12,742 km",
+        "60,000 km"
+      ],
+      "tags": [
+        "earth",
+        "geography",
+        "records"
+      ],
+      "correctFr": "40 075 km",
+      "incorrectFr": [
+        "25 000 km",
+        "12 742 km",
+        "60 000 km"
+      ]
+    },
+    {
+      "category": "Earth",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the name of the deepest part of the Atlantic Ocean?",
+      "textFr": "Comment s’appelle le point le plus profond de l’océan Atlantique ?",
+      "correct": "Puerto Rico Trench",
+      "incorrect": [
+        "Mariana Trench",
+        "Java Trench",
+        "Romanche Trench"
+      ],
+      "tags": [
+        "earth",
+        "oceans",
+        "records"
+      ],
+      "correctFr": "Tranchée de Porto Rico",
+      "incorrectFr": [
+        "Tranchée des Mariannes",
+        "Tranchée Java",
+        "Tranchée Romanche"
+      ]
+    },
+    {
+      "category": "Earth",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "Earth’s inner core is solid despite extreme temperatures.",
+      "textFr": "Vrai ou faux : Le noyau interne de la Terre est solide malgré la chaleur extrême.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "earth",
+        "geology"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Earth",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "Lightning strikes Earth roughly 100 times every second.",
+      "textFr": "Vrai ou faux : La foudre frappe la Terre environ 100 fois par seconde.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "earth",
+        "weather",
+        "fun-facts"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Earth",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "Earth is a perfect sphere.",
+      "textFr": "Vrai ou faux : La Terre est une sphère parfaite.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "earth",
+        "science"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Earth",
+      "difficulty": "hard",
+      "type": "boolean",
+      "text": "The Ring of Fire contains about 75% of the world’s active volcanoes.",
+      "textFr": "Vrai ou faux : La ceinture de feu du Pacifique regroupe environ 75 % des volcans actifs du monde.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "earth",
+        "volcanoes",
+        "records"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Earth",
+      "difficulty": "easy",
+      "type": "ordering",
+      "text": "Put Earth’s layers in order from the surface to the center.",
+      "textFr": "Placez les couches de la Terre de la surface vers le centre.",
+      "options": [
+        "Crust",
+        "Mantle",
+        "Outer core",
+        "Inner core"
+      ],
+      "tags": [
+        "ordering",
+        "earth",
+        "geology"
+      ],
+      "optionsFr": [
+        "Croûte",
+        "Manteau",
+        "Noyau externe",
+        "Noyau interne"
+      ]
+    },
+    {
+      "category": "Earth",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put Earth’s atmospheric layers in order from lowest to highest.",
+      "textFr": "Placez les couches de l’atmosphère de la plus basse à la plus haute.",
+      "options": [
+        "Troposphere",
+        "Stratosphere",
+        "Mesosphere",
+        "Thermosphere"
+      ],
+      "tags": [
+        "ordering",
+        "earth",
+        "atmosphere"
+      ],
+      "optionsFr": [
+        "Troposphère",
+        "Stratosphère",
+        "Mésosphère",
+        "Thermosphère"
+      ]
+    },
+    {
+      "category": "Earth",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these oceans in order from smallest to largest.",
+      "textFr": "Placez ces océans du plus petit au plus grand.",
+      "options": [
+        "Arctic",
+        "Indian",
+        "Atlantic",
+        "Pacific"
+      ],
+      "tags": [
+        "ordering",
+        "earth",
+        "oceans"
+      ],
+      "optionsFr": [
+        "Arctique",
+        "Indien",
+        "Atlantique",
+        "Pacifique"
+      ]
+    },
+    {
+      "category": "Earth",
+      "difficulty": "hard",
+      "type": "ordering",
+      "text": "Put these geological eras in order from oldest to most recent.",
+      "textFr": "Placez ces ères géologiques de la plus ancienne à la plus récente.",
+      "options": [
+        "Paleozoic",
+        "Mesozoic",
+        "Cenozoic"
+      ],
+      "tags": [
+        "ordering",
+        "earth",
+        "geology",
+        "history"
+      ],
+      "optionsFr": [
+        "Paléozoïque",
+        "Mésozoïque",
+        "Cénozoïque"
+      ]
+    },
+    {
+      "category": "Earth",
+      "difficulty": "easy",
+      "type": "matching",
+      "text": "Match each Earth term to its meaning.",
+      "textFr": "Associez chaque terme terrestre à sa définition.",
+      "options": [
+        "Magma",
+        "Lava",
+        "Tsunami",
+        "Aurora"
+      ],
+      "matches": [
+        "Underground molten rock",
+        "Surface molten rock",
+        "Giant ocean wave",
+        "Northern lights"
+      ],
+      "tags": [
+        "matching",
+        "earth",
+        "geology"
+      ],
+      "optionsFr": [
+        "Magma",
+        "Lave",
+        "Tsunami",
+        "Aurore"
+      ],
+      "matchesFr": [
+        "Roche en fusion souterraine",
+        "Roche fondue en surface",
+        "Vague océanique géante",
+        "Aurores boréales"
+      ]
+    },
+    {
+      "category": "Earth",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each scale to what it measures.",
+      "textFr": "Associez chaque échelle à ce qu’elle mesure.",
+      "options": [
+        "Mohs scale",
+        "Beaufort scale",
+        "Fujita scale",
+        "Richter scale"
+      ],
+      "matches": [
+        "Mineral hardness",
+        "Wind speed",
+        "Tornado intensity",
+        "Earthquake magnitude"
+      ],
+      "tags": [
+        "matching",
+        "earth",
+        "science"
+      ],
+      "optionsFr": [
+        "Échelle de Mohs",
+        "Échelle de Beaufort",
+        "Échelle Fujita",
+        "Échelle de Richter"
+      ],
+      "matchesFr": [
+        "Dureté minérale",
+        "Vitesse du vent",
+        "Intensité de la tornade",
+        "Magnitude du tremblement de terre"
+      ]
+    },
+    {
+      "category": "Earth",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each gas to its approximate share of dry air.",
+      "textFr": "Associez chaque gaz à sa proportion approximative dans l’air sec.",
+      "options": [
+        "Nitrogen",
+        "Oxygen",
+        "Argon",
+        "Carbon dioxide"
+      ],
+      "matches": [
+        "~78%",
+        "~21%",
+        "~0.9%",
+        "~0.04%"
+      ],
+      "tags": [
+        "matching",
+        "earth",
+        "atmosphere"
+      ],
+      "optionsFr": [
+        "Azote",
+        "Oxygène",
+        "Argon",
+        "Dioxyde de carbone"
+      ],
+      "matchesFr": [
+        "~78%",
+        "~21%",
+        "~0,9%",
+        "~0,04%"
+      ]
+    },
+    {
+      "category": "Earth",
+      "difficulty": "hard",
+      "type": "matching",
+      "text": "Match each major ocean trench to its ocean.",
+      "textFr": "Associez chaque fosse océanique à son océan.",
+      "options": [
+        "Mariana Trench",
+        "Puerto Rico Trench",
+        "Java Trench",
+        "Molloy Hole"
+      ],
+      "matches": [
+        "Pacific Ocean",
+        "Atlantic Ocean",
+        "Indian Ocean",
+        "Arctic Ocean"
+      ],
+      "tags": [
+        "matching",
+        "earth",
+        "oceans"
+      ],
+      "optionsFr": [
+        "Tranchée des Mariannes",
+        "Tranchée de Porto Rico",
+        "Tranchée Java",
+        "Trou Molloy"
+      ],
+      "matchesFr": [
+        "Océan Pacifique",
+        "Océan Atlantique",
+        "Océan Indien",
+        "Océan Arctique"
+      ]
+    },
+    {
+      "category": "Earth",
+      "difficulty": "easy",
+      "type": "closest_to",
+      "text": "Roughly what percentage of Earth’s surface is covered by water?",
+      "textFr": "Environ quel pourcentage de la surface terrestre est recouvert d’eau ?",
+      "correct": "71",
+      "rangeMin": 30,
+      "rangeMax": 95,
+      "tags": [
+        "closest_to",
+        "earth",
+        "oceans"
+      ]
+    },
+    {
+      "category": "Earth",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "How tall is Mount Everest above sea level (in metres, rounded)?",
+      "textFr": "Quelle est l’altitude du mont Everest en mètres (arrondie) ?",
+      "correct": "8849",
+      "rangeMin": 6000,
+      "rangeMax": 11000,
+      "tags": [
+        "closest_to",
+        "earth",
+        "mountains",
+        "records"
+      ]
+    },
+    {
+      "category": "Earth",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "How deep is the Mariana Trench (Challenger Deep) in metres (rounded)?",
+      "textFr": "Quelle est la profondeur de la fosse des Mariannes en mètres (arrondie) ?",
+      "correct": "10984",
+      "rangeMin": 7000,
+      "rangeMax": 14000,
+      "tags": [
+        "closest_to",
+        "earth",
+        "oceans",
+        "records"
+      ]
+    },
+    {
+      "category": "Earth",
+      "difficulty": "hard",
+      "type": "closest_to",
+      "text": "Approximately how old is Earth (in billions of years, rounded to 1 decimal)?",
+      "textFr": "Quel est l’âge approximatif de la Terre (en milliards d’années) ?",
+      "correct": "4.5",
+      "rangeMin": 1,
+      "rangeMax": 10,
+      "tags": [
+        "closest_to",
+        "earth",
+        "geology",
+        "science"
+      ]
+    },
+    {
+      "category": "Earth",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Pin Mount Everest in the Himalayas.",
+      "textFr": "Placez le mont Everest dans l’Himalaya.",
+      "geo": {
+        "lat": 27.9881,
+        "lng": 86.925
+      },
+      "tags": [
+        "map",
+        "earth",
+        "mountains"
+      ]
+    },
+    {
+      "category": "Earth",
+      "difficulty": "hard",
+      "type": "geo",
+      "text": "Pin the Mariana Trench in the western Pacific Ocean.",
+      "textFr": "Placez la fosse des Mariannes dans l’océan Pacifique ouest.",
+      "geo": {
+        "lat": 11.3493,
+        "lng": 142.1996
+      },
+      "tags": [
+        "map",
+        "earth",
+        "oceans"
+      ]
+    }
+  ]
+}

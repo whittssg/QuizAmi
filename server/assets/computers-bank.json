@@ -1,0 +1,2312 @@
+{
+  "source": "Quizz Computers Pack (EN/FR)",
+  "sourceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "questions": [
+    {
+      "category": "Computers",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What does CPU stand for?",
+      "textFr": "Que signifie l’acronyme CPU ?",
+      "correct": "Central Processing Unit",
+      "incorrect": [
+        "Computer Power Utility",
+        "Central Program Update",
+        "Core Peripheral Unit"
+      ],
+      "tags": [
+        "computers",
+        "hardware",
+        "basics"
+      ],
+      "correctFr": "Unité centrale de traitement",
+      "incorrectFr": [
+        "Utilitaire d'alimentation informatique",
+        "Mise à jour centrale du programme",
+        "Unité périphérique centrale"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which memory type loses its contents when the computer is turned off?",
+      "textFr": "Quel type de mémoire perd son contenu lorsque l’ordinateur est éteint ?",
+      "correct": "RAM",
+      "incorrect": [
+        "SSD",
+        "ROM",
+        "HDD"
+      ],
+      "tags": [
+        "computers",
+        "hardware",
+        "memory"
+      ],
+      "correctFr": "RAM",
+      "incorrectFr": [
+        "SSD",
+        "ROM",
+        "Disque dur"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "How many bits are in one byte?",
+      "textFr": "Combien de bits y a-t-il dans un octet ?",
+      "correct": "8",
+      "incorrect": [
+        "4",
+        "16",
+        "32"
+      ],
+      "tags": [
+        "computers",
+        "binary",
+        "basics"
+      ],
+      "correctFr": "8",
+      "incorrectFr": [
+        "4",
+        "16",
+        "32"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which company created the Windows operating system?",
+      "textFr": "Quelle entreprise a créé le système d’exploitation Windows ?",
+      "correct": "Microsoft",
+      "incorrect": [
+        "Apple",
+        "IBM",
+        "Oracle"
+      ],
+      "tags": [
+        "computers",
+        "os",
+        "companies"
+      ],
+      "correctFr": "Microsoft",
+      "incorrectFr": [
+        "Pomme",
+        "IBM",
+        "Oracle"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What does HTML stand for?",
+      "textFr": "Que signifie l’acronyme HTML ?",
+      "correct": "HyperText Markup Language",
+      "incorrect": [
+        "HighText Machine Language",
+        "HyperTransfer Mail Link",
+        "Home Tool Markup Logic"
+      ],
+      "tags": [
+        "computers",
+        "web",
+        "coding"
+      ],
+      "correctFr": "Langage de balisage hypertexte",
+      "incorrectFr": [
+        "Langage machine HighText",
+        "Lien de messagerie HyperTransfer",
+        "Logique de balisage des outils d'accueil"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which keyboard shortcut is commonly used to copy selected text on Windows?",
+      "textFr": "Quel raccourci clavier sert généralement à copier du texte sous Windows ?",
+      "correct": "Ctrl + C",
+      "incorrect": [
+        "Ctrl + V",
+        "Ctrl + X",
+        "Ctrl + Z"
+      ],
+      "tags": [
+        "computers",
+        "shortcuts",
+        "basics"
+      ],
+      "correctFr": "Ctrl+C",
+      "incorrectFr": [
+        "Ctrl + V",
+        "Ctrl+X",
+        "Ctrl+Z"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What does GPU stand for?",
+      "textFr": "Que signifie l’acronyme GPU ?",
+      "correct": "Graphics Processing Unit",
+      "incorrect": [
+        "General Power Unit",
+        "Global Packet Utility",
+        "Graphical Port Upgrade"
+      ],
+      "tags": [
+        "computers",
+        "hardware",
+        "graphics"
+      ],
+      "correctFr": "Unité de traitement graphique",
+      "incorrectFr": [
+        "Unité de puissance générale",
+        "Utilitaire de paquets global",
+        "Mise à niveau du port graphique"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which mascot represents the Linux kernel?",
+      "textFr": "Quelle mascotte représente le noyau Linux ?",
+      "correct": "Tux the penguin",
+      "incorrect": [
+        "Clippy the paperclip",
+        "Beastie the daemon",
+        "Octocat"
+      ],
+      "tags": [
+        "computers",
+        "linux",
+        "os"
+      ],
+      "correctFr": "Tux le pingouin",
+      "incorrectFr": [
+        "Coupez le trombone",
+        "Beastie le démon",
+        "Octocat"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What does URL stand for?",
+      "textFr": "Que signifie l’acronyme URL ?",
+      "correct": "Uniform Resource Locator",
+      "incorrect": [
+        "Universal Routing Link",
+        "Unified Record List",
+        "User Remote Login"
+      ],
+      "tags": [
+        "computers",
+        "web",
+        "networking"
+      ],
+      "correctFr": "Localisateur de ressources uniformes",
+      "incorrectFr": [
+        "Lien de routage universel",
+        "Liste d'enregistrement unifiée",
+        "Connexion utilisateur à distance"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which protocol encrypts web traffic by default?",
+      "textFr": "Quel protocole chiffre par défaut le trafic web ?",
+      "correct": "HTTPS",
+      "incorrect": [
+        "HTTP",
+        "FTP",
+        "Telnet"
+      ],
+      "tags": [
+        "computers",
+        "security",
+        "web"
+      ],
+      "correctFr": "HTTPS",
+      "incorrectFr": [
+        "HTTP",
+        "FTP",
+        "Telnet"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which storage device uses flash memory instead of spinning platters?",
+      "textFr": "Quel support de stockage utilise de la mémoire flash au lieu de plateaux rotatifs ?",
+      "correct": "SSD",
+      "incorrect": [
+        "HDD",
+        "CD-ROM",
+        "Floppy disk"
+      ],
+      "tags": [
+        "computers",
+        "hardware",
+        "storage"
+      ],
+      "correctFr": "SSD",
+      "incorrectFr": [
+        "Disque dur",
+        "CD-ROM",
+        "Disquette"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Who created the Linux kernel in 1991?",
+      "textFr": "Qui a créé le noyau Linux en 1991 ?",
+      "correct": "Linus Torvalds",
+      "incorrect": [
+        "Richard Stallman",
+        "Ken Thompson",
+        "Dennis Ritchie"
+      ],
+      "tags": [
+        "computers",
+        "linux",
+        "history"
+      ],
+      "correctFr": "Linus Torvalds",
+      "incorrectFr": [
+        "Richard Stallman",
+        "Ken Thompson",
+        "Dennis Ritchie"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which HTTP status code means 'Not Found'?",
+      "textFr": "Quel code de statut HTTP signifie « Non trouvé » (Not Found) ?",
+      "correct": "404",
+      "incorrect": [
+        "401",
+        "403",
+        "500"
+      ],
+      "tags": [
+        "computers",
+        "web",
+        "networking"
+      ],
+      "correctFr": "404",
+      "incorrectFr": [
+        "401",
+        "403",
+        "500"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which programming language is named after a British comedy group?",
+      "textFr": "Quel langage de programmation doit son nom à une troupe comique britannique ?",
+      "correct": "Python",
+      "incorrect": [
+        "Ruby",
+        "Perl",
+        "Java"
+      ],
+      "tags": [
+        "computers",
+        "coding",
+        "languages"
+      ],
+      "correctFr": "Python",
+      "incorrectFr": [
+        "Rubis",
+        "Perl",
+        "Java"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What does DNS translate domain names into?",
+      "textFr": "En quoi le système DNS traduit-il les noms de domaine ?",
+      "correct": "IP addresses",
+      "incorrect": [
+        "MAC addresses",
+        "SSL certificates",
+        "SQL queries"
+      ],
+      "tags": [
+        "computers",
+        "networking",
+        "internet"
+      ],
+      "correctFr": "Adresses IP",
+      "incorrectFr": [
+        "Adresses MAC",
+        "Certificats SSL",
+        "Requêtes SQL"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which version control system was originally built by Linus Torvalds?",
+      "textFr": "Quel système de gestion de versions a été créé à l’origine par Linus Torvalds ?",
+      "correct": "Git",
+      "incorrect": [
+        "Subversion",
+        "Mercurial",
+        "CVS"
+      ],
+      "tags": [
+        "computers",
+        "coding",
+        "tools"
+      ],
+      "correctFr": "Git",
+      "incorrectFr": [
+        "Subversion",
+        "Mercuriel",
+        "CVS"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which company developed the Java programming language?",
+      "textFr": "Quelle entreprise a développé le langage Java à l’origine ?",
+      "correct": "Sun Microsystems",
+      "incorrect": [
+        "Microsoft",
+        "Google",
+        "IBM"
+      ],
+      "tags": [
+        "computers",
+        "coding",
+        "history"
+      ],
+      "correctFr": "Microsystèmes Sun",
+      "incorrectFr": [
+        "Microsoft",
+        "Google",
+        "IBM"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the base of the hexadecimal number system?",
+      "textFr": "Quelle est la base du système de numération hexadécimal ?",
+      "correct": "16",
+      "incorrect": [
+        "8",
+        "10",
+        "32"
+      ],
+      "tags": [
+        "computers",
+        "binary",
+        "math"
+      ],
+      "correctFr": "16",
+      "incorrectFr": [
+        "8",
+        "10",
+        "32"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which default port number is used by SSH?",
+      "textFr": "Quel numéro de port est utilisé par défaut par SSH ?",
+      "correct": "22",
+      "incorrect": [
+        "21",
+        "25",
+        "80"
+      ],
+      "tags": [
+        "computers",
+        "networking",
+        "security"
+      ],
+      "correctFr": "22",
+      "incorrectFr": [
+        "21",
+        "25",
+        "80"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What does SQL stand for?",
+      "textFr": "Que signifie l’acronyme SQL ?",
+      "correct": "Structured Query Language",
+      "incorrect": [
+        "Simple Quick Logic",
+        "Server Queue Layer",
+        "Sequential Query Link"
+      ],
+      "tags": [
+        "computers",
+        "databases",
+        "coding"
+      ],
+      "correctFr": "Langage de requête structuré",
+      "incorrectFr": [
+        "Logique simple et rapide",
+        "Couche de file d'attente du serveur",
+        "Lien de requête séquentielle"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Who is widely credited as the inventor of the World Wide Web?",
+      "textFr": "Qui est généralement considéré comme l’inventeur du World Wide Web ?",
+      "correct": "Tim Berners-Lee",
+      "incorrect": [
+        "Vint Cerf",
+        "Bill Gates",
+        "Steve Wozniak"
+      ],
+      "tags": [
+        "computers",
+        "web",
+        "history"
+      ],
+      "correctFr": "Tim Berners-Lee",
+      "incorrectFr": [
+        "Cerf Vin",
+        "Bill Gates",
+        "Steve Wozniak"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What does BIOS stand for?",
+      "textFr": "Que signifie l’acronyme BIOS ?",
+      "correct": "Basic Input/Output System",
+      "incorrect": [
+        "Binary Integrated OS",
+        "Bus Interface Operating Slot",
+        "Boot Index Optical Storage"
+      ],
+      "tags": [
+        "computers",
+        "hardware",
+        "firmware"
+      ],
+      "correctFr": "Système d'entrée/sortie de base",
+      "incorrectFr": [
+        "Système d'exploitation binaire intégré",
+        "Emplacement de fonctionnement de l'interface de bus",
+        "Stockage optique d'index de démarrage"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which language runs natively inside web browsers alongside HTML and CSS?",
+      "textFr": "Quel langage s’exécute nativement dans les navigateurs web avec HTML et CSS ?",
+      "correct": "JavaScript",
+      "incorrect": [
+        "Python",
+        "C#",
+        "Swift"
+      ],
+      "tags": [
+        "computers",
+        "web",
+        "coding"
+      ],
+      "correctFr": "Javascript",
+      "incorrectFr": [
+        "Python",
+        "C#",
+        "Rapide"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which connector is reversible and supports high-speed data and charging?",
+      "textFr": "Quel connecteur est réversible et prend en charge les données rapides et la charge ?",
+      "correct": "USB-C",
+      "incorrect": [
+        "Micro-USB",
+        "VGA",
+        "PS/2"
+      ],
+      "tags": [
+        "computers",
+        "hardware",
+        "ports"
+      ],
+      "correctFr": "USB-C",
+      "incorrectFr": [
+        "Micro-USB",
+        "VGA",
+        "PS/2"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Who is credited with writing the first computer algorithm for Charles Babbage’s Analytical Engine?",
+      "textFr": "À qui attribue-t-on le premier algorithme informatique conçu pour la machine analytique de Babbage ?",
+      "correct": "Ada Lovelace",
+      "incorrect": [
+        "Grace Hopper",
+        "Margaret Hamilton",
+        "Katherine Johnson"
+      ],
+      "tags": [
+        "computers",
+        "history",
+        "pioneers"
+      ],
+      "correctFr": "Ada Lovelace",
+      "incorrectFr": [
+        "Grâce Hopper",
+        "Marguerite Hamilton",
+        "Catherine Johnson"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which layer of the OSI model handles routing and IP addressing?",
+      "textFr": "Quelle couche du modèle OSI gère le routage et l’adressage IP ?",
+      "correct": "Network layer (Layer 3)",
+      "incorrect": [
+        "Transport layer (Layer 4)",
+        "Data Link layer (Layer 2)",
+        "Session layer (Layer 5)"
+      ],
+      "tags": [
+        "computers",
+        "networking",
+        "osi"
+      ],
+      "correctFr": "Couche réseau (couche 3)",
+      "incorrectFr": [
+        "Couche de transport (couche 4)",
+        "Couche de liaison de données (couche 2)",
+        "Couche de session (couche 5)"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the time complexity of binary search on a sorted array of n items?",
+      "textFr": "Quelle est la complexité temporelle d’une recherche binaire dans un tableau trié de n éléments ?",
+      "correct": "O(log n)",
+      "incorrect": [
+        "O(n)",
+        "O(n log n)",
+        "O(1)"
+      ],
+      "tags": [
+        "computers",
+        "algorithms",
+        "cs"
+      ],
+      "correctFr": "O (log n)",
+      "incorrectFr": [
+        "O(n)",
+        "O (n journal n)",
+        "O(1)"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Who co-created the C programming language and Unix at Bell Labs?",
+      "textFr": "Qui a co-créé le langage C et Unix aux laboratoires Bell ?",
+      "correct": "Dennis Ritchie",
+      "incorrect": [
+        "Bjarne Stroustrup",
+        "James Gosling",
+        "Donald Knuth"
+      ],
+      "tags": [
+        "computers",
+        "history",
+        "coding"
+      ],
+      "correctFr": "Dennis Ritchie",
+      "incorrectFr": [
+        "Bjarne Stroustrup",
+        "James Gosling",
+        "Donald Knuth"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which cryptographic algorithm uses public and private keys named after Rivest, Shamir, and Adleman?",
+      "textFr": "Quel algorithme cryptographique à clés publique et privée porte les initiales de Rivest, Shamir et Adleman ?",
+      "correct": "RSA",
+      "incorrect": [
+        "AES",
+        "SHA-256",
+        "MD5"
+      ],
+      "tags": [
+        "computers",
+        "security",
+        "crypto"
+      ],
+      "correctFr": "RSA",
+      "incorrectFr": [
+        "AES",
+        "SHA-256",
+        "MD5"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What was the name of the first commercially available microprocessor introduced by Intel in 1971?",
+      "textFr": "Quel était le nom du premier microprocesseur commercialisé par Intel en 1971 ?",
+      "correct": "Intel 4004",
+      "incorrect": [
+        "Intel 8086",
+        "Intel 8080",
+        "Intel Pentium"
+      ],
+      "tags": [
+        "computers",
+        "hardware",
+        "history"
+      ],
+      "correctFr": "Intel 4004",
+      "incorrectFr": [
+        "Intel 8086",
+        "Intel 8080",
+        "Intel Pentium"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which data structure follows the Last-In, First-Out (LIFO) principle?",
+      "textFr": "Quelle structure de données suit le principe dernier entré, premier sorti (LIFO) ?",
+      "correct": "Stack",
+      "incorrect": [
+        "Queue",
+        "Linked list",
+        "Heap"
+      ],
+      "tags": [
+        "computers",
+        "algorithms",
+        "cs"
+      ],
+      "correctFr": "Pile",
+      "incorrectFr": [
+        "File d'attente",
+        "Liste chaînée",
+        "Tas"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which computer scientist popularized the term 'debugging' after finding a moth in a relay?",
+      "textFr": "Quelle informaticienne a popularisé le terme « debugging » après avoir trouvé un papillon de nuit dans un relais ?",
+      "correct": "Grace Hopper",
+      "incorrect": [
+        "Ada Lovelace",
+        "Barbara Liskov",
+        "Radia Perlman"
+      ],
+      "tags": [
+        "computers",
+        "history",
+        "pioneers"
+      ],
+      "correctFr": "Grâce Hopper",
+      "incorrectFr": [
+        "Ada Lovelace",
+        "Barbara Liskov",
+        "Radia Perlman"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "A kilobyte is larger than a megabyte.",
+      "textFr": "Un kilo-octet est plus grand qu’un méga-octet.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "computers",
+        "basics",
+        "storage"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "Linux is an open-source operating system kernel.",
+      "textFr": "Linux est un noyau de système d’exploitation open source.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "computers",
+        "linux",
+        "os"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "Java and JavaScript are the exact same programming language.",
+      "textFr": "Java et JavaScript sont exactement le même langage de programmation.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "computers",
+        "coding",
+        "languages"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "SSD drives have no moving mechanical parts.",
+      "textFr": "Les disques SSD ne possèdent aucune pièce mécanique mobile.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "computers",
+        "hardware",
+        "storage"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "IPv4 addresses are 128 bits long.",
+      "textFr": "Les adresses IPv4 ont une longueur de 128 bits.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "computers",
+        "networking",
+        "internet"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "HTTP status code 200 indicates a successful request.",
+      "textFr": "Le code de statut HTTP 200 indique une requête réussie.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "computers",
+        "web",
+        "networking"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "hard",
+      "type": "boolean",
+      "text": "SHA-256 is a reversible encryption algorithm.",
+      "textFr": "SHA-256 est un algorithme de chiffrement réversible.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "computers",
+        "security",
+        "crypto"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "hard",
+      "type": "boolean",
+      "text": "The ASCII standard originally used 7 bits per character.",
+      "textFr": "La norme ASCII utilisait à l’origine 7 bits par caractère.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "computers",
+        "history",
+        "encoding"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "easy",
+      "type": "ordering",
+      "text": "Put these digital storage units in order from smallest to largest.",
+      "textFr": "Placez ces unités de stockage numérique de la plus petite à la plus grande.",
+      "options": [
+        "Kilobyte (KB)",
+        "Megabyte (MB)",
+        "Gigabyte (GB)",
+        "Terabyte (TB)"
+      ],
+      "tags": [
+        "computers",
+        "storage",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Kilooctet (Ko)",
+        "Mégaoctet (Mo)",
+        "Gigaoctet (Go)",
+        "Téraoctet (To)"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these operating systems in chronological order by initial release (oldest first).",
+      "textFr": "Placez ces systèmes d’exploitation en ordre chronologique de sortie (du plus ancien au plus récent).",
+      "options": [
+        "Unix",
+        "MS-DOS",
+        "Windows 95",
+        "Android"
+      ],
+      "tags": [
+        "computers",
+        "os",
+        "history",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Unix",
+        "MS-DOS",
+        "Windows 95",
+        "Android"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these web browsers in chronological order by first launch (oldest first).",
+      "textFr": "Placez ces navigateurs web en ordre chronologique de lancement (du plus ancien au plus récent).",
+      "options": [
+        "Mosaic",
+        "Internet Explorer",
+        "Mozilla Firefox",
+        "Google Chrome"
+      ],
+      "tags": [
+        "computers",
+        "web",
+        "history",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Mosaïque",
+        "Internet Explorer",
+        "Mozilla Firefox",
+        "Google Chrome"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these programming languages in chronological order of creation (oldest first).",
+      "textFr": "Placez ces langages de programmation par ordre chronologique de création (du plus ancien au plus récent).",
+      "options": [
+        "Fortran",
+        "C",
+        "Python",
+        "Rust"
+      ],
+      "tags": [
+        "computers",
+        "coding",
+        "history",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Fortran",
+        "C",
+        "Python",
+        "Rouille"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "hard",
+      "type": "ordering",
+      "text": "Put these computer memory tiers in order from fastest access to slowest.",
+      "textFr": "Placez ces niveaux de mémoire informatique du plus rapide au plus lent.",
+      "options": [
+        "CPU registers",
+        "L1 cache",
+        "RAM",
+        "SSD"
+      ],
+      "tags": [
+        "computers",
+        "hardware",
+        "memory",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Registres du processeur",
+        "Cache L1",
+        "RAM",
+        "SSD"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "hard",
+      "type": "ordering",
+      "text": "Put these wireless standards in chronological order of introduction (oldest first).",
+      "textFr": "Placez ces normes sans fil en ordre chronologique d’apparition (de la plus ancienne à la plus récente).",
+      "options": [
+        "Bluetooth",
+        "Wi-Fi 4",
+        "Wi-Fi 5",
+        "Wi-Fi 6"
+      ],
+      "tags": [
+        "computers",
+        "networking",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Bluetooth",
+        "Wi-Fi 4",
+        "Wi-Fi 5",
+        "Wi-Fi 6"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "easy",
+      "type": "matching",
+      "text": "Match each file extension to its file type.",
+      "textFr": "Associez chaque extension de fichier à son type.",
+      "options": [
+        ".png",
+        ".mp3",
+        ".pdf",
+        ".zip"
+      ],
+      "matches": [
+        "Image",
+        "Audio",
+        "Document",
+        "Compressed archive"
+      ],
+      "tags": [
+        "computers",
+        "files",
+        "matching"
+      ],
+      "optionsFr": [
+        ".png",
+        ".mp3",
+        ".pdf",
+        ".zip"
+      ],
+      "matchesFr": [
+        "Images",
+        "Audio",
+        "Documenter",
+        "Archives compressées"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "easy",
+      "type": "matching",
+      "text": "Match each keyboard shortcut on Windows to its action.",
+      "textFr": "Associez chaque raccourci clavier Windows à son action.",
+      "options": [
+        "Ctrl + Z",
+        "Ctrl + V",
+        "Ctrl + S",
+        "Ctrl + F"
+      ],
+      "matches": [
+        "Undo",
+        "Paste",
+        "Save",
+        "Find"
+      ],
+      "tags": [
+        "computers",
+        "shortcuts",
+        "matching"
+      ],
+      "optionsFr": [
+        "Ctrl+Z",
+        "Ctrl + V",
+        "Ctrl+S",
+        "Ctrl+F"
+      ],
+      "matchesFr": [
+        "Annuler",
+        "Coller",
+        "Enregistrer",
+        "Trouver"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each network protocol to its default port.",
+      "textFr": "Associez chaque protocole réseau à son port par défaut.",
+      "options": [
+        "HTTP",
+        "HTTPS",
+        "SSH",
+        "DNS"
+      ],
+      "matches": [
+        "80",
+        "443",
+        "22",
+        "53"
+      ],
+      "tags": [
+        "computers",
+        "networking",
+        "matching"
+      ],
+      "optionsFr": [
+        "HTTP",
+        "HTTPS",
+        "SSH",
+        "DNS"
+      ],
+      "matchesFr": [
+        "80",
+        "443",
+        "22",
+        "53"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each programming language to its creator.",
+      "textFr": "Associez chaque langage de programmation à son créateur.",
+      "options": [
+        "Python",
+        "JavaScript",
+        "Linux kernel",
+        "C++"
+      ],
+      "matches": [
+        "Guido van Rossum",
+        "Brendan Eich",
+        "Linus Torvalds",
+        "Bjarne Stroustrup"
+      ],
+      "tags": [
+        "computers",
+        "coding",
+        "matching"
+      ],
+      "optionsFr": [
+        "Python",
+        "Javascript",
+        "Noyau Linux",
+        "C++"
+      ],
+      "matchesFr": [
+        "Guido van Rossum",
+        "Brendan Eich",
+        "Linus Torvalds",
+        "Bjarne Stroustrup"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each hardware component to its primary role.",
+      "textFr": "Associez chaque composant matériel à son rôle principal.",
+      "options": [
+        "CPU",
+        "GPU",
+        "PSU",
+        "RAM"
+      ],
+      "matches": [
+        "General computation",
+        "Graphics rendering",
+        "Power supply",
+        "Temporary working memory"
+      ],
+      "tags": [
+        "computers",
+        "hardware",
+        "matching"
+      ],
+      "optionsFr": [
+        "Processeur",
+        "GPU",
+        "Bloc d'alimentation",
+        "RAM"
+      ],
+      "matchesFr": [
+        "Calcul général",
+        "Rendu graphique",
+        "Alimentation",
+        "Mémoire de travail temporaire"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "hard",
+      "type": "matching",
+      "text": "Match each HTTP status code to its meaning.",
+      "textFr": "Associez chaque code de statut HTTP à sa signification.",
+      "options": [
+        "200",
+        "301",
+        "403",
+        "500"
+      ],
+      "matches": [
+        "OK",
+        "Moved Permanently",
+        "Forbidden",
+        "Internal Server Error"
+      ],
+      "tags": [
+        "computers",
+        "web",
+        "matching"
+      ],
+      "optionsFr": [
+        "200",
+        "301",
+        "403",
+        "500"
+      ],
+      "matchesFr": [
+        "D'accord",
+        "Déménagé définitivement",
+        "Interdit",
+        "Erreur de serveur interne"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "easy",
+      "type": "closest_to",
+      "text": "In what year was the first iPhone released?",
+      "textFr": "En quelle année le premier iPhone est-il sorti ?",
+      "correct": "2007",
+      "rangeMin": 1995,
+      "rangeMax": 2015,
+      "tags": [
+        "computers",
+        "history",
+        "closest"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "In what year was the Linux kernel first announced by Linus Torvalds?",
+      "textFr": "En quelle année le noyau Linux a-t-il été annoncé pour la première fois par Linus Torvalds ?",
+      "correct": "1991",
+      "rangeMin": 1980,
+      "rangeMax": 2005,
+      "tags": [
+        "computers",
+        "linux",
+        "history",
+        "closest"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "How many bits long is an IPv6 address?",
+      "textFr": "Combien de bits comporte une adresse IPv6 ?",
+      "correct": "128",
+      "rangeMin": 32,
+      "rangeMax": 256,
+      "tags": [
+        "computers",
+        "networking",
+        "closest"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "In what year was Git first released?",
+      "textFr": "En quelle année Git a-t-il été lancé pour la première fois ?",
+      "correct": "2005",
+      "rangeMin": 1995,
+      "rangeMax": 2015,
+      "tags": [
+        "computers",
+        "coding",
+        "history",
+        "closest"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "hard",
+      "type": "closest_to",
+      "text": "How many bytes are in 1 kibibyte (KiB)?",
+      "textFr": "Combien d’octets y a-t-il dans 1 kibioctet (Kio) ?",
+      "correct": "1024",
+      "rangeMin": 500,
+      "rangeMax": 2000,
+      "tags": [
+        "computers",
+        "binary",
+        "storage",
+        "closest"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "easy",
+      "type": "geo",
+      "text": "Where is Apple Park (Apple’s headquarters) located?",
+      "textFr": "Où se trouve Apple Park (le siège social d’Apple) ?",
+      "geo": {
+        "lat": 37.3346,
+        "lng": -122.009
+      },
+      "tags": [
+        "computers",
+        "companies",
+        "map"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Where is CERN, where Tim Berners-Lee invented the World Wide Web?",
+      "textFr": "Où se trouve le CERN, où Tim Berners-Lee a inventé le World Wide Web ?",
+      "geo": {
+        "lat": 46.233,
+        "lng": 6.0557
+      },
+      "tags": [
+        "computers",
+        "web",
+        "history",
+        "map"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Where is Microsoft’s headquarters (Redmond campus)?",
+      "textFr": "Où se trouve le siège social de Microsoft (campus de Redmond) ?",
+      "geo": {
+        "lat": 47.6423,
+        "lng": -122.139
+      },
+      "tags": [
+        "computers",
+        "companies",
+        "map"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Name this pioneering room-sized 1945 electronic computer.",
+      "textFr": "Nommez cet ordinateur électronique pionnier de 1945 occupant une pièce entière.",
+      "correct": "ENIAC",
+      "incorrect": [
+        "Colossus",
+        "UNIVAC",
+        "IBM System/360"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/ENIAC_at_Moore_School_of_Electrical_Engineering_%282026-09-21%29.webp/960px-ENIAC_at_Moore_School_of_Electrical_Engineering_%282026-09-21%29.webp",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "computers",
+        "history"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "soundEffect": "heartbeat",
+      "correctFr": "ENIAC",
+      "incorrectFr": [
+        "Colosse",
+        "UNIVAC",
+        "Système IBM/360"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Identify this iconic 1977 home computer designed by Steve Wozniak.",
+      "textFr": "Identifiez cet ordinateur domestique emblématique de 1977 conçu par Steve Wozniak.",
+      "correct": "Apple II",
+      "incorrect": [
+        "Commodore 64",
+        "Altair 8800",
+        "IBM PC 5150"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Apple_II-IMG_7064.jpg/960px-Apple_II-IMG_7064.jpg",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "computers",
+        "history",
+        "apple"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 4,
+      "correctFr": "Pomme II",
+      "incorrectFr": [
+        "Commodore 64",
+        "Altaïr 8800",
+        "IBM PC 5150"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which revolutionary 1984 all-in-one computer is pictured here?",
+      "textFr": "Quel ordinateur tout-en-un révolutionnaire de 1984 est illustré ici ?",
+      "correct": "Macintosh 128K",
+      "incorrect": [
+        "Apple Lisa",
+        "Amiga 1000",
+        "IBM PS/2"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Computer_macintosh_128k%2C_1984_%28all_about_Apple_onlus%29.jpg/960px-Computer_macintosh_128k%2C_1984_%28all_about_Apple_onlus%29.jpg",
+      "tags": [
+        "picture",
+        "reveal",
+        "zoom",
+        "computers",
+        "history",
+        "apple"
+      ],
+      "imageReveal": "zoom",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Macintosh 128 Ko",
+      "incorrectFr": [
+        "Pomme Lisa",
+        "Amiga1000",
+        "IBMPS/2"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Name this best-selling 8-bit home computer of all time.",
+      "textFr": "Nommez l’ordinateur domestique 8 bits le plus vendu de tous les temps.",
+      "correct": "Commodore 64",
+      "incorrect": [
+        "ZX Spectrum",
+        "Atari 800",
+        "Amstrad CPC"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Commodore-64-Computer-FL.jpg/960px-Commodore-64-Computer-FL.jpg",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "computers",
+        "history",
+        "retro"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Commodore 64",
+      "incorrectFr": [
+        "Spectre ZX",
+        "Atari 800",
+        "Amstrad PCC"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What classic 3.5-inch magnetic storage medium is shown here?",
+      "textFr": "Quel support de stockage magnétique classique de 3,5 pouces voit-on ici ?",
+      "correct": "Floppy disk",
+      "incorrect": [
+        "Zip disk",
+        "CompactFlash card",
+        "Optical disc"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Floppy_disk_2009_G1.jpg/960px-Floppy_disk_2009_G1.jpg",
+      "tags": [
+        "picture",
+        "computers",
+        "storage",
+        "retro"
+      ],
+      "correctFr": "Disquette",
+      "incorrectFr": [
+        "Disque zip",
+        "Carte CompactFlash",
+        "Disque optique"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Identify this reversible modern connector.",
+      "textFr": "Identifiez ce connecteur moderne réversible.",
+      "correct": "USB-C",
+      "incorrect": [
+        "Lightning",
+        "Micro-USB",
+        "DisplayPort"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/USB-C_plug%2C_focus_stacked.jpg/960px-USB-C_plug%2C_focus_stacked.jpg",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "computers",
+        "hardware",
+        "ports"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 4,
+      "correctFr": "USB-C",
+      "incorrectFr": [
+        "Foudre",
+        "Micro-USB",
+        "DisplayPort"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which open-source operating system kernel does this mascot represent?",
+      "textFr": "Quel noyau de système d’exploitation open source cette mascotte représente-t-elle ?",
+      "correct": "Linux",
+      "incorrect": [
+        "FreeBSD",
+        "Debian",
+        "Windows"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Tux.svg/960px-Tux.svg.png",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "computers",
+        "linux",
+        "os"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Linux",
+      "incorrectFr": [
+        "GratuitBSD",
+        "Debian",
+        "Fenêtres"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What classic blue analog monitor cable is pictured here?",
+      "textFr": "Quel câble vidéo analogique classique (souvent bleu) est illustré ici ?",
+      "correct": "VGA",
+      "incorrect": [
+        "HDMI",
+        "DVI",
+        "Ethernet"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Vga-cable.jpg/960px-Vga-cable.jpg",
+      "tags": [
+        "picture",
+        "computers",
+        "hardware",
+        "ports"
+      ],
+      "correctFr": "VGA",
+      "incorrectFr": [
+        "HDMI",
+        "DVI",
+        "Ethernet"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What early data-input medium is shown here?",
+      "textFr": "Quel support historique de saisie de données est illustré ici ?",
+      "correct": "Punched card",
+      "incorrect": [
+        "Magnetic drum",
+        "Paper tape",
+        "Core memory"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/2punchCards-square.jpg/960px-2punchCards-square.jpg",
+      "tags": [
+        "picture",
+        "reveal",
+        "zoom",
+        "computers",
+        "history"
+      ],
+      "imageReveal": "zoom",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Carte perforée",
+      "incorrectFr": [
+        "Tambour magnétique",
+        "Ruban de papier",
+        "Mémoire de base"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What modern high-speed storage module is shown in this photo?",
+      "textFr": "Quel module de stockage haute vitesse moderne est illustré ici ?",
+      "correct": "NVMe M.2 SSD",
+      "incorrect": [
+        "DDR5 RAM stick",
+        "Wi-Fi card",
+        "Graphics riser"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/NVMe_SSd.jpg/960px-NVMe_SSd.jpg",
+      "tags": [
+        "picture",
+        "computers",
+        "hardware",
+        "storage"
+      ],
+      "correctFr": "SSD NVMe M.2",
+      "incorrectFr": [
+        "Clé RAM DDR5",
+        "Carte Wi-Fi",
+        "Support graphique"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What tiny integrated component acts as a computer’s central brain?",
+      "textFr": "Quel minuscule composant intégré agit comme le cerveau central d’un ordinateur ?",
+      "correct": "Microprocessor (CPU)",
+      "incorrect": [
+        "Capacitor",
+        "Voltage regulator",
+        "Power relay"
+      ],
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/C4004_two_lines.jpg",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "computers",
+        "hardware"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 4,
+      "correctFr": "Microprocesseur (UC)",
+      "incorrectFr": [
+        "Condensateur",
+        "Régulateur de tension",
+        "Relais de puissance"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Identify the internal spinning-platter storage device opened up here.",
+      "textFr": "Identifiez ce disque de stockage interne à plateaux rotatifs ouvert ici.",
+      "correct": "Hard disk drive (HDD)",
+      "incorrect": [
+        "SSD",
+        "DVD burner",
+        "Power supply"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/ST3320620AS.jpg/960px-ST3320620AS.jpg",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "computers",
+        "hardware",
+        "storage"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Disque dur (HDD)",
+      "incorrectFr": [
+        "SSD",
+        "Graveur de DVD",
+        "Alimentation"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What type of tactile key-switch hardware is exposed in this image?",
+      "textFr": "Quel type de clavier à interrupteurs tactiles individuels est montré ici ?",
+      "correct": "Mechanical keyboard",
+      "incorrect": [
+        "Membrane keyboard",
+        "Capacitive touch pad",
+        "Telegraph key"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Keyboard_Construction.JPG/960px-Keyboard_Construction.JPG",
+      "tags": [
+        "picture",
+        "computers",
+        "hardware"
+      ],
+      "correctFr": "Clavier mécanique",
+      "incorrectFr": [
+        "Clavier à membrane",
+        "Pavé tactile capacitif",
+        "Clé télégraphique"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Listen to this iconic 1990s tech sound — what is happening?",
+      "textFr": "Écoutez ce son mythique des années 1990 — que se passe-t-il ?",
+      "correct": "Dial-up modem connecting",
+      "incorrect": [
+        "Fax error",
+        "Disk defragmenting",
+        "BIOS beep code"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=gsNaR6FRuO0",
+      "mediaType": "audio",
+      "tags": [
+        "audio",
+        "computers",
+        "internet",
+        "retro"
+      ],
+      "soundEffect": "drumroll",
+      "correctFr": "Connexion d'un modem commuté",
+      "incorrectFr": [
+        "Erreur de télécopie",
+        "Défragmentation de disque",
+        "Code sonore du BIOS"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which operating system plays this famous startup chime?",
+      "textFr": "Quel système d’exploitation joue ce célèbre jingle de démarrage ?",
+      "correct": "Windows XP",
+      "incorrect": [
+        "Windows 95",
+        "macOS X",
+        "Ubuntu"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=7nQ2oiVqKHw",
+      "mediaType": "audio",
+      "tags": [
+        "audio",
+        "computers",
+        "os",
+        "windows"
+      ],
+      "correctFr": "Windows XP",
+      "incorrectFr": [
+        "Windows 95",
+        "MacOS X",
+        "Ubuntu"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Brian Eno composed this 3-second startup sound for which OS?",
+      "textFr": "Brian Eno a composé ce son de démarrage de 3 secondes pour quel système ?",
+      "correct": "Windows 95",
+      "incorrect": [
+        "Windows XP",
+        "Windows 11",
+        "Mac OS 9"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=miZHa7ZC6Z0",
+      "mediaType": "audio",
+      "tags": [
+        "audio",
+        "computers",
+        "os",
+        "windows",
+        "history"
+      ],
+      "correctFr": "Windows 95",
+      "incorrectFr": [
+        "Windows XP",
+        "Windows 11",
+        "MacOS9"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this iconic boot chime — which computer family plays it?",
+      "textFr": "Écoutez ce célèbre son de démarrage — quelle famille d’ordinateurs le joue ?",
+      "correct": "Apple Macintosh",
+      "incorrect": [
+        "IBM ThinkPad",
+        "Commodore Amiga",
+        "Sun Workstation"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=UtGKKUWXOaI",
+      "mediaType": "audio",
+      "tags": [
+        "audio",
+        "computers",
+        "apple",
+        "retro"
+      ],
+      "correctFr": "Apple Macintosh",
+      "incorrectFr": [
+        "IBM ThinkPad",
+        "Commodore Amiga",
+        "Poste de travail solaire"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "easy",
+      "type": "geo",
+      "text": "Where is Googleplex (Google’s headquarters) in Mountain View, California?",
+      "textFr": "Où se trouve le Googleplex (siège de Google) à Mountain View, Californie ?",
+      "geo": {
+        "lat": 37.422,
+        "lng": -122.0841
+      },
+      "tags": [
+        "computers",
+        "companies",
+        "map"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Where is Bletchley Park (UK), where Alan Turing helped break the Enigma code?",
+      "textFr": "Où se trouve Bletchley Park (Royaume-Uni), où Alan Turing a contribué à casser Enigma ?",
+      "geo": {
+        "lat": 51.9977,
+        "lng": -0.7407
+      },
+      "tags": [
+        "computers",
+        "history",
+        "map"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Where is Seoul, home to Samsung Electronics’ global headquarters?",
+      "textFr": "Où se trouve Séoul / Suwon, bastion mondial de Samsung Electronics ?",
+      "geo": {
+        "lat": 37.2636,
+        "lng": 127.0286
+      },
+      "tags": [
+        "computers",
+        "companies",
+        "map"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Where is Hsinchu, Taiwan — global heart of TSMC semiconductor fabrication?",
+      "textFr": "Où se trouve Hsinchu, à Taïwan — cœur mondial de la fabrication de puces TSMC ?",
+      "geo": {
+        "lat": 24.8138,
+        "lng": 120.9675
+      },
+      "tags": [
+        "computers",
+        "hardware",
+        "map"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "hard",
+      "type": "geo",
+      "text": "Where is Helsinki, Finland — where Linus Torvalds began writing Linux?",
+      "textFr": "Où se trouve Helsinki, en Finlande — où Linus Torvalds a commencé Linux ?",
+      "geo": {
+        "lat": 60.1699,
+        "lng": 24.9384
+      },
+      "tags": [
+        "computers",
+        "linux",
+        "map"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "easy",
+      "type": "ordering",
+      "text": "Put these personal storage media in chronological order of popularity (oldest first).",
+      "textFr": "Placez ces supports de stockage personnel par ordre chronologique de popularité.",
+      "options": [
+        "Floppy disk",
+        "CD-R",
+        "USB flash drive",
+        "Cloud storage"
+      ],
+      "tags": [
+        "computers",
+        "storage",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Disquette",
+        "CD-R",
+        "Clé USB",
+        "Stockage en nuage"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these macOS / Apple OS eras in chronological order (oldest first).",
+      "textFr": "Placez ces générations de systèmes Apple par ordre chronologique (du plus ancien au plus récent).",
+      "options": [
+        "System 1",
+        "Mac OS X",
+        "macOS Catalina",
+        "macOS Sequoia"
+      ],
+      "tags": [
+        "computers",
+        "apple",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Système 1",
+        "Mac OS X",
+        "macOS Catalina",
+        "macOS Séquoia"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these classic video/display connectors in roughly chronological order of release (oldest first).",
+      "textFr": "Placez ces connecteurs vidéo par ordre chronologique d’apparition (du plus ancien au plus récent).",
+      "options": [
+        "VGA",
+        "DVI",
+        "HDMI",
+        "DisplayPort"
+      ],
+      "tags": [
+        "computers",
+        "hardware",
+        "ordering"
+      ],
+      "optionsFr": [
+        "VGA",
+        "DVI",
+        "HDMI",
+        "DisplayPort"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "hard",
+      "type": "ordering",
+      "text": "Put these big-O time complexities in order from fastest growth to slowest (best to worst scaling).",
+      "textFr": "Placez ces complexités algorithmiques de la plus rapide à la plus lente à grande échelle.",
+      "options": [
+        "O(1)",
+        "O(log n)",
+        "O(n)",
+        "O(n²)"
+      ],
+      "tags": [
+        "computers",
+        "algorithms",
+        "ordering"
+      ],
+      "optionsFr": [
+        "O(1)",
+        "O (log n)",
+        "O(n)",
+        "O(n²)"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "easy",
+      "type": "matching",
+      "text": "Match each tech company to its primary product or service.",
+      "textFr": "Associez chaque entreprise technologique à son produit phare.",
+      "options": [
+        "Apple",
+        "NVIDIA",
+        "Red Hat",
+        "Cloudflare"
+      ],
+      "matches": [
+        "macOS / iPhone",
+        "Graphics cards (GPUs)",
+        "Enterprise Linux",
+        "CDN & web security"
+      ],
+      "tags": [
+        "computers",
+        "companies",
+        "matching"
+      ],
+      "optionsFr": [
+        "Pomme",
+        "Nvidia",
+        "Chapeau rouge",
+        "Flare nuageuse"
+      ],
+      "matchesFr": [
+        "macOS/iPhone",
+        "Cartes graphiques (GPU)",
+        "Linux d'entreprise",
+        "Sécurité CDN et Web"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each database or format acronym to what it stands for.",
+      "textFr": "Associez chaque acronyme à sa signification complète.",
+      "options": [
+        "JSON",
+        "CSS",
+        "API",
+        "DNS"
+      ],
+      "matches": [
+        "JavaScript Object Notation",
+        "Cascading Style Sheets",
+        "Application Programming Interface",
+        "Domain Name System"
+      ],
+      "tags": [
+        "computers",
+        "web",
+        "matching"
+      ],
+      "optionsFr": [
+        "JSON",
+        "CSS",
+        "API",
+        "DNS"
+      ],
+      "matchesFr": [
+        "Notation d'objet JavaScript",
+        "Feuilles de style en cascade",
+        "Interface de programmation d'applications",
+        "Système de noms de domaine"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each Git command to what it does.",
+      "textFr": "Associez chaque commande Git à son action.",
+      "options": [
+        "git clone",
+        "git commit",
+        "git pull",
+        "git push"
+      ],
+      "matches": [
+        "Copy a repository locally",
+        "Save a snapshot to history",
+        "Fetch and merge remote changes",
+        "Upload local commits"
+      ],
+      "tags": [
+        "computers",
+        "coding",
+        "matching"
+      ],
+      "optionsFr": [
+        "clone git",
+        "git commit",
+        "git pull",
+        "git pousser"
+      ],
+      "matchesFr": [
+        "Copier un référentiel localement",
+        "Enregistrer un instantané dans l'historique",
+        "Récupérer et fusionner les modifications à distance",
+        "Télécharger des commits locaux"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "hard",
+      "type": "matching",
+      "text": "Match each sorting algorithm to its average-case time complexity.",
+      "textFr": "Associez chaque algorithme de tri à sa complexité moyenne.",
+      "options": [
+        "Bubble sort",
+        "Merge sort",
+        "Quick sort",
+        "Insertion sort"
+      ],
+      "matches": [
+        "O(n²)",
+        "O(n log n)",
+        "O(n log n)",
+        "O(n²)"
+      ],
+      "tags": [
+        "computers",
+        "algorithms",
+        "matching"
+      ],
+      "optionsFr": [
+        "Tri à bulles",
+        "Tri par fusion",
+        "Tri rapide",
+        "Tri par insertion"
+      ],
+      "matchesFr": [
+        "O(n²)",
+        "O (n journal n)",
+        "O (n journal n)",
+        "O(n²)"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "easy",
+      "type": "closest_to",
+      "text": "How many bits make up one standard IPv4 address?",
+      "textFr": "Combien de bits compose une adresse IPv4 standard ?",
+      "correct": "32",
+      "rangeMin": 8,
+      "rangeMax": 128,
+      "tags": [
+        "computers",
+        "networking",
+        "closest"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "In what year was the World Wide Web opened to the general public?",
+      "textFr": "En quelle année le World Wide Web a-t-il été ouvert au grand public ?",
+      "correct": "1991",
+      "rangeMin": 1980,
+      "rangeMax": 2005,
+      "tags": [
+        "computers",
+        "web",
+        "closest"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "In what year was the original Raspberry Pi launched?",
+      "textFr": "En quelle année le premier Raspberry Pi est-il sorti ?",
+      "correct": "2012",
+      "rangeMin": 2005,
+      "rangeMax": 2020,
+      "tags": [
+        "computers",
+        "hardware",
+        "closest"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "What default TCP port does HTTPS use?",
+      "textFr": "Quel port TCP par défaut utilise le protocole HTTPS ?",
+      "correct": "443",
+      "rangeMin": 20,
+      "rangeMax": 1000,
+      "tags": [
+        "computers",
+        "networking",
+        "closest"
+      ]
+    },
+    {
+      "category": "Computers",
+      "difficulty": "hard",
+      "type": "closest_to",
+      "text": "What is the maximum decimal value of a single unsigned 8-bit byte?",
+      "textFr": "Quelle est la valeur décimale maximale d’un octet non signé de 8 bits ?",
+      "correct": "255",
+      "rangeMin": 100,
+      "rangeMax": 512,
+      "tags": [
+        "computers",
+        "binary",
+        "closest"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2401 @@
+{
+  "source": "Quizz Music Pack (EN/FR)",
+  "sourceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "questions": [
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "How many strings does a standard guitar have?",
+      "textFr": "Combien de cordes possède une guitare standard ?",
+      "correct": "6",
+      "incorrect": [
+        "4",
+        "5",
+        "8"
+      ],
+      "tags": [
+        "music",
+        "instruments",
+        "basics"
+      ],
+      "correctFr": "6",
+      "incorrectFr": [
+        "4",
+        "5",
+        "8"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which band released the iconic album Abbey Road?",
+      "textFr": "Quel groupe a sorti l’album emblématique Abbey Road ?",
+      "correct": "The Beatles",
+      "incorrect": [
+        "The Rolling Stones",
+        "The Who",
+        "Pink Floyd"
+      ],
+      "tags": [
+        "music",
+        "rock",
+        "classic"
+      ],
+      "correctFr": "Les Beatles",
+      "incorrectFr": [
+        "Les Rolling Stones",
+        "Le Qui",
+        "Pink Floyd"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Who is known as the 'King of Pop'?",
+      "textFr": "Qui est surnommé le « Roi de la Pop » ?",
+      "correct": "Michael Jackson",
+      "incorrect": [
+        "Prince",
+        "Elvis Presley",
+        "Stevie Wonder"
+      ],
+      "tags": [
+        "music",
+        "pop",
+        "legends"
+      ],
+      "correctFr": "Michael Jackson",
+      "incorrectFr": [
+        "prince",
+        "Elvis Presley",
+        "Stevie Merveille"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which instrument has 88 keys on a standard full-size model?",
+      "textFr": "Quel instrument possède 88 touches dans sa version standard ?",
+      "correct": "Piano",
+      "incorrect": [
+        "Accordion",
+        "Harpsichord",
+        "Xylophone"
+      ],
+      "tags": [
+        "music",
+        "instruments",
+        "basics"
+      ],
+      "correctFr": "Piano",
+      "incorrectFr": [
+        "Accordéon",
+        "Clavecin",
+        "Xylophone"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which Queen song opens with 'Is this the real life? Is this just fantasy?'",
+      "textFr": "Quelle chanson de Queen commence par « Is this the real life? Is this just fantasy? » ?",
+      "correct": "Bohemian Rhapsody",
+      "incorrect": [
+        "We Are the Champions",
+        "Don’t Stop Me Now",
+        "Radio Ga Ga"
+      ],
+      "tags": [
+        "music",
+        "rock",
+        "queen"
+      ],
+      "correctFr": "Rhapsodie bohémienne",
+      "incorrectFr": [
+        "Nous sommes les champions",
+        "Ne m'arrête pas maintenant",
+        "Radio Ga Ga"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which Canadian singer is famous for the Titanic theme 'My Heart Will Go On'?",
+      "textFr": "Quelle chanteuse québécoise est célèbre pour « My Heart Will Go On » dans Titanic ?",
+      "correct": "Céline Dion",
+      "incorrect": [
+        "Shania Twain",
+        "Alanis Morissette",
+        "Avril Lavigne"
+      ],
+      "tags": [
+        "music",
+        "pop",
+        "canada",
+        "quebec"
+      ],
+      "correctFr": "Céline Dion",
+      "incorrectFr": [
+        "Shania Twain",
+        "Alanis Morissette",
+        "Avril Lavigne"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which pop star’s fans are known as 'Swifties'?",
+      "textFr": "De quelle star de la pop les fans s’appellent-ils les « Swifties » ?",
+      "correct": "Taylor Swift",
+      "incorrect": [
+        "Ariana Grande",
+        "Billie Eilish",
+        "Dua Lipa"
+      ],
+      "tags": [
+        "music",
+        "pop",
+        "modern"
+      ],
+      "correctFr": "Taylor Swift",
+      "incorrectFr": [
+        "Ariana Grande",
+        "Billie Eilish",
+        "Dua Lipa"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "How many musicians make up a string quartet?",
+      "textFr": "Combien de musiciens composent un quatuor à cordes ?",
+      "correct": "4",
+      "incorrect": [
+        "3",
+        "5",
+        "6"
+      ],
+      "tags": [
+        "music",
+        "classical",
+        "basics"
+      ],
+      "correctFr": "4",
+      "incorrectFr": [
+        "3",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which rapper from Toronto released the album Take Care and Scorpion?",
+      "textFr": "Quel rappeur de Toronto a sorti les albums Take Care et Scorpion ?",
+      "correct": "Drake",
+      "incorrect": [
+        "The Weeknd",
+        "Travis Scott",
+        "Kendrick Lamar"
+      ],
+      "tags": [
+        "music",
+        "hip-hop",
+        "canada"
+      ],
+      "correctFr": "Drake",
+      "incorrectFr": [
+        "Le fin de semaine",
+        "Travis Scott",
+        "Kendrick Lamar"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which music genre originated in Jamaica in the late 1960s and was popularized by Bob Marley?",
+      "textFr": "Quel genre musical est né en Jamaïque à la fin des années 1960 et a été popularisé par Bob Marley ?",
+      "correct": "Reggae",
+      "incorrect": [
+        "Bossa nova",
+        "Salsa",
+        "Blues"
+      ],
+      "tags": [
+        "music",
+        "genres",
+        "world"
+      ],
+      "correctFr": "Reggae",
+      "incorrectFr": [
+        "Bossa-nova",
+        "Salsa",
+        "Bleus"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which French electronic duo was famous for wearing robot helmets?",
+      "textFr": "Quel duo électronique français était célèbre pour porter des casques de robots ?",
+      "correct": "Daft Punk",
+      "incorrect": [
+        "Justice",
+        "Air",
+        "Phoenix"
+      ],
+      "tags": [
+        "music",
+        "electronic",
+        "france"
+      ],
+      "correctFr": "Daft Punk",
+      "incorrectFr": [
+        "Justice",
+        "Aérien",
+        "Phénix"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Pink Floyd album features a prism splitting light on its cover?",
+      "textFr": "Quel album de Pink Floyd montre un prisme décomposant la lumière sur sa pochette ?",
+      "correct": "The Dark Side of the Moon",
+      "incorrect": [
+        "Wish You Were Here",
+        "The Wall",
+        "Animals"
+      ],
+      "tags": [
+        "music",
+        "rock",
+        "albums"
+      ],
+      "correctFr": "La face cachée de la Lune",
+      "incorrectFr": [
+        "J'aimerais que tu sois là",
+        "Le Mur",
+        "Animaux"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Who composed the Four Seasons violin concertos?",
+      "textFr": "Qui a composé les concertos pour violon Les Quatre Saisons ?",
+      "correct": "Antonio Vivaldi",
+      "incorrect": [
+        "Johann Sebastian Bach",
+        "Wolfgang Amadeus Mozart",
+        "Ludwig van Beethoven"
+      ],
+      "tags": [
+        "music",
+        "classical",
+        "baroque"
+      ],
+      "correctFr": "Antonio Vivaldi",
+      "incorrectFr": [
+        "Jean-Sébastien Bach",
+        "Wolfgang Amadeus Mozart",
+        "Ludwig van Beethoven"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which grunge band from Seattle released Nevermind in 1991?",
+      "textFr": "Quel groupe grunge de Seattle a sorti l’album Nevermind en 1991 ?",
+      "correct": "Nirvana",
+      "incorrect": [
+        "Pearl Jam",
+        "Soundgarden",
+        "Alice in Chains"
+      ],
+      "tags": [
+        "music",
+        "rock",
+        "90s"
+      ],
+      "correctFr": "Nirvana",
+      "incorrectFr": [
+        "Confiture de perles",
+        "Jardin sonore",
+        "Alice enchaînée"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the real name of the artist known as The Weeknd?",
+      "textFr": "Quel est le vrai nom de l’artiste connu sous le nom de The Weeknd ?",
+      "correct": "Abel Tesfaye",
+      "incorrect": [
+        "Aubrey Graham",
+        "Marshall Mathers",
+        "Bruno Mars"
+      ],
+      "tags": [
+        "music",
+        "pop",
+        "canada"
+      ],
+      "correctFr": "Abel Tesfaye",
+      "incorrectFr": [
+        "Aubrey Graham",
+        "Marshall Mathers",
+        "Bruno Mars"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which musical symbol raises a note by one half-step (semitone)?",
+      "textFr": "Quel symbole musical hausse une note d’un demi-ton ?",
+      "correct": "Sharp (#)",
+      "incorrect": [
+        "Flat (♭)",
+        "Natural (♮)",
+        "Fermata"
+      ],
+      "tags": [
+        "music",
+        "theory"
+      ],
+      "correctFr": "Pointu (#)",
+      "incorrectFr": [
+        "Plat (♭)",
+        "Naturel (♮)",
+        "Fermata"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Who sang the 1984 hit 'Purple Rain'?",
+      "textFr": "Qui a chanté le tube « Purple Rain » sorti en 1984 ?",
+      "correct": "Prince",
+      "incorrect": [
+        "Michael Jackson",
+        "David Bowie",
+        "George Michael"
+      ],
+      "tags": [
+        "music",
+        "pop",
+        "80s"
+      ],
+      "correctFr": "prince",
+      "incorrectFr": [
+        "Michael Jackson",
+        "David Bowie",
+        "Georges Michel"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which hip-hop artist became the first rapper to win a Pulitzer Prize for Music in 2018?",
+      "textFr": "Quel rappeur est devenu le premier à remporter un prix Pulitzer de musique en 2018 ?",
+      "correct": "Kendrick Lamar",
+      "incorrect": [
+        "Jay-Z",
+        "Nas",
+        "Kanye West"
+      ],
+      "tags": [
+        "music",
+        "hip-hop",
+        "awards"
+      ],
+      "correctFr": "Kendrick Lamar",
+      "incorrectFr": [
+        "Jay-Z",
+        "Nas",
+        "Kanye Ouest"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which iconic guitar manufacturer created the Stratocaster?",
+      "textFr": "Quel fabricant de guitares emblématique a créé la Stratocaster ?",
+      "correct": "Fender",
+      "incorrect": [
+        "Gibson",
+        "Ibanez",
+        "Yamaha"
+      ],
+      "tags": [
+        "music",
+        "instruments",
+        "rock"
+      ],
+      "correctFr": "Aile",
+      "incorrectFr": [
+        "Gibson",
+        "Ibanez",
+        "Yamaha"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which British singer released the albums 19, 21, 25, and 30?",
+      "textFr": "Quelle chanteuse britannique a sorti les albums 19, 21, 25 et 30 ?",
+      "correct": "Adele",
+      "incorrect": [
+        "Amy Winehouse",
+        "Florence Welch",
+        "Sia"
+      ],
+      "tags": [
+        "music",
+        "pop",
+        "uk"
+      ],
+      "correctFr": "Adèle",
+      "incorrectFr": [
+        "Amy Winehouse",
+        "Florence Welch",
+        "Sia"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the name of the famous three-day music festival held in upstate New York in 1969?",
+      "textFr": "Quel célèbre festival de musique de trois jours s’est tenu dans l’État de New York en 1969 ?",
+      "correct": "Woodstock",
+      "incorrect": [
+        "Monterey Pop",
+        "Coachella",
+        "Glastonbury"
+      ],
+      "tags": [
+        "music",
+        "festivals",
+        "history"
+      ],
+      "correctFr": "Woodstock",
+      "incorrectFr": [
+        "Pop de Monterey",
+        "Coachella",
+        "Glastonbury"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which classical composer became almost completely deaf later in life yet wrote the Ninth Symphony?",
+      "textFr": "Quel compositeur classique est devenu presque totalement sourd tout en composant sa Neuvième Symphonie ?",
+      "correct": "Ludwig van Beethoven",
+      "incorrect": [
+        "Franz Schubert",
+        "Frédéric Chopin",
+        "Johannes Brahms"
+      ],
+      "tags": [
+        "music",
+        "classical",
+        "history"
+      ],
+      "correctFr": "Ludwig van Beethoven",
+      "incorrectFr": [
+        "Franz Schubert",
+        "Frédéric Chopin",
+        "Johannes Brahms"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which French-speaking Belgian artist is famous for 'Papaoutai' and 'Alors on danse'?",
+      "textFr": "Quel artiste belge francophone est célèbre pour « Papaoutai » et « Alors on danse » ?",
+      "correct": "Stromae",
+      "incorrect": [
+        "Angèle",
+        "Maître Gims",
+        "Orelsan"
+      ],
+      "tags": [
+        "music",
+        "francophone",
+        "pop"
+      ],
+      "correctFr": "Stromae",
+      "incorrectFr": [
+        "Angèle",
+        "Maître Gims",
+        "Orelsan"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Swedish pop group won Eurovision in 1974 with 'Waterloo'?",
+      "textFr": "Quel groupe pop suédois a remporté l’Eurovision en 1974 avec « Waterloo » ?",
+      "correct": "ABBA",
+      "incorrect": [
+        "Roxette",
+        "Ace of Base",
+        "Europe"
+      ],
+      "tags": [
+        "music",
+        "pop",
+        "eurovision"
+      ],
+      "correctFr": "ABBA",
+      "incorrectFr": [
+        "Roxette",
+        "As de base",
+        "Europe"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which Miles Davis album is widely considered the best-selling jazz record of all time?",
+      "textFr": "Quel album de Miles Davis est considéré comme le disque de jazz le plus vendu de tous les temps ?",
+      "correct": "Kind of Blue",
+      "incorrect": [
+        "Bitches Brew",
+        "Birth of the Cool",
+        "Sketches of Spain"
+      ],
+      "tags": [
+        "music",
+        "jazz",
+        "albums"
+      ],
+      "correctFr": "Une sorte de bleu",
+      "incorrectFr": [
+        "Bière de chiennes",
+        "Naissance du cool",
+        "Croquis d'Espagne"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What tempo marking in classical music indicates a very slow, broad pace?",
+      "textFr": "Quel terme italien de tempo indique une allure très lente et large en musique classique ?",
+      "correct": "Largo",
+      "incorrect": [
+        "Presto",
+        "Allegro",
+        "Moderato"
+      ],
+      "tags": [
+        "music",
+        "theory",
+        "classical"
+      ],
+      "correctFr": "Grand",
+      "incorrectFr": [
+        "Presto",
+        "Allegro",
+        "Modéré"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Who produced Michael Jackson’s Thriller album?",
+      "textFr": "Qui a produit l’album Thriller de Michael Jackson ?",
+      "correct": "Quincy Jones",
+      "incorrect": [
+        "Rick Rubin",
+        "Pharrell Williams",
+        "George Martin"
+      ],
+      "tags": [
+        "music",
+        "pop",
+        "producers"
+      ],
+      "correctFr": "Quincy Jones",
+      "incorrectFr": [
+        "Rick Rubin",
+        "Pharrell Williams",
+        "Georges Martin"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which legendary guitarist headlined the end of Woodstock with an electric rendition of 'The Star-Spangled Banner'?",
+      "textFr": "Quel guitariste légendaire a clôturé Woodstock avec sa version électrique de l’hymne américain ?",
+      "correct": "Jimi Hendrix",
+      "incorrect": [
+        "Eric Clapton",
+        "Jimmy Page",
+        "Carlos Santana"
+      ],
+      "tags": [
+        "music",
+        "rock",
+        "history"
+      ],
+      "correctFr": "Jimi Hendrix",
+      "incorrectFr": [
+        "Éric Clapton",
+        "Jimmy Page",
+        "Carlos Santana"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which note lies exactly one octave above A4 (440 Hz)?",
+      "textFr": "Quelle fréquence correspond exactement à une octave au-dessus du La4 (440 Hz) ?",
+      "correct": "880 Hz (A5)",
+      "incorrect": [
+        "660 Hz",
+        "550 Hz",
+        "1320 Hz"
+      ],
+      "tags": [
+        "music",
+        "theory",
+        "acoustics"
+      ],
+      "correctFr": "880 Hz (A5)",
+      "incorrectFr": [
+        "660 Hz",
+        "550 Hz",
+        "1320 Hz"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which Icelandic singer released the groundbreaking 1993 solo album Debut?",
+      "textFr": "Quelle chanteuse islandaise a sorti l’album solo novateur Debut en 1993 ?",
+      "correct": "Björk",
+      "incorrect": [
+        "Sigur Rós",
+        "Emilíana Torrini",
+        "Robyn"
+      ],
+      "tags": [
+        "music",
+        "alternative",
+        "world"
+      ],
+      "correctFr": "Bjork",
+      "incorrectFr": [
+        "Sigur Ros",
+        "Emiliana Torrini",
+        "Robyn"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Who was nicknamed 'The Fifth Beatle' for producing nearly all of the Beatles’ studio records?",
+      "textFr": "Qui a été surnommé le « cinquième Beatle » pour avoir produit presque tous leurs albums ?",
+      "correct": "George Martin",
+      "incorrect": [
+        "Brian Epstein",
+        "Phil Spector",
+        "Billy Preston"
+      ],
+      "tags": [
+        "music",
+        "beatles",
+        "producers"
+      ],
+      "correctFr": "Georges Martin",
+      "incorrectFr": [
+        "Brian Epstein",
+        "Phil Spector",
+        "Billy Preston"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which composer wrote the iconic ballet The Rite of Spring?",
+      "textFr": "Quel compositeur a écrit le ballet emblématique Le Sacre du printemps ?",
+      "correct": "Igor Stravinsky",
+      "incorrect": [
+        "Claude Debussy",
+        "Maurice Ravel",
+        "Sergei Prokofiev"
+      ],
+      "tags": [
+        "music",
+        "classical",
+        "ballet"
+      ],
+      "correctFr": "Igor Stravinski",
+      "incorrectFr": [
+        "Claude Debussy",
+        "Maurice Ravel",
+        "Sergueï Prokofiev"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "A violin has more strings than a standard guitar.",
+      "textFr": "Un violon a plus de cordes qu’une guitare standard.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "music",
+        "instruments"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "Freddie Mercury was the lead vocalist of Queen.",
+      "textFr": "Freddie Mercury était le chanteur principal du groupe Queen.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "music",
+        "rock",
+        "queen"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "The Beatles originally formed in Manchester, England.",
+      "textFr": "Les Beatles se sont formés à l’origine à Manchester, en Angleterre.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "music",
+        "beatles",
+        "history"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "Michael Jackson’s Thriller is the best-selling album of all time.",
+      "textFr": "Thriller de Michael Jackson est l’album le plus vendu de tous les temps.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "music",
+        "pop",
+        "albums"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "The saxophone belongs to the brass family of orchestral instruments.",
+      "textFr": "Le saxophone appartient à la famille des cuivres.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "music",
+        "instruments",
+        "theory"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "Bob Dylan won the Nobel Prize in Literature in 2016.",
+      "textFr": "Bob Dylan a remporté le prix Nobel de littérature en 2016.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "music",
+        "awards",
+        "folk"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "hard",
+      "type": "boolean",
+      "text": "In standard Western music, there are 12 semitones in one octave.",
+      "textFr": "Dans la musique occidentale standard, une octave comprend 12 demi-tons.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "music",
+        "theory"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "hard",
+      "type": "boolean",
+      "text": "Wolfgang Amadeus Mozart lived past the age of 50.",
+      "textFr": "Wolfgang Amadeus Mozart a vécu au-delà de 50 ans.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "music",
+        "classical",
+        "history"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "ordering",
+      "text": "Put these string instruments in order from smallest to largest.",
+      "textFr": "Placez ces instruments à cordes du plus petit au plus grand.",
+      "options": [
+        "Violin",
+        "Viola",
+        "Cello",
+        "Double bass"
+      ],
+      "tags": [
+        "music",
+        "instruments",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Violon",
+        "Alto",
+        "Violoncelle",
+        "Contrebasse"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these music playback formats in chronological order of widespread release (oldest first).",
+      "textFr": "Placez ces supports audio en ordre chronologique d’apparition grand public (du plus ancien au plus récent).",
+      "options": [
+        "Vinyl LP",
+        "Cassette tape",
+        "Compact Disc (CD)",
+        "MP3 / Streaming"
+      ],
+      "tags": [
+        "music",
+        "history",
+        "tech",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Vinyle LP",
+        "Cassette",
+        "Disque compact (CD)",
+        "MP3/Diffusion"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these classical composers in chronological order of birth (earliest first).",
+      "textFr": "Placez ces compositeurs classiques par ordre chronologique de naissance (du plus ancien au plus récent).",
+      "options": [
+        "Vivaldi",
+        "Mozart",
+        "Beethoven",
+        "Debussy"
+      ],
+      "tags": [
+        "music",
+        "classical",
+        "history",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Vivaldi",
+        "Mozart",
+        "Beethoven",
+        "Debussy"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these classic albums in chronological order of release (oldest first).",
+      "textFr": "Placez ces albums cultes en ordre chronologique de sortie (du plus ancien au plus récent).",
+      "options": [
+        "Abbey Road",
+        "The Dark Side of the Moon",
+        "Thriller",
+        "Nevermind"
+      ],
+      "tags": [
+        "music",
+        "albums",
+        "history",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Route de l'abbaye",
+        "La face cachée de la Lune",
+        "Thriller",
+        "Peu importe"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "hard",
+      "type": "ordering",
+      "text": "Put these musical dynamic markings in order from quietest to loudest.",
+      "textFr": "Placez ces nuances musicales de la plus douce à la plus forte.",
+      "options": [
+        "Pianissimo (pp)",
+        "Piano (p)",
+        "Forte (f)",
+        "Fortissimo (ff)"
+      ],
+      "tags": [
+        "music",
+        "theory",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Pianissimo (pp)",
+        "Piano (p)",
+        "Fort (f)",
+        "Fortissimo (ff)"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "hard",
+      "type": "ordering",
+      "text": "Put these major music genres in roughly chronological order of origin (earliest first).",
+      "textFr": "Placez ces grands genres musicaux par ordre chronologique d’apparition (du plus ancien au plus récent).",
+      "options": [
+        "Blues",
+        "Jazz",
+        "Rock and Roll",
+        "Hip-hop"
+      ],
+      "tags": [
+        "music",
+        "genres",
+        "history",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Bleus",
+        "Jazz",
+        "Rock-and-roll",
+        "Hip-hop"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "matching",
+      "text": "Match each artist to their iconic hit song.",
+      "textFr": "Associez chaque artiste à sa chanson emblématique.",
+      "options": [
+        "Queen",
+        "Michael Jackson",
+        "Céline Dion",
+        "Nirvana"
+      ],
+      "matches": [
+        "Bohemian Rhapsody",
+        "Billie Jean",
+        "My Heart Will Go On",
+        "Smells Like Teen Spirit"
+      ],
+      "tags": [
+        "music",
+        "matching"
+      ],
+      "optionsFr": [
+        "Reine",
+        "Michael Jackson",
+        "Céline Dion",
+        "Nirvana"
+      ],
+      "matchesFr": [
+        "Rhapsodie bohémienne",
+        "Billie Jean",
+        "Mon cœur continuera",
+        "Ça sent l'esprit adolescent"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "matching",
+      "text": "Match each instrument to its musical family.",
+      "textFr": "Associez chaque instrument à sa famille musicale.",
+      "options": [
+        "Trumpet",
+        "Flute",
+        "Violin",
+        "Timpani"
+      ],
+      "matches": [
+        "Brass",
+        "Woodwind",
+        "Strings",
+        "Percussion"
+      ],
+      "tags": [
+        "music",
+        "instruments",
+        "matching"
+      ],
+      "optionsFr": [
+        "Trompette",
+        "Flûte",
+        "Violon",
+        "Timbales"
+      ],
+      "matchesFr": [
+        "Laiton",
+        "Bois",
+        "Cordes",
+        "Percussions"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each band to its lead vocalist.",
+      "textFr": "Associez chaque groupe à son chanteur ou sa chanteuse.",
+      "options": [
+        "Queen",
+        "Nirvana",
+        "Coldplay",
+        "Radiohead"
+      ],
+      "matches": [
+        "Freddie Mercury",
+        "Kurt Cobain",
+        "Chris Martin",
+        "Thom Yorke"
+      ],
+      "tags": [
+        "music",
+        "rock",
+        "matching"
+      ],
+      "optionsFr": [
+        "Reine",
+        "Nirvana",
+        "Jeu froid",
+        "Radiohead"
+      ],
+      "matchesFr": [
+        "Freddie Mercure",
+        "Kurt Cobain",
+        "Chris Martin",
+        "Thomas Yorke"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each music artist to their home country.",
+      "textFr": "Associez chaque artiste à son pays d’origine.",
+      "options": [
+        "ABBA",
+        "Daft Punk",
+        "Drake",
+        "Björk"
+      ],
+      "matches": [
+        "Sweden",
+        "France",
+        "Canada",
+        "Iceland"
+      ],
+      "tags": [
+        "music",
+        "world",
+        "matching"
+      ],
+      "optionsFr": [
+        "ABBA",
+        "Daft Punk",
+        "Drake",
+        "Bjork"
+      ],
+      "matchesFr": [
+        "Suède",
+        "France",
+        "Canada",
+        "Islande"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each classical composer to a famous work.",
+      "textFr": "Associez chaque compositeur classique à une œuvre célèbre.",
+      "options": [
+        "Vivaldi",
+        "Beethoven",
+        "Stravinsky",
+        "Ravel"
+      ],
+      "matches": [
+        "The Four Seasons",
+        "Moonlight Sonata",
+        "The Rite of Spring",
+        "Boléro"
+      ],
+      "tags": [
+        "music",
+        "classical",
+        "matching"
+      ],
+      "optionsFr": [
+        "Vivaldi",
+        "Beethoven",
+        "Stravinski",
+        "Ravel"
+      ],
+      "matchesFr": [
+        "Les quatre saisons",
+        "Sonate au clair de lune",
+        "Le Sacre du Printemps",
+        "Boléro"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "hard",
+      "type": "matching",
+      "text": "Match each artist to their famous alter ego or nickname.",
+      "textFr": "Associez chaque artiste à son surnom ou alter ego célèbre.",
+      "options": [
+        "David Bowie",
+        "Eminem",
+        "Elvis Presley",
+        "Aretha Franklin"
+      ],
+      "matches": [
+        "Ziggy Stardust",
+        "Slim Shady",
+        "The King",
+        "Queen of Soul"
+      ],
+      "tags": [
+        "music",
+        "legends",
+        "matching"
+      ],
+      "optionsFr": [
+        "David Bowie",
+        "Eminem",
+        "Elvis Presley",
+        "Aretha Franklin"
+      ],
+      "matchesFr": [
+        "Ziggy poussière d'étoile",
+        "Mince et ombragé",
+        "Le roi",
+        "Reine de l'âme"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "closest_to",
+      "text": "In what year was Michael Jackson’s Thriller released?",
+      "textFr": "En quelle année l’album Thriller de Michael Jackson est-il sorti ?",
+      "correct": "1982",
+      "rangeMin": 1970,
+      "rangeMax": 1995,
+      "tags": [
+        "music",
+        "pop",
+        "closest"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "closest_to",
+      "text": "How many keys are on a standard full-size piano?",
+      "textFr": "Combien de touches comporte un piano standard complet ?",
+      "correct": "88",
+      "rangeMin": 60,
+      "rangeMax": 110,
+      "tags": [
+        "music",
+        "instruments",
+        "closest"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "In what year did the Woodstock festival take place?",
+      "textFr": "En quelle année le festival de Woodstock a-t-il eu lieu ?",
+      "correct": "1969",
+      "rangeMin": 1960,
+      "rangeMax": 1980,
+      "tags": [
+        "music",
+        "history",
+        "festivals",
+        "closest"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "In what year did Spotify officially launch to the public?",
+      "textFr": "En quelle année Spotify a-t-il été lancé officiellement ?",
+      "correct": "2008",
+      "rangeMin": 2000,
+      "rangeMax": 2016,
+      "tags": [
+        "music",
+        "streaming",
+        "closest"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "hard",
+      "type": "closest_to",
+      "text": "What is the standard concert pitch frequency (in Hz) for the note A4?",
+      "textFr": "Quelle est la fréquence de référence standard (en Hz) du La4 (diapason) ?",
+      "correct": "440",
+      "rangeMin": 400,
+      "rangeMax": 480,
+      "tags": [
+        "music",
+        "theory",
+        "closest"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "geo",
+      "text": "Where is Liverpool, hometown of The Beatles?",
+      "textFr": "Où se trouve Liverpool, ville d’origine des Beatles ?",
+      "geo": {
+        "lat": 53.4084,
+        "lng": -2.9916
+      },
+      "tags": [
+        "music",
+        "beatles",
+        "map"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Where is Memphis, home to Elvis Presley’s Graceland and historic blues clubs?",
+      "textFr": "Où se trouve Memphis, ville de Graceland (Elvis Presley) et du blues ?",
+      "geo": {
+        "lat": 35.1495,
+        "lng": -90.049
+      },
+      "tags": [
+        "music",
+        "history",
+        "map"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Where is Vienna, the classical music capital associated with Mozart and Beethoven?",
+      "textFr": "Où se trouve Vienne, capitale de la musique classique liée à Mozart et Beethoven ?",
+      "geo": {
+        "lat": 48.2082,
+        "lng": 16.3738
+      },
+      "tags": [
+        "music",
+        "classical",
+        "map"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Identify this iconic electric guitar model.",
+      "textFr": "Identifiez ce modèle emblématique de guitare électrique.",
+      "correct": "Fender Stratocaster",
+      "incorrect": [
+        "Gibson Les Paul",
+        "Fender Telecaster",
+        "Gibson SG"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Fender_Stratocaster_004-2.jpg/960px-Fender_Stratocaster_004-2.jpg",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "music",
+        "instruments",
+        "rock"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "soundEffect": "heartbeat",
+      "correctFr": "Fender Stratocaster",
+      "incorrectFr": [
+        "Gibson LesPaul",
+        "Fender Télécaster",
+        "Gibson SG"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Name this classic single-cutaway solid-body electric guitar.",
+      "textFr": "Nommez cette célèbre guitare électrique à corps plein.",
+      "correct": "Gibson Les Paul",
+      "incorrect": [
+        "Fender Stratocaster",
+        "Rickenbacker 330",
+        "Ibanez RG"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Full_front_R9_Les_Paul.jpg/960px-Full_front_R9_Les_Paul.jpg",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "music",
+        "instruments",
+        "rock"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 4,
+      "correctFr": "Gibson LesPaul",
+      "incorrectFr": [
+        "Fender Stratocaster",
+        "Rickenbacker 330",
+        "Ibanez RG"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What acoustic keyboard instrument with horizontal strings is pictured here?",
+      "textFr": "Quel instrument à clavier acoustique et cordes horizontales est illustré ici ?",
+      "correct": "Grand piano",
+      "incorrect": [
+        "Harpsichord",
+        "Pipe organ",
+        "Celesta"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Steinway_Vienna_002.JPG/960px-Steinway_Vienna_002.JPG",
+      "tags": [
+        "picture",
+        "music",
+        "instruments"
+      ],
+      "correctFr": "Piano à queue",
+      "incorrectFr": [
+        "Clavecin",
+        "Orgue à tuyaux",
+        "Célesta"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Identify this coiled brass orchestral instrument.",
+      "textFr": "Identifiez cet instrument de cuivre enroulé d’orchestre.",
+      "correct": "French horn",
+      "incorrect": [
+        "Tuba",
+        "Trumpet",
+        "Trombone"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Yamaha_Horn_YHR-667V.tif/lossy-page1-960px-Yamaha_Horn_YHR-667V.tif.jpg",
+      "tags": [
+        "picture",
+        "reveal",
+        "zoom",
+        "music",
+        "instruments",
+        "classical"
+      ],
+      "imageReveal": "zoom",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "cor d'harmonie",
+      "incorrectFr": [
+        "Tuba",
+        "Trompette",
+        "Trombone"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Name this bowed string instrument played seated between the knees.",
+      "textFr": "Nommez cet instrument à cordes frottées joué assis entre les genoux.",
+      "correct": "Cello",
+      "incorrect": [
+        "Violin",
+        "Viola",
+        "Double bass"
+      ],
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Cello_front_side.png",
+      "tags": [
+        "picture",
+        "music",
+        "instruments",
+        "classical"
+      ],
+      "correctFr": "Violoncelle",
+      "incorrectFr": [
+        "Violon",
+        "Alto",
+        "Contrebasse"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which plucked multi-stringed orchestral instrument is pictured here?",
+      "textFr": "Quel instrument d’orchestre à cordes pincées est illustré ici ?",
+      "correct": "Concert harp",
+      "incorrect": [
+        "Koto",
+        "Zither",
+        "Dulcimer"
+      ],
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Harp.png",
+      "tags": [
+        "picture",
+        "music",
+        "instruments"
+      ],
+      "correctFr": "Harpe de concert",
+      "incorrectFr": [
+        "Koto",
+        "Cithare",
+        "Dulcimer"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Identify this bellows-driven free-reed instrument.",
+      "textFr": "Identifiez cet instrument à soufflet et anches libres.",
+      "correct": "Accordion",
+      "incorrect": [
+        "Harmonium",
+        "Bandoneon",
+        "Melodica"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/A_converter_free-bass_piano-accordion_and_a_Russian_bayan.jpg/960px-A_converter_free-bass_piano-accordion_and_a_Russian_bayan.jpg",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "music",
+        "instruments"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Accordéon",
+      "incorrectFr": [
+        "Harmonie",
+        "Bandonéon",
+        "Mélodica"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which traditional Scottish woodwind instrument is being played here?",
+      "textFr": "Quel instrument à vent traditionnel écossais est joué ici ?",
+      "correct": "Bagpipes",
+      "incorrect": [
+        "Oboe",
+        "Shawm",
+        "Hurdy-gurdy"
+      ],
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/HighlandersPiperMajor.jpg",
+      "tags": [
+        "picture",
+        "music",
+        "instruments",
+        "world"
+      ],
+      "correctFr": "Cornemuse",
+      "incorrectFr": [
+        "Hautbois",
+        "Shawm",
+        "Vielle à roue"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Name this long-necked plucked string instrument from India.",
+      "textFr": "Nommez cet instrument à cordes pincées originaire d’Inde.",
+      "correct": "Sitar",
+      "incorrect": [
+        "Oud",
+        "Balalaika",
+        "Mandolin"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Sitar%2C_late_19th_Century.jpg/960px-Sitar%2C_late_19th_Century.jpg",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "music",
+        "instruments",
+        "world"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 4,
+      "correctFr": "Sitar",
+      "incorrectFr": [
+        "Oud",
+        "Balalaïka",
+        "Mandoline"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What analog music playback format is pictured here in multiple sizes?",
+      "textFr": "Quel format audio analogique est illustré ici en plusieurs tailles ?",
+      "correct": "Vinyl record (LP/45)",
+      "incorrect": [
+        "LaserDisc",
+        "MiniDisc",
+        "Reel-to-reel"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Vinilos_distintos_tama%C3%B1os.jpg/960px-Vinilos_distintos_tama%C3%B1os.jpg",
+      "tags": [
+        "picture",
+        "music",
+        "history"
+      ],
+      "correctFr": "Disque vinyle (LP/45)",
+      "incorrectFr": [
+        "Disque Laser",
+        "MiniDisque",
+        "Bobine à bobine"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Name this famous sail-roofed performing arts venue.",
+      "textFr": "Nommez cette célèbre salle de concert aux toits en forme de voiles.",
+      "correct": "Sydney Opera House",
+      "incorrect": [
+        "Carnegie Hall",
+        "Royal Albert Hall",
+        "Elbphilharmonie"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Sydney_opera_house_side_view.jpg/960px-Sydney_opera_house_side_view.jpg",
+      "tags": [
+        "picture",
+        "reveal",
+        "zoom",
+        "music",
+        "landmarks"
+      ],
+      "imageReveal": "zoom",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Opéra de Sydney",
+      "incorrectFr": [
+        "Salle Carnegie",
+        "Royal Albert Hall",
+        "Philharmonie de l'Elbe"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Identify this legendary 1970 portable analog synthesizer.",
+      "textFr": "Identifiez ce synthétiseur analogique portable légendaire de 1970.",
+      "correct": "Minimoog",
+      "incorrect": [
+        "Roland TR-808",
+        "Fender Rhodes",
+        "Mellotron"
+      ],
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Minimoog.JPG",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "music",
+        "instruments",
+        "electronic"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Minimoog",
+      "incorrectFr": [
+        "Roland TR-808",
+        "Fender Rhodes",
+        "Mellotron"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which eerie electronic instrument is played without touching it?",
+      "textFr": "Quel instrument électronique étrange se joue sans le toucher ?",
+      "correct": "Theremin",
+      "incorrect": [
+        "Ondes Martenot",
+        "Stylophone",
+        "Keytar"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Etherwave_Theremin_Kit.jpg/960px-Etherwave_Theremin_Kit.jpg",
+      "tags": [
+        "picture",
+        "music",
+        "instruments",
+        "electronic"
+      ],
+      "correctFr": "Thérémine",
+      "incorrectFr": [
+        "Ondes Martenot",
+        "Stylophone",
+        "Keytar"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Name this Baroque keyboard instrument that plucks strings instead of striking them.",
+      "textFr": "Nommez cet instrument baroque à clavier dont les cordes sont pincées.",
+      "correct": "Harpsichord",
+      "incorrect": [
+        "Grand piano",
+        "Celesta",
+        "Clavichord"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/ClavecinRuckers%26Taskin.JPG/960px-ClavecinRuckers%26Taskin.JPG",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "music",
+        "instruments",
+        "classical"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 4,
+      "correctFr": "Clavecin",
+      "incorrectFr": [
+        "Piano à queue",
+        "Célesta",
+        "Clavicorde"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Listen to these iconic four opening notes — who composed this symphony?",
+      "textFr": "Écoutez ces quatre notes d’ouverture mythiques — qui a composé cette symphonie ?",
+      "correct": "Ludwig van Beethoven (Symphony No. 5)",
+      "incorrect": [
+        "Mozart",
+        "Brahms",
+        "Tchaikovsky"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=n3EiRynr1Us",
+      "mediaType": "audio",
+      "tags": [
+        "audio",
+        "music",
+        "classical"
+      ],
+      "correctFr": "Ludwig van Beethoven (Symphonie n°5)",
+      "incorrectFr": [
+        "Mozart",
+        "Brahms",
+        "Tchaïkovski"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Name this famous Baroque concerto by Antonio Vivaldi.",
+      "textFr": "Nommez ce célèbre concerto baroque d’Antonio Vivaldi.",
+      "correct": "The Four Seasons – Spring",
+      "incorrect": [
+        "The Four Seasons – Winter",
+        "Brandenburg Concerto",
+        "Canon in D"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=mFWQgxXM_b8",
+      "mediaType": "audio",
+      "tags": [
+        "audio",
+        "music",
+        "classical"
+      ],
+      "correctFr": "Les Quatre Saisons – Printemps",
+      "incorrectFr": [
+        "Les Quatre Saisons – Hiver",
+        "Concerto brandebourgeois",
+        "Canon en ré"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which Mozart masterpiece are you listening to?",
+      "textFr": "Quel chef-d’œuvre de Mozart écoutez-vous ici ?",
+      "correct": "Eine kleine Nachtmusik",
+      "incorrect": [
+        "The Marriage of Figaro",
+        "Symphony No. 40",
+        "Turkish March"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=oy2zDJPIgwc",
+      "mediaType": "audio",
+      "tags": [
+        "audio",
+        "music",
+        "classical"
+      ],
+      "correctFr": "Une petite musique de nuit",
+      "incorrectFr": [
+        "Les Noces de Figaro",
+        "Symphonie n°40",
+        "Marche turque"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Identify this famous solo piano piece by Beethoven.",
+      "textFr": "Identifiez cette célèbre pièce pour piano seul de Beethoven.",
+      "correct": "Für Elise",
+      "incorrect": [
+        "Moonlight Sonata",
+        "Clair de Lune",
+        "Nocturne Op. 9 No. 2"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=3RY5p7rbpd0",
+      "mediaType": "audio",
+      "tags": [
+        "audio",
+        "music",
+        "classical",
+        "piano"
+      ],
+      "correctFr": "Pour Elise",
+      "incorrectFr": [
+        "Sonate au clair de lune",
+        "Clair de Lune",
+        "Nocturne Op. 9 n ° 2"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Tchaikovsky ballet features this haunting oboe melody?",
+      "textFr": "Quel ballet de Tchaïkovski est célèbre pour cette mélodie au hautbois ?",
+      "correct": "Swan Lake",
+      "incorrect": [
+        "The Nutcracker",
+        "Sleeping Beauty",
+        "Giselle"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=9cNQFB0TDfY",
+      "mediaType": "audio",
+      "tags": [
+        "audio",
+        "music",
+        "classical",
+        "ballet"
+      ],
+      "correctFr": "Le Lac des Cygnes",
+      "incorrectFr": [
+        "Le Casse-Noisette",
+        "La Belle au bois dormant",
+        "Gisèle"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which dramatic organ piece by J.S. Bach is playing here?",
+      "textFr": "Quelle œuvre dramatique pour orgue de J.-S. Bach joue ici ?",
+      "correct": "Toccata and Fugue in D minor",
+      "incorrect": [
+        "Air on the G String",
+        "Mass in B minor",
+        "Ave Maria"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=erXG9vnN-GI",
+      "mediaType": "audio",
+      "tags": [
+        "audio",
+        "music",
+        "classical"
+      ],
+      "soundEffect": "drumroll",
+      "correctFr": "Toccata et Fugue en ré mineur",
+      "incorrectFr": [
+        "Air sur le G String",
+        "Messe en si mineur",
+        "Ave Maria"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which movement of Gustav Holst’s The Planets inspired many sci-fi film scores?",
+      "textFr": "Quel mouvement des Planètes de Gustav Holst a inspiré de nombreuses musiques de films de SF ?",
+      "correct": "Mars, the Bringer of War",
+      "incorrect": [
+        "Jupiter",
+        "Saturn",
+        "Neptune"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=cXOanvv4plU",
+      "mediaType": "audio",
+      "tags": [
+        "audio",
+        "music",
+        "classical"
+      ],
+      "correctFr": "Mars, porteur de guerre",
+      "incorrectFr": [
+        "Jupiter",
+        "Saturne",
+        "Neptune"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "geo",
+      "text": "Where is Nashville, Tennessee — the capital of American country music?",
+      "textFr": "Où se trouve Nashville, dans le Tennessee — capitale de la musique country ?",
+      "geo": {
+        "lat": 36.1627,
+        "lng": -86.7816
+      },
+      "tags": [
+        "music",
+        "usa",
+        "map"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "geo",
+      "text": "Where is Sydney, Australia — home of the iconic Opera House?",
+      "textFr": "Où se trouve Sydney, en Australie — ville du célèbre Opéra ?",
+      "geo": {
+        "lat": -33.8568,
+        "lng": 151.2153
+      },
+      "tags": [
+        "music",
+        "landmarks",
+        "map"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Where is New Orleans, birthplace of jazz?",
+      "textFr": "Où se trouve La Nouvelle-Orléans, berceau du jazz ?",
+      "geo": {
+        "lat": 29.9511,
+        "lng": -90.0715
+      },
+      "tags": [
+        "music",
+        "jazz",
+        "map"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Where is Kingston, Jamaica — birthplace of reggae?",
+      "textFr": "Où se trouve Kingston, en Jamaïque — berceau du reggae ?",
+      "geo": {
+        "lat": 17.9712,
+        "lng": -76.7936
+      },
+      "tags": [
+        "music",
+        "reggae",
+        "map"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "hard",
+      "type": "geo",
+      "text": "Where is Salzburg, Austria — birthplace of Wolfgang Amadeus Mozart?",
+      "textFr": "Où se trouve Salzbourg, en Autriche — ville natale de Mozart ?",
+      "geo": {
+        "lat": 47.8095,
+        "lng": 13.055
+      },
+      "tags": [
+        "music",
+        "classical",
+        "map"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "ordering",
+      "text": "Put these brass instruments in order from highest pitch to lowest.",
+      "textFr": "Placez ces cuivres de l’instrument le plus aigu au plus grave.",
+      "options": [
+        "Trumpet",
+        "French horn",
+        "Trombone",
+        "Tuba"
+      ],
+      "tags": [
+        "music",
+        "instruments",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Trompette",
+        "cor d'harmonie",
+        "Trombone",
+        "Tuba"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these musical eras in chronological order (earliest first).",
+      "textFr": "Placez ces époques musicales en ordre chronologique (de la plus ancienne à la plus récente).",
+      "options": [
+        "Baroque",
+        "Classical",
+        "Romantic",
+        "Modern"
+      ],
+      "tags": [
+        "music",
+        "classical",
+        "ordering"
+      ],
+      "optionsFr": [
+        "baroque",
+        "Classique",
+        "Romantique",
+        "Moderne"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these voice types in order from lowest pitch to highest.",
+      "textFr": "Placez ces tessitures vocales de la plus grave à la plus aiguë.",
+      "options": [
+        "Bass",
+        "Tenor",
+        "Alto",
+        "Soprano"
+      ],
+      "tags": [
+        "music",
+        "theory",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Basse",
+        "Ténor",
+        "Alto",
+        "Soprano"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "hard",
+      "type": "ordering",
+      "text": "Put these tempo markings in order from slowest to fastest.",
+      "textFr": "Placez ces indications de tempo de la plus lente à la plus rapide.",
+      "options": [
+        "Largo",
+        "Andante",
+        "Allegro",
+        "Presto"
+      ],
+      "tags": [
+        "music",
+        "theory",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Grand",
+        "Andante",
+        "Allegro",
+        "Presto"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "matching",
+      "text": "Match each iconic music genre to its birthplace.",
+      "textFr": "Associez chaque genre musical emblématique à son lieu de naissance.",
+      "options": [
+        "Reggae",
+        "Jazz",
+        "Flamenco",
+        "K-Pop"
+      ],
+      "matches": [
+        "Jamaica",
+        "New Orleans",
+        "Andalusia / Spain",
+        "South Korea"
+      ],
+      "tags": [
+        "music",
+        "genres",
+        "matching"
+      ],
+      "optionsFr": [
+        "Reggae",
+        "Jazz",
+        "Flamenco",
+        "K-Pop"
+      ],
+      "matchesFr": [
+        "Jamaïque",
+        "La Nouvelle-Orléans",
+        "Andalousie / Espagne",
+        "Corée du Sud"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each iconic guitar/instrument to its brand or origin.",
+      "textFr": "Associez chaque instrument emblématique à sa marque ou son origine.",
+      "options": [
+        "Stratocaster",
+        "Les Paul",
+        "Sitar",
+        "Bagpipes"
+      ],
+      "matches": [
+        "Fender",
+        "Gibson",
+        "India",
+        "Scotland"
+      ],
+      "tags": [
+        "music",
+        "instruments",
+        "matching"
+      ],
+      "optionsFr": [
+        "Stratocaster",
+        "LesPaul",
+        "Sitar",
+        "Cornemuse"
+      ],
+      "matchesFr": [
+        "Aile",
+        "Gibson",
+        "Inde",
+        "Ecosse"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each modern pop star to their hit song.",
+      "textFr": "Associez chaque star pop à son tube.",
+      "options": [
+        "The Weeknd",
+        "Taylor Swift",
+        "Adele",
+        "Stromae"
+      ],
+      "matches": [
+        "Blinding Lights",
+        "Anti-Hero",
+        "Hello",
+        "Papaoutai"
+      ],
+      "tags": [
+        "music",
+        "pop",
+        "matching"
+      ],
+      "optionsFr": [
+        "Le fin de semaine",
+        "Taylor Swift",
+        "Adèle",
+        "Stromae"
+      ],
+      "matchesFr": [
+        "Lumières aveuglantes",
+        "Anti-Héros",
+        "Bonjour",
+        "Papaoutaï"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "hard",
+      "type": "matching",
+      "text": "Match each musical term to its meaning.",
+      "textFr": "Associez chaque terme musical à sa signification.",
+      "options": [
+        "Crescendo",
+        "Staccato",
+        "A cappella",
+        "Fermata"
+      ],
+      "matches": [
+        "Gradually louder",
+        "Short and detached",
+        "Voices without instruments",
+        "Hold the note longer"
+      ],
+      "tags": [
+        "music",
+        "theory",
+        "matching"
+      ],
+      "optionsFr": [
+        "Crescendo",
+        "Staccato",
+        "A cappella",
+        "Fermata"
+      ],
+      "matchesFr": [
+        "Progressivement plus fort",
+        "Court et détaché",
+        "Voix sans instruments",
+        "Tenez la note plus longtemps"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "easy",
+      "type": "closest_to",
+      "text": "In what year did The Beatles release Abbey Road?",
+      "textFr": "En quelle année les Beatles ont-ils sorti l’album Abbey Road ?",
+      "correct": "1969",
+      "rangeMin": 1960,
+      "rangeMax": 1980,
+      "tags": [
+        "music",
+        "beatles",
+        "closest"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "In what year was Nirvana’s album Nevermind released?",
+      "textFr": "En quelle année l’album Nevermind de Nirvana est-il sorti ?",
+      "correct": "1991",
+      "rangeMin": 1982,
+      "rangeMax": 2002,
+      "tags": [
+        "music",
+        "rock",
+        "closest"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "In what year did MTV launch in the United States?",
+      "textFr": "En quelle année la chaîne MTV a-t-elle été lancée aux États-Unis ?",
+      "correct": "1981",
+      "rangeMin": 1970,
+      "rangeMax": 1992,
+      "tags": [
+        "music",
+        "history",
+        "closest"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "How many semitones span one octave in Western music?",
+      "textFr": "Combien de demi-tons composent une octave en musique occidentale ?",
+      "correct": "12",
+      "rangeMin": 6,
+      "rangeMax": 24,
+      "tags": [
+        "music",
+        "theory",
+        "closest"
+      ]
+    },
+    {
+      "category": "Music",
+      "difficulty": "hard",
+      "type": "closest_to",
+      "text": "How many symphonies did Ludwig van Beethoven complete?",
+      "textFr": "Combien de symphonies Ludwig van Beethoven a-t-il achevées ?",
+      "correct": "9",
+      "rangeMin": 4,
+      "rangeMax": 18,
+      "tags": [
+        "music",
+        "classical",
+        "closest"
+      ]
+    }
+  ]
+}

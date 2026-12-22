@@ -1,0 +1,2287 @@
+{
+  "source": "Quizz Modern Video Games Pack (EN/FR)",
+  "sourceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "questions": [
+    {
+      "category": "Modern Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which sandbox game holds the record as the best-selling video game of all time?",
+      "textFr": "Quel jeu bac à sable détient le record du jeu vidéo le plus vendu de tous les temps ?",
+      "correct": "Minecraft",
+      "incorrect": [
+        "Grand Theft Auto V",
+        "Fortnite",
+        "Terraria"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "sandbox"
+      ],
+      "correctFr": "Minecraft",
+      "incorrectFr": [
+        "Grand Theft Auto V",
+        "Fortnite",
+        "Terrariums"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which studio developed Fortnite?",
+      "textFr": "Quel studio a développé Fortnite ?",
+      "correct": "Epic Games",
+      "incorrect": [
+        "Riot Games",
+        "Valve",
+        "Respawn Entertainment"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "battle-royale"
+      ],
+      "correctFr": "Jeux épiques",
+      "incorrectFr": [
+        "Jeux anti-émeute",
+        "Soupape",
+        "Divertissement de réapparition"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the name of the fictional city featured in Grand Theft Auto V?",
+      "textFr": "Comment s’appelle la ville fictive principale de Grand Theft Auto V ?",
+      "correct": "Los Santos",
+      "incorrect": [
+        "Liberty City",
+        "Vice City",
+        "Night City"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "gta",
+        "rockstar"
+      ],
+      "correctFr": "Los Santos",
+      "incorrectFr": [
+        "Ville de la Liberté",
+        "Vice-ville",
+        "Ville de nuit"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "In Among Us, what are the sabotaging enemies called?",
+      "textFr": "Dans Among Us, comment appelle-t-on les ennemis qui sabotent le vaisseau ?",
+      "correct": "Impostors",
+      "incorrect": [
+        "Crewmates",
+        "Traitors",
+        "Saboteurs"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "indie",
+        "multiplayer"
+      ],
+      "correctFr": "Imposteurs",
+      "incorrectFr": [
+        "Coéquipiers",
+        "Traîtres",
+        "Saboteurs"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which 2017 Nintendo Switch launch title reimagined Zelda as a vast open world?",
+      "textFr": "Quel jeu de lancement de la Nintendo Switch sorti en 2017 a réinventé Zelda en monde ouvert ?",
+      "correct": "Breath of the Wild",
+      "incorrect": [
+        "Skyward Sword",
+        "Link’s Awakening",
+        "Echoes of Wisdom"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "zelda",
+        "nintendo"
+      ],
+      "correctFr": "Souffle de la nature",
+      "incorrectFr": [
+        "Épée vers le ciel",
+        "L'éveil de Link",
+        "Échos de sagesse"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which game lets you build an island getaway with villagers like Tom Nook and Isabelle?",
+      "textFr": "Quel jeu vous permet de développer une île avec Tom Nook et Marie ?",
+      "correct": "Animal Crossing: New Horizons",
+      "incorrect": [
+        "Stardew Valley",
+        "The Sims 4",
+        "Harvest Moon"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "nintendo",
+        "cozy"
+      ],
+      "correctFr": "Animal Crossing : Nouveaux Horizons",
+      "incorrectFr": [
+        "Vallée des étoiles",
+        "Les Sims 4",
+        "Lune des récoltes"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which explosive green monster is the most iconic enemy in Minecraft?",
+      "textFr": "Quel monstre vert explosif est l’ennemi le plus emblématique de Minecraft ?",
+      "correct": "Creeper",
+      "incorrect": [
+        "Enderman",
+        "Ghast",
+        "Blaze"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "minecraft"
+      ],
+      "correctFr": "Plante grimpante",
+      "incorrectFr": [
+        "Enderman",
+        "Horreur",
+        "Flamboyer"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "In The Last of Us, who are the two main characters traveling across the U.S.?",
+      "textFr": "Dans The Last of Us, qui sont les deux personnages principaux qui traversent les États-Unis ?",
+      "correct": "Joel and Ellie",
+      "incorrect": [
+        "Nathan and Elena",
+        "Geralt and Ciri",
+        "Kratos and Atreus"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "playstation",
+        "story"
+      ],
+      "correctFr": "Joël et Ellie",
+      "incorrectFr": [
+        "Nathan et Elena",
+        "Geralt et Ciri",
+        "Kratos et Atrée"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which game mixes soccer with rocket-powered cars?",
+      "textFr": "Quel jeu mélange football et voitures propulsées par des fusées ?",
+      "correct": "Rocket League",
+      "incorrect": [
+        "Forza Horizon",
+        "Fall Guys",
+        "TrackMania"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "sports",
+        "esports"
+      ],
+      "correctFr": "Ligue de fusée",
+      "incorrectFr": [
+        "Forza Horizon",
+        "Les gars d'automne",
+        "TrackMania"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which monster-hunting RPG series features Geralt of Rivia?",
+      "textFr": "Quelle série de RPG met en scène le chasseur de monstres Geralt de Riv ?",
+      "correct": "The Witcher",
+      "incorrect": [
+        "Dragon Age",
+        "Elder Scrolls",
+        "Dark Souls"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "rpg"
+      ],
+      "correctFr": "Le sorceleur",
+      "incorrectFr": [
+        "L'âge du dragon",
+        "Parchemins anciens",
+        "Âmes sombres"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Who is the main protagonist of Red Dead Redemption 2?",
+      "textFr": "Qui est le protagoniste principal de Red Dead Redemption 2 ?",
+      "correct": "Arthur Morgan",
+      "incorrect": [
+        "John Marston",
+        "Dutch van der Linde",
+        "Trevor Philips"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "rockstar",
+        "western"
+      ],
+      "correctFr": "Arthur Morgan",
+      "incorrectFr": [
+        "John Marston",
+        "Néerlandais van der Linde",
+        "Trevor Philips"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which studio created Elden Ring, Dark Souls, and Bloodborne?",
+      "textFr": "Quel studio a créé Elden Ring, Dark Souls et Bloodborne ?",
+      "correct": "FromSoftware",
+      "incorrect": [
+        "CD Projekt Red",
+        "Capcom",
+        "Santa Monica Studio"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "souls",
+        "rpg"
+      ],
+      "correctFr": "À partir du logiciel",
+      "incorrectFr": [
+        "CD Projet Rouge",
+        "Capcom",
+        "Studio de Santa Monica"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which 2023 RPG won Game of the Year at The Game Awards?",
+      "textFr": "Quel RPG sorti en 2023 a remporté le prix du Jeu de l’année aux Game Awards ?",
+      "correct": "Baldur’s Gate 3",
+      "incorrect": [
+        "Alan Wake 2",
+        "Tears of the Kingdom",
+        "Starfield"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "rpg",
+        "awards"
+      ],
+      "correctFr": "La porte de Baldur 3",
+      "incorrectFr": [
+        "Alan réveil 2",
+        "Les larmes du royaume",
+        "Champ d'étoiles"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the name of the studio behind Baldur’s Gate 3?",
+      "textFr": "Quel studio belge a développé Baldur’s Gate 3 ?",
+      "correct": "Larian Studios",
+      "incorrect": [
+        "BioWare",
+        "Obsidian Entertainment",
+        "Bethesda"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "rpg",
+        "studios"
+      ],
+      "correctFr": "Studios Larian",
+      "incorrectFr": [
+        "BioWare",
+        "Divertissement d'obsidienne",
+        "Béthesda"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which indie farming simulator was created almost entirely by a single developer, Eric Barone?",
+      "textFr": "Quel jeu indépendant de ferme a été créé presque entièrement par un seul développeur, Eric Barone ?",
+      "correct": "Stardew Valley",
+      "incorrect": [
+        "Hollow Knight",
+        "Celeste",
+        "Terraria"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "indie",
+        "cozy"
+      ],
+      "correctFr": "Vallée des étoiles",
+      "incorrectFr": [
+        "Chevalier creux",
+        "Céleste",
+        "Terrariums"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which roguelike by Supergiant Games stars Zagreus escaping the Underworld?",
+      "textFr": "Quel roguelike de Supergiant Games met en scène Zagreus tentant de fuir les Enfers ?",
+      "correct": "Hades",
+      "incorrect": [
+        "Dead Cells",
+        "Slay the Spire",
+        "Returnal"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "indie",
+        "roguelike"
+      ],
+      "correctFr": "Hadès",
+      "incorrectFr": [
+        "Cellules mortes",
+        "Tuez la flèche",
+        "Retour"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "In Horizon Zero Dawn, what is the name of the main protagonist?",
+      "textFr": "Dans Horizon Zero Dawn, comment s’appelle la protagoniste principale ?",
+      "correct": "Aloy",
+      "incorrect": [
+        "Ellie",
+        "Selene",
+        "Jesse Faden"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "playstation"
+      ],
+      "correctFr": "Aloy",
+      "incorrectFr": [
+        "Ellie",
+        "Séléné",
+        "Jesse Faden"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Canadian indie platformer follows Madeline climbing a mountain?",
+      "textFr": "Quel jeu de plateforme indépendant canadien suit Madeline dans l’ascension d’une montagne ?",
+      "correct": "Celeste",
+      "incorrect": [
+        "Cuphead",
+        "Gris",
+        "Ori and the Blind Forest"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "indie",
+        "canada"
+      ],
+      "correctFr": "Céleste",
+      "incorrectFr": [
+        "Tête de coupe",
+        "Gris",
+        "Ori et la forêt aveugle"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which tactical 5v5 shooter was developed by Riot Games?",
+      "textFr": "Quel jeu de tir tactique 5 contre 5 a été développé par Riot Games ?",
+      "correct": "Valorant",
+      "incorrect": [
+        "Overwatch 2",
+        "Apex Legends",
+        "Rainbow Six Siege"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "esports",
+        "fps"
+      ],
+      "correctFr": "Valorant",
+      "incorrectFr": [
+        "Surveillance 2",
+        "Légendes Apex",
+        "Siège Rainbow Six"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which game lets you play as a stray cat exploring a robot-filled cyberpunk city?",
+      "textFr": "Quel jeu permet d’incarner un chat errant dans une ville cyberpunk peuplée de robots ?",
+      "correct": "Stray",
+      "incorrect": [
+        "Little Kitty, Big City",
+        "Cyberpunk 2077",
+        "Detroit: Become Human"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "indie",
+        "cyberpunk"
+      ],
+      "correctFr": "Errant",
+      "incorrectFr": [
+        "Petit chaton, grande ville",
+        "Cyberpunk 2077",
+        "Détroit : devenez humain"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which futuristic RPG from CD Projekt Red features Johnny Silverhand, voiced by Keanu Reeves?",
+      "textFr": "Quel RPG futuriste de CD Projekt Red met en scène Johnny Silverhand, doublé par Keanu Reeves ?",
+      "correct": "Cyberpunk 2077",
+      "incorrect": [
+        "Starfield",
+        "Mass Effect: Andromeda",
+        "Deus Ex: Mankind Divided"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "rpg",
+        "cyberpunk"
+      ],
+      "correctFr": "Cyberpunk 2077",
+      "incorrectFr": [
+        "Champ d'étoiles",
+        "Effet de masse : Andromède",
+        "Deus Ex : L'humanité divisée"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which 2024 platformer celebrating PlayStation history won Game of the Year?",
+      "textFr": "Quel jeu de plateforme sorti en 2024 en hommage à PlayStation a remporté le prix du Jeu de l’année ?",
+      "correct": "Astro Bot",
+      "incorrect": [
+        "Sackboy",
+        "Ratchet & Clank: Rift Apart",
+        "It Takes Two"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "playstation",
+        "awards"
+      ],
+      "correctFr": "Astro Bot",
+      "incorrectFr": [
+        "Sackboy",
+        "Ratchet & Clank : Faille à part",
+        "Il en faut deux"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which battle royale game is set in the Titanfall universe?",
+      "textFr": "Quel jeu battle royale se déroule dans l’univers de Titanfall ?",
+      "correct": "Apex Legends",
+      "incorrect": [
+        "Warzone",
+        "PUBG",
+        "The Finals"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "battle-royale"
+      ],
+      "correctFr": "Légendes Apex",
+      "incorrectFr": [
+        "Zone de guerre",
+        "PUBG",
+        "Les finales"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Swedish studio created the co-op hit It Takes Two?",
+      "textFr": "Quel studio suédois a créé le jeu coopératif à succès It Takes Two ?",
+      "correct": "Hazelight Studios",
+      "incorrect": [
+        "Mojang",
+        "Dice",
+        "Arrowhead"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "coop",
+        "awards"
+      ],
+      "correctFr": "Studios Hazelight",
+      "incorrectFr": [
+        "Mojang",
+        "Dés",
+        "Pointe de flèche"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which fantasy author collaborated with Hidetaka Miyazaki on Elden Ring’s worldbuilding?",
+      "textFr": "Quel auteur de fantasy a collaboré avec Hidetaka Miyazaki sur l’univers d’Elden Ring ?",
+      "correct": "George R. R. Martin",
+      "incorrect": [
+        "Brandon Sanderson",
+        "Andrzej Sapkowski",
+        "Neil Gaiman"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "elden-ring",
+        "lore"
+      ],
+      "correctFr": "George R. R. Martin",
+      "incorrectFr": [
+        "Brandon Sanderson",
+        "Andrzej Sapkowski",
+        "Neil Gaiman"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the name of the studio behind the indie metroidvania Hollow Knight?",
+      "textFr": "Comment s’appelle le studio australien à l’origine de Hollow Knight ?",
+      "correct": "Team Cherry",
+      "incorrect": [
+        "Motion Twin",
+        "Supergiant Games",
+        "InnerSloth"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "indie",
+        "studios"
+      ],
+      "correctFr": "Équipe Cerise",
+      "incorrectFr": [
+        "Mouvement Twin",
+        "Jeux supergéants",
+        "Paresse intérieure"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "In Disco Elysium, what city does the game take place in?",
+      "textFr": "Dans quelle ville fictive se déroule le jeu Disco Elysium ?",
+      "correct": "Revachol",
+      "incorrect": [
+        "City 17",
+        "Rapture",
+        "Columbia"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "indie",
+        "rpg"
+      ],
+      "correctFr": "Révachol",
+      "incorrectFr": [
+        "Ville 17",
+        "Enlèvement",
+        "Colombie"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which game engine powers Fortnite and many modern AAA titles?",
+      "textFr": "Quel moteur de jeu propulse Fortnite et de nombreux titres AAA modernes ?",
+      "correct": "Unreal Engine",
+      "incorrect": [
+        "Unity",
+        "Godot",
+        "Frostbite"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "tech"
+      ],
+      "correctFr": "Moteur irréel",
+      "incorrectFr": [
+        "Unité",
+        "Godot",
+        "Gelure"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which 2020 Sony exclusive samurai action game is set on Tsushima Island?",
+      "textFr": "Quel jeu d’action samouraï sorti en 2020 sur PlayStation se déroule sur l’île de Tsushima ?",
+      "correct": "Ghost of Tsushima",
+      "incorrect": [
+        "Sekiro",
+        "Nioh 2",
+        "Rise of the Ronin"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "playstation"
+      ],
+      "correctFr": "Le fantôme de Tsushima",
+      "incorrectFr": [
+        "Sekiro",
+        "Nioh 2",
+        "L'avènement des Ronin"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which cooperative sci-fi shooter from Arrowhead Game Studios went viral in early 2024?",
+      "textFr": "Quel jeu de tir coopératif de science-fiction d’Arrowhead Game Studios a fait sensation début 2024 ?",
+      "correct": "Helldivers 2",
+      "incorrect": [
+        "Starfield",
+        "Destiny 2",
+        "Deep Rock Galactic"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "coop",
+        "shooter"
+      ],
+      "correctFr": "Helldivers 2",
+      "incorrectFr": [
+        "Champ d'étoiles",
+        "Destin 2",
+        "Deep Rock Galactique"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the name of the main town where you run your farm in Stardew Valley?",
+      "textFr": "Comment s’appelle la ville voisine de votre ferme dans Stardew Valley ?",
+      "correct": "Pelican Town",
+      "incorrect": [
+        "Mineral Town",
+        "Oakridge",
+        "Starfall"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "indie",
+        "cozy"
+      ],
+      "correctFr": "Ville de Pélican",
+      "incorrectFr": [
+        "Ville minérale",
+        "Oakridge",
+        "Chute d'étoiles"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which studio developed the 2023 horror hit Alan Wake 2?",
+      "textFr": "Quel studio finlandais a développé Alan Wake 2 sorti en 2023 ?",
+      "correct": "Remedy Entertainment",
+      "incorrect": [
+        "Bloober Team",
+        "Frictional Games",
+        "Red Barrels"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "horror",
+        "studios"
+      ],
+      "correctFr": "Remède Divertissement",
+      "incorrectFr": [
+        "Équipe Bloober",
+        "Jeux de friction",
+        "Barils rouges"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "Minecraft was acquired by Microsoft in 2014.",
+      "textFr": "Minecraft a été racheté par Microsoft en 2014.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "minecraft"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "Fortnite is strictly a paid game with no free-to-play Battle Royale mode.",
+      "textFr": "Fortnite est un jeu strictement payant sans mode Battle Royale gratuit.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "battle-royale"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "The Nintendo Switch can be played both docked on a TV and handheld.",
+      "textFr": "La Nintendo Switch peut être utilisée à la fois sur un téléviseur et en mode portable.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "nintendo",
+        "consoles"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "The Witcher 3 was developed by Polish studio CD Projekt Red.",
+      "textFr": "The Witcher 3 a été développé par le studio polonais CD Projekt Red.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "rpg"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "Cuphead was hand-drawn in a style inspired by 1930s cartoons.",
+      "textFr": "Cuphead a été dessiné à la main dans un style inspiré des dessins animés des années 1930.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "indie",
+        "canada"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "Elden Ring was released before Sekiro: Shadows Die Twice.",
+      "textFr": "Elden Ring est sorti avant Sekiro: Shadows Die Twice.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "souls"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "hard",
+      "type": "boolean",
+      "text": "Overwatch won Game of the Year at The Game Awards in 2016.",
+      "textFr": "Overwatch a remporté le titre de Jeu de l’année aux Game Awards en 2016.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "awards"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "hard",
+      "type": "boolean",
+      "text": "Steam Deck was manufactured by Microsoft.",
+      "textFr": "Le Steam Deck a été fabriqué par Microsoft.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "hardware",
+        "pc"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "easy",
+      "type": "ordering",
+      "text": "Put these PlayStation home consoles in chronological order of release (oldest first).",
+      "textFr": "Placez ces consoles PlayStation en ordre chronologique de sortie (de la plus ancienne à la plus récente).",
+      "options": [
+        "PlayStation 2",
+        "PlayStation 3",
+        "PlayStation 4",
+        "PlayStation 5"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "playstation",
+        "ordering"
+      ],
+      "optionsFr": [
+        "PlayStation 2",
+        "PlayStation 3",
+        "PlayStation 4",
+        "PlayStation 5"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these modern blockbusters in chronological order of original release (oldest first).",
+      "textFr": "Placez ces grands succès modernes en ordre chronologique de sortie initiale (du plus ancien au plus récent).",
+      "options": [
+        "Minecraft",
+        "Grand Theft Auto V",
+        "Fortnite Battle Royale",
+        "Elden Ring"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "history",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Minecraft",
+        "Grand Theft Auto V",
+        "Fortnite Bataille Royale",
+        "Anneau ancien"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these FromSoftware titles in chronological order of release (oldest first).",
+      "textFr": "Placez ces titres de FromSoftware en ordre chronologique de sortie (du plus ancien au plus récent).",
+      "options": [
+        "Dark Souls",
+        "Bloodborne",
+        "Sekiro: Shadows Die Twice",
+        "Elden Ring"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "souls",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Âmes sombres",
+        "Transmis par le sang",
+        "Sekiro : Les ombres meurent deux fois",
+        "Anneau ancien"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these Nintendo consoles in chronological order of release (oldest first).",
+      "textFr": "Placez ces consoles Nintendo en ordre chronologique de sortie (de la plus ancienne à la plus récente).",
+      "options": [
+        "Wii",
+        "Wii U",
+        "Nintendo Switch",
+        "Nintendo Switch 2"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "nintendo",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Wii",
+        "WiiU",
+        "Nintendo Switch",
+        "Nintendo Switch2"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "hard",
+      "type": "ordering",
+      "text": "Put these Game of the Year winners at The Game Awards in chronological order (earliest first).",
+      "textFr": "Placez ces lauréats du Jeu de l’année aux Game Awards en ordre chronologique (du plus ancien au plus récent).",
+      "options": [
+        "The Witcher 3",
+        "God of War",
+        "It Takes Two",
+        "Baldur’s Gate 3"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "awards",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Le sorceleur 3",
+        "Dieu de la guerre",
+        "Il en faut deux",
+        "La porte de Baldur 3"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "hard",
+      "type": "ordering",
+      "text": "Put these indie sensations in chronological order of original release (oldest first).",
+      "textFr": "Placez ces phénomènes indépendants en ordre chronologique de sortie initiale (du plus ancien au plus récent).",
+      "options": [
+        "Undertale",
+        "Stardew Valley",
+        "Hollow Knight",
+        "Hades"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "indie",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Undertale",
+        "Vallée des étoiles",
+        "Chevalier creux",
+        "Hadès"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "easy",
+      "type": "matching",
+      "text": "Match each modern hit to its developer.",
+      "textFr": "Associez chaque succès moderne à son studio de développement.",
+      "options": [
+        "Minecraft",
+        "Fortnite",
+        "Elden Ring",
+        "Baldur’s Gate 3"
+      ],
+      "matches": [
+        "Mojang",
+        "Epic Games",
+        "FromSoftware",
+        "Larian Studios"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "studios",
+        "matching"
+      ],
+      "optionsFr": [
+        "Minecraft",
+        "Fortnite",
+        "Anneau ancien",
+        "La porte de Baldur 3"
+      ],
+      "matchesFr": [
+        "Mojang",
+        "Jeux épiques",
+        "À partir du logiciel",
+        "Studios Larian"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "easy",
+      "type": "matching",
+      "text": "Match each protagonist to their modern video game.",
+      "textFr": "Associez chaque protagoniste à son jeu vidéo moderne.",
+      "options": [
+        "Arthur Morgan",
+        "Geralt of Rivia",
+        "Aloy",
+        "Zagreus"
+      ],
+      "matches": [
+        "Red Dead Redemption 2",
+        "The Witcher 3",
+        "Horizon Zero Dawn",
+        "Hades"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "matching"
+      ],
+      "optionsFr": [
+        "Arthur Morgan",
+        "Geralt de Riv",
+        "Aloy",
+        "Zagreus"
+      ],
+      "matchesFr": [
+        "Red Dead Rédemption 2",
+        "Le sorceleur 3",
+        "Horizon Zéro Aube",
+        "Hadès"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each indie studio to its famous game.",
+      "textFr": "Associez chaque studio indépendant à son jeu célèbre.",
+      "options": [
+        "Team Cherry",
+        "Supergiant Games",
+        "InnerSloth",
+        "Studio MDHR"
+      ],
+      "matches": [
+        "Hollow Knight",
+        "Hades",
+        "Among Us",
+        "Cuphead"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "indie",
+        "matching"
+      ],
+      "optionsFr": [
+        "Équipe Cerise",
+        "Jeux supergéants",
+        "Paresse intérieure",
+        "Studio MDHR"
+      ],
+      "matchesFr": [
+        "Chevalier creux",
+        "Hadès",
+        "Parmi nous",
+        "Tête de coupe"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each fictional city or world to its game.",
+      "textFr": "Associez chaque ville ou lieu fictif à son jeu.",
+      "options": [
+        "Night City",
+        "Los Santos",
+        "Pelican Town",
+        "Revachol"
+      ],
+      "matches": [
+        "Cyberpunk 2077",
+        "Grand Theft Auto V",
+        "Stardew Valley",
+        "Disco Elysium"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "matching"
+      ],
+      "optionsFr": [
+        "Ville de nuit",
+        "Los Santos",
+        "Ville de Pélican",
+        "Révachol"
+      ],
+      "matchesFr": [
+        "Cyberpunk 2077",
+        "Grand Theft Auto V",
+        "Vallée des étoiles",
+        "Disco Elysée"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each competitive shooter to its publisher or studio.",
+      "textFr": "Associez chaque jeu de tir compétitif à son studio.",
+      "options": [
+        "Valorant",
+        "Apex Legends",
+        "Counter-Strike 2",
+        "Helldivers 2"
+      ],
+      "matches": [
+        "Riot Games",
+        "Respawn Entertainment",
+        "Valve",
+        "Arrowhead Game Studios"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "esports",
+        "matching"
+      ],
+      "optionsFr": [
+        "Valorant",
+        "Légendes Apex",
+        "Counter-Strike 2",
+        "Helldivers 2"
+      ],
+      "matchesFr": [
+        "Jeux anti-émeute",
+        "Divertissement de réapparition",
+        "Soupape",
+        "Studios de jeux Arrowhead"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "hard",
+      "type": "matching",
+      "text": "Match each studio to its home country.",
+      "textFr": "Associez chaque studio à son pays d’origine.",
+      "options": [
+        "Larian Studios",
+        "CD Projekt Red",
+        "Remedy Entertainment",
+        "Team Cherry"
+      ],
+      "matches": [
+        "Belgium",
+        "Poland",
+        "Finland",
+        "Australia"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "studios",
+        "matching"
+      ],
+      "optionsFr": [
+        "Studios Larian",
+        "CD Projet Rouge",
+        "Remède Divertissement",
+        "Équipe Cerise"
+      ],
+      "matchesFr": [
+        "Belgique",
+        "Pologne",
+        "Finlande",
+        "Australie"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "easy",
+      "type": "closest_to",
+      "text": "In what year did Grand Theft Auto V first release?",
+      "textFr": "En quelle année Grand Theft Auto V est-il sorti pour la première fois ?",
+      "correct": "2013",
+      "rangeMin": 2005,
+      "rangeMax": 2022,
+      "tags": [
+        "gaming",
+        "modern",
+        "gta",
+        "closest"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "easy",
+      "type": "closest_to",
+      "text": "In what year did the Nintendo Switch launch?",
+      "textFr": "En quelle année la Nintendo Switch est-elle sortie ?",
+      "correct": "2017",
+      "rangeMin": 2010,
+      "rangeMax": 2024,
+      "tags": [
+        "gaming",
+        "modern",
+        "nintendo",
+        "closest"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "In what year was Elden Ring released?",
+      "textFr": "En quelle année Elden Ring est-il sorti ?",
+      "correct": "2022",
+      "rangeMin": 2015,
+      "rangeMax": 2026,
+      "tags": [
+        "gaming",
+        "modern",
+        "elden-ring",
+        "closest"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "In what year did Minecraft officially launch its full 1.0 version?",
+      "textFr": "En quelle année la version 1.0 complète de Minecraft est-elle sortie ?",
+      "correct": "2011",
+      "rangeMin": 2005,
+      "rangeMax": 2020,
+      "tags": [
+        "gaming",
+        "modern",
+        "minecraft",
+        "closest"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "hard",
+      "type": "closest_to",
+      "text": "How many shrines are there to complete in Breath of the Wild (base game)?",
+      "textFr": "Combien de sanctuaires peut-on compléter dans le jeu de base Breath of the Wild ?",
+      "correct": "120",
+      "rangeMin": 50,
+      "rangeMax": 200,
+      "tags": [
+        "gaming",
+        "modern",
+        "zelda",
+        "closest"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "easy",
+      "type": "geo",
+      "text": "Where is Stockholm, home to Minecraft studio Mojang?",
+      "textFr": "Où se trouve Stockholm, où est basé le studio Mojang (Minecraft) ?",
+      "geo": {
+        "lat": 59.3293,
+        "lng": 18.0686
+      },
+      "tags": [
+        "gaming",
+        "modern",
+        "minecraft",
+        "map"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Where is Montréal, a major global hub for Ubisoft and indie studios?",
+      "textFr": "Où se trouve Montréal, grand pôle mondial du jeu vidéo (Ubisoft, studios indépendants) ?",
+      "geo": {
+        "lat": 45.5017,
+        "lng": -73.5673
+      },
+      "tags": [
+        "gaming",
+        "modern",
+        "canada",
+        "map"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Where is Warsaw, home to CD Projekt Red (The Witcher, Cyberpunk 2077)?",
+      "textFr": "Où se trouve Varsovie, ville du studio CD Projekt Red (The Witcher, Cyberpunk 2077) ?",
+      "geo": {
+        "lat": 52.2297,
+        "lng": 21.0122
+      },
+      "tags": [
+        "gaming",
+        "modern",
+        "studios",
+        "map"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Identify this tall white-and-black Sony console.",
+      "textFr": "Identifiez cette grande console Sony blanche et noire.",
+      "correct": "PlayStation 5",
+      "incorrect": [
+        "Xbox Series S",
+        "PlayStation 4 Pro",
+        "Steam Machine"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Black_and_white_Playstation_5_base_edition_with_controller.png/960px-Black_and_white_Playstation_5_base_edition_with_controller.png",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "gaming",
+        "modern",
+        "playstation",
+        "consoles"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "soundEffect": "heartbeat",
+      "correctFr": "PlayStation 5",
+      "incorrectFr": [
+        "Xbox Série S",
+        "PlayStation 4 Pro",
+        "Machine à vapeur"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Name this portable PC gaming handheld created by Valve.",
+      "textFr": "Nommez cette console PC portable créée par Valve.",
+      "correct": "Steam Deck",
+      "incorrect": [
+        "Nintendo Switch",
+        "PlayStation Portal",
+        "ROG Ally"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Steam_Deck_%28front%29.png/960px-Steam_Deck_%28front%29.png",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "gaming",
+        "modern",
+        "pc",
+        "handheld"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 4,
+      "correctFr": "Pont à vapeur",
+      "incorrectFr": [
+        "Nintendo Switch",
+        "Portail PlayStation",
+        "Allié ROG"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which Sony console generation is pictured here?",
+      "textFr": "Quelle génération de console Sony est illustrée ici ?",
+      "correct": "PlayStation 4",
+      "incorrect": [
+        "PlayStation 2",
+        "PlayStation 3",
+        "PlayStation 5"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/PS4_consoles_montage.jpg/960px-PS4_consoles_montage.jpg",
+      "tags": [
+        "picture",
+        "gaming",
+        "modern",
+        "playstation",
+        "consoles"
+      ],
+      "correctFr": "PlayStation 4",
+      "incorrectFr": [
+        "PlayStation 2",
+        "PlayStation 3",
+        "PlayStation 5"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Identify this motion-control white Nintendo console.",
+      "textFr": "Identifiez cette console Nintendo blanche à détection de mouvement.",
+      "correct": "Nintendo Wii",
+      "incorrect": [
+        "Wii U",
+        "GameCube",
+        "Xbox 360"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Wii-Console.png/960px-Wii-Console.png",
+      "tags": [
+        "picture",
+        "reveal",
+        "zoom",
+        "gaming",
+        "modern",
+        "nintendo",
+        "consoles"
+      ],
+      "imageReveal": "zoom",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Nintendo Wii",
+      "incorrectFr": [
+        "WiiU",
+        "GameCube",
+        "Xbox360"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Nintendo console introduced the bulky tablet GamePad?",
+      "textFr": "Quelle console Nintendo a introduit la grande manette-tablette GamePad ?",
+      "correct": "Wii U",
+      "incorrect": [
+        "Nintendo Switch",
+        "Wii",
+        "Nintendo DS"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Wii_U_Console_and_Gamepad.png/960px-Wii_U_Console_and_Gamepad.png",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "gaming",
+        "modern",
+        "nintendo",
+        "consoles"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "WiiU",
+      "incorrectFr": [
+        "Nintendo Switch",
+        "Wii",
+        "Nintendo-DS"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Name this best-selling home console of all time.",
+      "textFr": "Nommez la console de salon la plus vendue de tous les temps.",
+      "correct": "PlayStation 2",
+      "incorrect": [
+        "PlayStation 3",
+        "Xbox",
+        "Dreamcast"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Sony_PlayStation_2.png/960px-Sony_PlayStation_2.png",
+      "tags": [
+        "picture",
+        "gaming",
+        "modern",
+        "playstation",
+        "consoles"
+      ],
+      "correctFr": "PlayStation 2",
+      "incorrectFr": [
+        "PlayStation 3",
+        "Xbox",
+        "Dreamcast"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Identify Sony’s first dedicated handheld gaming console.",
+      "textFr": "Identifiez la première console portable dédiée de Sony.",
+      "correct": "PlayStation Portable (PSP)",
+      "incorrect": [
+        "PS Vita",
+        "Nintendo DS",
+        "Game Gear"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/PSP-1000.png/960px-PSP-1000.png",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "gaming",
+        "modern",
+        "playstation",
+        "handheld"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 4,
+      "correctFr": "PlayStation Portable (PSP)",
+      "incorrectFr": [
+        "PSVita",
+        "Nintendo-DS",
+        "Équipement de jeu"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which handheld featured glasses-free stereoscopic 3D?",
+      "textFr": "Quelle console portable proposait la 3D stéréoscopique sans lunettes ?",
+      "correct": "Nintendo 3DS",
+      "incorrect": [
+        "Nintendo DS",
+        "PS Vita",
+        "Game Boy Advance"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Nintendo-3DS-AquaOpen.png/960px-Nintendo-3DS-AquaOpen.png",
+      "tags": [
+        "picture",
+        "gaming",
+        "modern",
+        "nintendo",
+        "handheld"
+      ],
+      "correctFr": "Nintendo 3DS",
+      "incorrectFr": [
+        "Nintendo-DS",
+        "PSVita",
+        "Game Boy Avance"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Name this original 2001 Microsoft console with the oversized \"Duke\" controller.",
+      "textFr": "Nommez cette première console Microsoft de 2001 avec son imposante manette « Duke ».",
+      "correct": "Original Xbox",
+      "incorrect": [
+        "Xbox 360",
+        "Xbox One",
+        "Sega Dreamcast"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Xbox-Console-wDuke-L.png/960px-Xbox-Console-wDuke-L.png",
+      "tags": [
+        "picture",
+        "reveal",
+        "zoom",
+        "gaming",
+        "modern",
+        "xbox",
+        "consoles"
+      ],
+      "imageReveal": "zoom",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Xbox originale",
+      "incorrectFr": [
+        "Xbox360",
+        "Xbox Un",
+        "Sega Dreamcast"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Sony console family (featuring Blu-ray) is pictured here?",
+      "textFr": "Quelle famille de consoles Sony (avec lecteur Blu-ray) est illustrée ici ?",
+      "correct": "PlayStation 3",
+      "incorrect": [
+        "PlayStation 2",
+        "PlayStation 4",
+        "Xbox 360"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/PS3_consoles_montage_HQ.png/960px-PS3_consoles_montage_HQ.png",
+      "tags": [
+        "picture",
+        "gaming",
+        "modern",
+        "playstation",
+        "consoles"
+      ],
+      "correctFr": "PlayStation 3",
+      "incorrectFr": [
+        "PlayStation 2",
+        "PlayStation 4",
+        "Xbox360"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Listen to this peaceful piano track by C418 — which game is it from?",
+      "textFr": "Écoutez ce morceau de piano paisible de C418 — de quel jeu provient-il ?",
+      "correct": "Minecraft",
+      "incorrect": [
+        "Stardew Valley",
+        "Terraria",
+        "Animal Crossing"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=aBkTkxKDduc",
+      "mediaType": "audio",
+      "tags": [
+        "audio",
+        "gaming",
+        "modern",
+        "minecraft"
+      ],
+      "correctFr": "Minecraft",
+      "incorrectFr": [
+        "Vallée des étoiles",
+        "Terrariums",
+        "Traversée d'animaux"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which sci-fi shooter franchise opens with this iconic choral chant?",
+      "textFr": "Quelle franchise de tir de science-fiction s’ouvre sur ce chant choral emblématique ?",
+      "correct": "Halo",
+      "incorrect": [
+        "Destiny",
+        "Mass Effect",
+        "DOOM"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=0jXTBAGv9ZQ",
+      "mediaType": "audio",
+      "tags": [
+        "audio",
+        "gaming",
+        "modern",
+        "xbox",
+        "fps"
+      ],
+      "soundEffect": "drumroll",
+      "correctFr": "Halo",
+      "incorrectFr": [
+        "Destin",
+        "Effet de masse",
+        "CONDAMNATION"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which massive fantasy RPG features this dramatic \"Dragonborn\" theme?",
+      "textFr": "Quel immense RPG de fantasy est célèbre pour ce thème « Dragonborn » ?",
+      "correct": "The Elder Scrolls V: Skyrim",
+      "incorrect": [
+        "The Witcher 3",
+        "Elden Ring",
+        "Dark Souls"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=UsnRQJxanVM",
+      "mediaType": "audio",
+      "tags": [
+        "audio",
+        "gaming",
+        "modern",
+        "rpg"
+      ],
+      "correctFr": "The Elder Scrolls V : Skyrim",
+      "incorrectFr": [
+        "Le sorceleur 3",
+        "Anneau ancien",
+        "Âmes sombres"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which hit indie RPG by Toby Fox is famous for this boss track (\"MEGALOVANIA\")?",
+      "textFr": "Quel RPG indépendant à succès de Toby Fox est célèbre pour « MEGALOVANIA » ?",
+      "correct": "Undertale",
+      "incorrect": [
+        "Hollow Knight",
+        "Celeste",
+        "Hades"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=0FCvzsVlXpQ",
+      "mediaType": "audio",
+      "tags": [
+        "audio",
+        "gaming",
+        "modern",
+        "indie",
+        "rpg"
+      ],
+      "correctFr": "Undertale",
+      "incorrectFr": [
+        "Chevalier creux",
+        "Céleste",
+        "Hadès"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "easy",
+      "type": "geo",
+      "text": "Where is Los Angeles, home to Riot Games (League of Legends, Valorant)?",
+      "textFr": "Où se trouve Los Angeles, siège de Riot Games (League of Legends, Valorant) ?",
+      "geo": {
+        "lat": 34.0315,
+        "lng": -118.456
+      },
+      "tags": [
+        "gaming",
+        "modern",
+        "esports",
+        "map"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Where is Ghent, Belgium — home to Larian Studios (Baldur’s Gate 3)?",
+      "textFr": "Où se trouve Gand, en Belgique — siège de Larian Studios (Baldur’s Gate 3) ?",
+      "geo": {
+        "lat": 51.0543,
+        "lng": 3.7174
+      },
+      "tags": [
+        "gaming",
+        "modern",
+        "studios",
+        "map"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Where is Espoo/Helsinki, Finland — home to Remedy Entertainment (Alan Wake 2)?",
+      "textFr": "Où se trouve Espoo / Helsinki, en Finlande — fief de Remedy Entertainment ?",
+      "geo": {
+        "lat": 60.2055,
+        "lng": 24.6559
+      },
+      "tags": [
+        "gaming",
+        "modern",
+        "studios",
+        "map"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "hard",
+      "type": "geo",
+      "text": "Where is Adelaide, Australia — home to Team Cherry (Hollow Knight)?",
+      "textFr": "Où se trouve Adélaïde, en Australie — ville de Team Cherry (Hollow Knight) ?",
+      "geo": {
+        "lat": -34.9285,
+        "lng": 138.6007
+      },
+      "tags": [
+        "gaming",
+        "modern",
+        "indie",
+        "map"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "hard",
+      "type": "geo",
+      "text": "Where is Cary, North Carolina — headquarters of Epic Games (Fortnite, Unreal Engine)?",
+      "textFr": "Où se trouve Cary, en Caroline du Nord — siège d’Epic Games (Fortnite, Unreal Engine) ?",
+      "geo": {
+        "lat": 35.7915,
+        "lng": -78.7811
+      },
+      "tags": [
+        "gaming",
+        "modern",
+        "studios",
+        "map"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "easy",
+      "type": "ordering",
+      "text": "Put these Xbox home consoles in chronological order of release (oldest first).",
+      "textFr": "Placez ces consoles Xbox en ordre chronologique de sortie (de la plus ancienne à la plus récente).",
+      "options": [
+        "Original Xbox",
+        "Xbox 360",
+        "Xbox One",
+        "Xbox Series X"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "xbox",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Xbox originale",
+        "Xbox360",
+        "Xbox Un",
+        "Xbox Série X"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these massive open-world hits in chronological order of release (oldest first).",
+      "textFr": "Placez ces grands mondes ouverts par ordre chronologique de sortie.",
+      "options": [
+        "Skyrim",
+        "The Witcher 3",
+        "Red Dead Redemption 2",
+        "Cyberpunk 2077"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "rpg",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Bordeciel",
+        "Le sorceleur 3",
+        "Red Dead Rédemption 2",
+        "Cyberpunk 2077"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these modern Zelda games in chronological order of release (oldest first).",
+      "textFr": "Placez ces jeux Zelda modernes par ordre chronologique de sortie.",
+      "options": [
+        "Skyward Sword",
+        "Breath of the Wild",
+        "Tears of the Kingdom",
+        "Echoes of Wisdom"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "zelda",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Épée vers le ciel",
+        "Souffle de la nature",
+        "Les larmes du royaume",
+        "Échos de sagesse"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "hard",
+      "type": "ordering",
+      "text": "Put these Sony first-party games in chronological order of release (oldest first).",
+      "textFr": "Placez ces exclusivités PlayStation par ordre chronologique de sortie.",
+      "options": [
+        "The Last of Us",
+        "Horizon Zero Dawn",
+        "Ghost of Tsushima",
+        "Astro Bot"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "playstation",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Le dernier d'entre nous",
+        "Horizon Zéro Aube",
+        "Le fantôme de Tsushima",
+        "Astro Bot"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "easy",
+      "type": "matching",
+      "text": "Match each modern console to its flagship controller.",
+      "textFr": "Associez chaque console moderne à sa manette emblématique.",
+      "options": [
+        "PlayStation 5",
+        "Nintendo Switch",
+        "Wii",
+        "Wii U"
+      ],
+      "matches": [
+        "DualSense",
+        "Joy-Con",
+        "Wii Remote",
+        "GamePad"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "consoles",
+        "matching"
+      ],
+      "optionsFr": [
+        "PlayStation 5",
+        "Nintendo Switch",
+        "Wii",
+        "WiiU"
+      ],
+      "matchesFr": [
+        "Double sens",
+        "Joy-Con",
+        "Télécommande Wii",
+        "Manette de jeu"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each modern hit to its primary genre.",
+      "textFr": "Associez chaque succès moderne à son genre principal.",
+      "options": [
+        "Valorant",
+        "Stardew Valley",
+        "Baldur’s Gate 3",
+        "Rocket League"
+      ],
+      "matches": [
+        "Tactical FPS",
+        "Farming sim",
+        "Turn-based RPG",
+        "Vehicular soccer"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "matching"
+      ],
+      "optionsFr": [
+        "Valorant",
+        "Vallée des étoiles",
+        "La porte de Baldur 3",
+        "Ligue de fusée"
+      ],
+      "matchesFr": [
+        "FPS tactique",
+        "Simulation agricole",
+        "RPG au tour par tour",
+        "Football en véhicule"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each game to its famous composer.",
+      "textFr": "Associez chaque jeu moderne à son compositeur.",
+      "options": [
+        "Minecraft",
+        "Undertale",
+        "Hades",
+        "Celeste"
+      ],
+      "matches": [
+        "C418",
+        "Toby Fox",
+        "Darren Korb",
+        "Lena Raine"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "music",
+        "matching"
+      ],
+      "optionsFr": [
+        "Minecraft",
+        "Undertale",
+        "Hadès",
+        "Céleste"
+      ],
+      "matchesFr": [
+        "C418",
+        "Toby Renard",
+        "Darren Korb",
+        "Léna Raine"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "hard",
+      "type": "matching",
+      "text": "Match each modern franchise to its in-universe currency or resource.",
+      "textFr": "Associez chaque jeu moderne à sa monnaie ou ressource emblématique.",
+      "options": [
+        "Elden Ring",
+        "Fortnite",
+        "Animal Crossing",
+        "Skyrim"
+      ],
+      "matches": [
+        "Runes",
+        "V-Bucks",
+        "Bells",
+        "Septims"
+      ],
+      "tags": [
+        "gaming",
+        "modern",
+        "matching"
+      ],
+      "optionsFr": [
+        "Anneau ancien",
+        "Fortnite",
+        "Traversée d'animaux",
+        "Bordeciel"
+      ],
+      "matchesFr": [
+        "Runes",
+        "V-Bucks",
+        "Cloches",
+        "Septims"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "easy",
+      "type": "closest_to",
+      "text": "In what year did the PlayStation 5 launch?",
+      "textFr": "En quelle année la PlayStation 5 est-elle sortie ?",
+      "correct": "2020",
+      "rangeMin": 2015,
+      "rangeMax": 2025,
+      "tags": [
+        "gaming",
+        "modern",
+        "playstation",
+        "closest"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "In what year did Fortnite Battle Royale launch?",
+      "textFr": "En quelle année le mode Battle Royale de Fortnite est-il sorti ?",
+      "correct": "2017",
+      "rangeMin": 2012,
+      "rangeMax": 2023,
+      "tags": [
+        "gaming",
+        "modern",
+        "battle-royale",
+        "closest"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "In what year did Valve release the Steam Deck?",
+      "textFr": "En quelle année Valve a-t-il lancé le Steam Deck ?",
+      "correct": "2022",
+      "rangeMin": 2016,
+      "rangeMax": 2026,
+      "tags": [
+        "gaming",
+        "modern",
+        "hardware",
+        "closest"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "In what year was The Witcher 3: Wild Hunt released?",
+      "textFr": "En quelle année The Witcher 3: Wild Hunt est-il sorti ?",
+      "correct": "2015",
+      "rangeMin": 2008,
+      "rangeMax": 2022,
+      "tags": [
+        "gaming",
+        "modern",
+        "rpg",
+        "closest"
+      ]
+    },
+    {
+      "category": "Modern Video Games",
+      "difficulty": "hard",
+      "type": "closest_to",
+      "text": "In what year did Baldur’s Gate 3 exit early access for its full 1.0 launch?",
+      "textFr": "En quelle année Baldur’s Gate 3 est-il sorti en version 1.0 complète ?",
+      "correct": "2023",
+      "rangeMin": 2018,
+      "rangeMax": 2026,
+      "tags": [
+        "gaming",
+        "modern",
+        "rpg",
+        "closest"
+      ]
+    }
+  ]
+}

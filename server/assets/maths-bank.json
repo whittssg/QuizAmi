@@ -1,0 +1,848 @@
+{
+  "source": "Quizz Maths Pack (EN/FR)",
+  "sourceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "questions": [
+    {
+      "category": "Maths",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is 7 × 8?",
+      "textFr": "Combien font 7 × 8 ?",
+      "correct": "56",
+      "incorrect": [
+        "54",
+        "48",
+        "64"
+      ],
+      "tags": [
+        "maths",
+        "arithmetic"
+      ],
+      "correctFr": "56",
+      "incorrectFr": [
+        "54",
+        "48",
+        "64"
+      ]
+    },
+    {
+      "category": "Maths",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "How many sides does a hexagon have?",
+      "textFr": "Combien de côtés possède un hexagone ?",
+      "correct": "6",
+      "incorrect": [
+        "5",
+        "7",
+        "8"
+      ],
+      "tags": [
+        "maths",
+        "geometry"
+      ],
+      "correctFr": "6",
+      "incorrectFr": [
+        "5",
+        "7",
+        "8"
+      ]
+    },
+    {
+      "category": "Maths",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is 100 divided by 4?",
+      "textFr": "Combien font 100 divisé par 4 ?",
+      "correct": "25",
+      "incorrect": [
+        "20",
+        "30",
+        "40"
+      ],
+      "tags": [
+        "maths",
+        "arithmetic"
+      ],
+      "correctFr": "25",
+      "incorrectFr": [
+        "20",
+        "30",
+        "40"
+      ]
+    },
+    {
+      "category": "Maths",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the sum of angles in a triangle?",
+      "textFr": "Quelle est la somme des angles d’un triangle ?",
+      "correct": "180°",
+      "incorrect": [
+        "90°",
+        "270°",
+        "360°"
+      ],
+      "tags": [
+        "maths",
+        "geometry"
+      ],
+      "correctFr": "180°",
+      "incorrectFr": [
+        "90°",
+        "270°",
+        "360°"
+      ]
+    },
+    {
+      "category": "Maths",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the smallest prime number?",
+      "textFr": "Quel est le plus petit nombre premier ?",
+      "correct": "2",
+      "incorrect": [
+        "1",
+        "3",
+        "0"
+      ],
+      "tags": [
+        "maths",
+        "number-theory"
+      ],
+      "correctFr": "2",
+      "incorrectFr": [
+        "1",
+        "3",
+        "0"
+      ]
+    },
+    {
+      "category": "Maths",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is 50% of 80?",
+      "textFr": "Combien font 50 % de 80 ?",
+      "correct": "40",
+      "incorrect": [
+        "20",
+        "30",
+        "45"
+      ],
+      "tags": [
+        "maths",
+        "percentages"
+      ],
+      "correctFr": "40",
+      "incorrectFr": [
+        "20",
+        "30",
+        "45"
+      ]
+    },
+    {
+      "category": "Maths",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "How many millimetres are in a centimetre?",
+      "textFr": "Combien y a-t-il de millimètres dans un centimètre ?",
+      "correct": "10",
+      "incorrect": [
+        "100",
+        "1000",
+        "5"
+      ],
+      "tags": [
+        "maths",
+        "measurement"
+      ],
+      "correctFr": "10",
+      "incorrectFr": [
+        "100",
+        "1000",
+        "5"
+      ]
+    },
+    {
+      "category": "Maths",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is 9² (9 squared)?",
+      "textFr": "Combien font 9² (9 au carré) ?",
+      "correct": "81",
+      "incorrect": [
+        "72",
+        "18",
+        "99"
+      ],
+      "tags": [
+        "maths",
+        "arithmetic"
+      ],
+      "correctFr": "81",
+      "incorrectFr": [
+        "72",
+        "18",
+        "99"
+      ]
+    },
+    {
+      "category": "Maths",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the square root of 144?",
+      "textFr": "Quelle est la racine carrée de 144 ?",
+      "correct": "12",
+      "incorrect": [
+        "11",
+        "13",
+        "14"
+      ],
+      "tags": [
+        "maths",
+        "arithmetic"
+      ],
+      "correctFr": "12",
+      "incorrectFr": [
+        "11",
+        "13",
+        "14"
+      ]
+    },
+    {
+      "category": "Maths",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the value of π (pi) rounded to two decimal places?",
+      "textFr": "Quelle est la valeur de π (pi) arrondie à deux décimales ?",
+      "correct": "3.14",
+      "incorrect": [
+        "3.12",
+        "3.16",
+        "3.41"
+      ],
+      "tags": [
+        "maths",
+        "constants",
+        "geometry"
+      ],
+      "correctFr": "3.14",
+      "incorrectFr": [
+        "3.12",
+        "3.16",
+        "3.41"
+      ]
+    },
+    {
+      "category": "Maths",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "How many sides does a dodecagon have?",
+      "textFr": "Combien de côtés possède un dodécagone ?",
+      "correct": "12",
+      "incorrect": [
+        "10",
+        "11",
+        "14"
+      ],
+      "tags": [
+        "maths",
+        "geometry"
+      ],
+      "correctFr": "12",
+      "incorrectFr": [
+        "10",
+        "11",
+        "14"
+      ]
+    },
+    {
+      "category": "Maths",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the next number in the Fibonacci sequence: 1, 1, 2, 3, 5, 8, ...?",
+      "textFr": "Quel est le nombre suivant dans la suite de Fibonacci : 1, 1, 2, 3, 5, 8, ... ?",
+      "correct": "13",
+      "incorrect": [
+        "11",
+        "12",
+        "15"
+      ],
+      "tags": [
+        "maths",
+        "patterns",
+        "number-theory"
+      ],
+      "correctFr": "13",
+      "incorrectFr": [
+        "11",
+        "12",
+        "15"
+      ]
+    },
+    {
+      "category": "Maths",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is 2⁵ (2 to the power of 5)?",
+      "textFr": "Combien font 2⁵ (2 puissance 5) ?",
+      "correct": "32",
+      "incorrect": [
+        "16",
+        "64",
+        "10"
+      ],
+      "tags": [
+        "maths",
+        "exponents"
+      ],
+      "correctFr": "32",
+      "incorrectFr": [
+        "16",
+        "64",
+        "10"
+      ]
+    },
+    {
+      "category": "Maths",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the interior angle sum of a square/rectangle?",
+      "textFr": "Quelle est la somme des angles intérieurs d’un carré ou rectangle ?",
+      "correct": "360°",
+      "incorrect": [
+        "180°",
+        "270°",
+        "540°"
+      ],
+      "tags": [
+        "maths",
+        "geometry"
+      ],
+      "correctFr": "360°",
+      "incorrectFr": [
+        "180°",
+        "270°",
+        "540°"
+      ]
+    },
+    {
+      "category": "Maths",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "In a right triangle with legs 3 and 4, what is the hypotenuse?",
+      "textFr": "Dans un triangle rectangle de côtés 3 et 4, combien mesure l’hypoténuse ?",
+      "correct": "5",
+      "incorrect": [
+        "6",
+        "7",
+        "8"
+      ],
+      "tags": [
+        "maths",
+        "geometry",
+        "pythagoras"
+      ],
+      "correctFr": "5",
+      "incorrectFr": [
+        "6",
+        "7",
+        "8"
+      ]
+    },
+    {
+      "category": "Maths",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is 5! (5 factorial)?",
+      "textFr": "Combien font 5! (factorielle de 5) ?",
+      "correct": "120",
+      "incorrect": [
+        "60",
+        "24",
+        "720"
+      ],
+      "tags": [
+        "maths",
+        "combinatorics"
+      ],
+      "correctFr": "120",
+      "incorrectFr": [
+        "60",
+        "24",
+        "720"
+      ]
+    },
+    {
+      "category": "Maths",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the only even prime number?",
+      "textFr": "Quel est le seul nombre premier pair ?",
+      "correct": "2",
+      "incorrect": [
+        "4",
+        "0",
+        "6"
+      ],
+      "tags": [
+        "maths",
+        "number-theory"
+      ],
+      "correctFr": "2",
+      "incorrectFr": [
+        "4",
+        "0",
+        "6"
+      ]
+    },
+    {
+      "category": "Maths",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the approximate value of the golden ratio φ (phi)?",
+      "textFr": "Quelle est la valeur approximative du nombre d’or φ (phi) ?",
+      "correct": "1.618",
+      "incorrect": [
+        "1.414",
+        "2.718",
+        "1.732"
+      ],
+      "tags": [
+        "maths",
+        "constants"
+      ],
+      "correctFr": "1.618",
+      "incorrectFr": [
+        "1.414",
+        "2.718",
+        "1.732"
+      ]
+    },
+    {
+      "category": "Maths",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "How many degrees are in one full turn of a circle?",
+      "textFr": "Combien de degrés compte un tour complet de cercle ?",
+      "correct": "360°",
+      "incorrect": [
+        "180°",
+        "400°",
+        "270°"
+      ],
+      "tags": [
+        "maths",
+        "geometry"
+      ],
+      "correctFr": "360°",
+      "incorrectFr": [
+        "180°",
+        "400°",
+        "270°"
+      ]
+    },
+    {
+      "category": "Maths",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the sum of the first 10 positive integers (1 + 2 + ... + 10)?",
+      "textFr": "Quelle est la somme des 10 premiers entiers positifs (1 + 2 + ... + 10) ?",
+      "correct": "55",
+      "incorrect": [
+        "45",
+        "50",
+        "60"
+      ],
+      "tags": [
+        "maths",
+        "series"
+      ],
+      "correctFr": "55",
+      "incorrectFr": [
+        "45",
+        "50",
+        "60"
+      ]
+    },
+    {
+      "category": "Maths",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "A triangle can have two right angles (90°).",
+      "textFr": "Vrai ou faux : Un triangle peut avoir deux angles droits (90°).",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "maths",
+        "geometry"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Maths",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "Zero is an even number.",
+      "textFr": "Vrai ou faux : Zéro est un nombre pair.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "maths",
+        "number-theory"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Maths",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "1 is considered a prime number.",
+      "textFr": "Vrai ou faux : Le nombre 1 est considéré comme un nombre premier.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "maths",
+        "number-theory"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Maths",
+      "difficulty": "hard",
+      "type": "boolean",
+      "text": "The number π (pi) is an irrational number.",
+      "textFr": "Vrai ou faux : Le nombre π (pi) est un nombre irrationnel.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "maths",
+        "constants"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Maths",
+      "difficulty": "easy",
+      "type": "ordering",
+      "text": "Put these fractions in order from smallest to largest.",
+      "textFr": "Placez ces fractions de la plus petite à la plus grande.",
+      "options": [
+        "1/4",
+        "1/3",
+        "1/2",
+        "3/4"
+      ],
+      "tags": [
+        "ordering",
+        "maths",
+        "fractions"
+      ],
+      "optionsFr": [
+        "1/4",
+        "1/3",
+        "1/2",
+        "3/4"
+      ]
+    },
+    {
+      "category": "Maths",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these polygons in order by number of sides (fewest first).",
+      "textFr": "Placez ces polygones du plus petit au plus grand nombre de côtés.",
+      "options": [
+        "Triangle",
+        "Pentagon",
+        "Hexagon",
+        "Octagon"
+      ],
+      "tags": [
+        "ordering",
+        "maths",
+        "geometry"
+      ],
+      "optionsFr": [
+        "Triangle",
+        "Pentagone",
+        "Hexagone",
+        "Octogone"
+      ]
+    },
+    {
+      "category": "Maths",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these metric units in order from smallest to largest.",
+      "textFr": "Placez ces unités métriques de la plus petite à la plus grande.",
+      "options": [
+        "Millimetre",
+        "Centimetre",
+        "Metre",
+        "Kilometre"
+      ],
+      "tags": [
+        "ordering",
+        "maths",
+        "measurement"
+      ],
+      "optionsFr": [
+        "Millimètre",
+        "Centimètre",
+        "Compteur",
+        "Kilomètre"
+      ]
+    },
+    {
+      "category": "Maths",
+      "difficulty": "hard",
+      "type": "ordering",
+      "text": "Put these mathematical constants in order from smallest to largest.",
+      "textFr": "Placez ces constantes mathématiques de la plus petite à la plus grande.",
+      "options": [
+        "√2",
+        "φ",
+        "e",
+        "π"
+      ],
+      "tags": [
+        "ordering",
+        "maths",
+        "constants"
+      ],
+      "optionsFr": [
+        "√2",
+        "φ",
+        "e",
+        "π"
+      ]
+    },
+    {
+      "category": "Maths",
+      "difficulty": "easy",
+      "type": "matching",
+      "text": "Match each polygon to its number of sides.",
+      "textFr": "Associez chaque polygone à son nombre de côtés.",
+      "options": [
+        "Triangle",
+        "Square",
+        "Pentagon",
+        "Hexagon"
+      ],
+      "matches": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "tags": [
+        "matching",
+        "maths",
+        "geometry"
+      ],
+      "optionsFr": [
+        "Triangle",
+        "Carré",
+        "Pentagone",
+        "Hexagone"
+      ],
+      "matchesFr": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "category": "Maths",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each operation to its result.",
+      "textFr": "Associez chaque opération à son résultat.",
+      "options": [
+        "6 × 7",
+        "9 × 9",
+        "12 × 4",
+        "8 × 8"
+      ],
+      "matches": [
+        "42",
+        "81",
+        "48",
+        "64"
+      ],
+      "tags": [
+        "matching",
+        "maths",
+        "arithmetic"
+      ],
+      "optionsFr": [
+        "6 × 7",
+        "9 × 9",
+        "12 × 4",
+        "8 × 8"
+      ],
+      "matchesFr": [
+        "42",
+        "81",
+        "48",
+        "64"
+      ]
+    },
+    {
+      "category": "Maths",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each fraction to its percentage equivalent.",
+      "textFr": "Associez chaque fraction à son pourcentage équivalent.",
+      "options": [
+        "1/4",
+        "1/2",
+        "3/4",
+        "1/5"
+      ],
+      "matches": [
+        "25%",
+        "50%",
+        "75%",
+        "20%"
+      ],
+      "tags": [
+        "matching",
+        "maths",
+        "fractions",
+        "percentages"
+      ],
+      "optionsFr": [
+        "1/4",
+        "1/2",
+        "3/4",
+        "1/5"
+      ],
+      "matchesFr": [
+        "25%",
+        "50%",
+        "75%",
+        "20%"
+      ]
+    },
+    {
+      "category": "Maths",
+      "difficulty": "hard",
+      "type": "matching",
+      "text": "Match each Roman numeral to its value.",
+      "textFr": "Associez chaque chiffre romain à sa valeur.",
+      "options": [
+        "X",
+        "L",
+        "C",
+        "D"
+      ],
+      "matches": [
+        "10",
+        "50",
+        "100",
+        "500"
+      ],
+      "tags": [
+        "matching",
+        "maths",
+        "numerals"
+      ],
+      "optionsFr": [
+        "X",
+        "L",
+        "C",
+        "ré"
+      ],
+      "matchesFr": [
+        "10",
+        "50",
+        "100",
+        "500"
+      ]
+    },
+    {
+      "category": "Maths",
+      "difficulty": "easy",
+      "type": "closest_to",
+      "text": "What is 15 × 12?",
+      "textFr": "Combien font 15 × 12 ?",
+      "correct": "180",
+      "rangeMin": 100,
+      "rangeMax": 260,
+      "tags": [
+        "closest_to",
+        "maths",
+        "arithmetic"
+      ]
+    },
+    {
+      "category": "Maths",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "What is 2¹⁰ (2 to the power of 10)?",
+      "textFr": "Combien font 2¹⁰ (2 puissance 10) ?",
+      "correct": "1024",
+      "rangeMin": 500,
+      "rangeMax": 1500,
+      "tags": [
+        "closest_to",
+        "maths",
+        "exponents"
+      ]
+    },
+    {
+      "category": "Maths",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "How many seconds are in one hour?",
+      "textFr": "Combien de secondes y a-t-il dans une heure ?",
+      "correct": "3600",
+      "rangeMin": 1000,
+      "rangeMax": 6000,
+      "tags": [
+        "closest_to",
+        "maths",
+        "time"
+      ]
+    },
+    {
+      "category": "Maths",
+      "difficulty": "hard",
+      "type": "closest_to",
+      "text": "What is the 12th Fibonacci number (starting 1, 1, 2, 3, ...)?",
+      "textFr": "Quel est le 12e nombre de Fibonacci (en partant de 1, 1, 2, 3, ...) ?",
+      "correct": "144",
+      "rangeMin": 50,
+      "rangeMax": 250,
+      "tags": [
+        "closest_to",
+        "maths",
+        "patterns"
+      ]
+    }
+  ]
+}

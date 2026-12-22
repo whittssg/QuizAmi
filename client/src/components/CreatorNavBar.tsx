@@ -7,7 +7,7 @@ import { useApp } from '../context/AppContext';
 import { useAuth } from '../context/AuthContext';
 
 const navBtn =
-  'rounded-lg px-3 py-1.5 text-sm font-medium text-muted-foreground transition hover:bg-muted hover:text-foreground';
+  'rounded-full px-3.5 py-1.5 text-sm font-bold text-muted-foreground transition-all hover:bg-muted/80 hover:text-foreground';
 
 interface Props {
   basePath: string;
@@ -31,7 +31,11 @@ export default function CreatorNavBar({
   const [menuOpen, setMenuOpen] = useState(false);
 
   const active = (path: string) =>
-    cn(navBtn, location.pathname === path && 'bg-muted text-foreground');
+    cn(
+      navBtn,
+      location.pathname === path &&
+        'bg-secondary text-secondary-foreground shadow-2xs ring-1 ring-primary/15',
+    );
 
   const links = [
     { to: basePath, label: 'Dashboard' },
@@ -49,35 +53,35 @@ export default function CreatorNavBar({
   }
 
   return (
-    <nav className="sticky top-0 z-50 border-b border-border bg-card">
-      <div className="flex min-h-14 items-center gap-2 px-3 sm:px-4">
+    <nav className="sticky top-0 z-50 border-b border-border/60 bg-card/85 shadow-[0_4px_20px_-8px_rgba(15,23,42,0.08)] backdrop-blur-xl">
+      <div className="flex min-h-16 w-full items-center gap-3 px-4 sm:px-8">
         <Link
           to={basePath}
-          className="mr-1 flex min-w-0 items-center gap-1.5 text-lg font-extrabold sm:mr-3 sm:text-xl"
+          className="mr-3 flex min-w-0 items-center gap-2.5 text-lg font-black tracking-tight sm:mr-6 sm:text-xl"
         >
-          <Zap className="size-5 shrink-0 fill-brand text-brand" />
-          {appName ? (
-            <span className="truncate">
-              <span className="bg-gradient-to-br from-brand-strong to-brand bg-clip-text text-transparent">
-                {appName}
-              </span>{' '}
-              <span className="hidden font-normal text-[0.72em] text-muted-foreground opacity-80 sm:inline">
-                by Quizz
-              </span>
-            </span>
-          ) : (
-            <span className="bg-gradient-to-br from-brand-strong to-brand bg-clip-text text-transparent">
-              Quizz
-            </span>
-          )}
+          <span className="flex size-9 shrink-0 items-center justify-center rounded-2xl bg-primary text-primary-foreground shadow-[0_6px_16px_-4px_color-mix(in_oklch,var(--primary),transparent_35%)]">
+            <Zap className="size-4.5 fill-current" />
+          </span>
+          <span className="truncate">{appName || 'QuizAmi'}</span>
         </Link>
 
-        <div className="hidden flex-wrap items-center gap-1 md:flex">
-          {links.map(({ to, label }) => (
-            <Link key={to} to={to} className={active(to)}>
-              {label}
-            </Link>
-          ))}
+        <div className="hidden flex-wrap items-center gap-1.5 md:flex">
+          {links.map(({ to, label }) => {
+            const isNewQuiz = label === '+ New Quiz';
+            return (
+              <Link
+                key={to}
+                to={to}
+                className={
+                  isNewQuiz
+                    ? 'ml-1.5 rounded-full bg-primary px-4 py-1.5 text-sm font-bold text-primary-foreground shadow-[0_4px_14px_-4px_color-mix(in_oklch,var(--primary),transparent_30%)] transition hover:-translate-y-px hover:brightness-108'
+                    : active(to)
+                }
+              >
+                {label}
+              </Link>
+            );
+          })}
         </div>
 
         <div className="flex-1" />

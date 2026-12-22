@@ -1,4 +1,13 @@
-import type { DbQuestion } from './types';
+import type {
+  AmbientEffect,
+  BgStyle,
+  DbQuestion,
+  ImageRevealIntensity,
+  ImageRevealMode,
+  QuestionSoundEffect,
+  SpaceZoomMode,
+  ThemeId,
+} from './types';
 
 /** SQLite may return is_banned as number or string — treat 1 as banned. */
 export function isUserBanned(is_banned: unknown): boolean {
@@ -8,6 +17,104 @@ export function isUserBanned(is_banned: unknown): boolean {
 export function normalizeImageUrl(url?: string | null): string | undefined {
   const trimmed = url?.trim();
   return trimmed || undefined;
+}
+
+const VALID_IMAGE_REVEALS: readonly ImageRevealMode[] = ['blur', 'tiles', 'zoom'];
+
+export function normalizeImageReveal(mode?: string | null): ImageRevealMode | null {
+  if (!mode) return null;
+  return (VALID_IMAGE_REVEALS as readonly string[]).includes(mode)
+    ? (mode as ImageRevealMode)
+    : null;
+}
+
+export function normalizeImageRevealSec(sec?: number | string | null): number | null {
+  if (sec === null || sec === undefined || sec === '') return null;
+  const n = Math.round(Number(sec));
+  if (!Number.isFinite(n) || n <= 0) return null;
+  return Math.max(1, Math.min(120, n));
+}
+
+export function normalizeImageRevealTiles(size?: number | string | null): number | null {
+  const n = Math.round(Number(size));
+  return n === 3 || n === 4 || n === 6 ? n : null;
+}
+
+const VALID_INTENSITIES: readonly ImageRevealIntensity[] = ['light', 'medium', 'intense'];
+
+export function normalizeImageRevealIntensity(
+  intensity?: string | null,
+): ImageRevealIntensity | null {
+  if (!intensity) return null;
+  return (VALID_INTENSITIES as readonly string[]).includes(intensity)
+    ? (intensity as ImageRevealIntensity)
+    : null;
+}
+
+const VALID_SOUND_EFFECTS: readonly QuestionSoundEffect[] = [
+  'heartbeat',
+  'drumroll',
+  'fanfare',
+  'doublePoints',
+  'countdown',
+  'go',
+  'whoosh',
+  'timesUp',
+  'streak',
+  'joker',
+  'extend',
+  'slide',
+  'podiumStep',
+  'award',
+  'pop',
+  'lock',
+  'correct',
+  'wrong',
+];
+
+export function normalizeSoundEffect(effect?: string | null): QuestionSoundEffect | null {
+  if (!effect) return null;
+  return (VALID_SOUND_EFFECTS as readonly string[]).includes(effect)
+    ? (effect as QuestionSoundEffect)
+    : null;
+}
+
+export function normalizeSpaceZoomMode(mode?: string | null): SpaceZoomMode {
+  return mode === 'first_correct' ? 'first_correct' : 'speed';
+}
+
+const VALID_THEMES: readonly ThemeId[] = [
+  'indigo-light',
+  'slate-dark',
+  'olive-light',
+  'sunset',
+  'emerald',
+  'christmas',
+  'halloween',
+  'ocean',
+  'neon',
+  'retro',
+];
+
+export function normalizeThemeId(theme?: string | null): ThemeId | null {
+  if (!theme) return null;
+  return (VALID_THEMES as readonly string[]).includes(theme) ? (theme as ThemeId) : null;
+}
+
+const VALID_BG_STYLES: readonly BgStyle[] = ['solid', 'gradient', 'dots', 'grid'];
+
+export function normalizeBgStyle(style?: string | null): BgStyle | null {
+  if (!style) return null;
+  return (VALID_BG_STYLES as readonly string[]).includes(style) ? (style as BgStyle) : null;
+}
+
+const VALID_AMBIENT_EFFECTS: readonly AmbientEffect[] = ['none', 'snow', 'sparkles', 'embers'];
+
+export function normalizeAmbientEffect(effect?: string | null): AmbientEffect | null {
+  if (!effect) return null;
+  return (VALID_AMBIENT_EFFECTS as readonly string[]).includes(effect)
+    ? (effect as AmbientEffect)
+    : null;
 }
 
 export function normalizeOptionalText(text?: string | null): string | undefined {

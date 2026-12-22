@@ -1,11 +1,21 @@
-import { ArrowRight, Check, GripVertical, Presentation, SkipForward, X } from 'lucide-react';
-import { useState } from 'react';
+import {
+  ArrowRight,
+  Check,
+  GripVertical,
+  Minus,
+  Plus,
+  Presentation,
+  SkipForward,
+  X,
+} from 'lucide-react';
+import { useEffect, useState } from 'react';
 import { type LatLng, MapPicker } from '@/components/GeoMap';
 import { QuadOptionGrid } from '@/components/game/QuadOptionGrid';
 import { QuestionReadingCard } from '@/components/game/QuestionReadingCard';
+import { ReverseSpaceZoomViewer } from '@/components/game/ReverseSpaceZoomViewer';
+import { SpaceZoomViewer } from '@/components/game/SpaceZoomViewer';
 import { TimerBar } from '@/components/game/TimerBar';
 import { IntegerInput } from '@/components/Input';
-import { PageVCenter } from '@/components/layout';
 import { OptionText } from '@/components/OptionText';
 import { QuestionImage } from '@/components/QuestionImage';
 import { QuestionMedia } from '@/components/QuestionMedia';
@@ -90,7 +100,10 @@ export function QuestionScreen({
   const isOpenText = question.questionType === 'open_text';
   const isClosestTo = question.questionType === 'closest_to';
   const isMultiSelect = question.questionType === 'multi_select';
-  const isMultipleChoice = question.questionType === 'multiple_choice';
+  const isMultipleChoice =
+    question.questionType === 'multiple_choice' || question.questionType === 'space_zoom';
+  const isSpaceZoom = question.questionType === 'space_zoom' && !!question.geo && !question.imageUrl;
+  const isReverseSpaceZoom = question.questionType === 'space_zoom' && !!question.imageUrl;
   const isFillBlank = question.questionType === 'fill_blank';
   const isOrdering = question.questionType === 'ordering';
   const isGeo = question.questionType === 'geo';
@@ -112,11 +125,22 @@ export function QuestionScreen({
   const [closestInputIsInteger, setClosestInputIsInteger] = useState(() =>
     Number.isInteger(closestValue),
   );
-  const [selectedLeft, setSelectedLeft] = useState<number | null>(null);
-  const [links, setLinks] = useState<Array<number | null>>(() => question.options.map(() => null));
+  const [rightOrder, setRightOrder] = useState<number[]>(() =>
+    (question.rightOptions ?? []).map((_, i) => i),
+  );
   const reorder = usePointerReorder(
     (from, to) => setOrder((prev) => arrayMove(prev, from, to)),
-    localSubmitted,
+    localSubmitted || !isOrdering,
+  );
+  const matchReorder = usePointerReorder(
+    (from, to) =>
+      setRightOrder((prev) => {
+        if (from === to) return prev;
+        const next = [...prev];
+        [next[from], next[to]] = [next[to], next[from]];
+        return next;
+      }),
+    localSubmitted || !isMatching,
   );
 
   // Reset ephemeral answer state when a new question arrives — the React
@@ -129,8 +153,7 @@ export function QuestionScreen({
     setLocalSubmitted(false);
     setPinPoint(null);
     setClosestInputIsInteger(Number.isInteger(closestValue));
-    setSelectedLeft(null);
-    setLinks(question.options.map(() => null));
+    setRightOrder((question.rightOptions ?? []).map((_, i) => i));
   }
 
   const hasAnswered =
@@ -142,6 +165,10 @@ export function QuestionScreen({
   // Presentation mode: the big screen plays audio/video, but the phone still shows
   // the question and its image so players can read along.
   const showImage = hasQuestionImage(question.imageUrl);
+  const revealMode = question.questionType === 'geo' ? undefined : question.imageReveal;
+  const revealDuration = Math.max(1, question.imageRevealSec ?? question.timeSec);
+  const revealElapsed = Math.max(0, question.timeSec - timeLeft);
+  const revealProgress = reading ? 0 : Math.max(0, Math.min(1, revealElapsed / revealDuration));
   const controllerMedia = controller && !!question.mediaType;
 
   function submitFill() {
@@ -162,28 +189,23 @@ export function QuestionScreen({
     onGeoSubmit(pinPoint.lat, pinPoint.lng);
   }
 
-  function tapLeft(i: number) {
-    if (localSubmitted) return;
-    setSelectedLeft((cur) => (cur === i ? null : i));
-  }
-
-  function tapRight(slot: number) {
-    if (localSubmitted || selectedLeft === null) return;
-    const left = selectedLeft;
-    setLinks((prev) => {
-      const next = [...prev];
-      // Each right slot can serve at most one left item — clear it elsewhere first.
-      for (let i = 0; i < next.length; i++) if (next[i] === slot) next[i] = null;
-      next[left] = slot;
-      return next;
-    });
-    setSelectedLeft(null);
-  }
+  // Auto-submit the player's latest placed pin right before the timer expires so
+  // nobody gets 0 points on mobile just because they didn't hit Submit in time.
+  // biome-ignore lint/correctness/useExhaustiveDependencies: intentionally submits once when timer hits <= 1
+  useEffect(() => {
+    if (!isGeo || reading || localSubmitted || !pinPoint) return;
+    if (timeLeft <= 1 && timeLeft >= 0 && question.timeSec > 2) {
+      setLocalSubmitted(true);
+      onGeoSubmit(pinPoint.lat, pinPoint.lng);
+    }
+  }, [isGeo, reading, localSubmitted, pinPoint, timeLeft, question.timeSec]);
 
   function submitMatching() {
     if (localSubmitted) return;
     setLocalSubmitted(true);
-    onMatchingSubmit(links);
+    // Row i on the left pairs with rightOrder[i] (the right-column slot dragged beside it).
+    const paired: Array<number | null> = question.options.map((_, i) => rightOrder[i] ?? null);
+    onMatchingSubmit(paired);
   }
 
   if (reading) {
@@ -197,41 +219,99 @@ export function QuestionScreen({
   const isChoice = isTrueFalse || isMultipleChoice || isMultiSelect || isPoll;
   if (isChoice && question.mediaType !== 'video') {
     // No image/media: the question takes the free space instead of a blank gap.
-    const hasVisual = question.mediaType ? !controller : showImage;
+    const hasVisual =
+      isSpaceZoom || isReverseSpaceZoom || (question.mediaType ? !controller : showImage);
     const hint = isMultiSelect
       ? 'Select all correct answers'
       : isPoll
         ? 'Poll: no right answer, just vote'
         : null;
     return (
-      <div className="q-compact mx-auto max-w-[900px]">
-        <div className="flex shrink-0 items-center gap-3">
-          <span className="question-counter shrink-0" style={{ marginBottom: 0 }}>
+      <div className={cn('q-compact mx-auto max-w-[920px]', !hasVisual && 'q-compact--solo')}>
+        {/* Sleek floating mobile HUD pill */}
+        <div className="flex shrink-0 items-center gap-3 rounded-2xl border border-border/60 bg-[var(--surface2)]/90 px-3.5 py-2 shadow-[0_6px_22px_-8px_rgba(15,23,42,0.12)] backdrop-blur-md">
+          <span className="inline-flex shrink-0 items-center rounded-full bg-secondary px-2.5 py-0.5 text-xs font-extrabold tracking-wide text-secondary-foreground tabular-nums">
             Q{question.questionIndex + 1}/{question.totalQuestions}
           </span>
-          <TimerBar timeLeft={timeLeft} totalSec={question.timeSec} className="flex-1 gap-3" />
+          <TimerBar
+            timeLeft={timeLeft}
+            totalSec={question.timeSec}
+            untimed={question.untimed}
+            className="flex-1 gap-3"
+          />
         </div>
 
         {controllerMedia && (
-          <p className="inline-flex shrink-0 items-center justify-center gap-1.5 text-sm font-semibold text-muted-foreground">
+          <p className="inline-flex shrink-0 items-center justify-center gap-1.5 self-center rounded-full bg-secondary/75 px-3.5 py-1 text-xs font-bold text-secondary-foreground">
             <Presentation className="size-4" /> Listen / watch on the big screen
           </p>
         )}
-        {showQuestionText && (
-          <div className={cn('q-compact-text', !hasVisual && 'q-compact-text--solo')}>
-            <QuestionText text={question.text} />
-          </div>
-        )}
-        {hint && <p className="shrink-0 text-center text-xs text-[var(--text2)]">{hint}</p>}
 
-        {hasVisual && (
-          <div className="q-compact-media">
-            {question.mediaType ? (
-              <QuestionMedia url={question.mediaUrl} kind={question.mediaType} />
-            ) : (
-              <QuestionImage src={question.imageUrl} className="q-compact-img" />
+        {/* When text-only, center a sleek full-width hero card aligned with the HUD & answer grid */}
+        {!hasVisual ? (
+          <div className="flex min-h-0 flex-1 flex-col items-center justify-center gap-3 py-2">
+            {showQuestionText && (
+              <div className="q-compact-text q-compact-text--solo relative w-full overflow-hidden rounded-[26px] border border-border/60 bg-[var(--surface2)]/95 px-5 py-6 shadow-[0_18px_48px_-16px_rgba(15,23,42,0.16)] backdrop-blur-xl sm:px-8 sm:py-8">
+                <div
+                  aria-hidden
+                  className="pointer-events-none absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-primary/70 via-brand to-primary/70 opacity-85"
+                />
+                <QuestionText text={question.text} />
+              </div>
+            )}
+            {hint && (
+              <p className="rounded-full bg-muted/80 px-3.5 py-1 text-xs font-semibold text-muted-foreground">
+                {hint}
+              </p>
             )}
           </div>
+        ) : (
+          <>
+            {showQuestionText && (
+              <div className="q-compact-text rounded-2xl border border-border/60 bg-[var(--surface2)]/92 px-4 py-2.5 shadow-[0_8px_24px_-10px_rgba(15,23,42,0.12)] backdrop-blur-md sm:px-6 sm:py-3.5">
+                <QuestionText text={question.text} />
+              </div>
+            )}
+            {hint && (
+              <p className="shrink-0 text-center text-xs font-semibold text-muted-foreground">
+                {hint}
+              </p>
+            )}
+            <div className="q-compact-media">
+              {isSpaceZoom && question.geo ? (
+                <SpaceZoomViewer
+                  geo={question.geo}
+                  totalSec={question.timeSec}
+                  timeLeft={timeLeft}
+                  reading={reading}
+                  mode={question.spaceZoomMode}
+                  className="h-full min-h-[180px] w-full"
+                />
+              ) : isReverseSpaceZoom && question.imageUrl ? (
+                <ReverseSpaceZoomViewer
+                  imageUrl={question.imageUrl}
+                  geo={question.geo}
+                  totalSec={question.timeSec}
+                  timeLeft={timeLeft}
+                  reading={reading}
+                  mode={question.spaceZoomMode}
+                  className="h-full min-h-[180px] w-full"
+                />
+              ) : question.mediaType ? (
+                <QuestionMedia url={question.mediaUrl} kind={question.mediaType} />
+              ) : (
+                <QuestionImage
+                  src={question.imageUrl}
+                  className="q-compact-img"
+                  reveal={revealMode}
+                  progress={revealProgress}
+                  gridSize={question.imageRevealTiles}
+                  intensity={question.imageRevealIntensity}
+                  seed={question.questionId}
+                />
+              )}
+            </div>
+          </>
         )}
 
         {(jokersEnabled.pass || jokersEnabled.fiftyFifty) && !hasAnswered && !isPoll && (
@@ -325,89 +405,75 @@ export function QuestionScreen({
     );
   }
 
+  // Non-choice & video questions: compact, silky zero-scroll mobile app layout!
   return (
-    <PageVCenter>
-      <div
-        className={
-          showImage ? 'mx-auto w-full max-w-[min(900px,95vw)]' : 'mx-auto w-full max-w-[700px]'
-        }
-      >
-        <div className="question-header">
-          <div className="question-counter">
-            Question {question.questionIndex + 1} of {question.totalQuestions}
+    <div className="q-compact mx-auto max-w-[920px]">
+      {/* Compact floating HUD pill */}
+      <div className="flex shrink-0 items-center gap-3 rounded-2xl border border-border/60 bg-[var(--surface2)]/90 px-3.5 py-2 shadow-[0_6px_22px_-8px_rgba(15,23,42,0.12)] backdrop-blur-md">
+        <span className="inline-flex shrink-0 items-center rounded-full bg-secondary px-2.5 py-0.5 text-xs font-extrabold tracking-wide text-secondary-foreground tabular-nums">
+          Q{question.questionIndex + 1}/{question.totalQuestions}
+        </span>
+        <TimerBar
+          timeLeft={timeLeft}
+          totalSec={question.timeSec}
+          untimed={question.untimed}
+          className="flex-1 gap-3"
+        />
+        {totalPlayers > 0 && (
+          <span className="hidden shrink-0 rounded-full bg-muted px-2.5 py-0.5 text-xs font-bold text-muted-foreground tabular-nums sm:inline-flex">
+            {answeredCount}/{totalPlayers}
+          </span>
+        )}
+      </div>
+
+      {/* Scrollable middle stage only if content truly overflows very small screens */}
+      <div className="flex min-h-0 flex-1 flex-col gap-2.5 overflow-y-auto pb-1">
+        {showQuestionText && (
+          <div className="q-compact-text shrink-0 rounded-2xl border border-border/60 bg-[var(--surface2)]/92 px-4 py-2.5 shadow-[0_8px_24px_-10px_rgba(15,23,42,0.12)] backdrop-blur-md sm:px-6 sm:py-3.5">
+            <QuestionText text={question.text} />
+            {isClosestTo && (
+              <p className="mt-1 text-xs font-semibold text-muted-foreground">
+                Pick the closest number ({rangeMin}–{rangeMax})
+              </p>
+            )}
+            {isPoll && (
+              <p className="mt-1 text-xs font-semibold text-muted-foreground">
+                Poll: no right answer, just vote
+              </p>
+            )}
+            {isMultiSelect && (
+              <p className="mt-1 text-xs font-semibold text-muted-foreground">
+                Select all correct answers
+              </p>
+            )}
           </div>
-          {controllerMedia ? (
-            <p className="my-2 inline-flex w-full items-center justify-center gap-1.5 text-sm font-semibold text-muted-foreground">
-              <Presentation className="size-4" /> Listen / watch on the big screen
-            </p>
-          ) : question.mediaType ? (
-            <QuestionMedia url={question.mediaUrl} kind={question.mediaType} className="my-3" />
-          ) : (
-            <QuestionImage src={question.imageUrl} className="question-image" />
-          )}
-          {showQuestionText && (
-            <div
-              className="question-text"
-              style={{ marginTop: !controllerMedia && (question.mediaType || showImage) ? 12 : 0 }}
-            >
-              <QuestionText text={question.text} />
+        )}
+
+        {controllerMedia ? (
+          <p className="inline-flex shrink-0 items-center justify-center gap-1.5 self-center rounded-full bg-secondary/75 px-3.5 py-1 text-xs font-bold text-secondary-foreground">
+            <Presentation className="size-4" /> Listen / watch on the big screen
+          </p>
+        ) : question.mediaType ? (
+          <QuestionMedia url={question.mediaUrl} kind={question.mediaType} className="shrink-0" />
+        ) : (
+          showImage && (
+            <div className="flex max-h-[24dvh] shrink-0 items-center justify-center overflow-hidden rounded-2xl">
+              <QuestionImage
+                src={question.imageUrl}
+                className="max-h-[24dvh] w-auto rounded-2xl object-contain"
+                reveal={revealMode}
+                progress={revealProgress}
+                gridSize={question.imageRevealTiles}
+                intensity={question.imageRevealIntensity}
+                seed={question.questionId}
+              />
             </div>
-          )}
-          {isClosestTo && (
-            <p
-              style={{
-                fontSize: '0.8rem',
-                color: 'var(--text2)',
-                margin: '4px 0 0',
-                textAlign: 'center',
-              }}
-            >
-              Pick the closest number ({rangeMin}–{rangeMax})
-            </p>
-          )}
-          {isPoll && (
-            <p
-              style={{
-                fontSize: '0.8rem',
-                color: 'var(--text2)',
-                margin: '4px 0 0',
-                textAlign: 'center',
-              }}
-            >
-              Poll: no right answer, just vote
-            </p>
-          )}
-          {isMultiSelect && (
-            <p
-              style={{
-                fontSize: '0.8rem',
-                color: 'var(--text2)',
-                margin: '4px 0 0',
-                textAlign: 'center',
-              }}
-            >
-              Select all correct answers
-            </p>
-          )}
-          <TimerBar timeLeft={timeLeft} totalSec={question.timeSec} className="mt-4 gap-3" />
-          {/* Answer counter */}
-          {totalPlayers > 0 && (
-            <div className="answer-counter">
-              {answeredCount} / {totalPlayers} answered
-            </div>
-          )}
-        </div>
+          )
+        )}
 
         {/* Joker buttons */}
         {(jokersEnabled.pass || jokersEnabled.fiftyFifty) && !hasAnswered && !isPoll && (
-          <div
-            style={{
-              display: 'flex',
-              gap: 10,
-              padding: '0 20px 4px',
-              justifyContent: 'flex-end',
-            }}
-          >
+          <div className="flex shrink-0 justify-end gap-2">
             {jokersEnabled.pass && (
               <Button
                 type="button"
@@ -460,16 +526,8 @@ export function QuestionScreen({
             onSelect={onAnswer}
           />
         ) : isClosestTo ? (
-          <div style={{ padding: '20px' }}>
-            <div
-              className="option-stagger"
-              style={{
-                background: 'var(--surface2)',
-                border: '1px solid var(--border)',
-                borderRadius: 'var(--radius)',
-                padding: '20px',
-              }}
-            >
+          <div className="my-auto w-full">
+            <div className="option-stagger rounded-3xl border border-border/60 bg-[var(--surface2)]/95 p-4 shadow-[0_14px_36px_-14px_rgba(15,23,42,0.14)] backdrop-blur-md sm:p-6">
               {(() => {
                 const outOfRange =
                   !closestInputIsInteger ||
@@ -484,30 +542,93 @@ export function QuestionScreen({
                     >
                       Your answer — whole number between {rangeMin} and {rangeMax}
                     </label>
-                    <IntegerInput
-                      id="closest-answer"
-                      min={rangeMin}
-                      max={rangeMax}
-                      value={closestValue}
-                      randomOnInvalid
-                      disabled={closestSubmitted}
-                      aria-invalid={outOfRange}
-                      onValueChange={onClosestChange}
-                      onValidityChange={setClosestInputIsInteger}
-                      onKeyDown={(e) => {
-                        if (e.key === 'Enter' && !closestSubmitted && !outOfRange) {
-                          onClosestSubmit();
+                    <div className="mb-3 flex items-center gap-2">
+                      <Button
+                        type="button"
+                        variant="outline"
+                        size="icon-lg"
+                        aria-label="Decrease answer"
+                        disabled={closestSubmitted || closestValue <= rangeMin}
+                        onClick={() =>
+                          onClosestChange(
+                            Math.max(
+                              rangeMin,
+                              (Number.isInteger(closestValue) ? closestValue : rangeMin) - 1,
+                            ),
+                          )
                         }
-                      }}
-                      className="mb-2 text-center text-lg"
-                    />
-                    <p
-                      className={`mb-3 text-sm ${outOfRange ? 'text-destructive' : 'text-muted-foreground'}`}
-                    >
-                      {outOfRange
-                        ? `Enter a whole number from ${rangeMin} to ${rangeMax}.`
-                        : `Range: ${rangeMin} – ${rangeMax}`}
-                    </p>
+                        className="shrink-0 rounded-xl border-solid"
+                      >
+                        <Minus className="size-5" />
+                      </Button>
+                      <div className="min-w-0 flex-1">
+                        <IntegerInput
+                          id="closest-answer"
+                          min={rangeMin}
+                          max={rangeMax}
+                          value={closestValue}
+                          randomOnInvalid
+                          disabled={closestSubmitted}
+                          aria-invalid={outOfRange}
+                          onValueChange={onClosestChange}
+                          onValidityChange={setClosestInputIsInteger}
+                          onKeyDown={(e) => {
+                            if (e.key === 'Enter' && !closestSubmitted && !outOfRange) {
+                              onClosestSubmit();
+                            }
+                          }}
+                          noMargin
+                          className="h-11 text-center font-mono text-xl font-bold"
+                        />
+                      </div>
+                      <Button
+                        type="button"
+                        variant="outline"
+                        size="icon-lg"
+                        aria-label="Increase answer"
+                        disabled={closestSubmitted || closestValue >= rangeMax}
+                        onClick={() =>
+                          onClosestChange(
+                            Math.min(
+                              rangeMax,
+                              (Number.isInteger(closestValue) ? closestValue : rangeMin) + 1,
+                            ),
+                          )
+                        }
+                        className="shrink-0 rounded-xl border-solid"
+                      >
+                        <Plus className="size-5" />
+                      </Button>
+                    </div>
+                    <div className="mb-3">
+                      <input
+                        type="range"
+                        min={rangeMin}
+                        max={rangeMax}
+                        step={1}
+                        disabled={closestSubmitted}
+                        value={
+                          Number.isInteger(closestValue)
+                            ? Math.min(rangeMax, Math.max(rangeMin, closestValue))
+                            : Math.round((rangeMin + rangeMax) / 2)
+                        }
+                        onChange={(e) => {
+                          setClosestInputIsInteger(true);
+                          onClosestChange(Number(e.target.value));
+                        }}
+                        aria-label="Slide to choose number"
+                        className="h-2.5 w-full cursor-pointer appearance-none rounded-full bg-secondary accent-primary disabled:cursor-default disabled:opacity-50"
+                      />
+                      <div className="mt-1 flex justify-between font-mono text-xs text-muted-foreground tabular-nums">
+                        <span>{rangeMin}</span>
+                        <span>{rangeMax}</span>
+                      </div>
+                    </div>
+                    {outOfRange && (
+                      <p className="mb-3 text-sm text-destructive">
+                        Enter a whole number from {rangeMin} to {rangeMax}.
+                      </p>
+                    )}
                     <Button
                       type="button"
                       variant="default"
@@ -530,16 +651,8 @@ export function QuestionScreen({
             </div>
           </div>
         ) : isOpenText ? (
-          <div style={{ padding: '20px' }}>
-            <div
-              className="option-stagger"
-              style={{
-                background: 'var(--surface2)',
-                border: '1px solid var(--border)',
-                borderRadius: 'var(--radius)',
-                padding: '20px',
-              }}
-            >
+          <div className="my-auto w-full">
+            <div className="option-stagger rounded-3xl border border-border/60 bg-[var(--surface2)]/95 p-4 shadow-[0_14px_36px_-14px_rgba(15,23,42,0.14)] backdrop-blur-md sm:p-6">
               <label
                 htmlFor="open-text-answer"
                 style={{
@@ -608,16 +721,8 @@ export function QuestionScreen({
             </Button>
           </div>
         ) : isFillBlank ? (
-          <div className="p-5">
-            <div
-              className="option-stagger"
-              style={{
-                background: 'var(--surface2)',
-                border: '1px solid var(--border)',
-                borderRadius: 'var(--radius)',
-                padding: '20px',
-              }}
-            >
+          <div className="my-auto w-full">
+            <div className="option-stagger rounded-3xl border border-border/60 bg-[var(--surface2)]/95 p-4 shadow-[0_14px_36px_-14px_rgba(15,23,42,0.14)] backdrop-blur-md sm:p-6">
               <p className="text-[1.05rem] leading-loose">
                 {question.text.split(/_{3,}/).map((frag, fi) => (
                   // biome-ignore lint/suspicious/noArrayIndexKey: fragments are positional
@@ -662,10 +767,9 @@ export function QuestionScreen({
             </div>
           </div>
         ) : isOrdering ? (
-          <div className="p-5">
-            <p className="mb-2 text-center text-sm" style={{ color: 'var(--text2)' }}>
-              Drag (or focus a handle and use the arrow keys) to arrange the items into the correct
-              order
+          <div className="flex flex-1 flex-col justify-center gap-2.5">
+            <p className="text-center text-xs font-semibold text-muted-foreground">
+              Drag to arrange items in the right order
             </p>
             <div
               className={cn(
@@ -679,10 +783,10 @@ export function QuestionScreen({
                   key={optIdx}
                   style={reorder.dragStyle(pos)}
                   className={cn(
-                    'flex items-center gap-2 rounded-lg border bg-[var(--surface2)] p-3',
+                    'flex items-center gap-2.5 rounded-2xl border bg-[var(--surface2)]/95 px-3 py-2.5 shadow-xs',
                     reorder.dragPos === pos
                       ? 'scale-[1.02] cursor-grabbing border-primary shadow-2xl ring-2 ring-primary'
-                      : 'border-border transition-transform',
+                      : 'border-border/70 transition-transform',
                     reorder.dragPos !== null && reorder.dragPos !== pos && 'opacity-60',
                   )}
                 >
@@ -725,105 +829,119 @@ export function QuestionScreen({
             </Button>
           </div>
         ) : isGeo ? (
-          <div className="p-5">
-            <p className="mb-2 text-center text-sm" style={{ color: 'var(--text2)' }}>
-              Drop your pin on the map — closest to the real spot wins
+          <div className="flex min-h-0 flex-1 flex-col gap-2">
+            <p className="shrink-0 text-center text-xs font-semibold text-muted-foreground">
+              {localSubmitted
+                ? 'Location locked in!'
+                : pinPoint
+                  ? 'Tap ✓ to lock in — or move your pin (auto-submits at 0s)'
+                  : 'Tap the map to drop your pin'}
             </p>
-            <MapPicker
-              value={pinPoint}
-              onChange={localSubmitted ? () => {} : setPinPoint}
-              height="52vh"
-            />
-            <Button
-              type="button"
-              variant="default"
-              size="lg"
-              className="mt-4 w-full"
-              onClick={submitGeo}
-              disabled={localSubmitted || !pinPoint}
-            >
-              {localSubmitted ? (
-                'Submitted!'
-              ) : pinPoint ? (
-                <span className="inline-flex items-center gap-1.5">
-                  Submit pin <ArrowRight className="size-4" />
-                </span>
-              ) : (
-                'Tap the map to place your pin'
-              )}
-            </Button>
+            <div className="relative min-h-[240px] flex-1 overflow-hidden rounded-2xl border border-border/60 shadow-md">
+              <MapPicker
+                value={pinPoint}
+                onChange={localSubmitted ? () => {} : setPinPoint}
+                height="100%"
+              />
+              {/* Floating confirm check button (bottom-right, above Leaflet layers) */}
+              <button
+                type="button"
+                onClick={submitGeo}
+                disabled={localSubmitted || !pinPoint}
+                aria-label={
+                  localSubmitted
+                    ? 'Location submitted'
+                    : pinPoint
+                      ? 'Confirm and lock in location'
+                      : 'Place a pin first'
+                }
+                title={
+                  localSubmitted
+                    ? 'Location locked in'
+                    : pinPoint
+                      ? 'Lock in this location'
+                      : 'Tap the map to place a pin'
+                }
+                className={cn(
+                  'absolute right-3 bottom-3 z-[1000] flex size-14 cursor-pointer items-center justify-center rounded-full shadow-xl transition-all duration-150 focus:outline-none',
+                  localSubmitted
+                    ? 'cursor-default bg-emerald-700 text-white ring-4 ring-white/80 opacity-95'
+                    : pinPoint
+                      ? 'bg-emerald-500 text-white ring-4 ring-white/90 hover:scale-105 hover:bg-emerald-600 active:scale-95'
+                      : 'cursor-not-allowed bg-black/45 text-white/60 ring-2 ring-white/40 backdrop-blur-xs',
+                )}
+              >
+                <Check className="size-7 stroke-[2.75]" />
+              </button>
+            </div>
           </div>
         ) : isMatching ? (
-          <div className="p-5">
-            <p className="mb-3 text-center text-sm" style={{ color: 'var(--text2)' }}>
-              Tap a left item, then tap its match on the right
+          <div className="flex flex-1 flex-col justify-center gap-2.5">
+            <p className="text-center text-xs font-semibold text-muted-foreground">
+              Drag the right column to match each item on the left
             </p>
-            <div className="grid grid-cols-2 gap-3">
+            <div className="grid grid-cols-[1fr_auto_1fr] items-stretch gap-2">
+              {/* Fixed Left Column */}
               <div className="flex flex-col gap-2">
-                {question.options.map((left, i) => {
-                  const linkedSlot = links[i];
-                  const isSelected = selectedLeft === i;
-                  return (
-                    <button
-                      // biome-ignore lint/suspicious/noArrayIndexKey: left items may repeat text
-                      key={`left-${i}`}
-                      type="button"
-                      disabled={localSubmitted}
-                      onClick={() => tapLeft(i)}
-                      className={cn(
-                        'flex items-center gap-2 rounded-lg border p-3 text-left transition-all disabled:cursor-default',
-                        isSelected
-                          ? 'border-primary ring-2 ring-primary'
-                          : linkedSlot !== null
-                            ? 'border-transparent text-white'
-                            : 'border-border bg-[var(--surface2)]',
-                      )}
-                      style={
-                        linkedSlot !== null && !isSelected
-                          ? { background: quadColor(i) }
-                          : undefined
-                      }
-                    >
-                      <span
-                        className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-[0.8rem] font-extrabold text-white"
-                        style={{ background: quadColor(i) }}
-                      >
-                        {i + 1}
-                      </span>
-                      <span className="flex-1">
-                        <OptionText value={left} imgClassName="option-img-sm" />
-                      </span>
-                    </button>
-                  );
-                })}
+                {question.options.map((left, i) => (
+                  <div
+                    // biome-ignore lint/suspicious/noArrayIndexKey: left items may repeat text
+                    key={`left-${i}`}
+                    className="flex h-[56px] items-center gap-2 rounded-2xl border px-2.5 py-1.5 text-left text-white shadow-xs sm:h-[64px]"
+                    style={{ background: quadColor(i), borderColor: 'transparent' }}
+                  >
+                    <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-white/20 text-[0.75rem] font-extrabold text-white">
+                      {i + 1}
+                    </span>
+                    <span className="min-w-0 flex-1 text-xs leading-snug font-bold sm:text-sm">
+                      <OptionText value={left} imgClassName="option-img-sm" />
+                    </span>
+                  </div>
+                ))}
               </div>
-              <div className="flex flex-col gap-2">
-                {(question.rightOptions ?? []).map((right, slot) => {
-                  const linkedLeft = links.indexOf(slot);
+
+              {/* Center Connectors */}
+              <div className="flex flex-col gap-2" aria-hidden>
+                {question.options.map((_, i) => (
+                  <div
+                    // biome-ignore lint/suspicious/noArrayIndexKey: connector aligns with fixed row i
+                    key={`conn-${i}`}
+                    className="flex h-[56px] items-center justify-center text-muted-foreground sm:h-[64px]"
+                  >
+                    <ArrowRight className="size-4 opacity-70" />
+                  </div>
+                ))}
+              </div>
+
+              {/* Draggable Right Column */}
+              <div
+                className={cn(
+                  'flex flex-col gap-2',
+                  matchReorder.dragPos !== null && 'touch-none select-none',
+                )}
+                {...matchReorder.listProps}
+              >
+                {rightOrder.map((slot, rowIdx) => {
+                  const right = (question.rightOptions ?? [])[slot];
                   return (
-                    <button
-                      // biome-ignore lint/suspicious/noArrayIndexKey: right column is a shuffled, possibly-duplicate list
+                    <div
                       key={`right-${slot}`}
-                      type="button"
-                      disabled={localSubmitted}
-                      onClick={() => tapRight(slot)}
+                      style={matchReorder.dragStyle(rowIdx)}
                       className={cn(
-                        'flex items-center gap-2 rounded-lg border p-3 text-left transition-all disabled:cursor-default',
-                        linkedLeft !== -1
-                          ? 'border-transparent text-white'
-                          : 'border-border bg-[var(--surface2)]',
+                        'flex h-[56px] items-center gap-2 rounded-2xl border border-border/70 bg-[var(--surface2)]/95 px-2.5 py-1.5 text-left shadow-xs transition-all sm:h-[64px]',
+                        !localSubmitted && 'cursor-grab touch-none active:cursor-grabbing',
+                        matchReorder.dragPos === rowIdx &&
+                          'z-10 scale-[1.02] border-primary shadow-lg ring-2 ring-primary/30',
                       )}
-                      style={linkedLeft !== -1 ? { background: quadColor(linkedLeft) } : undefined}
+                      {...(localSubmitted ? {} : matchReorder.handleProps(rowIdx))}
                     >
-                      <span className="flex-1">
-                        <OptionText value={right} imgClassName="option-img-sm" />
+                      <span className="min-w-0 flex-1 text-xs leading-snug font-semibold sm:text-sm">
+                        <OptionText value={right ?? ''} imgClassName="option-img-sm" />
                       </span>
-                      {linkedLeft !== -1 && (
-                        <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-black/20 text-[0.8rem] font-extrabold text-white">
-                          {linkedLeft + 1}
-                        </span>
+                      {!localSubmitted && (
+                        <GripVertical className="size-4 shrink-0 touch-none text-muted-foreground" />
                       )}
-                    </button>
+                    </div>
                   );
                 })}
               </div>
@@ -832,7 +950,7 @@ export function QuestionScreen({
               type="button"
               variant="default"
               size="lg"
-              className="mt-4 w-full"
+              className="mt-1 w-full shrink-0"
               onClick={submitMatching}
               disabled={localSubmitted}
             >
@@ -847,7 +965,6 @@ export function QuestionScreen({
           </div>
         ) : (
           <QuadOptionGrid
-            className="p-5"
             options={question.options}
             selectedIndex={selectedIndex}
             eliminatedIndices={eliminatedIndices}
@@ -855,6 +972,6 @@ export function QuestionScreen({
           />
         )}
       </div>
-    </PageVCenter>
+    </div>
   );
 }

@@ -1,10 +1,13 @@
 import { Maximize, Minimize, WifiOff } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { useParams } from 'react-router-dom';
+import { AmbientEffect } from '@/components/AmbientEffect';
+import { FloatingReactionsOverlay } from '@/components/game/PartyWidgets';
 import { QuestionDisplay } from '@/components/game/QuestionDisplay';
 import { SlideDisplay } from '@/components/game/SlideDisplay';
 import { PageCenter, PageLoading } from '@/components/layout';
 import { MuteToggle } from '@/components/MuteToggle';
+import { useApplyTheme } from '@/hooks/useApplyTheme';
 import { useQuestionClock } from '@/hooks/useQuestionClock';
 import { getSocket, useSocketEvent } from '@/hooks/useSocket';
 import { sound } from '@/lib/sound';
@@ -52,6 +55,7 @@ export default function Screen() {
   const [results, setResults] = useState<QuestionResults | null>(null);
   const [slide, setSlide] = useState<SlidePayload | null>(null);
   const [finalBoard, setFinalBoard] = useState<FinalLeaderboardEntry[]>([]);
+  const [finalAwards, setFinalAwards] = useState<GameEndedPayload['awards']>(undefined);
   const [countdownSec, setCountdownSec] = useState(3);
   const [answeredCount, setAnsweredCount] = useState(0);
   const [totalPlayers, setTotalPlayers] = useState(0);
@@ -61,6 +65,8 @@ export default function Screen() {
   const [isFullscreen, setIsFullscreen] = useState(false);
 
   const questionTimer = useQuestionClock();
+
+  useApplyTheme(info?.quizIntro?.theme, info?.quizIntro?.bgStyle);
 
   useEffect(() => {
     function join() {
@@ -131,7 +137,10 @@ export default function Screen() {
   });
 
   useSocketEvent<QuestionPayload>('game:question', (data) => {
-    if (question?.questionId !== data.questionId) setAnsweredCount(0);
+    if (question?.questionId !== data.questionId) {
+      setAnsweredCount(0);
+      sound.play(data.isDoublePoints ? 'doublePoints' : 'whoosh');
+    }
     setQuestion(data);
     setPhase('question');
     questionTimer.begin(data);
@@ -141,10 +150,14 @@ export default function Screen() {
     setSlide(data);
     setPhase('slide');
     questionTimer.stop();
+    sound.play('slide');
   });
 
   useSocketEvent<{ answeredCount: number; totalPlayers: number }>('game:answer-count', (data) => {
-    setAnsweredCount(data.answeredCount);
+    setAnsweredCount((prev) => {
+      if (data.answeredCount > prev) sound.play('lock');
+      return data.answeredCount;
+    });
     setTotalPlayers(data.totalPlayers);
   });
 
@@ -169,8 +182,33 @@ export default function Screen() {
     });
   });
 
+  // Chill synthesized lobby loop while players join (auto-stops when game starts)
+  useEffect(() => {
+    if (phase === 'lobby' && unlocked) {
+      sound.startLobbyMusic();
+    } else {
+      sound.stopLobbyMusic();
+    }
+    return () => sound.stopLobbyMusic();
+  }, [phase, unlocked]);
+
+  useSocketEvent<{ remainingSec: number }>('game:timer-paused', (data) => {
+    questionTimer.pause(data.remainingSec);
+    sound.play('pause');
+  });
+  useSocketEvent<{ remainingSec: number }>('game:timer-resumed', (data) => {
+    questionTimer.resume(data.remainingSec);
+    sound.play('resume');
+  });
+  useSocketEvent<{ remainingSec: number; paused: boolean }>('game:timer-extended', (data) => {
+    if (data.paused) questionTimer.pause(data.remainingSec);
+    else questionTimer.resume(data.remainingSec);
+    sound.play('extend');
+  });
+
   useSocketEvent<GameEndedPayload>('game:ended', (data) => {
     setFinalBoard(data.leaderboard);
+    setFinalAwards(data.awards);
     setPhase('ended');
     questionTimer.stop();
   });
@@ -187,7 +225,8 @@ export default function Screen() {
   if (!info || phase === 'connecting') return <PageLoading message="Connecting to the game…" />;
 
   return (
-    <div className="screen-stage flex min-h-screen flex-1 flex-col">
+    <div className="screen-stage relative flex min-h-screen flex-1 flex-col">
+      <AmbientEffect effect={info.quizIntro?.ambientEffect} bgImage={info.quizIntro?.bgImage} />
       {phase === 'lobby' && (
         <ScreenLobby
           pin={info.pin}
@@ -221,9 +260,12 @@ export default function Screen() {
         <ScreenEnded
           title={info.quizTitle}
           leaderboard={finalBoard}
+          awards={finalAwards}
           chooseQuizMaker={info.chooseQuizMaker}
         />
       )}
+
+      <FloatingReactionsOverlay />
 
       {/* Corner buttons would sit on the answer tiles while a question is up. */}
       {phase !== 'question' && <MuteToggle className="fixed left-3 bottom-3 z-50" />}

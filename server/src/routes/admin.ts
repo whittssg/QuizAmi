@@ -16,10 +16,19 @@ import type {
   QuizTranslationPayload,
 } from '../types';
 import {
+  normalizeAmbientEffect,
+  normalizeBgStyle,
+  normalizeImageReveal,
+  normalizeImageRevealIntensity,
+  normalizeImageRevealSec,
+  normalizeImageRevealTiles,
   normalizeImageUrl,
   normalizeOptionalText,
   normalizeQuestionMedia,
+  normalizeSoundEffect,
+  normalizeSpaceZoomMode,
   normalizeTags,
+  normalizeThemeId,
   parseQuestionRow,
 } from '../utils';
 
@@ -127,6 +136,9 @@ adminRouter.put('/config', requireSuperAdmin, (req: Request, res: Response) => {
     }
     config.publicUrl = normalized;
   }
+  if (req.body.defaultTheme !== undefined) {
+    config.defaultTheme = normalizeThemeId(req.body.defaultTheme) ?? 'indigo-light';
+  }
   for (const key of allowed) {
     if (req.body[key] !== undefined) {
       (config as unknown as Record<string, unknown>)[key] = req.body[key];
@@ -203,7 +215,7 @@ async function insertQuestion(
 ): Promise<void> {
   const media = normalizeQuestionMedia(q.mediaType, q.mediaUrl);
   await db.run(
-    'INSERT INTO questions (quiz_id, text, options, correct_index, base_score, time_sec, order_index, image_url, question_type, correct_answer, correct_indices, explanation, range_min, range_max, media_url, media_type, blanks, geo, tags, matches) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+    'INSERT INTO questions (quiz_id, text, options, correct_index, base_score, time_sec, order_index, image_url, image_reveal, image_reveal_sec, image_reveal_tiles, image_reveal_intensity, sound_effect, question_type, correct_answer, correct_indices, explanation, range_min, range_max, media_url, media_type, blanks, geo, tags, matches, space_zoom_mode) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
     quizId,
     q.text,
     JSON.stringify(q.options ?? []),
@@ -212,6 +224,16 @@ async function insertQuestion(
     q.timeSec ?? config.questionTimeSec,
     orderIndex,
     normalizeImageUrl(q.imageUrl) ?? null,
+    normalizeImageReveal(q.imageReveal),
+    normalizeImageReveal(q.imageReveal) ? normalizeImageRevealSec(q.imageRevealSec) : null,
+    normalizeImageReveal(q.imageReveal) === 'tiles'
+      ? normalizeImageRevealTiles(q.imageRevealTiles)
+      : null,
+    normalizeImageReveal(q.imageReveal) === 'blur' ||
+      normalizeImageReveal(q.imageReveal) === 'zoom'
+      ? normalizeImageRevealIntensity(q.imageRevealIntensity)
+      : null,
+    normalizeSoundEffect(q.soundEffect),
     q.questionType ?? 'multiple_choice',
     q.correctAnswer ?? null,
     q.correctIndices ? JSON.stringify(q.correctIndices) : null,
@@ -224,6 +246,7 @@ async function insertQuestion(
     q.geo ? JSON.stringify(q.geo) : null,
     normalizeTags(q.tags),
     q.matches ? JSON.stringify(q.matches) : null,
+    q.questionType === 'space_zoom' ? normalizeSpaceZoomMode(q.spaceZoomMode) : null,
   );
 }
 
@@ -299,11 +322,15 @@ adminRouter.post('/quizzes', requireAuth, async (req: Request, res: Response) =>
   await db.run('BEGIN');
   try {
     const quizResult = await db.run(
-      'INSERT INTO quizzes (title, description, cover_image, language, owner_id, owner_kind) VALUES (?, ?, ?, ?, ?, ?)',
+      'INSERT INTO quizzes (title, description, cover_image, language, theme, bg_style, bg_image, ambient_effect, owner_id, owner_kind) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
       body.title,
       body.description ?? '',
       normalizeImageUrl(body.coverImage) ?? null,
       normalizeLanguage(body.language),
+      normalizeThemeId(body.theme),
+      normalizeBgStyle(body.bgStyle),
+      normalizeImageUrl(body.bgImage) ?? null,
+      normalizeAmbientEffect(body.ambientEffect),
       ownerId,
       ownerKind,
     );
@@ -334,11 +361,15 @@ adminRouter.put('/quizzes/:id', requireAuth, async (req: Request, res: Response)
   await db.run('BEGIN');
   try {
     await db.run(
-      'UPDATE quizzes SET title = ?, description = ?, cover_image = ?, language = ? WHERE id = ?',
+      'UPDATE quizzes SET title = ?, description = ?, cover_image = ?, language = ?, theme = ?, bg_style = ?, bg_image = ?, ambient_effect = ? WHERE id = ?',
       body.title,
       body.description ?? '',
       normalizeImageUrl(body.coverImage) ?? null,
       normalizeLanguage(body.language),
+      normalizeThemeId(body.theme),
+      normalizeBgStyle(body.bgStyle),
+      normalizeImageUrl(body.bgImage) ?? null,
+      normalizeAmbientEffect(body.ambientEffect),
       req.params.id,
     );
     await db.run('DELETE FROM questions WHERE quiz_id = ?', req.params.id);

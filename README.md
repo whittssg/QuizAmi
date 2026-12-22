@@ -2,23 +2,32 @@
 
 <img src="client/public/favicon.svg" width="64" height="64" alt="" />
 
-# Quizz
+# QuizAmi
 
-### Live quizzes on any screen. Self-hosted in minutes.
+### Live party trivia on your TV. Everyone plays from their phone.
 
-Put the quiz on a projector or TV. Everyone plays from their phone: no app, no account, just a QR code.
+Put QuizAmi on a living-room TV or projector. Friends, families, and teams join instantly from their phone—no app, no account, just a QR code or PIN.
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-273918)](LICENSE)
-[![Docker image](https://img.shields.io/badge/docker-ghcr.io%2Flawndlwd%2Fquizz-5a5b39?logo=docker&logoColor=white)](https://github.com/Lawndlwd/quizz/pkgs/container/quizz)
-[![GitHub stars](https://img.shields.io/github/stars/Lawndlwd/quizz?style=flat&color=7f8b5b)](https://github.com/Lawndlwd/quizz/stargazers)
+> **Open-Source Fork Notice:** **QuizAmi** is a community fork of [**Lawndlwd/quizz**](https://github.com/Lawndlwd/quizz) by [@Lawndlwd](https://github.com/Lawndlwd/), licensed under MIT. Huge thanks to Lawndlwd for the awesome foundation!
 
-[**Quick start**](#quick-start) · [**Features**](#features) · [**Full demo video**](.github/media/demo.mp4) · [**Generate quizzes with AI**](#generate-quizzes-with-ai)
+[![License: MIT](https://img.shields.io/badge/license-MIT-4338ca)](LICENSE)
+[![Upstream: Lawndlwd/quizz](https://img.shields.io/badge/fork%20of-Lawndlwd%2Fquizz-15803d?logo=github)](https://github.com/Lawndlwd/quizz)
 
-<img src=".github/media/demo.gif" width="100%" alt="Demo: pick questions from the bank, players join by QR code, answer from phones, see results, map pins and the podium" />
+[**Quick start**](#quick-start) · [**What's new in QuizAmi**](#whats-new-in-quizami) · [**Features**](#features) · [**Generate quizzes with AI**](#generate-quizzes-with-ai)
 
 </div>
 
-## Why Quizz
+## What's New in QuizAmi (Fork Highlights)
+
+Built on top of [Lawndlwd/quizz](https://github.com/Lawndlwd/quizz), QuizAmi adds:
+
+- **Full Bilingual Support (English & Québécois French):** 2,000+ curated bilingual questions across Geography, Québec, Canada, Music/Audio, Health, Science, Brands, Movies/TV, Sports, and more.
+- **3D WebGL Space Zoom & Reverse Space Zoom:** Powered by Three.js with local 2K NASA/Hubble textures—plunge from orbit straight into cities (with Esri satellite imagery & regional pull-back) or blast off from Earth to planets, stations, and galaxies.
+- **Modern Game-Night UI & 10 Live Themes:** Indigo, Slate Dark, Olive, Sunset, Emerald, Ocean, Christmas, Halloween, Party Neon, and Retro—applied across TV, phones, Quiz Studio, and theme-native answer reveals.
+- **Party Mode & Host Controls:** Pause / Resume & `+10s` mid-question, Pure Knowledge (no-timer) mode, auto-play audio clips, lobby background music, floating emoji reactions (`😂 🔥 😱 👏`), sound cues, results callouts (*Fastest*, *Hot Streak*, *Biggest Climb*), and final podium superlative awards.
+- **Smoother Mobile Gameplay:** Drag-and-swap Match Pairs, floating check button for Geo Map pins, mobile stepper controls for Closest Number, and resilient auto-rejoin on reconnect.
+
+## Why QuizAmi
 
 | | |
 |---|---|

@@ -1,11 +1,17 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 
-/** Countdown timer that does not restart when seconds tick — only when `start`/`reset` is called. */
+/**
+ * Wall-clock countdown timer anchored to `Date.now()` so mobile browsers
+ * (which throttle/delay `setInterval` ticks during image reveals or tab
+ * switches) stay locked in sync with the host and big screen.
+ */
 export function useCountdown(initialSeconds = 0) {
   const [seconds, setSeconds] = useState(initialSeconds);
   const intervalRef = useRef<ReturnType<typeof setInterval> | null>(null);
+  const endAtRef = useRef<number | null>(null);
 
   const stop = useCallback(() => {
+    endAtRef.current = null;
     if (intervalRef.current) {
       clearInterval(intervalRef.current);
       intervalRef.current = null;
@@ -15,21 +21,24 @@ export function useCountdown(initialSeconds = 0) {
   const start = useCallback(
     (from?: number) => {
       stop();
-      if (from !== undefined) setSeconds(from);
+      const total = from ?? initialSeconds;
+      setSeconds(total);
+      if (total <= 0) return;
+      endAtRef.current = Date.now() + total * 1000;
       intervalRef.current = setInterval(() => {
-        setSeconds((t) => {
-          if (t <= 1) {
-            if (intervalRef.current) {
-              clearInterval(intervalRef.current);
-              intervalRef.current = null;
-            }
-            return 0;
+        if (endAtRef.current === null) return;
+        const remaining = Math.max(0, Math.ceil((endAtRef.current - Date.now()) / 1000));
+        setSeconds(remaining);
+        if (remaining <= 0) {
+          endAtRef.current = null;
+          if (intervalRef.current) {
+            clearInterval(intervalRef.current);
+            intervalRef.current = null;
           }
-          return t - 1;
-        });
-      }, 1000);
+        }
+      }, 250);
     },
-    [stop],
+    [stop, initialSeconds],
   );
 
   const reset = useCallback(

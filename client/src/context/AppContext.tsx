@@ -1,4 +1,7 @@
-import { createContext, type ReactNode, useContext, useEffect, useState } from 'react';
+import { createContext, type ReactNode, useCallback, useContext, useEffect, useState } from 'react';
+import { sound } from '@/lib/sound';
+import { DEFAULT_THEME_ID, getThemeMeta } from '@/lib/themes';
+import type { ThemeId } from '@/types';
 
 interface AppContextValue {
   appName: string;
@@ -6,6 +9,12 @@ interface AppContextValue {
   allowedDomain: string;
   /** Configured base URL for phones; empty means use the current origin. */
   publicUrl: string;
+  /** Hosting machine's LAN IPv4 address (fallback for QR codes on localhost). */
+  lanIp: string;
+  /** Global default visual theme across the app. */
+  defaultTheme: ThemeId;
+  /** Update the in-memory default theme immediately (e.g. from Admin Settings). */
+  setDefaultTheme: (theme: ThemeId) => void;
   /** Full display string: "Scaleway by ⚡ Quizz" or "⚡ Quizz" */
   displayName: string;
   /** Short brand string: "Scaleway" or "⚡ Quizz" */
@@ -14,13 +23,18 @@ interface AppContextValue {
   configStatus: 'loading' | 'ready' | 'error';
 }
 
+const noop = () => {};
+
 const AppContext = createContext<AppContextValue>({
   appName: '',
   appSubtitle: '',
   allowedDomain: '',
   publicUrl: '',
-  displayName: '⚡ Quizz',
-  brandName: '⚡ Quizz',
+  lanIp: '',
+  defaultTheme: DEFAULT_THEME_ID,
+  setDefaultTheme: noop,
+  displayName: '⚡ QuizAmi',
+  brandName: '⚡ QuizAmi',
   configStatus: 'loading',
 });
 
@@ -29,6 +43,9 @@ function buildDisplay(
   appSubtitle: string,
   allowedDomain: string,
   publicUrl: string,
+  lanIp: string,
+  defaultTheme: ThemeId,
+  setDefaultTheme: (theme: ThemeId) => void,
   configStatus: AppContextValue['configStatus'],
 ): AppContextValue {
   const trimmed = appName.trim();
@@ -37,36 +54,65 @@ function buildDisplay(
     appSubtitle: appSubtitle.trim(),
     allowedDomain: allowedDomain.trim(),
     publicUrl: publicUrl.trim(),
-    displayName: trimmed ? `${trimmed} by ⚡ Quizz` : '⚡ Quizz',
-    brandName: trimmed || '⚡ Quizz',
+    lanIp: lanIp.trim(),
+    defaultTheme,
+    setDefaultTheme,
+    displayName: trimmed ? `${trimmed} by ⚡ QuizAmi` : '⚡ QuizAmi',
+    brandName: trimmed || '⚡ QuizAmi',
     configStatus,
   };
 }
 
 export function AppProvider({ children }: { children: ReactNode }) {
-  const [value, setValue] = useState<AppContextValue>(buildDisplay('', '', '', '', 'loading'));
+  const [defaultTheme, setDefaultThemeState] = useState<ThemeId>(DEFAULT_THEME_ID);
+  const setDefaultTheme = useCallback((theme: ThemeId) => {
+    setDefaultThemeState(theme);
+    document.documentElement.dataset.theme = theme;
+    sound.setSoundPack(getThemeMeta(theme).soundPack);
+  }, []);
+
+  const [value, setValue] = useState<AppContextValue>(() =>
+    buildDisplay('', '', '', '', '', DEFAULT_THEME_ID, setDefaultTheme, 'loading'),
+  );
+
+  useEffect(() => {
+    document.documentElement.dataset.theme = defaultTheme;
+    sound.setSoundPack(getThemeMeta(defaultTheme).soundPack);
+  }, [defaultTheme]);
 
   useEffect(() => {
     let cancelled = false;
-    // Retry a few times: a single failed request used to leave the app thinking
-    // registration was disabled (empty allowedDomain) until a full reload.
     async function load(attempt: number): Promise<void> {
       try {
         const r = await fetch('/api/public', { cache: 'no-store' });
         if (!r.ok) throw new Error(`HTTP ${r.status}`);
-        const { appName, appSubtitle, allowedDomain, publicUrl } = (await r.json()) as {
+        const {
+          appName,
+          appSubtitle,
+          allowedDomain,
+          publicUrl,
+          lanIp,
+          defaultTheme: serverTheme,
+        } = (await r.json()) as {
           appName?: string;
           appSubtitle?: string;
           allowedDomain?: string;
           publicUrl?: string;
+          lanIp?: string;
+          defaultTheme?: ThemeId;
         };
         if (cancelled) return;
+        const resolvedTheme = serverTheme ?? DEFAULT_THEME_ID;
+        setDefaultThemeState(resolvedTheme);
         setValue(
           buildDisplay(
             appName ?? '',
             appSubtitle ?? '',
             allowedDomain ?? '',
             publicUrl ?? '',
+            lanIp ?? '',
+            resolvedTheme,
+            setDefaultTheme,
             'ready',
           ),
         );
@@ -83,7 +129,12 @@ export function AppProvider({ children }: { children: ReactNode }) {
     return () => {
       cancelled = true;
     };
-  }, []);
+  }, [setDefaultTheme]);
+
+  // Keep value.defaultTheme in sync when updated via setDefaultTheme
+  useEffect(() => {
+    setValue((v) => (v.defaultTheme === defaultTheme ? v : { ...v, defaultTheme }));
+  }, [defaultTheme]);
 
   // Keep browser tab title in sync
   useEffect(() => {

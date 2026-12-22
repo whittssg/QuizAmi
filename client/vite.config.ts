@@ -8,6 +8,7 @@ export default defineConfig({
     alias: { '@': path.resolve(__dirname, 'src') },
   },
   server: {
+    host: true,
     port: 5173,
     proxy: {
       '/api': { target: 'http://localhost:3000', changeOrigin: true },
@@ -17,11 +18,11 @@ export default defineConfig({
         ws: true,
         changeOrigin: true,
         // A browser tab closing its socket.io connection makes Vite's ws proxy
-        // write to an already-closed socket → a harmless EPIPE/ECONNRESET that
-        // Vite logs as a scary stack trace. Swallow only those; re-log anything else.
+        // write to an already-closed socket → a harmless EPIPE/ECONNRESET/ECONNABORTED
+        // that Vite logs as a scary stack trace. Swallow only those; re-log anything else.
         configure: (proxy) => {
           const ignore = (err: NodeJS.ErrnoException) =>
-            err?.code === 'EPIPE' || err?.code === 'ECONNRESET';
+            err?.code === 'EPIPE' || err?.code === 'ECONNRESET' || err?.code === 'ECONNABORTED';
           proxy.on('error', (err) => {
             if (!ignore(err as NodeJS.ErrnoException)) console.error('[socket.io proxy]', err);
           });

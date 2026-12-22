@@ -1,14 +1,12 @@
-import { Languages } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
 import { Page, PageCenter } from '@/components/layout';
-import { Button } from '@/components/ui/button';
 import { mapDbQuestionToImport, type QuestionWithKey } from '@/helpers';
 import { DEFAULT_LOCALE } from '@/helpers/locale';
 import CreatorNav from '../../components/CreatorNav';
 import { useAuthFetch } from '../../hooks/useAuthFetch';
 import { useCreatorBase } from '../../hooks/useCreatorBase';
-import type { ImportPayload } from '../../types';
+import type { AmbientEffect, BgStyle, ImportPayload, ThemeId } from '../../types';
 import { QuizStudio } from './components/studio/QuizStudio';
 import { TranslationsDialog } from './components/TranslationsDialog';
 
@@ -27,6 +25,10 @@ export default function EditQuiz() {
   const [description, setDescription] = useState('');
   const [coverImage, setCoverImage] = useState('');
   const [language, setLanguage] = useState(DEFAULT_LOCALE);
+  const [theme, setTheme] = useState<ThemeId | undefined>(undefined);
+  const [bgStyle, setBgStyle] = useState<BgStyle | undefined>(undefined);
+  const [bgImage, setBgImage] = useState('');
+  const [ambientEffect, setAmbientEffect] = useState<AmbientEffect | undefined>(undefined);
   const [questions, setQuestions] = useState<QuestionWithKey[]>([]);
   const [translationsOpen, setTranslationsOpen] = useState(false);
 
@@ -37,6 +39,10 @@ export default function EditQuiz() {
         description: string;
         cover_image?: string | null;
         language?: string | null;
+        theme?: ThemeId | null;
+        bg_style?: BgStyle | null;
+        bg_image?: string | null;
+        ambient_effect?: AmbientEffect | null;
         questions: unknown[];
       }>(`/api/admin/quizzes/${id}`)
       .then(({ ok, data }) => {
@@ -49,6 +55,10 @@ export default function EditQuiz() {
         setDescription(data.description ?? '');
         setCoverImage(data.cover_image ?? '');
         setLanguage(data.language ?? DEFAULT_LOCALE);
+        setTheme(data.theme ?? undefined);
+        setBgStyle(data.bg_style ?? undefined);
+        setBgImage(data.bg_image ?? '');
+        setAmbientEffect(data.ambient_effect ?? undefined);
         setQuestions(
           (data.questions ?? []).map((q) =>
             mapDbQuestionToImport(q as Parameters<typeof mapDbQuestionToImport>[0]),
@@ -93,6 +103,10 @@ export default function EditQuiz() {
         initialDescription={description}
         initialCoverImage={coverImage}
         initialLanguage={language}
+        initialTheme={theme}
+        initialBgStyle={bgStyle}
+        initialBgImage={bgImage}
+        initialAmbientEffect={ambientEffect}
         initialQuestions={questions}
         saving={saving}
         error={error}
@@ -100,12 +114,7 @@ export default function EditQuiz() {
         onSave={handleSave}
         onCancel={() => navigate(basePath)}
         onValidationError={setError}
-        headerExtra={
-          <Button type="button" variant="ghost" size="sm" onClick={() => setTranslationsOpen(true)}>
-            <Languages className="size-4" />
-            <span className="hidden sm:inline">Translations</span>
-          </Button>
-        }
+        onOpenTranslations={() => setTranslationsOpen(true)}
       />
       {id && (
         <TranslationsDialog

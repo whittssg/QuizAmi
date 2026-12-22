@@ -1,0 +1,2154 @@
+{
+  "source": "Quizz USA Pack",
+  "sourceUrl": "https://www.usa.gov",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "questions": [
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the capital city of the United States?",
+      "textFr": "Quelle est la capitale des États-Unis ?",
+      "correct": "Washington, D.C.",
+      "incorrect": [
+        "New York City",
+        "Philadelphia",
+        "Boston"
+      ],
+      "tags": [
+        "usa",
+        "capitals",
+        "geography"
+      ],
+      "correctFr": "Washington, D.C.",
+      "incorrectFr": [
+        "New York",
+        "Philadelphie",
+        "Boston"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "How many states make up the United States?",
+      "textFr": "Combien d’États composent les États-Unis ?",
+      "correct": "50",
+      "incorrect": [
+        "48",
+        "52",
+        "51"
+      ],
+      "tags": [
+        "usa",
+        "states",
+        "geography"
+      ],
+      "correctFr": "50",
+      "incorrectFr": [
+        "48",
+        "52",
+        "51"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which U.S. state is nicknamed \"The Sunshine State\"?",
+      "textFr": "Quel État américain est surnommé « The Sunshine State » (l’État ensoleillé) ?",
+      "correct": "Florida",
+      "incorrect": [
+        "California",
+        "Arizona",
+        "Hawaii"
+      ],
+      "tags": [
+        "usa",
+        "states",
+        "nicknames",
+        "florida"
+      ],
+      "correctFr": "Floride",
+      "incorrectFr": [
+        "Californie",
+        "Arizona",
+        "Hawaï"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "In which city is the Statue of Liberty located?",
+      "textFr": "Dans quelle ville se trouve la statue de la Liberté ?",
+      "correct": "New York City",
+      "incorrect": [
+        "Boston",
+        "Washington, D.C.",
+        "Miami"
+      ],
+      "tags": [
+        "usa",
+        "new-york",
+        "landmarks"
+      ],
+      "correctFr": "New York",
+      "incorrectFr": [
+        "Boston",
+        "Washington, D.C.",
+        "Miami"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which famous bridge connects San Francisco to Marin County?",
+      "textFr": "Quel célèbre pont relie San Francisco au comté de Marin ?",
+      "correct": "Golden Gate Bridge",
+      "incorrect": [
+        "Brooklyn Bridge",
+        "Bay Bridge",
+        "George Washington Bridge"
+      ],
+      "tags": [
+        "usa",
+        "california",
+        "bridges",
+        "landmarks"
+      ],
+      "correctFr": "Pont du Golden Gate",
+      "incorrectFr": [
+        "Pont de Brooklyn",
+        "Pont de la Baie",
+        "Pont George Washington"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the largest U.S. state by land area?",
+      "textFr": "Quel est le plus grand État américain par sa superficie ?",
+      "correct": "Alaska",
+      "incorrect": [
+        "Texas",
+        "California",
+        "Montana"
+      ],
+      "tags": [
+        "usa",
+        "states",
+        "geography",
+        "records"
+      ],
+      "correctFr": "Alaska",
+      "incorrectFr": [
+        "Texas",
+        "Californie",
+        "Montana"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Who was the first President of the United States?",
+      "textFr": "Qui a été le premier président des États-Unis ?",
+      "correct": "George Washington",
+      "incorrect": [
+        "Thomas Jefferson",
+        "John Adams",
+        "Benjamin Franklin"
+      ],
+      "tags": [
+        "usa",
+        "history",
+        "presidents"
+      ],
+      "correctFr": "Georges Washington",
+      "incorrectFr": [
+        "Thomas Jefferson",
+        "John Adams",
+        "Benjamin Franklin"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What U.S. holiday is celebrated on July 4th?",
+      "textFr": "Quelle fête nationale américaine est célébrée le 4 juillet ?",
+      "correct": "Independence Day",
+      "incorrect": [
+        "Memorial Day",
+        "Labor Day",
+        "Thanksgiving"
+      ],
+      "tags": [
+        "usa",
+        "holidays",
+        "culture"
+      ],
+      "correctFr": "Jour de l'Indépendance",
+      "incorrectFr": [
+        "Jour du Souvenir",
+        "Fête du Travail",
+        "Action de grâces"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which city is famous for Hollywood and the film industry?",
+      "textFr": "Quelle ville est célèbre pour Hollywood et l’industrie du cinéma ?",
+      "correct": "Los Angeles",
+      "incorrect": [
+        "San Francisco",
+        "Las Vegas",
+        "Chicago"
+      ],
+      "tags": [
+        "usa",
+        "california",
+        "film",
+        "cities"
+      ],
+      "correctFr": "Los Angeles",
+      "incorrectFr": [
+        "San Francisco",
+        "Las Vegas",
+        "Chicago"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which river is the longest in the United States?",
+      "textFr": "Quel est le plus long fleuve des États-Unis ?",
+      "correct": "Missouri River",
+      "incorrect": [
+        "Mississippi River",
+        "Colorado River",
+        "Rio Grande"
+      ],
+      "tags": [
+        "usa",
+        "geography",
+        "rivers"
+      ],
+      "correctFr": "Rivière Missouri",
+      "incorrectFr": [
+        "Fleuve Mississippi",
+        "Fleuve Colorado",
+        "Rio Grande"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "In which state is the Grand Canyon located?",
+      "textFr": "Dans quel État se trouve le Grand Canyon ?",
+      "correct": "Arizona",
+      "incorrect": [
+        "Utah",
+        "Nevada",
+        "Colorado"
+      ],
+      "tags": [
+        "usa",
+        "nature",
+        "parks",
+        "arizona"
+      ],
+      "correctFr": "Arizona",
+      "incorrectFr": [
+        "Utah",
+        "Nevada",
+        "Colorado"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which U.S. state is the only one made up entirely of islands?",
+      "textFr": "Quel est le seul État américain entièrement composé d’îles ?",
+      "correct": "Hawaii",
+      "incorrect": [
+        "Alaska",
+        "Florida",
+        "Maine"
+      ],
+      "tags": [
+        "usa",
+        "states",
+        "geography",
+        "islands"
+      ],
+      "correctFr": "Hawaï",
+      "incorrectFr": [
+        "Alaska",
+        "Floride",
+        "Maine"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which bird is the national emblem of the United States?",
+      "textFr": "Quel oiseau est l’emblème national des États-Unis ?",
+      "correct": "Bald eagle",
+      "incorrect": [
+        "Golden eagle",
+        "Red-tailed hawk",
+        "Wild turkey"
+      ],
+      "tags": [
+        "usa",
+        "symbols",
+        "wildlife"
+      ],
+      "correctFr": "Pygargue à tête blanche",
+      "incorrectFr": [
+        "Aigle royal",
+        "Faucon à queue rousse",
+        "Dinde sauvage"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the capital of Texas?",
+      "textFr": "Quelle est la capitale du Texas ?",
+      "correct": "Austin",
+      "incorrect": [
+        "Houston",
+        "Dallas",
+        "San Antonio"
+      ],
+      "tags": [
+        "usa",
+        "states",
+        "capitals",
+        "texas"
+      ],
+      "correctFr": "Austin",
+      "incorrectFr": [
+        "Houston",
+        "Dallas",
+        "Saint-Antoine"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the capital of California?",
+      "textFr": "Quelle est la capitale de la Californie ?",
+      "correct": "Sacramento",
+      "incorrect": [
+        "Los Angeles",
+        "San Francisco",
+        "San Diego"
+      ],
+      "tags": [
+        "usa",
+        "states",
+        "capitals",
+        "california"
+      ],
+      "correctFr": "Sacramento",
+      "incorrectFr": [
+        "Los Angeles",
+        "San Francisco",
+        "San Diego"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the capital of New York State?",
+      "textFr": "Quelle est la capitale de l’État de New York ?",
+      "correct": "Albany",
+      "incorrect": [
+        "New York City",
+        "Buffalo",
+        "Syracuse"
+      ],
+      "tags": [
+        "usa",
+        "states",
+        "capitals",
+        "new-york"
+      ],
+      "correctFr": "Albanie",
+      "incorrectFr": [
+        "New York",
+        "Buffle",
+        "Syracuse"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which city is known as \"The Windy City\"?",
+      "textFr": "Quelle ville est surnommée « The Windy City » (la ville des vents) ?",
+      "correct": "Chicago",
+      "incorrect": [
+        "Boston",
+        "Denver",
+        "Seattle"
+      ],
+      "tags": [
+        "usa",
+        "cities",
+        "nicknames",
+        "illinois"
+      ],
+      "correctFr": "Chicago",
+      "incorrectFr": [
+        "Boston",
+        "Denver",
+        "Seattle"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which U.S. city is famous for jazz music and Mardi Gras?",
+      "textFr": "Quelle ville américaine est célèbre pour le jazz et Mardi Gras ?",
+      "correct": "New Orleans",
+      "incorrect": [
+        "Nashville",
+        "Memphis",
+        "Atlanta"
+      ],
+      "tags": [
+        "usa",
+        "culture",
+        "music",
+        "louisiana"
+      ],
+      "correctFr": "La Nouvelle-Orléans",
+      "incorrectFr": [
+        "Nashville",
+        "Memphis",
+        "Atlanta"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which massive monument features four U.S. presidents carved into a mountainside?",
+      "textFr": "Quel monument gigantesque représente quatre présidents américains sculptés dans une montagne ?",
+      "correct": "Mount Rushmore",
+      "incorrect": [
+        "Stone Mountain",
+        "Crazy Horse Memorial",
+        "Liberty Bell"
+      ],
+      "tags": [
+        "usa",
+        "landmarks",
+        "history",
+        "south-dakota"
+      ],
+      "correctFr": "Mont Rushmore",
+      "incorrectFr": [
+        "Montagne de pierre",
+        "Mémorial du Cheval Fou",
+        "Cloche de la Liberté"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which U.S. space agency sent astronauts to the Moon?",
+      "textFr": "Quelle agence spatiale américaine a envoyé des astronautes sur la Lune ?",
+      "correct": "NASA",
+      "incorrect": [
+        "ESA",
+        "FAA",
+        "NOAA"
+      ],
+      "tags": [
+        "usa",
+        "science",
+        "space",
+        "history"
+      ],
+      "correctFr": "NASA",
+      "incorrectFr": [
+        "ESA",
+        "FAA",
+        "NOAA"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the name of the official residence of the U.S. President?",
+      "textFr": "Comment s’appelle la résidence officielle du président des États-Unis ?",
+      "correct": "The White House",
+      "incorrect": [
+        "The Capitol",
+        "Pentagon",
+        "Camp David"
+      ],
+      "tags": [
+        "usa",
+        "politics",
+        "landmarks",
+        "washington"
+      ],
+      "correctFr": "La Maison Blanche",
+      "incorrectFr": [
+        "Le Capitole",
+        "Pentagone",
+        "Camp-David"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which U.S. state is famous for Yellowstone National Park?",
+      "textFr": "Quel État américain abrite la majeure partie du parc national de Yellowstone ?",
+      "correct": "Wyoming",
+      "incorrect": [
+        "Idaho",
+        "Colorado",
+        "Oregon"
+      ],
+      "tags": [
+        "usa",
+        "nature",
+        "parks",
+        "wyoming"
+      ],
+      "correctFr": "Wyoming",
+      "incorrectFr": [
+        "Idaho",
+        "Colorado",
+        "Oregon"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the smallest U.S. state by land area?",
+      "textFr": "Quel est le plus petit État américain par sa superficie ?",
+      "correct": "Rhode Island",
+      "incorrect": [
+        "Delaware",
+        "Connecticut",
+        "Hawaii"
+      ],
+      "tags": [
+        "usa",
+        "states",
+        "geography",
+        "records"
+      ],
+      "correctFr": "Rhode-Île",
+      "incorrectFr": [
+        "Delaware",
+        "Connecticut",
+        "Hawaï"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which city is home to the Space Needle?",
+      "textFr": "Quelle ville abrite la Space Needle ?",
+      "correct": "Seattle",
+      "incorrect": [
+        "Portland",
+        "Denver",
+        "San Jose"
+      ],
+      "tags": [
+        "usa",
+        "cities",
+        "landmarks",
+        "washington-state"
+      ],
+      "correctFr": "Seattle",
+      "incorrectFr": [
+        "Portland",
+        "Denver",
+        "San José"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which sport’s championship game is called the Super Bowl?",
+      "textFr": "De quel sport le match de championnat s’appelle-t-il le Super Bowl ?",
+      "correct": "American football",
+      "incorrect": [
+        "Baseball",
+        "Basketball",
+        "Ice hockey"
+      ],
+      "tags": [
+        "usa",
+        "sports",
+        "culture"
+      ],
+      "correctFr": "Football américain",
+      "incorrectFr": [
+        "Base-ball",
+        "Basket-ball",
+        "Hockey sur glace"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "The United States has 50 stars on its flag.",
+      "textFr": "Vrai ou faux : Le drapeau des États-Unis compte 50 étoiles.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "usa",
+        "flags",
+        "symbols"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "New York City is the capital of New York State.",
+      "textFr": "Vrai ou faux : New York est la capitale de l’État de New York.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "usa",
+        "new-york",
+        "capitals"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "Texas is the largest U.S. state by land area.",
+      "textFr": "Vrai ou faux : Le Texas est le plus grand État américain par sa superficie.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "usa",
+        "texas",
+        "geography"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "geo",
+      "text": "Pin the Statue of Liberty in New York Harbor.",
+      "textFr": "Placez la statue de la Liberté dans le port de New York.",
+      "geo": {
+        "lat": 40.6892,
+        "lng": -74.0445
+      },
+      "tags": [
+        "usa",
+        "new-york",
+        "landmarks",
+        "map"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "geo",
+      "text": "Pin the Golden Gate Bridge in San Francisco.",
+      "textFr": "Placez le pont du Golden Gate à San Francisco.",
+      "geo": {
+        "lat": 37.8199,
+        "lng": -122.4783
+      },
+      "tags": [
+        "usa",
+        "california",
+        "bridges",
+        "map"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "In what year was the U.S. Declaration of Independence adopted?",
+      "textFr": "En quelle année la Déclaration d’indépendance des États-Unis a-t-elle été adoptée ?",
+      "correct": "1776",
+      "incorrect": [
+        "1774",
+        "1783",
+        "1787"
+      ],
+      "tags": [
+        "usa",
+        "history",
+        "independence"
+      ],
+      "correctFr": "1776",
+      "incorrectFr": [
+        "1774",
+        "1783",
+        "1787"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which U.S. president delivered the Gettysburg Address in 1863?",
+      "textFr": "Quel président américain a prononcé le discours de Gettysburg en 1863 ?",
+      "correct": "Abraham Lincoln",
+      "incorrect": [
+        "Ulysses S. Grant",
+        "Andrew Jackson",
+        "James Buchanan"
+      ],
+      "tags": [
+        "usa",
+        "history",
+        "presidents",
+        "civil-war"
+      ],
+      "correctFr": "Abraham Lincoln",
+      "incorrectFr": [
+        "Ulysses S. Grant",
+        "Andrew Jackson",
+        "James Buchanan"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "From which country did the United States purchase Alaska in 1867?",
+      "textFr": "De quel pays les États-Unis ont-ils acheté l’Alaska en 1867 ?",
+      "correct": "Russia",
+      "incorrect": [
+        "Canada",
+        "Great Britain",
+        "Spain"
+      ],
+      "tags": [
+        "usa",
+        "history",
+        "alaska"
+      ],
+      "correctFr": "Russie",
+      "incorrectFr": [
+        "Canada",
+        "Grande-Bretagne",
+        "Espagne"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "From which country did the United States buy the Louisiana Territory in 1803?",
+      "textFr": "De quel pays les États-Unis ont-ils acheté la Louisiane en 1803 ?",
+      "correct": "France",
+      "incorrect": [
+        "Spain",
+        "Great Britain",
+        "Netherlands"
+      ],
+      "tags": [
+        "usa",
+        "history",
+        "louisiana"
+      ],
+      "correctFr": "France",
+      "incorrectFr": [
+        "Espagne",
+        "Grande-Bretagne",
+        "Pays-Bas"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the highest mountain peak in the United States?",
+      "textFr": "Quel est le plus haut sommet des États-Unis ?",
+      "correct": "Denali",
+      "incorrect": [
+        "Mount Whitney",
+        "Mount Rainier",
+        "Pikes Peak"
+      ],
+      "tags": [
+        "usa",
+        "geography",
+        "mountains",
+        "alaska"
+      ],
+      "correctFr": "Denali",
+      "incorrectFr": [
+        "Mont Whitney",
+        "Mont Rainier",
+        "Pic Pikes"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which four states meet at the Four Corners Monument?",
+      "textFr": "Quels quatre États se rencontrent au monument des Four Corners ?",
+      "correct": "Arizona, Colorado, New Mexico, and Utah",
+      "incorrect": [
+        "Arizona, Nevada, Utah, and Colorado",
+        "Utah, Wyoming, Colorado, and New Mexico",
+        "Texas, New Mexico, Colorado, and Oklahoma"
+      ],
+      "tags": [
+        "usa",
+        "geography",
+        "states",
+        "southwest"
+      ],
+      "correctFr": "Arizona, Colorado, Nouveau-Mexique et Utah",
+      "incorrectFr": [
+        "Arizona, Nevada, Utah et Colorado",
+        "Utah, Wyoming, Colorado et Nouveau-Mexique",
+        "Texas, Nouveau-Mexique, Colorado et Oklahoma"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which U.S. state has the most national parks?",
+      "textFr": "Quel État américain compte le plus de parcs nationaux ?",
+      "correct": "California",
+      "incorrect": [
+        "Utah",
+        "Alaska",
+        "Colorado"
+      ],
+      "tags": [
+        "usa",
+        "parks",
+        "nature",
+        "california"
+      ],
+      "correctFr": "Californie",
+      "incorrectFr": [
+        "Utah",
+        "Alaska",
+        "Colorado"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the capital of Illinois?",
+      "textFr": "Quelle est la capitale de l’Illinois ?",
+      "correct": "Springfield",
+      "incorrect": [
+        "Chicago",
+        "Peoria",
+        "Rockford"
+      ],
+      "tags": [
+        "usa",
+        "states",
+        "capitals",
+        "illinois"
+      ],
+      "correctFr": "Springfield",
+      "incorrectFr": [
+        "Chicago",
+        "Péoria",
+        "Rockford"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the capital of Pennsylvania?",
+      "textFr": "Quelle est la capitale de la Pennsylvanie ?",
+      "correct": "Harrisburg",
+      "incorrect": [
+        "Philadelphia",
+        "Pittsburgh",
+        "Allentown"
+      ],
+      "tags": [
+        "usa",
+        "states",
+        "capitals",
+        "pennsylvania"
+      ],
+      "correctFr": "Harrisburg",
+      "incorrectFr": [
+        "Philadelphie",
+        "Pittsburgh",
+        "Allentown"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the capital of Nevada?",
+      "textFr": "Quelle est la capitale du Nevada ?",
+      "correct": "Carson City",
+      "incorrect": [
+        "Las Vegas",
+        "Reno",
+        "Henderson"
+      ],
+      "tags": [
+        "usa",
+        "states",
+        "capitals",
+        "nevada"
+      ],
+      "correctFr": "Ville de Carson",
+      "incorrectFr": [
+        "Las Vegas",
+        "Réno",
+        "Henderson"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which iconic highway runs from Chicago to Santa Monica, California?",
+      "textFr": "Quelle route mythique relie Chicago à Santa Monica en Californie ?",
+      "correct": "Route 66",
+      "incorrect": [
+        "Interstate 95",
+        "Pacific Coast Highway",
+        "Lincoln Highway"
+      ],
+      "tags": [
+        "usa",
+        "transport",
+        "culture",
+        "history"
+      ],
+      "correctFr": "Itinéraire 66",
+      "incorrectFr": [
+        "Interétatique 95",
+        "Autoroute de la côte du Pacifique",
+        "Autoroute Lincoln"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which city is known as the \"Music City\" and home of the Grand Ole Opry?",
+      "textFr": "Quelle ville est surnommée « Music City » et abrite le Grand Ole Opry ?",
+      "correct": "Nashville",
+      "incorrect": [
+        "Memphis",
+        "Austin",
+        "Detroit"
+      ],
+      "tags": [
+        "usa",
+        "music",
+        "tennessee",
+        "cities"
+      ],
+      "correctFr": "Nashville",
+      "incorrectFr": [
+        "Memphis",
+        "Austin",
+        "Détroit"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which U.S. city is nicknamed \"Motor City\" due to its automotive history?",
+      "textFr": "Quelle ville américaine est surnommée « Motor City » pour son industrie automobile ?",
+      "correct": "Detroit",
+      "incorrect": [
+        "Cleveland",
+        "Indianapolis",
+        "Pittsburgh"
+      ],
+      "tags": [
+        "usa",
+        "cities",
+        "industry",
+        "michigan"
+      ],
+      "correctFr": "Détroit",
+      "incorrectFr": [
+        "Cleveland",
+        "Indianapolis",
+        "Pittsburgh"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "In which year did the Apollo 11 mission land the first humans on the Moon?",
+      "textFr": "En quelle année la mission Apollo 11 a-t-elle posé les premiers humains sur la Lune ?",
+      "correct": "1969",
+      "incorrect": [
+        "1967",
+        "1971",
+        "1965"
+      ],
+      "tags": [
+        "usa",
+        "space",
+        "history",
+        "science"
+      ],
+      "correctFr": "1969",
+      "incorrectFr": [
+        "1967",
+        "1971",
+        "1965"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Who was the first person to walk on the Moon?",
+      "textFr": "Qui a été le premier être humain à marcher sur la Lune ?",
+      "correct": "Neil Armstrong",
+      "incorrect": [
+        "Buzz Aldrin",
+        "Michael Collins",
+        "John Glenn"
+      ],
+      "tags": [
+        "usa",
+        "space",
+        "history",
+        "nasa"
+      ],
+      "correctFr": "Neil Armstrong",
+      "incorrectFr": [
+        "Buzz Aldrin",
+        "Michael Collins",
+        "John Glenn"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which famous civil rights leader delivered the \"I Have a Dream\" speech in 1963?",
+      "textFr": "Quel célèbre leader des droits civiques a prononcé le discours « I Have a Dream » en 1963 ?",
+      "correct": "Martin Luther King Jr.",
+      "incorrect": [
+        "Malcolm X",
+        "Rosa Parks",
+        "Thurgood Marshall"
+      ],
+      "tags": [
+        "usa",
+        "history",
+        "civil-rights"
+      ],
+      "correctFr": "Martin Luther King Jr.",
+      "incorrectFr": [
+        "Malcolm X",
+        "Rosa Parks",
+        "Thurgood Marshall"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which country gifted the Statue of Liberty to the United States in 1886?",
+      "textFr": "Quel pays a offert la statue de la Liberté aux États-Unis en 1886 ?",
+      "correct": "France",
+      "incorrect": [
+        "United Kingdom",
+        "Italy",
+        "Spain"
+      ],
+      "tags": [
+        "usa",
+        "history",
+        "new-york",
+        "france"
+      ],
+      "correctFr": "France",
+      "incorrectFr": [
+        "Royaume-Uni",
+        "Italie",
+        "Espagne"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the only Great Lake located entirely within the United States?",
+      "textFr": "Quel est le seul Grand Lac situé entièrement aux États-Unis ?",
+      "correct": "Lake Michigan",
+      "incorrect": [
+        "Lake Superior",
+        "Lake Erie",
+        "Lake Huron"
+      ],
+      "tags": [
+        "usa",
+        "geography",
+        "lakes",
+        "midwest"
+      ],
+      "correctFr": "Lac Michigan",
+      "incorrectFr": [
+        "Lac Supérieur",
+        "Lac Érié",
+        "Lac Huron"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which U.S. state is known as the \"Peach State\"?",
+      "textFr": "Quel État américain est surnommé « The Peach State » (l’État de la pêche) ?",
+      "correct": "Georgia",
+      "incorrect": [
+        "South Carolina",
+        "Alabama",
+        "Virginia"
+      ],
+      "tags": [
+        "usa",
+        "states",
+        "nicknames",
+        "georgia"
+      ],
+      "correctFr": "Géorgie",
+      "incorrectFr": [
+        "Caroline du Sud",
+        "Alabama",
+        "Virginie"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which U.S. state was the last to join the Union in 1959?",
+      "textFr": "Quel État américain a été le dernier à rejoindre l’Union en 1959 ?",
+      "correct": "Hawaii",
+      "incorrect": [
+        "Alaska",
+        "Arizona",
+        "New Mexico"
+      ],
+      "tags": [
+        "usa",
+        "history",
+        "states",
+        "hawaii"
+      ],
+      "correctFr": "Hawaï",
+      "incorrectFr": [
+        "Alaska",
+        "Arizona",
+        "Nouveau Mexique"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the longest mountain range in eastern North America?",
+      "textFr": "Quelle est la plus longue chaîne de montagnes de l’est de l’Amérique du Nord ?",
+      "correct": "Appalachian Mountains",
+      "incorrect": [
+        "Rocky Mountains",
+        "Cascade Range",
+        "Sierra Nevada"
+      ],
+      "tags": [
+        "usa",
+        "geography",
+        "mountains"
+      ],
+      "correctFr": "Appalaches",
+      "incorrectFr": [
+        "Montagnes Rocheuses",
+        "Gamme Cascades",
+        "Sierra Nevada"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which U.S. city is home to the Liberty Bell and Independence Hall?",
+      "textFr": "Quelle ville américaine abrite la Liberty Bell et l’Independence Hall ?",
+      "correct": "Philadelphia",
+      "incorrect": [
+        "Boston",
+        "Baltimore",
+        "Richmond"
+      ],
+      "tags": [
+        "usa",
+        "history",
+        "pennsylvania",
+        "landmarks"
+      ],
+      "correctFr": "Philadelphie",
+      "incorrectFr": [
+        "Boston",
+        "Baltimore",
+        "Richmond"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Who is depicted on the U.S. $100 bill?",
+      "textFr": "Qui figure sur le billet américain de 100 dollars ?",
+      "correct": "Benjamin Franklin",
+      "incorrect": [
+        "Alexander Hamilton",
+        "Andrew Jackson",
+        "Ulysses S. Grant"
+      ],
+      "tags": [
+        "usa",
+        "currency",
+        "history"
+      ],
+      "correctFr": "Benjamin Franklin",
+      "incorrectFr": [
+        "Alexandre Hamilton",
+        "Andrew Jackson",
+        "Ulysses S. Grant"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Who is depicted on the U.S. $10 bill?",
+      "textFr": "Qui figure sur le billet américain de 10 dollars ?",
+      "correct": "Alexander Hamilton",
+      "incorrect": [
+        "Benjamin Franklin",
+        "Thomas Jefferson",
+        "Abraham Lincoln"
+      ],
+      "tags": [
+        "usa",
+        "currency",
+        "history"
+      ],
+      "correctFr": "Alexandre Hamilton",
+      "incorrectFr": [
+        "Benjamin Franklin",
+        "Thomas Jefferson",
+        "Abraham Lincoln"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which U.S. desert is the hottest and driest in North America?",
+      "textFr": "Quel désert américain est le plus chaud et le plus sec d’Amérique du Nord ?",
+      "correct": "Death Valley (Mojave Desert)",
+      "incorrect": [
+        "Sonoran Desert",
+        "Chihuahuan Desert",
+        "Great Basin Desert"
+      ],
+      "tags": [
+        "usa",
+        "geography",
+        "nature",
+        "california"
+      ],
+      "correctFr": "Vallée de la Mort (Désert de Mojave)",
+      "incorrectFr": [
+        "Désert de Sonora",
+        "Désert de Chihuahua",
+        "Désert du Grand Bassin"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which iconic skyscraper in New York City was the tallest building in the world from 1931 to 1970?",
+      "textFr": "Quel gratte-ciel emblématique de New York a été le plus haut bâtiment du monde de 1931 à 1970 ?",
+      "correct": "Empire State Building",
+      "incorrect": [
+        "Chrysler Building",
+        "One World Trade Center",
+        "Flatiron Building"
+      ],
+      "tags": [
+        "usa",
+        "new-york",
+        "architecture",
+        "landmarks"
+      ],
+      "correctFr": "Empire State Building",
+      "incorrectFr": [
+        "Bâtiment Chrysler",
+        "Un centre de commerce mondial",
+        "Bâtiment Flatiron"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which American author wrote \"To Kill a Mockingbird\"?",
+      "textFr": "Quelle autrice américaine a écrit « Ne tirez pas sur l’oiseau moqueur » ?",
+      "correct": "Harper Lee",
+      "incorrect": [
+        "Toni Morrison",
+        "Maya Angelou",
+        "Sylvia Plath"
+      ],
+      "tags": [
+        "usa",
+        "literature",
+        "culture"
+      ],
+      "correctFr": "Harper Lee",
+      "incorrectFr": [
+        "Tony Morrison",
+        "Maya Angélou",
+        "Sylvia Plath"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which famous baseball team plays at Fenway Park in Boston?",
+      "textFr": "Quelle célèbre équipe de baseball joue au Fenway Park de Boston ?",
+      "correct": "Boston Red Sox",
+      "incorrect": [
+        "New York Yankees",
+        "Chicago Cubs",
+        "Los Angeles Dodgers"
+      ],
+      "tags": [
+        "usa",
+        "sports",
+        "baseball",
+        "boston"
+      ],
+      "correctFr": "Red Sox de Boston",
+      "incorrectFr": [
+        "Yankees de New York",
+        "Cubs de Chicago",
+        "Dodgers de Los Angeles"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the capital of Massachusetts?",
+      "textFr": "Quelle est la capitale du Massachusetts ?",
+      "correct": "Boston",
+      "incorrect": [
+        "Cambridge",
+        "Worcester",
+        "Salem"
+      ],
+      "tags": [
+        "usa",
+        "states",
+        "capitals",
+        "massachusetts"
+      ],
+      "correctFr": "Boston",
+      "incorrectFr": [
+        "Cambridge",
+        "Worcester",
+        "Salem"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the capital of Washington State?",
+      "textFr": "Quelle est la capitale de l’État de Washington ?",
+      "correct": "Olympia",
+      "incorrect": [
+        "Seattle",
+        "Tacoma",
+        "Spokane"
+      ],
+      "tags": [
+        "usa",
+        "states",
+        "capitals",
+        "washington-state"
+      ],
+      "correctFr": "Olympie",
+      "incorrectFr": [
+        "Seattle",
+        "Tacoma",
+        "Spokane"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "The U.S. Constitution was signed in Philadelphia in 1787.",
+      "textFr": "Vrai ou faux : La Constitution des États-Unis a été signée à Philadelphie en 1787.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "usa",
+        "history",
+        "constitution"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "Las Vegas is the capital city of Nevada.",
+      "textFr": "Vrai ou faux : Las Vegas est la capitale du Nevada.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "usa",
+        "nevada",
+        "capitals"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "Lake Michigan is the only Great Lake entirely inside the United States.",
+      "textFr": "Vrai ou faux : Le lac Michigan est le seul Grand Lac entièrement situé aux États-Unis.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "usa",
+        "geography",
+        "lakes"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Pin the Grand Canyon in Arizona.",
+      "textFr": "Placez le Grand Canyon en Arizona.",
+      "geo": {
+        "lat": 36.1069,
+        "lng": -112.1129
+      },
+      "tags": [
+        "usa",
+        "arizona",
+        "nature",
+        "map"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Pin the White House in Washington, D.C.",
+      "textFr": "Placez la Maison-Blanche à Washington, D.C.",
+      "geo": {
+        "lat": 38.8977,
+        "lng": -77.0365
+      },
+      "tags": [
+        "usa",
+        "washington",
+        "landmarks",
+        "map"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which U.S. president served four elected terms in office?",
+      "textFr": "Quel président américain a été élu pour quatre mandats ?",
+      "correct": "Franklin D. Roosevelt",
+      "incorrect": [
+        "Theodore Roosevelt",
+        "Woodrow Wilson",
+        "Harry S. Truman"
+      ],
+      "tags": [
+        "usa",
+        "history",
+        "presidents",
+        "records"
+      ],
+      "correctFr": "Franklin D. Roosevelt",
+      "incorrectFr": [
+        "Théodore Roosevelt",
+        "Woodrow Wilson",
+        "Harry S.Truman"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which amendment to the U.S. Constitution abolished slavery in 1865?",
+      "textFr": "Quel amendement de la Constitution américaine a aboli l’esclavage en 1865 ?",
+      "correct": "13th Amendment",
+      "incorrect": [
+        "14th Amendment",
+        "15th Amendment",
+        "19th Amendment"
+      ],
+      "tags": [
+        "usa",
+        "history",
+        "law",
+        "constitution"
+      ],
+      "correctFr": "13e amendement",
+      "incorrectFr": [
+        "14e amendement",
+        "15e amendement",
+        "19e amendement"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which amendment granted women the right to vote in the United States in 1920?",
+      "textFr": "Quel amendement a accordé le droit de vote aux femmes aux États-Unis en 1920 ?",
+      "correct": "19th Amendment",
+      "incorrect": [
+        "17th Amendment",
+        "18th Amendment",
+        "21st Amendment"
+      ],
+      "tags": [
+        "usa",
+        "history",
+        "women",
+        "constitution"
+      ],
+      "correctFr": "19e amendement",
+      "incorrectFr": [
+        "17e amendement",
+        "18e amendement",
+        "21e amendement"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which U.S. state has the longest coastline (including bays and islands)?",
+      "textFr": "Quel État américain possède le plus long littoral ?",
+      "correct": "Alaska",
+      "incorrect": [
+        "Florida",
+        "California",
+        "Maine"
+      ],
+      "tags": [
+        "usa",
+        "geography",
+        "records",
+        "alaska"
+      ],
+      "correctFr": "Alaska",
+      "incorrectFr": [
+        "Floride",
+        "Californie",
+        "Maine"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which U.S. president was the only one to resign from office?",
+      "textFr": "Quel président américain est le seul à avoir démissionné ?",
+      "correct": "Richard Nixon",
+      "incorrect": [
+        "Andrew Johnson",
+        "Bill Clinton",
+        "Herbert Hoover"
+      ],
+      "tags": [
+        "usa",
+        "history",
+        "presidents",
+        "politics"
+      ],
+      "correctFr": "Richard Nixon",
+      "incorrectFr": [
+        "Andrew Johnson",
+        "Bill Clinton",
+        "Herbert Hoover"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which 1803 Supreme Court case established judicial review in the United States?",
+      "textFr": "Quel arrêt de la Cour suprême de 1803 a établi le contrôle de constitutionnalité aux États-Unis ?",
+      "correct": "Marbury v. Madison",
+      "incorrect": [
+        "Brown v. Board of Education",
+        "Miranda v. Arizona",
+        "Plessy v. Ferguson"
+      ],
+      "tags": [
+        "usa",
+        "law",
+        "history",
+        "politics"
+      ],
+      "correctFr": "Marbury c.Madison",
+      "incorrectFr": [
+        "Brown c.Conseil scolaire",
+        "Miranda c.Arizona",
+        "Plessy c.Ferguson"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the capital of South Dakota?",
+      "textFr": "Quelle est la capitale du Dakota du Sud ?",
+      "correct": "Pierre",
+      "incorrect": [
+        "Sioux Falls",
+        "Rapid City",
+        "Bismarck"
+      ],
+      "tags": [
+        "usa",
+        "states",
+        "capitals",
+        "midwest"
+      ],
+      "correctFr": "Pierre",
+      "incorrectFr": [
+        "Chutes Sioux",
+        "Ville rapide",
+        "Bismarck"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the capital of Vermont?",
+      "textFr": "Quelle est la capitale du Vermont ?",
+      "correct": "Montpelier",
+      "incorrect": [
+        "Burlington",
+        "Rutland",
+        "Concord"
+      ],
+      "tags": [
+        "usa",
+        "states",
+        "capitals",
+        "new-england"
+      ],
+      "correctFr": "Montpellier",
+      "incorrectFr": [
+        "Burlington",
+        "Rutland",
+        "Concorde"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the capital of Kentucky?",
+      "textFr": "Quelle est la capitale du Kentucky ?",
+      "correct": "Frankfort",
+      "incorrect": [
+        "Louisville",
+        "Lexington",
+        "Bowling Green"
+      ],
+      "tags": [
+        "usa",
+        "states",
+        "capitals",
+        "south"
+      ],
+      "correctFr": "Francfort",
+      "incorrectFr": [
+        "Louisville",
+        "Lexington",
+        "Terrain de boules"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the capital of New Mexico?",
+      "textFr": "Quelle est la capitale du Nouveau-Mexique ?",
+      "correct": "Santa Fe",
+      "incorrect": [
+        "Albuquerque",
+        "Las Cruces",
+        "Roswell"
+      ],
+      "tags": [
+        "usa",
+        "states",
+        "capitals",
+        "southwest"
+      ],
+      "correctFr": "Santa Fé",
+      "incorrectFr": [
+        "Albuquerque",
+        "Las Cruces",
+        "Roswell"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which U.S. state capital sits at the highest elevation above sea level?",
+      "textFr": "Quelle capitale d’État américain se trouve à la plus haute altitude ?",
+      "correct": "Santa Fe, New Mexico",
+      "incorrect": [
+        "Denver, Colorado",
+        "Salt Lake City, Utah",
+        "Cheyenne, Wyoming"
+      ],
+      "tags": [
+        "usa",
+        "geography",
+        "capitals",
+        "records"
+      ],
+      "correctFr": "Santa Fe, Nouveau Mexique",
+      "incorrectFr": [
+        "Denver, Colorado",
+        "Salt Lake City, Utah",
+        "Cheyenne, Wyoming"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which treaty ended the American Revolutionary War in 1783?",
+      "textFr": "Quel traité a mis fin à la guerre d’indépendance américaine en 1783 ?",
+      "correct": "Treaty of Paris",
+      "incorrect": [
+        "Treaty of Ghent",
+        "Treaty of Guadalupe Hidalgo",
+        "Jay Treaty"
+      ],
+      "tags": [
+        "usa",
+        "history",
+        "treaties"
+      ],
+      "correctFr": "Traité de Paris",
+      "incorrectFr": [
+        "Traité de Gand",
+        "Traité de Guadalupe Hidalgo",
+        "Traité de Jay"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which U.S. president was the only one never to belong to a political party?",
+      "textFr": "Quel président américain n’a jamais appartenu à aucun parti politique ?",
+      "correct": "George Washington",
+      "incorrect": [
+        "John Adams",
+        "Thomas Jefferson",
+        "James Monroe"
+      ],
+      "tags": [
+        "usa",
+        "history",
+        "presidents"
+      ],
+      "correctFr": "Georges Washington",
+      "incorrectFr": [
+        "John Adams",
+        "Thomas Jefferson",
+        "James Monroe"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Who was the chief architect of the U.S. Capitol’s iconic cast-iron dome?",
+      "textFr": "Qui a conçu le célèbre dôme en fonte du Capitole des États-Unis ?",
+      "correct": "Thomas Ustick Walter",
+      "incorrect": [
+        "Benjamin Henry Latrobe",
+        "Pierre L’Enfant",
+        "Frank Lloyd Wright"
+      ],
+      "tags": [
+        "usa",
+        "architecture",
+        "washington",
+        "history"
+      ],
+      "correctFr": "Thomas Ustick Walter",
+      "incorrectFr": [
+        "Benjamin Henry Latrobe",
+        "Pierre L'Enfant",
+        "Frank Lloyd Wright"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which French-born engineer designed the original street plan for Washington, D.C.?",
+      "textFr": "Quel ingénieur né en France a conçu le plan original de Washington, D.C. ?",
+      "correct": "Pierre Charles L’Enfant",
+      "incorrect": [
+        "Marquis de Lafayette",
+        "Frédéric-Auguste Bartholdi",
+        "Gustave Eiffel"
+      ],
+      "tags": [
+        "usa",
+        "washington",
+        "france",
+        "architecture"
+      ],
+      "correctFr": "Pierre Charles L'Enfant",
+      "incorrectFr": [
+        "Marquis de Lafayette",
+        "Frédéric-Auguste Bartholdi",
+        "Gustave Eiffel"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which U.S. state was an independent republic from 1836 to 1845?",
+      "textFr": "Quel État américain a été une république indépendante de 1836 à 1845 ?",
+      "correct": "Texas",
+      "incorrect": [
+        "California",
+        "Vermont",
+        "Hawaii"
+      ],
+      "tags": [
+        "usa",
+        "history",
+        "texas"
+      ],
+      "correctFr": "Texas",
+      "incorrectFr": [
+        "Californie",
+        "Vermont",
+        "Hawaï"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "In what year did the Wall Street Crash trigger the Great Depression?",
+      "textFr": "En quelle année le krach de Wall Street a-t-il déclenché la Grande Dépression ?",
+      "correct": "1929",
+      "incorrect": [
+        "1927",
+        "1931",
+        "1933"
+      ],
+      "tags": [
+        "usa",
+        "history",
+        "economy"
+      ],
+      "correctFr": "1929",
+      "incorrectFr": [
+        "1927",
+        "1931",
+        "1933"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which American physicist led the Manhattan Project at Los Alamos?",
+      "textFr": "Quel physicien américain a dirigé le projet Manhattan à Los Alamos ?",
+      "correct": "J. Robert Oppenheimer",
+      "incorrect": [
+        "Enrico Fermi",
+        "Richard Feynman",
+        "Edward Teller"
+      ],
+      "tags": [
+        "usa",
+        "science",
+        "history",
+        "wwii"
+      ],
+      "correctFr": "J. Robert Oppenheimer",
+      "incorrectFr": [
+        "Enrico Fermi",
+        "Richard Feynman",
+        "Édouard Teller"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which U.S. river forms a major part of the border between Texas and Mexico?",
+      "textFr": "Quel fleuve forme une grande partie de la frontière entre le Texas et le Mexique ?",
+      "correct": "Rio Grande",
+      "incorrect": [
+        "Colorado River",
+        "Red River",
+        "Pecos River"
+      ],
+      "tags": [
+        "usa",
+        "geography",
+        "rivers",
+        "texas"
+      ],
+      "correctFr": "Rio Grande",
+      "incorrectFr": [
+        "Fleuve Colorado",
+        "Rivière Rouge",
+        "Rivière Pecos"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the oldest continuously inhabited city founded by Europeans in the continental U.S.?",
+      "textFr": "Quelle est la plus ancienne ville fondée par des Européens encore habitée sans interruption aux États-Unis continentaux ?",
+      "correct": "St. Augustine, Florida",
+      "incorrect": [
+        "Jamestown, Virginia",
+        "Santa Fe, New Mexico",
+        "Boston, Massachusetts"
+      ],
+      "tags": [
+        "usa",
+        "history",
+        "cities",
+        "florida"
+      ],
+      "correctFr": "Saint Augustine, Floride",
+      "incorrectFr": [
+        "Jamestown, Virginie",
+        "Santa Fe, Nouveau Mexique",
+        "Boston, Massachusetts"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which U.S. state is home to Mammoth Cave, the world’s longest known cave system?",
+      "textFr": "Quel État américain abrite Mammoth Cave, le plus long réseau de grottes connu au monde ?",
+      "correct": "Kentucky",
+      "incorrect": [
+        "Tennessee",
+        "West Virginia",
+        "Virginia"
+      ],
+      "tags": [
+        "usa",
+        "nature",
+        "records",
+        "kentucky"
+      ],
+      "correctFr": "Kentucky",
+      "incorrectFr": [
+        "Tennessee",
+        "Virginie occidentale",
+        "Virginie"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "hard",
+      "type": "boolean",
+      "text": "The Pentagon has five sides and five concentric rings.",
+      "textFr": "Vrai ou faux : Le Pentagone compte cinq côtés et cinq anneaux concentriques.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "usa",
+        "architecture",
+        "washington"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "hard",
+      "type": "boolean",
+      "text": "Alaska and Hawaii both joined the United States in 1959.",
+      "textFr": "Vrai ou faux : L’Alaska et Hawaï ont tous deux rejoint les États-Unis en 1959.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "usa",
+        "history",
+        "states"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "hard",
+      "type": "boolean",
+      "text": "Montpelier, Vermont is the only U.S. state capital without a McDonald’s.",
+      "textFr": "Vrai ou faux : Montpelier (Vermont) est la seule capitale d’État américain sans restaurant McDonald’s.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "usa",
+        "capitals",
+        "vermont",
+        "trivia"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "hard",
+      "type": "geo",
+      "text": "Pin Mount Rushmore in South Dakota.",
+      "textFr": "Placez le mont Rushmore dans le Dakota du Sud.",
+      "geo": {
+        "lat": 43.8791,
+        "lng": -103.4591
+      },
+      "tags": [
+        "usa",
+        "landmarks",
+        "south-dakota",
+        "map"
+      ]
+    }
+  ]
+}

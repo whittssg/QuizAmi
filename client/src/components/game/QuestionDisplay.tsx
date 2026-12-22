@@ -1,7 +1,10 @@
 import { ArrowDownUp, GripVertical } from 'lucide-react';
-import type { ReactNode } from 'react';
+import { type ReactNode, useEffect } from 'react';
+import { sound } from '@/lib/sound';
 import { QuadOptionGrid } from '@/components/game/QuadOptionGrid';
 import { QuestionReadingCard } from '@/components/game/QuestionReadingCard';
+import { ReverseSpaceZoomViewer } from '@/components/game/ReverseSpaceZoomViewer';
+import { SpaceZoomViewer } from '@/components/game/SpaceZoomViewer';
 import { TimerBar } from '@/components/game/TimerBar';
 import { OptionText } from '@/components/OptionText';
 import { QuestionImage } from '@/components/QuestionImage';
@@ -44,13 +47,30 @@ export function QuestionDisplay({
   actions,
 }: Props) {
   const showImage = hasQuestionImage(question.imageUrl);
+  const revealMode = question.questionType === 'geo' ? undefined : question.imageReveal;
+  const revealDuration = Math.max(1, question.imageRevealSec ?? question.timeSec);
+  const revealElapsed = Math.max(0, question.timeSec - timeLeft);
+  const revealProgress = reading ? 0 : Math.max(0, Math.min(1, revealElapsed / revealDuration));
+
+  useEffect(() => {
+    void question.questionId;
+    if (!question.soundEffect || silent || reading) return;
+    const fx = question.soundEffect;
+    sound.play(fx);
+    return () => {
+      if (fx === 'drumroll') sound.stop('drumroll');
+    };
+  }, [question.questionId, question.soundEffect, silent, reading]);
   // Only these types are "pick a tile" answers — ordering/geo/fill_blank/open_text/closest_to
   // don't have a single correct option to highlight, so they get their own message below.
+  const isSpaceZoom = question.questionType === 'space_zoom' && !!question.geo && !question.imageUrl;
+  const isReverseSpaceZoom = question.questionType === 'space_zoom' && !!question.imageUrl;
   const isOptionBased =
     question.questionType === 'multiple_choice' ||
     question.questionType === 'true_false' ||
     question.questionType === 'multi_select' ||
-    question.questionType === 'poll';
+    question.questionType === 'poll' ||
+    question.questionType === 'space_zoom';
 
   const options =
     question.questionType === 'true_false' && question.options.length === 0
@@ -61,6 +81,11 @@ export function QuestionDisplay({
     return (
       <>
         {actions && <div className="fixed right-3 top-3 z-10 flex gap-2">{actions}</div>}
+        {question.isDoublePoints && (
+          <div className="fixed top-4 left-1/2 z-20 -translate-x-1/2 animate-bounce rounded-full bg-gradient-to-r from-amber-500 to-orange-500 px-5 py-2 text-sm font-black tracking-wider text-white uppercase shadow-lg sm:text-base">
+            Final Question · 2× Points!
+          </div>
+        )}
         <QuestionReadingCard stage question={question} readLeft={readLeft} />
       </>
     );
@@ -70,7 +95,8 @@ export function QuestionDisplay({
   // image shrinking into the space left, then the choices. Videos keep the card layout.
   if (stage && isOptionBased && question.mediaType !== 'video') {
     // No image/media: the question takes the free space instead of a blank gap.
-    const hasVisual = question.mediaType ? !hideMedia : showImage;
+    const hasVisual =
+      isSpaceZoom || isReverseSpaceZoom || (question.mediaType ? !hideMedia : showImage);
     return (
       <div className="q-compact mx-auto max-w-[1600px]">
         <div className="flex shrink-0 items-center gap-6">
@@ -82,21 +108,54 @@ export function QuestionDisplay({
             totalSec={question.timeSec}
             className="flex-1 gap-4"
             silent={silent}
+            untimed={question.untimed}
           />
           <span className="shrink-0 text-2xl text-muted-foreground">
             {answeredCount} / {totalPlayers} answered
           </span>
           {actions && <div className="flex shrink-0 gap-2">{actions}</div>}
         </div>
+        {question.isDoublePoints && (
+          <div className="mx-auto shrink-0 rounded-full bg-gradient-to-r from-amber-500 to-orange-500 px-4 py-1 text-xs font-black tracking-wider text-white uppercase shadow-sm sm:text-sm">
+            Final Question · 2× Points!
+          </div>
+        )}
         <div className={cn('q-compact-text', !hasVisual && 'q-compact-text--solo')}>
           <QuestionText text={question.text} />
         </div>
         {hasVisual && (
           <div className="q-compact-media">
-            {question.mediaType ? (
+            {isSpaceZoom && question.geo ? (
+              <SpaceZoomViewer
+                geo={question.geo}
+                totalSec={question.timeSec}
+                timeLeft={timeLeft}
+                reading={reading}
+                mode={question.spaceZoomMode}
+                className="aspect-[16/9] max-h-full w-full max-w-4xl"
+              />
+            ) : isReverseSpaceZoom && question.imageUrl ? (
+              <ReverseSpaceZoomViewer
+                imageUrl={question.imageUrl}
+                geo={question.geo}
+                totalSec={question.timeSec}
+                timeLeft={timeLeft}
+                reading={reading}
+                mode={question.spaceZoomMode}
+                className="aspect-[16/9] max-h-full w-full max-w-4xl"
+              />
+            ) : question.mediaType ? (
               <QuestionMedia url={question.mediaUrl} kind={question.mediaType} />
             ) : (
-              <QuestionImage src={question.imageUrl} className="q-compact-img" />
+              <QuestionImage
+                src={question.imageUrl}
+                className="q-compact-img"
+                reveal={revealMode}
+                progress={revealProgress}
+                gridSize={question.imageRevealTiles}
+                intensity={question.imageRevealIntensity}
+                seed={question.questionId}
+              />
             )}
           </div>
         )}
@@ -119,13 +178,46 @@ export function QuestionDisplay({
           </span>
         </div>
 
-        {question.mediaType
-          ? !hideMedia && (
-              <QuestionMedia url={question.mediaUrl} kind={question.mediaType} className="mb-5" />
-            )
-          : showImage && (
-              <QuestionImage src={question.imageUrl} className="question-image-host mb-5" />
-            )}
+        {isSpaceZoom && question.geo ? (
+          <div className="mx-auto mb-5 aspect-[16/9] w-full max-w-3xl overflow-hidden rounded-2xl">
+            <SpaceZoomViewer
+              geo={question.geo}
+              totalSec={question.timeSec}
+              timeLeft={timeLeft}
+              reading={reading}
+              mode={question.spaceZoomMode}
+              className="h-full w-full"
+            />
+          </div>
+        ) : isReverseSpaceZoom && question.imageUrl ? (
+          <div className="mx-auto mb-5 aspect-[16/9] w-full max-w-3xl overflow-hidden rounded-2xl">
+            <ReverseSpaceZoomViewer
+              imageUrl={question.imageUrl}
+              geo={question.geo}
+              totalSec={question.timeSec}
+              timeLeft={timeLeft}
+              reading={reading}
+              mode={question.spaceZoomMode}
+              className="h-full w-full"
+            />
+          </div>
+        ) : question.mediaType ? (
+          !hideMedia && (
+            <QuestionMedia url={question.mediaUrl} kind={question.mediaType} className="mb-5" />
+          )
+        ) : (
+          showImage && (
+            <QuestionImage
+              src={question.imageUrl}
+              className="question-image-host mb-5"
+              reveal={revealMode}
+              progress={revealProgress}
+              gridSize={question.imageRevealTiles}
+              intensity={question.imageRevealIntensity}
+              seed={question.questionId}
+            />
+          )
+        )}
 
         {/* Big centered question */}
         <div
@@ -150,6 +242,7 @@ export function QuestionDisplay({
             totalSec={question.timeSec}
             className="mb-2 gap-4"
             silent={silent}
+            untimed={question.untimed}
           />
         )}
 

@@ -1,0 +1,1940 @@
+{
+  "source": "Quizz Space Pack (EN/FR)",
+  "sourceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "questions": [
+    {
+      "category": "Space",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which planet is closest to the Sun?",
+      "textFr": "Quelle planète est la plus proche du Soleil ?",
+      "correct": "Mercury",
+      "incorrect": [
+        "Venus",
+        "Mars",
+        "Earth"
+      ],
+      "tags": [
+        "space",
+        "planets"
+      ],
+      "correctFr": "Mercure",
+      "incorrectFr": [
+        "Vénus",
+        "Mars",
+        "Terre"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which planet is known as the \"Red Planet\"?",
+      "textFr": "Quelle planète est surnommée la « planète rouge » ?",
+      "correct": "Mars",
+      "incorrect": [
+        "Venus",
+        "Jupiter",
+        "Mercury"
+      ],
+      "tags": [
+        "space",
+        "planets"
+      ],
+      "correctFr": "Mars",
+      "incorrectFr": [
+        "Vénus",
+        "Jupiter",
+        "Mercure"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which is the largest planet in our solar system?",
+      "textFr": "Quelle est la plus grande planète de notre système solaire ?",
+      "correct": "Jupiter",
+      "incorrect": [
+        "Saturn",
+        "Neptune",
+        "Uranus"
+      ],
+      "tags": [
+        "space",
+        "planets",
+        "records"
+      ],
+      "correctFr": "Jupiter",
+      "incorrectFr": [
+        "Saturne",
+        "Neptune",
+        "Uranus"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the name of Earth’s only natural satellite?",
+      "textFr": "Comment s’appelle le seul satellite naturel de la Terre ?",
+      "correct": "The Moon",
+      "incorrect": [
+        "Europa",
+        "Titan",
+        "Phobos"
+      ],
+      "tags": [
+        "space",
+        "moon"
+      ],
+      "correctFr": "La Lune",
+      "incorrectFr": [
+        "Europe",
+        "Titane",
+        "Phobos"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which planet is famous for its bright icy ring system?",
+      "textFr": "Quelle planète est célèbre pour ses anneaux glacés brillants ?",
+      "correct": "Saturn",
+      "incorrect": [
+        "Jupiter",
+        "Mars",
+        "Venus"
+      ],
+      "tags": [
+        "space",
+        "planets"
+      ],
+      "correctFr": "Saturne",
+      "incorrectFr": [
+        "Jupiter",
+        "Mars",
+        "Vénus"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What star lies at the center of our solar system?",
+      "textFr": "Quelle étoile se trouve au centre de notre système solaire ?",
+      "correct": "The Sun",
+      "incorrect": [
+        "Polaris",
+        "Sirius",
+        "Alpha Centauri"
+      ],
+      "tags": [
+        "space",
+        "stars"
+      ],
+      "correctFr": "Le Soleil",
+      "incorrectFr": [
+        "Polaris",
+        "Sirius",
+        "Alpha Centaure"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Who was the first human to walk on the Moon?",
+      "textFr": "Qui a été le premier être humain à marcher sur la Lune ?",
+      "correct": "Neil Armstrong",
+      "incorrect": [
+        "Buzz Aldrin",
+        "Yuri Gagarin",
+        "John Glenn"
+      ],
+      "tags": [
+        "space",
+        "history",
+        "apollo"
+      ],
+      "correctFr": "Neil Armstrong",
+      "incorrectFr": [
+        "Buzz Aldrin",
+        "Youri Gagarine",
+        "John Glenn"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What galaxy do we live in?",
+      "textFr": "Dans quelle galaxie vivons-nous ?",
+      "correct": "Milky Way",
+      "incorrect": [
+        "Andromeda",
+        "Triangulum",
+        "Whirlpool"
+      ],
+      "tags": [
+        "space",
+        "galaxies"
+      ],
+      "correctFr": "Voie lactée",
+      "incorrectFr": [
+        "Andromède",
+        "Triangle",
+        "Bain à remous"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which planet is the hottest in our solar system?",
+      "textFr": "Quelle est la planète la plus chaude de notre système solaire ?",
+      "correct": "Venus",
+      "incorrect": [
+        "Mercury",
+        "Mars",
+        "Jupiter"
+      ],
+      "tags": [
+        "space",
+        "planets",
+        "science"
+      ],
+      "correctFr": "Vénus",
+      "incorrectFr": [
+        "Mercure",
+        "Mars",
+        "Jupiter"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Who was the first human in space (1961)?",
+      "textFr": "Qui a été le premier être humain dans l’espace (1961) ?",
+      "correct": "Yuri Gagarin",
+      "incorrect": [
+        "Neil Armstrong",
+        "Alan Shepard",
+        "Valentina Tereshkova"
+      ],
+      "tags": [
+        "space",
+        "history"
+      ],
+      "correctFr": "Youri Gagarine",
+      "incorrectFr": [
+        "Neil Armstrong",
+        "Alan Shepard",
+        "Valentina Terechkova"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the name of Mars’s tallest volcano (and tallest in the solar system)?",
+      "textFr": "Comment s’appelle le plus haut volcan de Mars et du système solaire ?",
+      "correct": "Olympus Mons",
+      "incorrect": [
+        "Mauna Kea",
+        "Maxwell Montes",
+        "Elysium Mons"
+      ],
+      "tags": [
+        "space",
+        "mars",
+        "records"
+      ],
+      "correctFr": "Olympe Mons",
+      "incorrectFr": [
+        "Mauna Kéa",
+        "Maxwell Montes",
+        "Elysée Mons"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which space telescope launched in 2021 sits at the L2 Lagrange point?",
+      "textFr": "Quel télescope spatial lancé en 2021 observe l’Univers depuis le point L2 ?",
+      "correct": "James Webb Space Telescope",
+      "incorrect": [
+        "Hubble Space Telescope",
+        "Kepler Telescope",
+        "Spitzer Telescope"
+      ],
+      "tags": [
+        "space",
+        "telescopes",
+        "technology"
+      ],
+      "correctFr": "Télescope spatial James Webb",
+      "incorrectFr": [
+        "Télescope spatial Hubble",
+        "Télescope Kepler",
+        "Télescope Spitzer"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which is the largest moon in the entire solar system (orbiting Jupiter)?",
+      "textFr": "Quelle est la plus grande lune du système solaire (en orbite autour de Jupiter) ?",
+      "correct": "Ganymede",
+      "incorrect": [
+        "Titan",
+        "Europa",
+        "The Moon"
+      ],
+      "tags": [
+        "space",
+        "moons",
+        "records"
+      ],
+      "correctFr": "Ganymède",
+      "incorrectFr": [
+        "Titane",
+        "Europe",
+        "La Lune"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "How long does light from the Sun take to reach Earth?",
+      "textFr": "Combien de temps la lumière du Soleil met-elle pour atteindre la Terre ?",
+      "correct": "About 8 minutes",
+      "incorrect": [
+        "About 8 seconds",
+        "About 80 minutes",
+        "About 1 hour"
+      ],
+      "tags": [
+        "space",
+        "physics",
+        "sun"
+      ],
+      "correctFr": "Environ 8 minutes",
+      "incorrectFr": [
+        "Environ 8 secondes",
+        "Environ 80 minutes",
+        "Environ 1 heure"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the closest star system to our Sun?",
+      "textFr": "Quel est le système stellaire le plus proche du Soleil ?",
+      "correct": "Alpha Centauri",
+      "incorrect": [
+        "Sirius",
+        "Betelgeuse",
+        "Vega"
+      ],
+      "tags": [
+        "space",
+        "stars"
+      ],
+      "correctFr": "Alpha Centaure",
+      "incorrectFr": [
+        "Sirius",
+        "Bételgeuse",
+        "Véga"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which dwarf planet is the largest object in the asteroid belt?",
+      "textFr": "Quelle planète naine est le plus grand objet de la ceinture d’astéroïdes ?",
+      "correct": "Ceres",
+      "incorrect": [
+        "Pluto",
+        "Eris",
+        "Makemake"
+      ],
+      "tags": [
+        "space",
+        "dwarf-planets"
+      ],
+      "correctFr": "Cérès",
+      "incorrectFr": [
+        "Pluton",
+        "Éris",
+        "Fairefaire"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which spacecraft became the first human-made object to enter interstellar space?",
+      "textFr": "Quelle sonde est devenue le premier objet humain à entrer dans l’espace interstellaire ?",
+      "correct": "Voyager 1",
+      "incorrect": [
+        "Pioneer 10",
+        "New Horizons",
+        "Cassini"
+      ],
+      "tags": [
+        "space",
+        "exploration",
+        "records"
+      ],
+      "correctFr": "Voyageur 1",
+      "incorrectFr": [
+        "Pionnier 10",
+        "De nouveaux horizons",
+        "Cassini"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the boundary around a black hole beyond which nothing can escape?",
+      "textFr": "Comment appelle-t-on la limite d’un trou noir d’où rien ne peut s’échapper ?",
+      "correct": "Event horizon",
+      "incorrect": [
+        "Singularity",
+        "Roche limit",
+        "Photon ring"
+      ],
+      "tags": [
+        "space",
+        "physics",
+        "black-holes"
+      ],
+      "correctFr": "Horizon des événements",
+      "incorrectFr": [
+        "Singularité",
+        "Limite de Roche",
+        "Anneau photonique"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which planet has the shortest day (about 9 hours 55 minutes)?",
+      "textFr": "Quelle planète a la journée la plus courte (environ 9 h 55) ?",
+      "correct": "Jupiter",
+      "incorrect": [
+        "Saturn",
+        "Mars",
+        "Mercury"
+      ],
+      "tags": [
+        "space",
+        "planets",
+        "records"
+      ],
+      "correctFr": "Jupiter",
+      "incorrectFr": [
+        "Saturne",
+        "Mars",
+        "Mercure"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "In what year was Pluto reclassified from planet to dwarf planet?",
+      "textFr": "En quelle année Pluton a-t-elle été reclassée en planète naine ?",
+      "correct": "2006",
+      "incorrect": [
+        "2002",
+        "2008",
+        "2011"
+      ],
+      "tags": [
+        "space",
+        "history",
+        "pluto"
+      ],
+      "correctFr": "2006",
+      "incorrectFr": [
+        "2002",
+        "2008",
+        "2011"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "The Sun is a planet.",
+      "textFr": "Vrai ou faux : Le Soleil est une planète.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "space",
+        "sun"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "Sound can travel through the vacuum of space.",
+      "textFr": "Vrai ou faux : Le son peut se propager dans le vide spatial.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "space",
+        "physics"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "Jupiter has the famous Great Red Spot storm.",
+      "textFr": "Vrai ou faux : Jupiter abrite la célèbre tempête de la Grande Tache rouge.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "space",
+        "jupiter"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "hard",
+      "type": "boolean",
+      "text": "A day on Venus is longer than a year on Venus.",
+      "textFr": "Vrai ou faux : Un jour sur Vénus est plus long qu’une année sur Vénus.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "space",
+        "venus",
+        "fun-facts"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "easy",
+      "type": "ordering",
+      "text": "Put these planets in order from closest to the Sun to farthest.",
+      "textFr": "Placez ces planètes de la plus proche à la plus éloignée du Soleil.",
+      "options": [
+        "Mercury",
+        "Earth",
+        "Mars",
+        "Jupiter"
+      ],
+      "tags": [
+        "ordering",
+        "space",
+        "planets"
+      ],
+      "optionsFr": [
+        "Mercure",
+        "Terre",
+        "Mars",
+        "Jupiter"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these planets in order from smallest to largest diameter.",
+      "textFr": "Placez ces planètes du plus petit au plus grand diamètre.",
+      "options": [
+        "Mercury",
+        "Mars",
+        "Earth",
+        "Jupiter"
+      ],
+      "tags": [
+        "ordering",
+        "space",
+        "planets"
+      ],
+      "optionsFr": [
+        "Mercure",
+        "Mars",
+        "Terre",
+        "Jupiter"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these space milestones in chronological order.",
+      "textFr": "Placez ces jalons de l’exploration spatiale en ordre chronologique.",
+      "options": [
+        "Sputnik 1",
+        "Yuri Gagarin in space",
+        "Apollo 11 Moon landing",
+        "James Webb launch"
+      ],
+      "tags": [
+        "ordering",
+        "space",
+        "history"
+      ],
+      "optionsFr": [
+        "Spoutnik 1",
+        "Youri Gagarine dans l'espace",
+        "Atterrissage sur la Lune d'Apollo 11",
+        "Lancement de James Webb"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "hard",
+      "type": "ordering",
+      "text": "Put the outer gas/ice giants in order from closest to the Sun to farthest.",
+      "textFr": "Placez les planètes géantes de la plus proche à la plus éloignée du Soleil.",
+      "options": [
+        "Jupiter",
+        "Saturn",
+        "Uranus",
+        "Neptune"
+      ],
+      "tags": [
+        "ordering",
+        "space",
+        "planets"
+      ],
+      "optionsFr": [
+        "Jupiter",
+        "Saturne",
+        "Uranus",
+        "Neptune"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "easy",
+      "type": "matching",
+      "text": "Match each planet to its famous nickname.",
+      "textFr": "Associez chaque planète à son surnom célèbre.",
+      "options": [
+        "Mars",
+        "Saturn",
+        "Venus",
+        "Earth"
+      ],
+      "matches": [
+        "Red Planet",
+        "Ringed Planet",
+        "Morning Star",
+        "Blue Marble"
+      ],
+      "tags": [
+        "matching",
+        "space",
+        "planets"
+      ],
+      "optionsFr": [
+        "Mars",
+        "Saturne",
+        "Vénus",
+        "Terre"
+      ],
+      "matchesFr": [
+        "Planète rouge",
+        "Planète aux anneaux",
+        "Étoile du matin",
+        "Marbre bleu"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each planet to one of its famous moons.",
+      "textFr": "Associez chaque planète à l’une de ses lunes célèbres.",
+      "options": [
+        "Earth",
+        "Mars",
+        "Jupiter",
+        "Saturn"
+      ],
+      "matches": [
+        "The Moon",
+        "Phobos",
+        "Europa",
+        "Titan"
+      ],
+      "tags": [
+        "matching",
+        "space",
+        "moons"
+      ],
+      "optionsFr": [
+        "Terre",
+        "Mars",
+        "Jupiter",
+        "Saturne"
+      ],
+      "matchesFr": [
+        "La Lune",
+        "Phobos",
+        "Europe",
+        "Titane"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each astronaut/pioneer to their historic first.",
+      "textFr": "Associez chaque pionnier spatial à son exploit historique.",
+      "options": [
+        "Yuri Gagarin",
+        "Neil Armstrong",
+        "Valentina Tereshkova",
+        "Chris Hadfield"
+      ],
+      "matches": [
+        "First human in space",
+        "First human on the Moon",
+        "First woman in space",
+        "Famous Canadian ISS commander"
+      ],
+      "tags": [
+        "matching",
+        "space",
+        "history"
+      ],
+      "optionsFr": [
+        "Youri Gagarine",
+        "Neil Armstrong",
+        "Valentina Terechkova",
+        "Chris Hadfield"
+      ],
+      "matchesFr": [
+        "Premier humain dans l'espace",
+        "Premier humain sur la Lune",
+        "Première femme dans l'espace",
+        "Célèbre commandant canadien de l'ISS"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "hard",
+      "type": "matching",
+      "text": "Match each space telescope/probe to its target.",
+      "textFr": "Associez chaque sonde ou télescope à sa mission.",
+      "options": [
+        "Voyager 1",
+        "Cassini",
+        "New Horizons",
+        "Curiosity"
+      ],
+      "matches": [
+        "Interstellar space",
+        "Saturn system",
+        "Pluto flyby",
+        "Mars rover"
+      ],
+      "tags": [
+        "matching",
+        "space",
+        "exploration"
+      ],
+      "optionsFr": [
+        "Voyageur 1",
+        "Cassini",
+        "De nouveaux horizons",
+        "Curiosité"
+      ],
+      "matchesFr": [
+        "Espace interstellaire",
+        "Système Saturne",
+        "Survol de Pluton",
+        "Rover martien"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "easy",
+      "type": "closest_to",
+      "text": "How many planets are in our solar system (since 2006)?",
+      "textFr": "Combien de planètes compte notre système solaire (depuis 2006) ?",
+      "correct": "8",
+      "rangeMin": 4,
+      "rangeMax": 12,
+      "tags": [
+        "closest_to",
+        "space",
+        "planets"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "In what year did Sputnik 1 launch into orbit?",
+      "textFr": "En quelle année Spoutnik 1 a-t-il été mis en orbite ?",
+      "correct": "1957",
+      "rangeMin": 1940,
+      "rangeMax": 1975,
+      "tags": [
+        "closest_to",
+        "space",
+        "history"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "How many minutes does sunlight take to reach Earth (rounded)?",
+      "textFr": "Combien de minutes la lumière du Soleil met-elle pour atteindre la Terre (arrondi) ?",
+      "correct": "8",
+      "rangeMin": 1,
+      "rangeMax": 30,
+      "tags": [
+        "closest_to",
+        "space",
+        "sun",
+        "physics"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "hard",
+      "type": "closest_to",
+      "text": "How many Earth days does it take Mars to orbit the Sun once (rounded)?",
+      "textFr": "Combien de jours terrestres faut-il à Mars pour faire un tour du Soleil ?",
+      "correct": "687",
+      "rangeMin": 300,
+      "rangeMax": 1000,
+      "tags": [
+        "closest_to",
+        "space",
+        "mars"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Name this ringed planet photographed by Cassini.",
+      "textFr": "Nommez cette planète à anneaux photographiée par Cassini.",
+      "correct": "Saturn",
+      "incorrect": [
+        "Jupiter",
+        "Uranus",
+        "Neptune"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Saturn_global_view_from_Cassini%2C_rings_open_Better_Colour.png/960px-Saturn_global_view_from_Cassini%2C_rings_open_Better_Colour.png",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "space",
+        "planets"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "soundEffect": "heartbeat",
+      "correctFr": "Saturne",
+      "incorrectFr": [
+        "Jupiter",
+        "Uranus",
+        "Neptune"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Identify this largest planet in our Solar System.",
+      "textFr": "Identifiez la plus grande planète de notre système solaire.",
+      "correct": "Jupiter",
+      "incorrect": [
+        "Saturn",
+        "Venus",
+        "Mars"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Jupiter_OPAL_2024.png/960px-Jupiter_OPAL_2024.png",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "space",
+        "planets"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 4,
+      "correctFr": "Jupiter",
+      "incorrectFr": [
+        "Saturne",
+        "Vénus",
+        "Mars"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which red planet is pictured here?",
+      "textFr": "Quelle planète rouge est illustrée ici ?",
+      "correct": "Mars",
+      "incorrect": [
+        "Venus",
+        "Mercury",
+        "Jupiter"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png/960px-Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png",
+      "tags": [
+        "picture",
+        "reveal",
+        "zoom",
+        "space",
+        "planets"
+      ],
+      "imageReveal": "zoom",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Mars",
+      "incorrectFr": [
+        "Vénus",
+        "Mercure",
+        "Jupiter"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Name this deep-blue ice giant photographed by Voyager 2.",
+      "textFr": "Nommez cette géante de glace bleu profond photographiée par Voyager 2.",
+      "correct": "Neptune",
+      "incorrect": [
+        "Uranus",
+        "Earth",
+        "Saturn"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Neptune_Voyager2_color_calibrated.png/960px-Neptune_Voyager2_color_calibrated.png",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "space",
+        "planets"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Neptune",
+      "incorrectFr": [
+        "Uranus",
+        "Terre",
+        "Saturne"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which cloud-shrouded inner planet is shown here?",
+      "textFr": "Quelle planète intérieure couverte de nuages est illustrée ici ?",
+      "correct": "Venus",
+      "incorrect": [
+        "Mercury",
+        "Mars",
+        "Earth"
+      ],
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Venus_Mariner_10_true_color.png",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "space",
+        "planets"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 4,
+      "correctFr": "Vénus",
+      "incorrectFr": [
+        "Mercure",
+        "Mars",
+        "Terre"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which heavily cratered planet closest to the Sun is shown here?",
+      "textFr": "Quelle planète criblée de cratères, la plus proche du Soleil, voit-on ici ?",
+      "correct": "Mercury",
+      "incorrect": [
+        "Mars",
+        "Pluto",
+        "Moon"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Mercury_in_true_color.jpg/960px-Mercury_in_true_color.jpg",
+      "tags": [
+        "picture",
+        "space",
+        "planets"
+      ],
+      "correctFr": "Mercure",
+      "incorrectFr": [
+        "Mars",
+        "Pluton",
+        "Lune"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What orbiting research laboratory is pictured here?",
+      "textFr": "Quel laboratoire spatial en orbite est photographié ici ?",
+      "correct": "International Space Station (ISS)",
+      "incorrect": [
+        "Hubble Telescope",
+        "Mir",
+        "Skylab"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg/960px-The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg",
+      "tags": [
+        "picture",
+        "reveal",
+        "zoom",
+        "space",
+        "stations"
+      ],
+      "imageReveal": "zoom",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Station spatiale internationale (ISS)",
+      "incorrectFr": [
+        "Télescope Hubble",
+        "Mir",
+        "Laboratoire Sky"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Identify this gold-mirrored infrared space observatory.",
+      "textFr": "Identifiez cet observatoire spatial infrarouge aux miroirs dorés.",
+      "correct": "James Webb Space Telescope",
+      "incorrect": [
+        "Hubble Space Telescope",
+        "Kepler",
+        "Spitzer"
+      ],
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/JWST_spacecraft_model_3.png",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "space",
+        "telescopes"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 4,
+      "soundEffect": "drumroll",
+      "correctFr": "Télescope spatial James Webb",
+      "incorrectFr": [
+        "Télescope spatial Hubble",
+        "Kepler",
+        "Spitzer"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Name this famous space telescope photographed in low Earth orbit.",
+      "textFr": "Nommez ce célèbre télescope spatial photographié en orbite terrestre basse.",
+      "correct": "Hubble Space Telescope",
+      "incorrect": [
+        "James Webb Space Telescope",
+        "Chandra",
+        "Gaia"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Hubble_2009_close-up_2.jpg/960px-Hubble_2009_close-up_2.jpg",
+      "tags": [
+        "picture",
+        "space",
+        "telescopes"
+      ],
+      "correctFr": "Télescope spatial Hubble",
+      "incorrectFr": [
+        "Télescope spatial James Webb",
+        "Chandra",
+        "Gaïa"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which giant Apollo moon rocket is lifting off here?",
+      "textFr": "Quelle fusée géante du programme Apollo décolle ici ?",
+      "correct": "Saturn V",
+      "incorrect": [
+        "Falcon Heavy",
+        "Space Shuttle",
+        "Ariane 5"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Apollo_11_Launch_-_GPN-2000-000630.jpg/960px-Apollo_11_Launch_-_GPN-2000-000630.jpg",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "space",
+        "rockets",
+        "apollo"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Saturne V",
+      "incorrectFr": [
+        "Faucon lourd",
+        "Navette spatiale",
+        "Ariane 5"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What famous cosmic structure in the Eagle Nebula is pictured here?",
+      "textFr": "Quelle célèbre structure cosmique de la nébuleuse de l’Aigle voit-on ici ?",
+      "correct": "Pillars of Creation",
+      "incorrect": [
+        "Horsehead Nebula",
+        "Crab Nebula",
+        "Orion Nebula"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Eagle_nebula_pillars.jpg/960px-Eagle_nebula_pillars.jpg",
+      "tags": [
+        "picture",
+        "reveal",
+        "zoom",
+        "space",
+        "nebula"
+      ],
+      "imageReveal": "zoom",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Piliers de la création",
+      "incorrectFr": [
+        "Nébuleuse de la Tête de Cheval",
+        "Nébuleuse du Crabe",
+        "Nébuleuse d'Orion"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What astronomical event is captured in this photograph?",
+      "textFr": "Quel phénomène astronomique est capturé sur cette photo ?",
+      "correct": "Total solar eclipse",
+      "incorrect": [
+        "Lunar eclipse",
+        "Supernova",
+        "Solar flare"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Solar_eclipse_1999_4.jpg/960px-Solar_eclipse_1999_4.jpg",
+      "tags": [
+        "picture",
+        "space",
+        "sun"
+      ],
+      "correctFr": "Éclipse solaire totale",
+      "incorrectFr": [
+        "Éclipse lunaire",
+        "Supernova",
+        "Éruption solaire"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Name this nearest major spiral galaxy to our Milky Way.",
+      "textFr": "Nommez cette galaxie spirale majeure la plus proche de notre Voie lactée.",
+      "correct": "Andromeda Galaxy (M31)",
+      "incorrect": [
+        "Whirlpool Galaxy",
+        "Sombrero Galaxy",
+        "Triangulum Galaxy"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/M31-Andromede-16-09-2023-Hamois.jpg/960px-M31-Andromede-16-09-2023-Hamois.jpg",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "space",
+        "galaxies"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Galaxie d'Andromède (M31)",
+      "incorrectFr": [
+        "Galaxie du tourbillon",
+        "Galaxie sombrero",
+        "Galaxie triangulaire"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which NASA Mars rover snapped this famous selfie?",
+      "textFr": "Quel rover martien de la NASA a pris ce célèbre autoportrait ?",
+      "correct": "Curiosity",
+      "incorrect": [
+        "Sojourner",
+        "Spirit",
+        "Opportunity"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg/960px-Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg",
+      "tags": [
+        "picture",
+        "space",
+        "mars",
+        "rovers"
+      ],
+      "correctFr": "Curiosité",
+      "incorrectFr": [
+        "Séjournant",
+        "Esprit",
+        "Opportunité"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which historic 1969 lunar mission is shown in this photograph?",
+      "textFr": "Quelle mission lunaire historique de 1969 est montrée sur cette photo ?",
+      "correct": "Apollo 11",
+      "incorrect": [
+        "Apollo 8",
+        "Apollo 13",
+        "Artemis I"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/A_Man_on_the_Moon%2C_AS11-40-5903_%28cropped%29.jpg/960px-A_Man_on_the_Moon%2C_AS11-40-5903_%28cropped%29.jpg",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "space",
+        "apollo",
+        "moon"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 4,
+      "correctFr": "Apollon 11",
+      "incorrectFr": [
+        "Apollon 8",
+        "Apollon 13",
+        "Artémis Ier"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which famous supernova remnant in Taurus is pictured here?",
+      "textFr": "Quel célèbre rémanent de supernova dans la constellation du Taureau voit-on ici ?",
+      "correct": "Crab Nebula",
+      "incorrect": [
+        "Ring Nebula",
+        "Helix Nebula",
+        "Carina Nebula"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Crab_Nebula.jpg/960px-Crab_Nebula.jpg",
+      "tags": [
+        "picture",
+        "space",
+        "nebula"
+      ],
+      "correctFr": "Nébuleuse du Crabe",
+      "incorrectFr": [
+        "Nébuleuse en anneau",
+        "Nébuleuse Hélix",
+        "Nébuleuse de la Carène"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which famous periodic comet returning roughly every 75 years is pictured here?",
+      "textFr": "Quelle célèbre comète périodique revenant environ tous les 75 ans voit-on ici ?",
+      "correct": "Halley's Comet",
+      "incorrect": [
+        "Comet Hale-Bopp",
+        "NEOWISE",
+        "Shoemaker-Levy 9"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Lspn_comet_halley.jpg/960px-Lspn_comet_halley.jpg",
+      "tags": [
+        "picture",
+        "space",
+        "comets"
+      ],
+      "correctFr": "La comète de Halley",
+      "incorrectFr": [
+        "Comète Hale-Bopp",
+        "NÉOWISE",
+        "Prélèvement cordonnier 9"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Watch this historic liftoff — which mission is launching?",
+      "textFr": "Regardez ce décollage historique — quelle mission s’élance ?",
+      "correct": "Apollo 11",
+      "incorrect": [
+        "Apollo 13",
+        "STS-1 Space Shuttle",
+        "Artemis I"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=m7cBwJFaTAI",
+      "mediaType": "video",
+      "tags": [
+        "video",
+        "space",
+        "apollo",
+        "rockets"
+      ],
+      "correctFr": "Apollon 11",
+      "incorrectFr": [
+        "Apollon 13",
+        "Navette spatiale STS-1",
+        "Artémis Ier"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which space telescope captured the stunning infrared imagery shown in this clip?",
+      "textFr": "Quel télescope spatial a capturé les images infrarouges spectaculaires de cet extrait ?",
+      "correct": "James Webb Space Telescope",
+      "incorrect": [
+        "Hubble Space Telescope",
+        "Spitzer",
+        "TESS"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=1C_zuHf6lP4",
+      "mediaType": "video",
+      "tags": [
+        "video",
+        "space",
+        "telescopes"
+      ],
+      "correctFr": "Télescope spatial James Webb",
+      "incorrectFr": [
+        "Télescope spatial Hubble",
+        "Spitzer",
+        "TESS"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Listen to this historic 1969 transmission — who spoke these famous words?",
+      "textFr": "Écoutez cette transmission historique de 1969 — qui a prononcé ces mots célèbres ?",
+      "correct": "Neil Armstrong",
+      "incorrect": [
+        "Buzz Aldrin",
+        "John Glenn",
+        "Yuri Gagarin"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=J6jplPkbe8g",
+      "mediaType": "audio",
+      "tags": [
+        "audio",
+        "space",
+        "apollo",
+        "history"
+      ],
+      "soundEffect": "drumroll",
+      "correctFr": "Neil Armstrong",
+      "incorrectFr": [
+        "Buzz Aldrin",
+        "John Glenn",
+        "Youri Gagarine"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "easy",
+      "type": "geo",
+      "text": "Where is Kennedy Space Center, launch site of the Apollo Moon missions?",
+      "textFr": "Où se trouve le centre spatial Kennedy, site de lancement des missions Apollo ?",
+      "geo": {
+        "lat": 28.5729,
+        "lng": -80.649
+      },
+      "tags": [
+        "space",
+        "nasa",
+        "map"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Where is Houston (Johnson Space Center), famous for \"Houston, we have a problem\"?",
+      "textFr": "Où se trouve Houston (Johnson Space Center), célèbre pour « Houston, nous avons un problème » ?",
+      "geo": {
+        "lat": 29.5593,
+        "lng": -95.09
+      },
+      "tags": [
+        "space",
+        "nasa",
+        "map"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "hard",
+      "type": "geo",
+      "text": "Where is Kourou, French Guiana — Europe’s main Ariane rocket spaceport?",
+      "textFr": "Où se trouve Kourou, en Guyane française — le port spatial européen d’Ariane ?",
+      "geo": {
+        "lat": 5.236,
+        "lng": -52.7686
+      },
+      "tags": [
+        "space",
+        "rockets",
+        "map"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these space telescopes/missions in chronological order of launch (earliest first).",
+      "textFr": "Placez ces missions spatiales en ordre chronologique de lancement (de la plus ancienne à la plus récente).",
+      "options": [
+        "Voyager 1",
+        "Hubble Space Telescope",
+        "Curiosity rover",
+        "James Webb Space Telescope"
+      ],
+      "tags": [
+        "space",
+        "ordering",
+        "history"
+      ],
+      "optionsFr": [
+        "Voyageur 1",
+        "Télescope spatial Hubble",
+        "Rover de curiosité",
+        "Télescope spatial James Webb"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each planet to its famous nickname or feature.",
+      "textFr": "Associez chaque planète à sa caractéristique célèbre.",
+      "options": [
+        "Mars",
+        "Saturn",
+        "Jupiter",
+        "Venus"
+      ],
+      "matches": [
+        "The Red Planet",
+        "Prominent ring system",
+        "Great Red Spot",
+        "Hottest planet"
+      ],
+      "tags": [
+        "space",
+        "planets",
+        "matching"
+      ],
+      "optionsFr": [
+        "Mars",
+        "Saturne",
+        "Jupiter",
+        "Vénus"
+      ],
+      "matchesFr": [
+        "La planète rouge",
+        "Système d'anneaux proéminents",
+        "Grande tache rouge",
+        "Planète la plus chaude"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "hard",
+      "type": "closest_to",
+      "text": "Roughly how many minutes does sunlight take to travel from the Sun to Earth?",
+      "textFr": "Combien de minutes environ met la lumière du Soleil pour atteindre la Terre ?",
+      "correct": "8",
+      "rangeMin": 1,
+      "rangeMax": 30,
+      "tags": [
+        "space",
+        "sun",
+        "closest"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "easy",
+      "type": "geo",
+      "text": "Where is Baikonur Cosmodrome, launch site of Sputnik 1 and Yuri Gagarin?",
+      "textFr": "Où se trouve le cosmodrome de Baïkonour, site de lancement de Spoutnik 1 et Youri Gagarine ?",
+      "geo": {
+        "lat": 45.9646,
+        "lng": 63.3052
+      },
+      "tags": [
+        "space",
+        "history",
+        "map"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Where is the Atacama Desert (Chile), home to ALMA and major astronomical observatories?",
+      "textFr": "Où se trouve le désert d’Atacama (Chili), site d’ALMA et de grands observatoires ?",
+      "geo": {
+        "lat": -23.029,
+        "lng": -67.755
+      },
+      "tags": [
+        "space",
+        "telescopes",
+        "map"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Where is Mauna Kea Observatory (Hawaii)?",
+      "textFr": "Où se trouve l’observatoire du Mauna Kea (Hawaï) ?",
+      "geo": {
+        "lat": 19.8207,
+        "lng": -155.4681
+      },
+      "tags": [
+        "space",
+        "telescopes",
+        "map"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Where is Greenwich (London), home of the Royal Observatory and Prime Meridian?",
+      "textFr": "Où se trouve Greenwich (Londres), siège de l’Observatoire royal et du méridien d’origine ?",
+      "geo": {
+        "lat": 51.4769,
+        "lng": -0.0005
+      },
+      "tags": [
+        "space",
+        "history",
+        "map"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "hard",
+      "type": "geo",
+      "text": "Where is Meteor Crater (Barringer Crater) in Arizona?",
+      "textFr": "Où se trouve Meteor Crater (cratère de Barringer) en Arizona ?",
+      "geo": {
+        "lat": 35.0272,
+        "lng": -111.0225
+      },
+      "tags": [
+        "space",
+        "earth",
+        "map"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "easy",
+      "type": "ordering",
+      "text": "Put these celestial bodies in order from smallest to largest diameter.",
+      "textFr": "Placez ces astres du plus petit au plus grand diamètre.",
+      "options": [
+        "Moon",
+        "Earth",
+        "Jupiter",
+        "Sun"
+      ],
+      "tags": [
+        "space",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Lune",
+        "Terre",
+        "Jupiter",
+        "Soleil"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these moons of the Solar System in order from smallest to largest.",
+      "textFr": "Placez ces lunes du système solaire de la plus petite à la plus grande.",
+      "options": [
+        "Europa",
+        "Earth’s Moon",
+        "Titan",
+        "Ganymede"
+      ],
+      "tags": [
+        "space",
+        "moons",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Europe",
+        "La Lune de la Terre",
+        "Titane",
+        "Ganymède"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these inner planets in order from coldest average surface temperature to hottest.",
+      "textFr": "Placez ces planètes intérieures de la température moyenne de surface la plus froide à la plus chaude.",
+      "options": [
+        "Mars",
+        "Earth",
+        "Mercury",
+        "Venus"
+      ],
+      "tags": [
+        "space",
+        "planets",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Mars",
+        "Terre",
+        "Mercure",
+        "Vénus"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "hard",
+      "type": "ordering",
+      "text": "Put these stages of a Sun-like star’s life cycle in chronological order.",
+      "textFr": "Placez ces étapes de la vie d’une étoile comme le Soleil en ordre chronologique.",
+      "options": [
+        "Nebula",
+        "Main sequence star",
+        "Red giant",
+        "White dwarf"
+      ],
+      "tags": [
+        "space",
+        "stars",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Nébuleuse",
+        "Étoile de la séquence principale",
+        "Géante rouge",
+        "Naine blanche"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "easy",
+      "type": "matching",
+      "text": "Match each famous moon to the planet it orbits.",
+      "textFr": "Associez chaque lune célèbre à la planète autour de laquelle elle gravite.",
+      "options": [
+        "Titan",
+        "Europa",
+        "Phobos",
+        "Triton"
+      ],
+      "matches": [
+        "Saturn",
+        "Jupiter",
+        "Mars",
+        "Neptune"
+      ],
+      "tags": [
+        "space",
+        "moons",
+        "matching"
+      ],
+      "optionsFr": [
+        "Titane",
+        "Europe",
+        "Phobos",
+        "Triton"
+      ],
+      "matchesFr": [
+        "Saturne",
+        "Jupiter",
+        "Mars",
+        "Neptune"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each space agency to its country or region.",
+      "textFr": "Associez chaque agence spatiale à son pays ou sa région.",
+      "options": [
+        "NASA",
+        "ESA",
+        "JAXA",
+        "CSA / ASC"
+      ],
+      "matches": [
+        "United States",
+        "Europe",
+        "Japan",
+        "Canada"
+      ],
+      "tags": [
+        "space",
+        "agencies",
+        "matching"
+      ],
+      "optionsFr": [
+        "NASA",
+        "ESA",
+        "JAXA",
+        "CSA/ASC"
+      ],
+      "matchesFr": [
+        "États-Unis",
+        "Europe",
+        "Japon",
+        "Canada"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each space pioneer to their historic achievement.",
+      "textFr": "Associez chaque pionnier spatial à son exploit historique.",
+      "options": [
+        "Yuri Gagarin",
+        "Valentina Tereshkova",
+        "Neil Armstrong",
+        "Alexei Leonov"
+      ],
+      "matches": [
+        "First human in space",
+        "First woman in space",
+        "First human on the Moon",
+        "First spacewalk"
+      ],
+      "tags": [
+        "space",
+        "history",
+        "matching"
+      ],
+      "optionsFr": [
+        "Youri Gagarine",
+        "Valentina Terechkova",
+        "Neil Armstrong",
+        "Alexeï Léonov"
+      ],
+      "matchesFr": [
+        "Premier humain dans l'espace",
+        "Première femme dans l'espace",
+        "Premier humain sur la Lune",
+        "Première sortie dans l'espace"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "hard",
+      "type": "matching",
+      "text": "Match each telescope to the main light spectrum it observes.",
+      "textFr": "Associez chaque télescope au principal spectre lumineux qu’il observe.",
+      "options": [
+        "James Webb",
+        "Chandra",
+        "Hubble",
+        "Arecibo / FAST"
+      ],
+      "matches": [
+        "Infrared",
+        "X-rays",
+        "Visible & UV",
+        "Radio waves"
+      ],
+      "tags": [
+        "space",
+        "telescopes",
+        "matching"
+      ],
+      "optionsFr": [
+        "James Webb",
+        "Chandra",
+        "Hubble",
+        "Arecibo / RAPIDE"
+      ],
+      "matchesFr": [
+        "Infrarouge",
+        "Rayons X",
+        "Visibles et UV",
+        "Ondes radio"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "easy",
+      "type": "closest_to",
+      "text": "In what year did humans first walk on the Moon (Apollo 11)?",
+      "textFr": "En quelle année l’être humain a-t-il marché sur la Lune pour la première fois ?",
+      "correct": "1969",
+      "rangeMin": 1955,
+      "rangeMax": 1985,
+      "tags": [
+        "space",
+        "apollo",
+        "closest"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "How many Earth days does Mercury take to complete one orbit around the Sun?",
+      "textFr": "Combien de jours terrestres faut-il à Mercure pour faire un tour du Soleil ?",
+      "correct": "88",
+      "rangeMin": 30,
+      "rangeMax": 200,
+      "tags": [
+        "space",
+        "planets",
+        "closest"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "In what year was the Hubble Space Telescope launched?",
+      "textFr": "En quelle année le télescope spatial Hubble a-t-il été lancé ?",
+      "correct": "1990",
+      "rangeMin": 1975,
+      "rangeMax": 2005,
+      "tags": [
+        "space",
+        "telescopes",
+        "closest"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "How many Earth years does it take roughly for Neptune to orbit the Sun once?",
+      "textFr": "Environ combien d’années terrestres faut-il à Neptune pour faire un tour du Soleil ?",
+      "correct": "165",
+      "rangeMin": 80,
+      "rangeMax": 250,
+      "tags": [
+        "space",
+        "planets",
+        "closest"
+      ]
+    },
+    {
+      "category": "Space",
+      "difficulty": "hard",
+      "type": "closest_to",
+      "text": "Roughly how many kilometers per second is the speed of light in vacuum?",
+      "textFr": "Quelle est environ la vitesse de la lumière dans le vide (en km/s) ?",
+      "correct": "300000",
+      "rangeMin": 100000,
+      "rangeMax": 500000,
+      "tags": [
+        "space",
+        "physics",
+        "closest"
+      ]
+    }
+  ]
+}

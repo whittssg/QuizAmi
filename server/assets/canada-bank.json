@@ -1,0 +1,2917 @@
+{
+  "source": "Quizz Canada Pack",
+  "sourceUrl": "https://www.canada.ca",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "questions": [
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the capital city of Canada?",
+      "correct": "Ottawa",
+      "incorrect": [
+        "Toronto",
+        "Montréal",
+        "Vancouver"
+      ],
+      "tags": [
+        "canada",
+        "capitals",
+        "geography",
+        "ontario"
+      ],
+      "textFr": "Quelle est la capitale du Canada ?",
+      "correctFr": "Ottawa",
+      "incorrectFr": [
+        "Toronto",
+        "Montréal",
+        "Vancouver"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "How many provinces does Canada have?",
+      "correct": "10",
+      "incorrect": [
+        "12",
+        "8",
+        "13"
+      ],
+      "tags": [
+        "canada",
+        "provinces",
+        "geography"
+      ],
+      "textFr": "Combien de provinces compte le Canada ?",
+      "correctFr": "10",
+      "incorrectFr": [
+        "12",
+        "8",
+        "13"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "How many territories does Canada have?",
+      "correct": "3",
+      "incorrect": [
+        "2",
+        "4",
+        "5"
+      ],
+      "tags": [
+        "canada",
+        "territories",
+        "geography"
+      ],
+      "textFr": "Combien de territoires compte le Canada ?",
+      "correctFr": "3",
+      "incorrectFr": [
+        "2",
+        "4",
+        "5"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What leaf appears on the Canadian flag?",
+      "correct": "Maple leaf",
+      "incorrect": [
+        "Oak leaf",
+        "Birch leaf",
+        "Pine needle"
+      ],
+      "tags": [
+        "canada",
+        "symbols",
+        "flags"
+      ],
+      "textFr": "Quelle feuille figure sur le drapeau du Canada ?",
+      "correctFr": "Feuille d'érable",
+      "incorrectFr": [
+        "Feuille de chêne",
+        "Feuille de bouleau",
+        "Aiguille de pin"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What are Canada’s two official languages?",
+      "correct": "English and French",
+      "incorrect": [
+        "English and Spanish",
+        "French and German",
+        "English and Cree"
+      ],
+      "tags": [
+        "canada",
+        "language",
+        "culture"
+      ],
+      "textFr": "Quelles sont les deux langues officielles du Canada ?",
+      "correctFr": "Anglais et français",
+      "incorrectFr": [
+        "Anglais et espagnol",
+        "français et allemand",
+        "Anglais et cri"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the largest city in Canada by population?",
+      "correct": "Toronto",
+      "incorrect": [
+        "Montréal",
+        "Vancouver",
+        "Calgary"
+      ],
+      "tags": [
+        "canada",
+        "cities",
+        "geography",
+        "ontario"
+      ],
+      "textFr": "Quelle est la plus grande ville du Canada par sa population ?",
+      "correctFr": "Toronto",
+      "incorrectFr": [
+        "Montréal",
+        "Vancouver",
+        "Calgary"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which ocean lies to the east of Canada?",
+      "correct": "Atlantic Ocean",
+      "incorrect": [
+        "Pacific Ocean",
+        "Indian Ocean",
+        "Arctic Ocean"
+      ],
+      "tags": [
+        "canada",
+        "geography",
+        "oceans"
+      ],
+      "textFr": "Quel océan borde l’est du Canada ?",
+      "correctFr": "Océan Atlantique",
+      "incorrectFr": [
+        "Océan Pacifique",
+        "Océan Indien",
+        "Océan Arctique"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which ocean lies to the west of Canada?",
+      "correct": "Pacific Ocean",
+      "incorrect": [
+        "Atlantic Ocean",
+        "Arctic Ocean",
+        "Southern Ocean"
+      ],
+      "tags": [
+        "canada",
+        "geography",
+        "oceans"
+      ],
+      "textFr": "Quel océan borde l’ouest du Canada ?",
+      "correctFr": "Océan Pacifique",
+      "incorrectFr": [
+        "Océan Atlantique",
+        "Océan Arctique",
+        "Océan Austral"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is Canada’s national winter sport?",
+      "correct": "Ice hockey",
+      "incorrect": [
+        "Curling",
+        "Alpine skiing",
+        "Speed skating"
+      ],
+      "tags": [
+        "canada",
+        "sports",
+        "hockey",
+        "culture"
+      ],
+      "textFr": "Quel est le sport national d’hiver du Canada ?",
+      "correctFr": "Hockey sur glace",
+      "incorrectFr": [
+        "Curling",
+        "Ski alpin",
+        "Patinage de vitesse"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is Canada’s official national summer sport?",
+      "correct": "Lacrosse",
+      "incorrect": [
+        "Baseball",
+        "Soccer",
+        "Canoeing"
+      ],
+      "tags": [
+        "canada",
+        "sports",
+        "culture"
+      ],
+      "textFr": "Quel est le sport national d’été officiel du Canada ?",
+      "correctFr": "Crosse",
+      "incorrectFr": [
+        "Base-ball",
+        "Football",
+        "Canoë"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which animal is featured on the Canadian five-cent coin (nickel)?",
+      "correct": "Beaver",
+      "incorrect": [
+        "Loon",
+        "Polar bear",
+        "Caribou"
+      ],
+      "tags": [
+        "canada",
+        "currency",
+        "symbols",
+        "wildlife"
+      ],
+      "textFr": "Quel animal figure sur la pièce de 5 cents canadienne ?",
+      "correctFr": "Castor",
+      "incorrectFr": [
+        "Plongeon",
+        "Ours polaire",
+        "Caribou"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What nickname is given to the Canadian one-dollar coin?",
+      "correct": "Loonie",
+      "incorrect": [
+        "Toonie",
+        "Buck",
+        "Dollarino"
+      ],
+      "tags": [
+        "canada",
+        "currency",
+        "culture",
+        "symbols"
+      ],
+      "textFr": "Quel surnom donne-t-on à la pièce canadienne de 1 dollar ?",
+      "correctFr": "Huard",
+      "incorrectFr": [
+        "2 dollars",
+        "Buck",
+        "Dollarino"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What nickname is given to the Canadian two-dollar coin?",
+      "correct": "Toonie",
+      "incorrect": [
+        "Loonie",
+        "Twinny",
+        "Deuce"
+      ],
+      "tags": [
+        "canada",
+        "currency",
+        "culture",
+        "symbols"
+      ],
+      "textFr": "Quel surnom donne-t-on à la pièce canadienne de 2 dollars ?",
+      "correctFr": "2 dollars",
+      "incorrectFr": [
+        "Huard",
+        "Jumeau",
+        "Diable"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which famous tower dominates the skyline of Toronto?",
+      "correct": "CN Tower",
+      "incorrect": [
+        "Calgary Tower",
+        "Peace Tower",
+        "Skylon Tower"
+      ],
+      "tags": [
+        "canada",
+        "toronto",
+        "landmarks",
+        "architecture"
+      ],
+      "textFr": "Quelle célèbre tour domine la silhouette de Toronto ?",
+      "correctFr": "Tour CN",
+      "incorrectFr": [
+        "Tour de Calgary",
+        "Tour de la Paix",
+        "Tour Skylon"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which Canadian province is known as the \"Prairie Province\" with Regina as its capital?",
+      "correct": "Saskatchewan",
+      "incorrect": [
+        "Manitoba",
+        "Alberta",
+        "British Columbia"
+      ],
+      "tags": [
+        "canada",
+        "provinces",
+        "capitals",
+        "prairies"
+      ],
+      "textFr": "Quelle province canadienne a Regina pour capitale ?",
+      "correctFr": "Saskatchewan",
+      "incorrectFr": [
+        "Manitoba",
+        "Alberta",
+        "Colombie-Britannique"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the capital of British Columbia?",
+      "correct": "Victoria",
+      "incorrect": [
+        "Vancouver",
+        "Kelowna",
+        "Whistler"
+      ],
+      "tags": [
+        "canada",
+        "provinces",
+        "capitals",
+        "british-columbia"
+      ],
+      "textFr": "Quelle est la capitale de la Colombie-Britannique ?",
+      "correctFr": "Victoria",
+      "incorrectFr": [
+        "Vancouver",
+        "Kelowna",
+        "Whistler"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the capital of Alberta?",
+      "correct": "Edmonton",
+      "incorrect": [
+        "Calgary",
+        "Banff",
+        "Red Deer"
+      ],
+      "tags": [
+        "canada",
+        "provinces",
+        "capitals",
+        "alberta"
+      ],
+      "textFr": "Quelle est la capitale de l’Alberta ?",
+      "correctFr": "Edmonton",
+      "incorrectFr": [
+        "Calgary",
+        "Banff",
+        "Cerf élaphe"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the capital of Manitoba?",
+      "correct": "Winnipeg",
+      "incorrect": [
+        "Brandon",
+        "Churchill",
+        "Regina"
+      ],
+      "tags": [
+        "canada",
+        "provinces",
+        "capitals",
+        "manitoba"
+      ],
+      "textFr": "Quelle est la capitale du Manitoba ?",
+      "correctFr": "Winnipeg",
+      "incorrectFr": [
+        "Brandon",
+        "Churchill",
+        "Régina"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the capital of Nova Scotia?",
+      "correct": "Halifax",
+      "incorrect": [
+        "Sydney",
+        "Moncton",
+        "Fredericton"
+      ],
+      "tags": [
+        "canada",
+        "provinces",
+        "capitals",
+        "maritimes"
+      ],
+      "textFr": "Quelle est la capitale de la Nouvelle-Écosse ?",
+      "correctFr": "Halifax",
+      "incorrectFr": [
+        "Sidney",
+        "Moncton",
+        "Frédéricton"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the capital of New Brunswick?",
+      "correct": "Fredericton",
+      "incorrect": [
+        "Moncton",
+        "Saint John",
+        "Halifax"
+      ],
+      "tags": [
+        "canada",
+        "provinces",
+        "capitals",
+        "maritimes"
+      ],
+      "textFr": "Quelle est la capitale du Nouveau-Brunswick ?",
+      "correctFr": "Frédéricton",
+      "incorrectFr": [
+        "Moncton",
+        "Saint-Jean",
+        "Halifax"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the capital of Prince Edward Island?",
+      "correct": "Charlottetown",
+      "incorrect": [
+        "Summerside",
+        "Halifax",
+        "St. John’s"
+      ],
+      "tags": [
+        "canada",
+        "provinces",
+        "capitals",
+        "maritimes"
+      ],
+      "textFr": "Quelle est la capitale de l’Île-du-Prince-Édouard ?",
+      "correctFr": "Charlottetown",
+      "incorrectFr": [
+        "Côté été",
+        "Halifax",
+        "Saint-Jean"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the capital of Newfoundland and Labrador?",
+      "correct": "St. John’s",
+      "incorrect": [
+        "Saint John",
+        "Corner Brook",
+        "Gander"
+      ],
+      "tags": [
+        "canada",
+        "provinces",
+        "capitals",
+        "atlantic"
+      ],
+      "textFr": "Quelle est la capitale de Terre-Neuve-et-Labrador ?",
+      "correctFr": "Saint-Jean",
+      "incorrectFr": [
+        "Saint-Jean",
+        "Coin-Brook",
+        "Jars"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which mountain range runs through western Canada in Alberta and British Columbia?",
+      "correct": "Rocky Mountains",
+      "incorrect": [
+        "Appalachian Mountains",
+        "Laurentian Mountains",
+        "Sierra Nevada"
+      ],
+      "tags": [
+        "canada",
+        "geography",
+        "mountains",
+        "nature"
+      ],
+      "textFr": "Quelle chaîne de montagnes traverse l’ouest du Canada en Alberta et en Colombie-Britannique ?",
+      "correctFr": "Montagnes Rocheuses",
+      "incorrectFr": [
+        "Appalaches",
+        "Montagnes Laurentides",
+        "Sierra Nevada"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which famous waterfalls lie on the border between Ontario and New York?",
+      "correct": "Niagara Falls",
+      "incorrect": [
+        "Montmorency Falls",
+        "Athabasca Falls",
+        "Virginia Falls"
+      ],
+      "tags": [
+        "canada",
+        "ontario",
+        "waterfalls",
+        "landmarks"
+      ],
+      "textFr": "Quelles célèbres chutes se trouvent à la frontière entre l’Ontario et l’État de New York ?",
+      "correctFr": "Chutes du Niagara",
+      "incorrectFr": [
+        "Chute Montmorency",
+        "Chutes Athabasca",
+        "Chutes Virginie"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the largest province in Canada by land area?",
+      "correct": "Québec",
+      "incorrect": [
+        "Ontario",
+        "British Columbia",
+        "Alberta"
+      ],
+      "tags": [
+        "canada",
+        "provinces",
+        "geography",
+        "quebec"
+      ],
+      "textFr": "Quelle est la plus grande province du Canada par sa superficie ?",
+      "correctFr": "Québec",
+      "incorrectFr": [
+        "Ontario",
+        "Colombie-Britannique",
+        "Alberta"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What holiday is celebrated across Canada on July 1st?",
+      "correct": "Canada Day",
+      "incorrect": [
+        "Victoria Day",
+        "Thanksgiving",
+        "Civic Holiday"
+      ],
+      "tags": [
+        "canada",
+        "holidays",
+        "culture"
+      ],
+      "textFr": "Quelle fête nationale est célébrée au Canada le 1er juillet ?",
+      "correctFr": "Fête du Canada",
+      "incorrectFr": [
+        "Fête de la Reine",
+        "Action de grâces",
+        "Fête Civique"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the national anthem of Canada?",
+      "correct": "O Canada",
+      "incorrect": [
+        "God Save the King",
+        "The Maple Leaf Forever",
+        "Land of Hope"
+      ],
+      "tags": [
+        "canada",
+        "symbols",
+        "music",
+        "culture"
+      ],
+      "textFr": "Quel est l’hymne national du Canada ?",
+      "correctFr": "Ô Canada",
+      "incorrectFr": [
+        "Dieu sauve le roi",
+        "La feuille d'érable pour toujours",
+        "Terre d'espoir"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which Canadian territory has Whitehorse as its capital?",
+      "correct": "Yukon",
+      "incorrect": [
+        "Nunavut",
+        "Northwest Territories",
+        "Labrador"
+      ],
+      "tags": [
+        "canada",
+        "territories",
+        "capitals",
+        "north"
+      ],
+      "textFr": "Quel territoire canadien a Whitehorse pour capitale ?",
+      "correctFr": "Yukon",
+      "incorrectFr": [
+        "Nunavut",
+        "Territoires du Nord-Ouest",
+        "Labrador"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which Canadian territory has Yellowknife as its capital?",
+      "correct": "Northwest Territories",
+      "incorrect": [
+        "Yukon",
+        "Nunavut",
+        "Manitoba"
+      ],
+      "tags": [
+        "canada",
+        "territories",
+        "capitals",
+        "north"
+      ],
+      "textFr": "Quel territoire canadien a Yellowknife pour capitale ?",
+      "correctFr": "Territoires du Nord-Ouest",
+      "incorrectFr": [
+        "Yukon",
+        "Nunavut",
+        "Manitoba"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which Canadian territory has Iqaluit as its capital?",
+      "correct": "Nunavut",
+      "incorrect": [
+        "Yukon",
+        "Northwest Territories",
+        "Newfoundland"
+      ],
+      "tags": [
+        "canada",
+        "territories",
+        "capitals",
+        "north"
+      ],
+      "textFr": "Quel territoire canadien a Iqaluit pour capitale ?",
+      "correctFr": "Nunavut",
+      "incorrectFr": [
+        "Yukon",
+        "Territoires du Nord-Ouest",
+        "Terre-Neuve"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which iconic national park in Alberta is famous for Lake Louise?",
+      "correct": "Banff National Park",
+      "incorrect": [
+        "Jasper National Park",
+        "Yoho National Park",
+        "Algonquin Park"
+      ],
+      "tags": [
+        "canada",
+        "alberta",
+        "parks",
+        "nature"
+      ],
+      "textFr": "Quel célèbre parc national de l’Alberta abrite le lac Louise ?",
+      "correctFr": "Parc national Banff",
+      "incorrectFr": [
+        "Parc national Jasper",
+        "Parc national Yoho",
+        "Parc Algonquin"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What famous mounted police force wears bright red serge uniforms?",
+      "correct": "Royal Canadian Mounted Police (RCMP)",
+      "incorrect": [
+        "Canadian Guards",
+        "Provincial Rangers",
+        "Arctic Patrol"
+      ],
+      "tags": [
+        "canada",
+        "symbols",
+        "history",
+        "culture"
+      ],
+      "textFr": "Quelle célèbre police montée porte des uniformes rouges ?",
+      "correctFr": "Gendarmerie royale du Canada (GRC)",
+      "incorrectFr": [
+        "Gardes canadiens",
+        "Rangers provinciaux",
+        "Patrouille arctique"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which major Canadian city hosted the 1976 Summer Olympics?",
+      "correct": "Montréal",
+      "incorrect": [
+        "Toronto",
+        "Calgary",
+        "Vancouver"
+      ],
+      "tags": [
+        "canada",
+        "olympics",
+        "sports",
+        "montreal"
+      ],
+      "textFr": "Quelle grande ville canadienne a accueilli les Jeux olympiques d’été de 1976 ?",
+      "correctFr": "Montréal",
+      "incorrectFr": [
+        "Toronto",
+        "Calgary",
+        "Vancouver"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which Canadian city hosted the 2010 Winter Olympics?",
+      "correct": "Vancouver",
+      "incorrect": [
+        "Calgary",
+        "Montréal",
+        "Ottawa"
+      ],
+      "tags": [
+        "canada",
+        "olympics",
+        "sports",
+        "vancouver"
+      ],
+      "textFr": "Quelle ville canadienne a accueilli les Jeux olympiques d’hiver de 2010 ?",
+      "correctFr": "Vancouver",
+      "incorrectFr": [
+        "Calgary",
+        "Montréal",
+        "Ottawa"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which Canadian city hosted the 1988 Winter Olympics?",
+      "correct": "Calgary",
+      "incorrect": [
+        "Vancouver",
+        "Edmonton",
+        "Toronto"
+      ],
+      "tags": [
+        "canada",
+        "olympics",
+        "sports",
+        "calgary"
+      ],
+      "textFr": "Quelle ville canadienne a accueilli les Jeux olympiques d’hiver de 1988 ?",
+      "correctFr": "Calgary",
+      "incorrectFr": [
+        "Vancouver",
+        "Edmonton",
+        "Toronto"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the most populous province in Canada?",
+      "correct": "Ontario",
+      "incorrect": [
+        "Québec",
+        "British Columbia",
+        "Alberta"
+      ],
+      "tags": [
+        "canada",
+        "provinces",
+        "demographics",
+        "geography"
+      ],
+      "textFr": "Quelle est la province la plus peuplée du Canada ?",
+      "correctFr": "Ontario",
+      "incorrectFr": [
+        "Québec",
+        "Colombie-Britannique",
+        "Alberta"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which Canadian coffee and donut chain was founded by a hockey player in 1964?",
+      "correct": "Tim Hortons",
+      "incorrect": [
+        "Second Cup",
+        "Country Style",
+        "Robin’s Donuts"
+      ],
+      "tags": [
+        "canada",
+        "food",
+        "culture",
+        "brands"
+      ],
+      "textFr": "Quelle chaîne canadienne de café et beignes a été fondée par un joueur de hockey en 1964 ?",
+      "correctFr": "Tim Hortons",
+      "incorrectFr": [
+        "Deuxième Coupe",
+        "Style campagnard",
+        "Les beignets de Robin"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the longest river in Canada?",
+      "correct": "Mackenzie River",
+      "incorrect": [
+        "St. Lawrence River",
+        "Yukon River",
+        "Saskatchewan River"
+      ],
+      "tags": [
+        "canada",
+        "geography",
+        "rivers"
+      ],
+      "textFr": "Quel est le plus long fleuve du Canada ?",
+      "correctFr": "Fleuve Mackenzie",
+      "incorrectFr": [
+        "Fleuve Saint-Laurent",
+        "Fleuve Yukon",
+        "Rivière Saskatchewan"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the highest mountain in Canada?",
+      "correct": "Mount Logan",
+      "incorrect": [
+        "Mount Robson",
+        "Mount Columbia",
+        "Mount Temple"
+      ],
+      "tags": [
+        "canada",
+        "geography",
+        "mountains",
+        "yukon"
+      ],
+      "textFr": "Quelle est la plus haute montagne du Canada ?",
+      "correctFr": "Mont Logan",
+      "incorrectFr": [
+        "Mont Robson",
+        "Mont Columbia",
+        "Mont Temple"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "Canada is the second-largest country in the world by total land area.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "canada",
+        "geography",
+        "records"
+      ],
+      "textFr": "Vrai ou faux : Le Canada est le deuxième plus grand pays du monde par sa superficie.",
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "Canada has the longest coastline in the world.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "canada",
+        "geography",
+        "records",
+        "oceans"
+      ],
+      "textFr": "Vrai ou faux : Le Canada possède le plus long littoral du monde.",
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "The border between Canada and the United States is the shortest international border in the world.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "canada",
+        "geography",
+        "borders"
+      ],
+      "textFr": "Vrai ou faux : La frontière entre le Canada et les États-Unis est la plus courte au monde.",
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "Vancouver is the capital city of British Columbia.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "canada",
+        "british-columbia",
+        "capitals"
+      ],
+      "textFr": "Vrai ou faux : Vancouver est la capitale de la Colombie-Britannique.",
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "geo",
+      "text": "Pin Ottawa, the capital of Canada.",
+      "textFr": "Placez Ottawa, la capitale du Canada.",
+      "geo": {
+        "lat": 45.4215,
+        "lng": -75.6972
+      },
+      "tags": [
+        "canada",
+        "capitals",
+        "ontario",
+        "map"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "geo",
+      "text": "Pin the CN Tower in Toronto.",
+      "textFr": "Placez la Tour CN à Toronto.",
+      "geo": {
+        "lat": 43.6426,
+        "lng": -79.3871
+      },
+      "tags": [
+        "canada",
+        "toronto",
+        "landmarks",
+        "map"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "In what year did Canadian Confederation take place?",
+      "correct": "1867",
+      "incorrect": [
+        "1857",
+        "1871",
+        "1905"
+      ],
+      "tags": [
+        "canada",
+        "history",
+        "confederation"
+      ],
+      "textFr": "En quelle année la Confédération canadienne a-t-elle eu lieu ?",
+      "correctFr": "1867",
+      "incorrectFr": [
+        "1857",
+        "1871",
+        "1905"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which four provinces were the original founders of Confederation in 1867?",
+      "correct": "Ontario, Québec, New Brunswick, and Nova Scotia",
+      "incorrect": [
+        "Ontario, Québec, Manitoba, and Prince Edward Island",
+        "Ontario, Québec, British Columbia, and Nova Scotia",
+        "Ontario, Alberta, New Brunswick, and Nova Scotia"
+      ],
+      "tags": [
+        "canada",
+        "history",
+        "confederation",
+        "provinces"
+      ],
+      "textFr": "Quelles quatre provinces ont fondé la Confédération en 1867 ?",
+      "correctFr": "Ontario, Québec, Nouveau-Brunswick et Nouvelle-Écosse",
+      "incorrectFr": [
+        "Ontario, Québec, Manitoba et Île-du-Prince-Édouard",
+        "Ontario, Québec, Colombie-Britannique et Nouvelle-Écosse",
+        "Ontario, Alberta, Nouveau-Brunswick et Nouvelle-Écosse"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Who was the first Prime Minister of Canada?",
+      "correct": "Sir John A. Macdonald",
+      "incorrect": [
+        "Sir Wilfrid Laurier",
+        "William Lyon Mackenzie King",
+        "Alexander Mackenzie"
+      ],
+      "tags": [
+        "canada",
+        "history",
+        "politics",
+        "prime-ministers"
+      ],
+      "textFr": "Qui a été le premier premier ministre du Canada ?",
+      "correctFr": "Sir John A. Macdonald",
+      "incorrectFr": [
+        "Sir Wilfrid Laurier",
+        "William Lyon Mackenzie King",
+        "Alexandre Mackenzie"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which province was the last to join Canadian Confederation in 1949?",
+      "correct": "Newfoundland (now Newfoundland and Labrador)",
+      "incorrect": [
+        "Prince Edward Island",
+        "Alberta",
+        "British Columbia"
+      ],
+      "tags": [
+        "canada",
+        "history",
+        "confederation",
+        "provinces"
+      ],
+      "textFr": "Quelle province a été la dernière à rejoindre la Confédération en 1949 ?",
+      "correctFr": "Terre-Neuve (aujourd'hui Terre-Neuve-et-Labrador)",
+      "incorrectFr": [
+        "Île-du-Prince-Édouard",
+        "Alberta",
+        "Colombie-Britannique"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "In what year was the territory of Nunavut officially created?",
+      "correct": "1999",
+      "incorrect": [
+        "1992",
+        "2001",
+        "1987"
+      ],
+      "tags": [
+        "canada",
+        "territories",
+        "nunavut",
+        "history"
+      ],
+      "textFr": "En quelle année le territoire du Nunavut a-t-il été officiellement créé ?",
+      "correctFr": "1999",
+      "incorrectFr": [
+        "1992",
+        "2001",
+        "1987"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "In what year did Canada adopt its current red-and-white maple leaf flag?",
+      "correct": "1965",
+      "incorrect": [
+        "1957",
+        "1970",
+        "1961"
+      ],
+      "tags": [
+        "canada",
+        "flags",
+        "symbols",
+        "history"
+      ],
+      "textFr": "En quelle année le Canada a-t-il adopté son drapeau actuel à feuille d’érable ?",
+      "correctFr": "1965",
+      "incorrectFr": [
+        "1957",
+        "1970",
+        "1961"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Who was the first Francophone Prime Minister of Canada?",
+      "correct": "Sir Wilfrid Laurier",
+      "incorrect": [
+        "Louis St. Laurent",
+        "Pierre Trudeau",
+        "Jean Chrétien"
+      ],
+      "tags": [
+        "canada",
+        "history",
+        "politics",
+        "prime-ministers"
+      ],
+      "textFr": "Qui a été le premier premier ministre francophone du Canada ?",
+      "correctFr": "Sir Wilfrid Laurier",
+      "incorrectFr": [
+        "Louis Saint-Laurent",
+        "Pierre Trudeau",
+        "Jean Chrétien"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which famous Canadian medical discovery in 1921 saved millions of lives with diabetes?",
+      "correct": "Insulin",
+      "incorrect": [
+        "Penicillin",
+        "Polio vaccine",
+        "Cardiac pacemaker"
+      ],
+      "tags": [
+        "canada",
+        "science",
+        "medicine",
+        "history"
+      ],
+      "textFr": "Quelle grande découverte médicale canadienne de 1921 a sauvé des millions de vies ?",
+      "correctFr": "Insuline",
+      "incorrectFr": [
+        "Pénicilline",
+        "Vaccin contre la polio",
+        "Stimulateur cardiaque"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which two Canadian scientists discovered insulin at the University of Toronto?",
+      "correct": "Frederick Banting and Charles Best",
+      "incorrect": [
+        "Alexander Graham Bell and Norman Bethune",
+        "David Suzuki and John Polanyi",
+        "Wilder Penfield and Maude Abbott"
+      ],
+      "tags": [
+        "canada",
+        "science",
+        "medicine",
+        "history"
+      ],
+      "textFr": "Quels deux scientifiques canadiens ont découvert l’insuline à l’Université de Toronto ?",
+      "correctFr": "Frederick Banting et Charles Best",
+      "incorrectFr": [
+        "Alexander Graham Bell et Norman Bethune",
+        "David Suzuki et John Polanyi",
+        "Wilder Penfield et Maude Abbott"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Canadian province experiences the highest tides in the world (Bay of Fundy)?",
+      "correct": "New Brunswick and Nova Scotia",
+      "incorrect": [
+        "Prince Edward Island",
+        "Newfoundland and Labrador",
+        "British Columbia"
+      ],
+      "tags": [
+        "canada",
+        "geography",
+        "nature",
+        "maritimes",
+        "records"
+      ],
+      "textFr": "Où au Canada se produisent les plus hautes marées du monde (baie de Fundy) ?",
+      "correctFr": "Nouveau-Brunswick et Nouvelle-Écosse",
+      "incorrectFr": [
+        "Île-du-Prince-Édouard",
+        "Terre-Neuve-et-Labrador",
+        "Colombie-Britannique"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the longest bridge in Canada (connecting New Brunswick and Prince Edward Island)?",
+      "correct": "Confederation Bridge",
+      "incorrect": [
+        "Lions Gate Bridge",
+        "Québec Bridge",
+        "Ambassador Bridge"
+      ],
+      "tags": [
+        "canada",
+        "bridges",
+        "maritimes",
+        "records"
+      ],
+      "textFr": "Quel est le plus long pont du Canada (reliant le Nouveau-Brunswick et l’Île-du-Prince-Édouard) ?",
+      "correctFr": "Pont de la Confédération",
+      "incorrectFr": [
+        "Pont Lions Gate",
+        "Pont de Québec",
+        "Pont Ambassadeur"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Canadian city is famous for its massive annual cowboy festival called the Stampede?",
+      "correct": "Calgary",
+      "incorrect": [
+        "Edmonton",
+        "Saskatoon",
+        "Winnipeg"
+      ],
+      "tags": [
+        "canada",
+        "alberta",
+        "culture",
+        "festivals"
+      ],
+      "textFr": "Quelle ville canadienne est célèbre pour son grand festival western appelé le Stampede ?",
+      "correctFr": "Calgary",
+      "incorrectFr": [
+        "Edmonton",
+        "Saskatoon",
+        "Winnipeg"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Canadian city is often called the \"Polar Bear Capital of the World\"?",
+      "correct": "Churchill, Manitoba",
+      "incorrect": [
+        "Iqaluit, Nunavut",
+        "Yellowknife, NWT",
+        "Kuujjuaq, Québec"
+      ],
+      "tags": [
+        "canada",
+        "manitoba",
+        "wildlife",
+        "nature"
+      ],
+      "textFr": "Quelle ville canadienne est surnommée la « capitale mondiale de l’ours polaire » ?",
+      "correctFr": "Churchill, Manitoba",
+      "incorrectFr": [
+        "Iqaluit, Nunavut",
+        "Yellowknife, Territoires du Nord-Ouest",
+        "Kuujjuaq, Québec"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the largest island in Canada?",
+      "correct": "Baffin Island",
+      "incorrect": [
+        "Vancouver Island",
+        "Victoria Island",
+        "Ellesmere Island"
+      ],
+      "tags": [
+        "canada",
+        "geography",
+        "islands",
+        "nunavut"
+      ],
+      "textFr": "Quelle est la plus grande île du Canada ?",
+      "correctFr": "Île de Baffin",
+      "incorrectFr": [
+        "Île de Vancouver",
+        "Île Victoria",
+        "Île d'Ellesmere"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Canadian province has the most freshwater lakes?",
+      "correct": "Ontario",
+      "incorrect": [
+        "Québec",
+        "Saskatchewan",
+        "Manitoba"
+      ],
+      "tags": [
+        "canada",
+        "geography",
+        "lakes",
+        "nature"
+      ],
+      "textFr": "Quelle province canadienne compte le plus de lacs d’eau douce ?",
+      "correctFr": "Ontario",
+      "incorrectFr": [
+        "Québec",
+        "Saskatchewan",
+        "Manitoba"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the name of the famous Canadian highway stretching from Victoria, BC to St. John’s, NL?",
+      "correct": "Trans-Canada Highway",
+      "incorrect": [
+        "Queen Elizabeth Way",
+        "Yellowhead Highway",
+        "Alaska Highway"
+      ],
+      "tags": [
+        "canada",
+        "transport",
+        "geography",
+        "infrastructure"
+      ],
+      "textFr": "Comment s’appelle la grande route canadienne reliant Victoria (C.-B.) à St. John’s (T.-N.-L.) ?",
+      "correctFr": "Autoroute transcanadienne",
+      "incorrectFr": [
+        "Voie Reine Elizabeth",
+        "Autoroute Yellowhead",
+        "Autoroute de l'Alaska"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Canadian coin features a caribou?",
+      "correct": "Quarter (25 cents)",
+      "incorrect": [
+        "Dime (10 cents)",
+        "Nickel (5 cents)",
+        "Toonie ($2)"
+      ],
+      "tags": [
+        "canada",
+        "currency",
+        "symbols",
+        "wildlife"
+      ],
+      "textFr": "Quelle pièce canadienne illustre un caribou ?",
+      "correctFr": "Quart (25 cents)",
+      "incorrectFr": [
+        "Dix cents (10 centimes)",
+        "Nickel (5 centimes)",
+        "2 dollars (2 $)"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which famous sailboat appears on the Canadian dime (10 cents)?",
+      "correct": "Bluenose",
+      "incorrect": [
+        "HMS Victory",
+        "Marco Polo",
+        "Matthew"
+      ],
+      "tags": [
+        "canada",
+        "currency",
+        "symbols",
+        "maritimes"
+      ],
+      "textFr": "Quel célèbre voilier figure sur la pièce canadienne de 10 cents ?",
+      "correctFr": "Nez bleu",
+      "incorrectFr": [
+        "HMS Victoire",
+        "Marco Polo",
+        "Matthieu"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which animal is featured on the Canadian two-dollar coin (Toonie)?",
+      "correct": "Polar bear",
+      "incorrect": [
+        "Grizzly bear",
+        "Moose",
+        "Caribou"
+      ],
+      "tags": [
+        "canada",
+        "currency",
+        "symbols",
+        "wildlife"
+      ],
+      "textFr": "Quel animal figure sur la pièce canadienne de 2 dollars (toonie) ?",
+      "correctFr": "Ours polaire",
+      "incorrectFr": [
+        "Grizzli",
+        "Orignal",
+        "Caribou"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which major Canadian invention was created by James Naismith in 1891?",
+      "correct": "Basketball",
+      "incorrect": [
+        "Ice hockey",
+        "Volleyball",
+        "Curling"
+      ],
+      "tags": [
+        "canada",
+        "sports",
+        "inventions",
+        "history"
+      ],
+      "textFr": "Quel sport majeur a été inventé par le Canadien James Naismith en 1891 ?",
+      "correctFr": "Basket-ball",
+      "incorrectFr": [
+        "Hockey sur glace",
+        "Volley-ball",
+        "Curling"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which famous Canadian athlete ran the Marathon of Hope in 1980 to raise money for cancer research?",
+      "correct": "Terry Fox",
+      "incorrect": [
+        "Rick Hansen",
+        "Donovan Bailey",
+        "Wayne Gretzky"
+      ],
+      "tags": [
+        "canada",
+        "history",
+        "sports",
+        "heroes"
+      ],
+      "textFr": "Quel athlète canadien a couru le Marathon de l’espoir en 1980 contre le cancer ?",
+      "correctFr": "Terry Fox",
+      "incorrectFr": [
+        "Rick Hansen",
+        "Donovan Bailey",
+        "Wayne Gretzky"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the name of the famous red-and-blue wooden train route across the Canadian Rockies?",
+      "correct": "Rocky Mountaineer",
+      "incorrect": [
+        "The Canadian",
+        "Ocean Limited",
+        "Skeena Express"
+      ],
+      "tags": [
+        "canada",
+        "travel",
+        "railways",
+        "rockies"
+      ],
+      "textFr": "Comment s’appelle le célèbre train touristique traversant les Rocheuses canadiennes ?",
+      "correctFr": "Alpiniste des Rocheuses",
+      "incorrectFr": [
+        "Le Canadien",
+        "Océan Limitée",
+        "Skeena Express"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "In which province is Gros Morne National Park located?",
+      "correct": "Newfoundland and Labrador",
+      "incorrect": [
+        "Nova Scotia",
+        "British Columbia",
+        "Alberta"
+      ],
+      "tags": [
+        "canada",
+        "parks",
+        "unesco",
+        "nature"
+      ],
+      "textFr": "Dans quelle province se trouve le parc national du Gros-Morne ?",
+      "correctFr": "Terre-Neuve-et-Labrador",
+      "incorrectFr": [
+        "Nouvelle-Écosse",
+        "Colombie-Britannique",
+        "Alberta"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which province is home to the famous Anne of Green Gables heritage site?",
+      "correct": "Prince Edward Island",
+      "incorrect": [
+        "Nova Scotia",
+        "New Brunswick",
+        "Ontario"
+      ],
+      "tags": [
+        "canada",
+        "literature",
+        "culture",
+        "maritimes"
+      ],
+      "textFr": "Quelle province abrite le célèbre site patrimonial d’Anne… la maison aux pignons verts ?",
+      "correctFr": "Île-du-Prince-Édouard",
+      "incorrectFr": [
+        "Nouvelle-Écosse",
+        "Nouveau-Brunswick",
+        "Ontario"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Canadian author wrote \"Anne of Green Gables\"?",
+      "correct": "Lucy Maud Montgomery",
+      "incorrect": [
+        "Margaret Atwood",
+        "Alice Munro",
+        "Yann Martel"
+      ],
+      "tags": [
+        "canada",
+        "literature",
+        "authors",
+        "culture"
+      ],
+      "textFr": "Quelle autrice canadienne a écrit « Anne… la maison aux pignons verts » ?",
+      "correctFr": "Lucy Maud Montgomery",
+      "incorrectFr": [
+        "Marguerite Atwood",
+        "Alice Munro",
+        "Yann Martel"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Canadian author won the Nobel Prize in Literature in 2013?",
+      "correct": "Alice Munro",
+      "incorrect": [
+        "Margaret Atwood",
+        "Leonard Cohen",
+        "Robertson Davies"
+      ],
+      "tags": [
+        "canada",
+        "literature",
+        "authors",
+        "nobel"
+      ],
+      "textFr": "Quelle autrice canadienne a remporté le prix Nobel de littérature en 2013 ?",
+      "correctFr": "Alice Munro",
+      "incorrectFr": [
+        "Marguerite Atwood",
+        "Léonard Cohen",
+        "Robertson Davies"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Canadian band released the album \"Moving Pictures\" featuring \"Tom Sawyer\"?",
+      "correct": "Rush",
+      "incorrect": [
+        "The Tragically Hip",
+        "Arcade Fire",
+        "Barenaked Ladies"
+      ],
+      "tags": [
+        "canada",
+        "music",
+        "rock",
+        "culture"
+      ],
+      "textFr": "Quel groupe rock canadien a lancé l’album « Moving Pictures » comprenant « Tom Sawyer » ?",
+      "correctFr": "Se précipiter",
+      "incorrectFr": [
+        "La hanche tragiquement",
+        "Feu d'arcade",
+        "Dames nues"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which iconic Canadian singer-songwriter wrote \"Hallelujah\"?",
+      "correct": "Leonard Cohen",
+      "incorrect": [
+        "Gordon Lightfoot",
+        "Neil Young",
+        "Joni Mitchell"
+      ],
+      "tags": [
+        "canada",
+        "music",
+        "montreal",
+        "culture"
+      ],
+      "textFr": "Quel auteur-compositeur-interprète canadien emblématique a écrit « Hallelujah » ?",
+      "correctFr": "Léonard Cohen",
+      "incorrectFr": [
+        "Gordon Lightfoot",
+        "Neil Jeune",
+        "Joni Mitchell"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the largest freshwater lake entirely within Canada?",
+      "correct": "Great Bear Lake",
+      "incorrect": [
+        "Lake Superior",
+        "Lake Winnipeg",
+        "Great Slave Lake"
+      ],
+      "tags": [
+        "canada",
+        "geography",
+        "lakes",
+        "records"
+      ],
+      "textFr": "Quel est le plus grand lac d’eau douce entièrement situé au Canada ?",
+      "correctFr": "Grand lac de l'Ours",
+      "incorrectFr": [
+        "Lac Supérieur",
+        "Lac Winnipeg",
+        "Grand lac des Esclaves"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "In which year did Canada patriate its Constitution and enact the Charter of Rights and Freedoms?",
+      "correct": "1982",
+      "incorrect": [
+        "1975",
+        "1967",
+        "1991"
+      ],
+      "tags": [
+        "canada",
+        "history",
+        "politics",
+        "constitution"
+      ],
+      "textFr": "En quelle année le Canada a-t-il rapatrié sa Constitution et adopté la Charte des droits et libertés ?",
+      "correctFr": "1982",
+      "incorrectFr": [
+        "1975",
+        "1967",
+        "1991"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Prime Minister oversaw the patriation of Canada’s Constitution in 1982?",
+      "correct": "Pierre Elliott Trudeau",
+      "incorrect": [
+        "Brian Mulroney",
+        "Lester B. Pearson",
+        "John Diefenbaker"
+      ],
+      "tags": [
+        "canada",
+        "history",
+        "politics",
+        "prime-ministers"
+      ],
+      "textFr": "Quel premier ministre a mené le rapatriement de la Constitution canadienne en 1982 ?",
+      "correctFr": "Pierre Elliott Trudeau",
+      "incorrectFr": [
+        "Brian Mulroney",
+        "Lester B. Pearson",
+        "John Diefenbaker"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Canadian Prime Minister won the Nobel Peace Prize in 1957 for helping resolve the Suez Crisis?",
+      "correct": "Lester B. Pearson",
+      "incorrect": [
+        "Pierre Elliott Trudeau",
+        "John Diefenbaker",
+        "Louis St. Laurent"
+      ],
+      "tags": [
+        "canada",
+        "history",
+        "politics",
+        "nobel"
+      ],
+      "textFr": "Quel premier ministre canadien a reçu le prix Nobel de la paix en 1957 ?",
+      "correctFr": "Lester B. Pearson",
+      "incorrectFr": [
+        "Pierre Elliott Trudeau",
+        "John Diefenbaker",
+        "Louis Saint-Laurent"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the name of Canada’s parliamentary upper chamber?",
+      "correct": "The Senate",
+      "incorrect": [
+        "The House of Lords",
+        "The Legislative Council",
+        "The Privy Assembly"
+      ],
+      "tags": [
+        "canada",
+        "politics",
+        "government"
+      ],
+      "textFr": "Comment s’appelle la chambre haute du Parlement du Canada ?",
+      "correctFr": "Le Sénat",
+      "incorrectFr": [
+        "La Chambre des Lords",
+        "Le Conseil législatif",
+        "L'Assemblée privée"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "How many time zones does Canada span?",
+      "correct": "6",
+      "incorrect": [
+        "4",
+        "5",
+        "7"
+      ],
+      "tags": [
+        "canada",
+        "geography",
+        "time-zones"
+      ],
+      "textFr": "Combien de fuseaux horaires le Canada couvre-t-il ?",
+      "correctFr": "6",
+      "incorrectFr": [
+        "4",
+        "5",
+        "7"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which province is the only officially bilingual province in Canada?",
+      "correct": "New Brunswick",
+      "incorrect": [
+        "Québec",
+        "Ontario",
+        "Manitoba"
+      ],
+      "tags": [
+        "canada",
+        "provinces",
+        "language",
+        "new-brunswick"
+      ],
+      "textFr": "Quelle province est la seule officiellement bilingue au Canada ?",
+      "correctFr": "Nouveau-Brunswick",
+      "incorrectFr": [
+        "Québec",
+        "Ontario",
+        "Manitoba"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Canadian city is known as \"The Paris of the Prairies\"?",
+      "correct": "Saskatoon",
+      "incorrect": [
+        "Winnipeg",
+        "Regina",
+        "Edmonton"
+      ],
+      "tags": [
+        "canada",
+        "saskatchewan",
+        "cities",
+        "nicknames"
+      ],
+      "textFr": "Quelle ville canadienne est surnommée le « Paris des Prairies » ?",
+      "correctFr": "Saskatoon",
+      "incorrectFr": [
+        "Winnipeg",
+        "Régina",
+        "Edmonton"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What classic Canadian dessert bar from British Columbia has a custard middle and chocolate top?",
+      "correct": "Nanaimo bar",
+      "incorrect": [
+        "Butter tart",
+        "BeaverTail",
+        "Date square"
+      ],
+      "tags": [
+        "canada",
+        "food",
+        "desserts",
+        "british-columbia"
+      ],
+      "textFr": "Quel dessert canadien originaire de Colombie-Britannique a une couche de crème anglaise et de chocolat ?",
+      "correctFr": "Bar de Nanaïmo",
+      "incorrectFr": [
+        "Tarte au beurre",
+        "Queue de castor",
+        "Carré des dattes"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which famous Canadian NHL player is nicknamed \"The Great One\"?",
+      "correct": "Wayne Gretzky",
+      "incorrect": [
+        "Mario Lemieux",
+        "Bobby Orr",
+        "Sidney Crosby"
+      ],
+      "tags": [
+        "canada",
+        "sports",
+        "hockey",
+        "nhl"
+      ],
+      "textFr": "Quel célèbre joueur de hockey canadien est surnommé « La Merveille » (The Great One) ?",
+      "correctFr": "Wayne Gretzky",
+      "incorrectFr": [
+        "Mario Lemieux",
+        "Bobby Orr",
+        "Sydney Crosby"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "In which year did the last Canadian team win the Stanley Cup? (Hint: Montréal Canadiens)",
+      "correct": "1993",
+      "incorrect": [
+        "1990",
+        "1994",
+        "1989"
+      ],
+      "tags": [
+        "canada",
+        "sports",
+        "hockey",
+        "nhl",
+        "montreal"
+      ],
+      "textFr": "En quelle année une équipe canadienne a-t-elle remporté la Coupe Stanley pour la dernière fois ?",
+      "correctFr": "1993",
+      "incorrectFr": [
+        "1990",
+        "1994",
+        "1989"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Canadian space robot arm flew on NASA’s Space Shuttles?",
+      "correct": "Canadarm",
+      "incorrect": [
+        "MapleBot",
+        "NorthStar",
+        "AstroArm"
+      ],
+      "tags": [
+        "canada",
+        "science",
+        "space",
+        "technology"
+      ],
+      "textFr": "Quel bras robotique canadien a volé à bord des navettes spatiales de la NASA ?",
+      "correctFr": "Bras canadien",
+      "incorrectFr": [
+        "MapleBot",
+        "Étoile du Nord",
+        "AstroBras"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "Lake Superior is the largest lake entirely inside Canada.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "canada",
+        "geography",
+        "lakes"
+      ],
+      "textFr": "Vrai ou faux : Le lac Supérieur est le plus grand lac entièrement situé au Canada.",
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "Canada’s Parliament Buildings stand on Parliament Hill in Ottawa.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "canada",
+        "ottawa",
+        "politics",
+        "landmarks"
+      ],
+      "textFr": "Vrai ou faux : Les édifices du Parlement se trouvent sur la colline du Parlement à Ottawa.",
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "The Canadian Shield covers nearly half of Canada’s land area.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "canada",
+        "geography",
+        "geology"
+      ],
+      "textFr": "Vrai ou faux : Le Bouclier canadien couvre près de la moitié de la superficie du Canada.",
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Pin Banff National Park in Alberta.",
+      "textFr": "Placez le parc national Banff en Alberta.",
+      "geo": {
+        "lat": 51.4968,
+        "lng": -115.9281
+      },
+      "tags": [
+        "canada",
+        "alberta",
+        "parks",
+        "map"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Pin Halifax, Nova Scotia.",
+      "textFr": "Placez Halifax en Nouvelle-Écosse.",
+      "geo": {
+        "lat": 44.6488,
+        "lng": -63.5752
+      },
+      "tags": [
+        "canada",
+        "maritimes",
+        "cities",
+        "map"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which Prime Minister served the longest total time in office in Canadian history?",
+      "correct": "William Lyon Mackenzie King",
+      "incorrect": [
+        "Sir John A. Macdonald",
+        "Sir Wilfrid Laurier",
+        "Pierre Elliott Trudeau"
+      ],
+      "tags": [
+        "canada",
+        "history",
+        "politics",
+        "prime-ministers",
+        "records"
+      ],
+      "textFr": "Quel premier ministre a occupé ses fonctions le plus longtemps dans l’histoire du Canada ?",
+      "correctFr": "William Lyon Mackenzie King",
+      "incorrectFr": [
+        "Sir John A. Macdonald",
+        "Sir Wilfrid Laurier",
+        "Pierre Elliott Trudeau"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "In what year was the Canadian Constitution Act passed by the British Parliament to create the Dominion of Canada?",
+      "correct": "1867",
+      "incorrect": [
+        "1864",
+        "1873",
+        "1841"
+      ],
+      "tags": [
+        "canada",
+        "history",
+        "constitution",
+        "confederation"
+      ],
+      "textFr": "En quelle année la loi constitutionnelle créant le Dominion du Canada a-t-elle été adoptée ?",
+      "correctFr": "1867",
+      "incorrectFr": [
+        "1864",
+        "1873",
+        "1841"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What was the name of the act originally creating Canada in 1867?",
+      "correct": "British North America Act",
+      "incorrect": [
+        "Canada Act",
+        "Statute of Westminster",
+        "Act of Union"
+      ],
+      "tags": [
+        "canada",
+        "history",
+        "constitution",
+        "law"
+      ],
+      "textFr": "Comment s’appelait l’acte fondateur du Canada en 1867 ?",
+      "correctFr": "Acte de l'Amérique du Nord britannique",
+      "incorrectFr": [
+        "Loi canadienne",
+        "Statut de Westminster",
+        "Acte d'Union"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which 1931 statute granted Canada full legislative independence from Britain?",
+      "correct": "Statute of Westminster",
+      "incorrect": [
+        "Constitution Act",
+        "Treaty of Versailles",
+        "Balfour Declaration"
+      ],
+      "tags": [
+        "canada",
+        "history",
+        "law",
+        "independence"
+      ],
+      "textFr": "Quelle loi de 1931 a accordé au Canada sa pleine indépendance législative ?",
+      "correctFr": "Statut de Westminster",
+      "incorrectFr": [
+        "Loi constitutionnelle",
+        "Traité de Versailles",
+        "Déclaration Balfour"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "In what year did Canada’s first female Prime Minister, Kim Campbell, take office?",
+      "correct": "1993",
+      "incorrect": [
+        "1988",
+        "1997",
+        "1991"
+      ],
+      "tags": [
+        "canada",
+        "history",
+        "politics",
+        "prime-ministers"
+      ],
+      "textFr": "En quelle année la première femme première ministre du Canada, Kim Campbell, est-elle entrée en fonction ?",
+      "correctFr": "1993",
+      "incorrectFr": [
+        "1988",
+        "1997",
+        "1991"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which Canadian province joined Confederation in 1871 on the promise of a transcontinental railway?",
+      "correct": "British Columbia",
+      "incorrect": [
+        "Manitoba",
+        "Alberta",
+        "Saskatchewan"
+      ],
+      "tags": [
+        "canada",
+        "history",
+        "confederation",
+        "railways"
+      ],
+      "textFr": "Quelle province a rejoint la Confédération en 1871 grâce à la promesse d’un chemin de fer transcontinental ?",
+      "correctFr": "Colombie-Britannique",
+      "incorrectFr": [
+        "Manitoba",
+        "Alberta",
+        "Saskatchewan"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "In what year were Alberta and Saskatchewan created as provinces?",
+      "correct": "1905",
+      "incorrect": [
+        "1898",
+        "1912",
+        "1889"
+      ],
+      "tags": [
+        "canada",
+        "history",
+        "provinces",
+        "prairies"
+      ],
+      "textFr": "En quelle année l’Alberta et la Saskatchewan sont-elles devenues des provinces ?",
+      "correctFr": "1905",
+      "incorrectFr": [
+        "1898",
+        "1912",
+        "1889"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which Métis leader led the Red River Resistance and is considered the founder of Manitoba?",
+      "correct": "Louis Riel",
+      "incorrect": [
+        "Gabriel Dumont",
+        "Cuthbert Grant",
+        "Big Bear"
+      ],
+      "tags": [
+        "canada",
+        "history",
+        "manitoba",
+        "metis"
+      ],
+      "textFr": "Quel chef métis a mené la résistance de la rivière Rouge et est considéré comme le fondateur du Manitoba ?",
+      "correctFr": "Louis Riel",
+      "incorrectFr": [
+        "Gabriel Dumont",
+        "Grant Cuthbert",
+        "Gros ours"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What devastating 1917 explosion in Nova Scotia was the largest man-made explosion before the atomic bomb?",
+      "correct": "Halifax Explosion",
+      "incorrect": [
+        "Sydney Blast",
+        "Yarmouth Fire",
+        "Saint John Explosion"
+      ],
+      "tags": [
+        "canada",
+        "history",
+        "maritimes",
+        "disasters"
+      ],
+      "textFr": "Quelle explosion dévastatrice de 1917 en Nouvelle-Écosse a été la plus grande avant la bombe atomique ?",
+      "correctFr": "Explosion d'Halifax",
+      "incorrectFr": [
+        "Explosion de Sydney",
+        "Incendie de Yarmouth",
+        "Explosion à Saint-Jean"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which Canadian expeditionary force captured a key heavily fortified ridge in France in April 1917?",
+      "correct": "Battle of Vimy Ridge",
+      "incorrect": [
+        "Battle of Passchendaele",
+        "Battle of Ypres",
+        "Battle of Dieppe"
+      ],
+      "tags": [
+        "canada",
+        "history",
+        "wwi",
+        "military"
+      ],
+      "textFr": "Quelle bataille d’avril 1917 en France est devenue un symbole majeur de l’effort canadien durant la Première Guerre mondiale ?",
+      "correctFr": "Bataille de la crête de Vimy",
+      "incorrectFr": [
+        "Bataille de Passchendaele",
+        "Bataille d'Ypres",
+        "Bataille de Dieppe"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the Latin motto of Canada found on the Canadian Coat of Arms?",
+      "correct": "A Mari Usque Ad Mare (From Sea to Sea)",
+      "incorrect": [
+        "E Pluribus Unum",
+        "Fortis et Liber",
+        "Splendor Sine Occasu"
+      ],
+      "tags": [
+        "canada",
+        "symbols",
+        "motto",
+        "latin"
+      ],
+      "textFr": "Quelle est la devise latine du Canada figurant sur les armoiries nationales ?",
+      "correctFr": "A Mari Usque Ad Mare (D'un océan à l'autre)",
+      "incorrectFr": [
+        "E Pluribus Unum",
+        "Fortis et Liber",
+        "Splendeur Sine Occasu"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which Canadian physicist invented the electron microscope at the University of Toronto in 1938?",
+      "correct": "James Hillier (with Albert Prebus)",
+      "incorrect": [
+        "Arthur McDonald",
+        "Richard Taylor",
+        "Willard Boyle"
+      ],
+      "tags": [
+        "canada",
+        "science",
+        "inventions",
+        "physics"
+      ],
+      "textFr": "Quel physicien canadien a inventé le microscope électronique à l’Université de Toronto en 1938 ?",
+      "correctFr": "James Hillier (avec Albert Prebus)",
+      "incorrectFr": [
+        "Arthur McDonald",
+        "Richard Taylor",
+        "Willard Boyle"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which Canadian won the 2015 Nobel Prize in Physics for discovering neutrino oscillations?",
+      "correct": "Arthur B. McDonald",
+      "incorrect": [
+        "Donna Strickland",
+        "Willard Boyle",
+        "Bertram Brockhouse"
+      ],
+      "tags": [
+        "canada",
+        "science",
+        "nobel",
+        "physics"
+      ],
+      "textFr": "Quel Canadien a remporté le prix Nobel de physique en 2015 pour l’oscillation des neutrinos ?",
+      "correctFr": "Arthur B. McDonald",
+      "incorrectFr": [
+        "Donna Strickland",
+        "Willard Boyle",
+        "Bertram Brockhouse"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which Canadian physicist won the 2018 Nobel Prize in Physics for chirped pulse amplification?",
+      "correct": "Donna Strickland",
+      "incorrect": [
+        "Arthur B. McDonald",
+        "Alice Munro",
+        "John Polanyi"
+      ],
+      "tags": [
+        "canada",
+        "science",
+        "nobel",
+        "physics"
+      ],
+      "textFr": "Quelle physicienne canadienne a remporté le prix Nobel de physique en 2018 ?",
+      "correctFr": "Donna Strickland",
+      "incorrectFr": [
+        "Arthur B. McDonald",
+        "Alice Munro",
+        "John Polanyi"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which province’s time zone is famously offset by 30 minutes ahead of Atlantic Time?",
+      "correct": "Newfoundland (Newfoundland Time)",
+      "incorrect": [
+        "Labrador",
+        "Prince Edward Island",
+        "Nova Scotia"
+      ],
+      "tags": [
+        "canada",
+        "geography",
+        "time-zones",
+        "atlantic"
+      ],
+      "textFr": "Quelle province possède un fuseau horaire décalé de 30 minutes par rapport à l’heure de l’Atlantique ?",
+      "correctFr": "Terre-Neuve (heure de Terre-Neuve)",
+      "incorrectFr": [
+        "Labrador",
+        "Île-du-Prince-Édouard",
+        "Nouvelle-Écosse"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the northernmost permanently inhabited settlement in the world, located in Nunavut?",
+      "correct": "Alert",
+      "incorrect": [
+        "Iqaluit",
+        "Resolute",
+        "Grise Fiord"
+      ],
+      "tags": [
+        "canada",
+        "geography",
+        "nunavut",
+        "arctic",
+        "records"
+      ],
+      "textFr": "Quel est l’établissement habité en permanence le plus au nord du monde, situé au Nunavut ?",
+      "correctFr": "Alerte",
+      "incorrectFr": [
+        "Iqaluit",
+        "Résolu",
+        "Grise Fiord"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the deepest lake in Canada?",
+      "correct": "Great Slave Lake",
+      "incorrect": [
+        "Great Bear Lake",
+        "Lake Superior",
+        "Quesnel Lake"
+      ],
+      "tags": [
+        "canada",
+        "geography",
+        "lakes",
+        "records"
+      ],
+      "textFr": "Quel est le lac le plus profond du Canada ?",
+      "correctFr": "Grand lac des Esclaves",
+      "incorrectFr": [
+        "Grand lac de l'Ours",
+        "Lac Supérieur",
+        "Lac Quesnel"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which massive crater in Québec was formed by a meteorite impact over 200 million years ago?",
+      "correct": "Manicouagan Reservoir",
+      "incorrect": [
+        "Pingualuit Crater",
+        "Sudbury Basin",
+        "Clearwater Lakes"
+      ],
+      "tags": [
+        "canada",
+        "quebec",
+        "geography",
+        "science",
+        "nature"
+      ],
+      "textFr": "Quel immense cratère météoritique du Québec a été formé il y a plus de 200 millions d’années ?",
+      "correctFr": "Réservoir Manicouagan",
+      "incorrectFr": [
+        "Cratère des Pingualuits",
+        "Bassin de Sudbury",
+        "Lacs Clearwater"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "In what year did the Canadian Charter of Rights and Freedoms come into effect?",
+      "correct": "1982",
+      "incorrect": [
+        "1977",
+        "1985",
+        "1969"
+      ],
+      "tags": [
+        "canada",
+        "law",
+        "history",
+        "politics"
+      ],
+      "textFr": "En quelle année la Charte canadienne des droits et libertés est-elle entrée en vigueur ?",
+      "correctFr": "1982",
+      "incorrectFr": [
+        "1977",
+        "1985",
+        "1969"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which river forms part of the border between Ontario and Québec?",
+      "correct": "Ottawa River",
+      "incorrect": [
+        "St. Lawrence River",
+        "Niagara River",
+        "Richelieu River"
+      ],
+      "tags": [
+        "canada",
+        "geography",
+        "rivers",
+        "ontario",
+        "quebec"
+      ],
+      "textFr": "Quelle rivière forme une partie de la frontière entre l’Ontario et le Québec ?",
+      "correctFr": "Rivière des Outaouais",
+      "incorrectFr": [
+        "Fleuve Saint-Laurent",
+        "Rivière Niagara",
+        "Rivière Richelieu"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which Canadian city is home to the Royal Canadian Mint’s historic headquarters?",
+      "correct": "Ottawa",
+      "incorrect": [
+        "Winnipeg",
+        "Toronto",
+        "Montréal"
+      ],
+      "tags": [
+        "canada",
+        "ottawa",
+        "currency",
+        "institutions"
+      ],
+      "textFr": "Dans quelle ville se trouve le siège historique de la Monnaie royale canadienne ?",
+      "correctFr": "Ottawa",
+      "incorrectFr": [
+        "Winnipeg",
+        "Toronto",
+        "Montréal"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Where are all circulating Canadian coins manufactured?",
+      "correct": "Winnipeg",
+      "incorrect": [
+        "Ottawa",
+        "Toronto",
+        "Calgary"
+      ],
+      "tags": [
+        "canada",
+        "manitoba",
+        "currency",
+        "institutions"
+      ],
+      "textFr": "Dans quelle ville sont frappées toutes les pièces de monnaie canadiennes en circulation ?",
+      "correctFr": "Winnipeg",
+      "incorrectFr": [
+        "Ottawa",
+        "Toronto",
+        "Calgary"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which famous Canadian painter known as the founder of the Group of Seven painted \"The Jack Pine\"?",
+      "correct": "Tom Thomson",
+      "incorrect": [
+        "Lawren Harris",
+        "A.Y. Jackson",
+        "Arthur Lismer"
+      ],
+      "tags": [
+        "canada",
+        "art",
+        "painting",
+        "culture"
+      ],
+      "textFr": "Quel célèbre peintre canadien associé au Groupe des Sept a peint « Le Pin jack » ?",
+      "correctFr": "Tom Thomson",
+      "incorrectFr": [
+        "Lawren Harris",
+        "A.Y. Jackson",
+        "Arthur Lismer"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which Canadian province does NOT observe Daylight Saving Time across almost the entire province?",
+      "correct": "Saskatchewan",
+      "incorrect": [
+        "Manitoba",
+        "Alberta",
+        "British Columbia"
+      ],
+      "tags": [
+        "canada",
+        "provinces",
+        "time-zones",
+        "geography"
+      ],
+      "textFr": "Quelle province canadienne n’observe pas l’heure avancée dans presque tout son territoire ?",
+      "correctFr": "Saskatchewan",
+      "incorrectFr": [
+        "Manitoba",
+        "Alberta",
+        "Colombie-Britannique"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Who was the first woman elected to the Canadian House of Commons in 1921?",
+      "correct": "Agnes Macphail",
+      "incorrect": [
+        "Nellie McClung",
+        "Emily Murphy",
+        "Kim Campbell"
+      ],
+      "tags": [
+        "canada",
+        "history",
+        "politics",
+        "women"
+      ],
+      "textFr": "Qui a été la première femme élue à la Chambre des communes du Canada en 1921 ?",
+      "correctFr": "Agnès Macphail",
+      "incorrectFr": [
+        "Nellie McClung",
+        "Emilie Murphy",
+        "Kim Campbell"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which Canadian province has the smallest land area?",
+      "correct": "Prince Edward Island",
+      "incorrect": [
+        "Nova Scotia",
+        "New Brunswick",
+        "Newfoundland"
+      ],
+      "tags": [
+        "canada",
+        "provinces",
+        "geography",
+        "records"
+      ],
+      "textFr": "Quelle province canadienne a la plus petite superficie ?",
+      "correctFr": "Île-du-Prince-Édouard",
+      "incorrectFr": [
+        "Nouvelle-Écosse",
+        "Nouveau-Brunswick",
+        "Terre-Neuve"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "hard",
+      "type": "boolean",
+      "text": "The Northwest Territories once included what is now Nunavut, Alberta, and Saskatchewan.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "canada",
+        "history",
+        "territories",
+        "geography"
+      ],
+      "textFr": "Vrai ou faux : Les Territoires du Nord-Ouest comprenaient autrefois le Nunavut, l’Alberta et la Saskatchewan.",
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "hard",
+      "type": "boolean",
+      "text": "The Peace Tower in Ottawa was rebuilt after a fire destroyed the Centre Block in 1916.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "canada",
+        "ottawa",
+        "history",
+        "architecture"
+      ],
+      "textFr": "Vrai ou faux : La Tour de la Paix à Ottawa a été reconstruite après l’incendie de l’édifice du Centre en 1916.",
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "hard",
+      "type": "boolean",
+      "text": "Canada has more freshwater than any other country in the world.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "canada",
+        "geography",
+        "lakes",
+        "records"
+      ],
+      "textFr": "Vrai ou faux : Le Canada possède plus d’eau douce que tout autre pays du monde.",
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "hard",
+      "type": "geo",
+      "text": "Pin Confederation Bridge connecting New Brunswick and Prince Edward Island.",
+      "textFr": "Placez le pont de la Confédération entre le Nouveau-Brunswick et l’Île-du-Prince-Édouard.",
+      "geo": {
+        "lat": 46.2152,
+        "lng": -63.7453
+      },
+      "tags": [
+        "canada",
+        "maritimes",
+        "bridges",
+        "map"
+      ]
+    }
+  ]
+}

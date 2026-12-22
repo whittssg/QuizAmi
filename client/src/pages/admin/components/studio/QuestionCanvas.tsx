@@ -37,11 +37,15 @@ export function QuestionCanvas({ q, ops, onChange }: Props) {
     }
   }, [type, blankCount, q.blanks, onChange]);
 
-  const choiceMode = type === 'multiple_choice' || type === 'multi_select' || type === 'poll';
+  const choiceMode =
+    type === 'multiple_choice' ||
+    type === 'multi_select' ||
+    type === 'poll' ||
+    type === 'space_zoom';
 
   if (type === 'title_slide' || type === 'standings_slide') {
     return (
-      <div className="mx-auto w-full max-w-3xl px-4 py-6 sm:px-6 sm:py-8">
+      <div className="mx-auto w-full max-w-3xl rounded-[28px] border border-border/60 bg-[var(--surface2)]/95 p-5 shadow-[0_24px_60px_-20px_rgba(15,23,42,0.14)] backdrop-blur-xl sm:p-8">
         <QuestionTextEditor value={q.text} onChange={(v) => onChange('text', v)} />
         {type === 'title_slide' ? (
           <>
@@ -74,7 +78,24 @@ export function QuestionCanvas({ q, ops, onChange }: Props) {
   }
 
   return (
-    <div className="mx-auto w-full max-w-3xl px-4 py-6 sm:px-6 sm:py-8">
+    <div className="mx-auto w-full max-w-3xl rounded-[28px] border border-border/60 bg-[var(--surface2)]/95 p-5 shadow-[0_24px_60px_-20px_rgba(15,23,42,0.14)] backdrop-blur-xl sm:p-8">
+      {/* Subtle TV stage slide header bar */}
+      <div className="mb-4 flex flex-wrap items-center justify-between gap-2 border-b border-border/50 pb-3">
+        <span className="inline-flex items-center gap-1.5 rounded-full bg-secondary px-3 py-1 text-xs font-bold text-secondary-foreground capitalize">
+          {type.replace(/_/g, ' ')}
+        </span>
+        <div className="flex items-center gap-2 text-xs font-bold text-muted-foreground">
+          <span className="rounded-full bg-muted/80 px-2.5 py-1 tabular-nums">
+            {q.timeSec ?? 20}s
+          </span>
+          {(q.baseScore ?? 500) > 0 && (
+            <span className="rounded-full bg-muted/80 px-2.5 py-1 tabular-nums">
+              {q.baseScore ?? 500} pts
+            </span>
+          )}
+        </div>
+      </div>
+
       {/* Question text — block editor (text lines + real code boxes). */}
       <QuestionTextEditor value={q.text} onChange={(v) => onChange('text', v)} />
 
@@ -185,16 +206,18 @@ export function QuestionCanvas({ q, ops, onChange }: Props) {
 
       {type === 'matching' && <MatchingPairs q={q} ops={ops} />}
 
-      {type === 'geo' && (
+      {(type === 'geo' || type === 'space_zoom') && (
         <div className="space-y-2">
           <p className="text-sm text-muted-foreground">
-            Click the map to set the correct location. Players drop a pin on a live map and score by
-            real-world distance.
+            {type === 'space_zoom'
+              ? 'Click the map to set the city center. The camera starts in space and zooms smoothly into this spot over the timer.'
+              : 'Click the map to set the correct location. Players drop a pin on a live map and score by real-world distance.'}
           </p>
           <MapPicker value={q.geo ?? null} onChange={(p) => onChange('geo', p)} height={340} />
           {q.geo && (
             <p className="text-xs text-muted-foreground">
-              Correct location: {q.geo.lat.toFixed(4)}, {q.geo.lng.toFixed(4)}
+              {type === 'space_zoom' ? 'Target city' : 'Correct location'}: {q.geo.lat.toFixed(4)},{' '}
+              {q.geo.lng.toFixed(4)}
             </p>
           )}
         </div>
@@ -233,67 +256,80 @@ function ChoiceTiles({
               // biome-ignore lint/suspicious/noArrayIndexKey: option rows are positional
               key={`opt-${oi}`}
               className={cn(
-                'flex items-center overflow-hidden rounded-2xl text-white shadow-sm transition-all',
-                correct ? 'ring-4 ring-white/85' : 'ring-1 ring-black/10',
+                'group/tile relative flex items-center gap-2.5 overflow-hidden rounded-2xl border border-white/25 py-2 pr-2.5 pl-2.5 text-white transition-all duration-150',
+                correct
+                  ? 'ring-2 ring-emerald-400 ring-offset-2 ring-offset-[var(--surface2)]'
+                  : 'hover:-translate-y-0.5',
               )}
-              style={{ background: quadColor(oi) }}
+              style={{
+                backgroundColor: quadColor(oi),
+                backgroundImage:
+                  'linear-gradient(135deg, rgba(255,255,255,0.22) 0%, rgba(255,255,255,0.03) 48%, rgba(0,0,0,0.08) 100%)',
+                boxShadow: `inset 0 1px 0 rgba(255,255,255,0.38), 0 10px 22px -10px color-mix(in srgb, ${quadColor(oi)} 68%, rgba(15,23,42,0.45))`,
+              }}
             >
-              <span className="flex h-16 w-14 shrink-0 items-center justify-center bg-black/15">
-                <Glyph className="size-5 fill-current" />
+              {/* Frosted squircle shape badge */}
+              <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-white/20 shadow-inner backdrop-blur-xs">
+                <Glyph className="size-4.5 fill-current" />
               </span>
-              <div className="min-w-0 flex-1 px-3">
+
+              <div className="min-w-0 flex-1">
                 <input
                   value={opt}
                   onChange={(e) => ops.updateOption(oi, e.target.value)}
                   placeholder={`Add answer ${oi + 1}${oi >= 2 ? ' (optional)' : ''}`}
-                  className="w-full bg-transparent py-4 text-[15px] font-semibold text-white outline-none placeholder:text-white/70"
+                  className="w-full bg-transparent py-2.5 text-[15px] font-bold tracking-tight text-white outline-none placeholder:text-white/65"
                 />
                 {isImageUrl(opt) && (
                   <img
                     src={opt}
                     alt={`Option ${optionLetter(oi)} preview`}
-                    className="mb-2 max-h-[80px] max-w-full rounded-md object-contain"
+                    className="mb-1.5 max-h-[80px] max-w-full rounded-lg object-contain shadow-sm"
                     onError={(e) => {
                       e.currentTarget.style.display = 'none';
                     }}
                   />
                 )}
               </div>
-              <button
-                type="button"
-                onClick={() => setPickFor(oi)}
-                title="Pick an image or GIF for this answer"
-                className="flex h-16 w-11 shrink-0 items-center justify-center text-white/75 hover:text-white"
-              >
-                <ImageIcon className="size-4" />
-              </button>
-              {!poll && (
+
+              {/* Clean floating circular controls */}
+              <div className="flex shrink-0 items-center gap-1.5">
                 <button
                   type="button"
-                  onClick={() =>
-                    multi ? ops.toggleCorrectIndex(oi) : onChange('correctIndex', oi)
-                  }
-                  title={correct ? 'Correct answer' : 'Mark correct'}
-                  className={cn(
-                    'flex h-16 w-12 shrink-0 items-center justify-center transition-colors',
-                    correct
-                      ? 'bg-white/25 text-white'
-                      : 'text-white/60 hover:bg-black/10 hover:text-white',
-                  )}
+                  onClick={() => setPickFor(oi)}
+                  title="Pick an image or GIF for this answer"
+                  className="flex size-8 cursor-pointer items-center justify-center rounded-full bg-black/15 text-white/85 transition hover:bg-white/25 hover:text-white"
                 >
-                  <Check className="size-5" />
+                  <ImageIcon className="size-3.5" />
                 </button>
-              )}
-              {opts.length > 2 && (
-                <button
-                  type="button"
-                  onClick={() => ops.removeOption(oi)}
-                  title="Remove option"
-                  className="flex h-16 w-10 shrink-0 items-center justify-center text-white/60 hover:bg-black/10 hover:text-white"
-                >
-                  <X className="size-4" />
-                </button>
-              )}
+                {!poll && (
+                  <button
+                    type="button"
+                    onClick={() =>
+                      multi ? ops.toggleCorrectIndex(oi) : onChange('correctIndex', oi)
+                    }
+                    title={correct ? 'Correct answer' : 'Mark as correct'}
+                    className={cn(
+                      'flex size-8 cursor-pointer items-center justify-center rounded-full transition-all',
+                      correct
+                        ? 'scale-105 bg-white text-emerald-600 shadow-md'
+                        : 'border border-white/40 bg-white/10 text-white/75 hover:bg-white/25 hover:text-white',
+                    )}
+                  >
+                    <Check className="size-4 stroke-[2.75]" />
+                  </button>
+                )}
+                {opts.length > 2 && (
+                  <button
+                    type="button"
+                    onClick={() => ops.removeOption(oi)}
+                    title="Remove option"
+                    className="flex size-7 cursor-pointer items-center justify-center rounded-full text-white/65 transition hover:bg-black/20 hover:text-white"
+                  >
+                    <X className="size-3.5" />
+                  </button>
+                )}
+              </div>
             </div>
           );
         })}

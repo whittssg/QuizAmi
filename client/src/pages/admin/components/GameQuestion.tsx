@@ -1,3 +1,4 @@
+import { Pause, Play, Plus } from 'lucide-react';
 import type { ReactNode } from 'react';
 import { QuestionDisplay } from '@/components/game/QuestionDisplay';
 import { MainContent } from '@/components/layout';
@@ -13,6 +14,9 @@ interface Props {
   totalPlayers: number;
   /** Presentation mode: the big screen plays media and sound, not the host console. */
   presentationMode?: boolean;
+  paused?: boolean;
+  onTogglePause?: () => void;
+  onExtendTime?: () => void;
   onEndGame: () => void;
   onFinishQuestion: () => void;
   children?: ReactNode;
@@ -26,12 +30,26 @@ export function GameQuestion({
   answeredCount,
   totalPlayers,
   presentationMode,
+  paused = false,
+  onTogglePause,
+  onExtendTime,
   onEndGame,
   onFinishQuestion,
   children,
 }: Props) {
   const controls = (
     <>
+      {onTogglePause && (
+        <Button type="button" variant={paused ? 'warning' : 'outline'} size="sm" onClick={onTogglePause}>
+          {paused ? <Play className="size-3.5" /> : <Pause className="size-3.5" />}
+          {paused ? 'Resume' : 'Pause'}
+        </Button>
+      )}
+      {onExtendTime && (
+        <Button type="button" variant="outline" size="sm" onClick={onExtendTime}>
+          <Plus className="size-3.5" /> 10s
+        </Button>
+      )}
       <Button type="button" size="sm" onClick={onFinishQuestion}>
         Finish Question
       </Button>

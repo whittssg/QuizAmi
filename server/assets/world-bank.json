@@ -1,0 +1,2154 @@
+{
+  "source": "Quizz World Pack",
+  "sourceUrl": "https://www.un.org",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "questions": [
+    {
+      "category": "World",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the largest continent on Earth by land area?",
+      "textFr": "Quel est le plus grand continent de la Terre par sa superficie ?",
+      "correct": "Asia",
+      "incorrect": [
+        "Africa",
+        "North America",
+        "Europe"
+      ],
+      "tags": [
+        "world",
+        "geography",
+        "continents"
+      ],
+      "correctFr": "Asie",
+      "incorrectFr": [
+        "Afrique",
+        "Amérique du Nord",
+        "Europe"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the largest ocean on Earth?",
+      "textFr": "Quel est le plus grand océan de la Terre ?",
+      "correct": "Pacific Ocean",
+      "incorrect": [
+        "Atlantic Ocean",
+        "Indian Ocean",
+        "Arctic Ocean"
+      ],
+      "tags": [
+        "world",
+        "geography",
+        "oceans"
+      ],
+      "correctFr": "Océan Pacifique",
+      "incorrectFr": [
+        "Océan Atlantique",
+        "Océan Indien",
+        "Océan Arctique"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the longest river in South America?",
+      "textFr": "Quel est le plus long fleuve d’Amérique du Sud ?",
+      "correct": "Amazon River",
+      "incorrect": [
+        "Nile River",
+        "Paraná River",
+        "Orinoco River"
+      ],
+      "tags": [
+        "world",
+        "geography",
+        "rivers",
+        "south-america"
+      ],
+      "correctFr": "Fleuve Amazone",
+      "incorrectFr": [
+        "Fleuve Nil",
+        "Fleuve Paraná",
+        "Fleuve Orénoque"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the tallest mountain above sea level on Earth?",
+      "textFr": "Quelle est la plus haute montagne au-dessus du niveau de la mer ?",
+      "correct": "Mount Everest",
+      "incorrect": [
+        "K2",
+        "Kilimanjaro",
+        "Aconcagua"
+      ],
+      "tags": [
+        "world",
+        "geography",
+        "mountains",
+        "records"
+      ],
+      "correctFr": "Mont Everest",
+      "incorrectFr": [
+        "K2",
+        "Kilimandjaro",
+        "Aconcagua"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the largest hot desert in the world?",
+      "textFr": "Quel est le plus grand désert chaud du monde ?",
+      "correct": "Sahara Desert",
+      "incorrect": [
+        "Arabian Desert",
+        "Gobi Desert",
+        "Kalahari Desert"
+      ],
+      "tags": [
+        "world",
+        "geography",
+        "deserts",
+        "africa"
+      ],
+      "correctFr": "Désert du Sahara",
+      "incorrectFr": [
+        "Désert d'Arabie",
+        "Désert de Gobi",
+        "Désert du Kalahari"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the capital of Japan?",
+      "textFr": "Quelle est la capitale du Japon ?",
+      "correct": "Tokyo",
+      "incorrect": [
+        "Kyoto",
+        "Osaka",
+        "Seoul"
+      ],
+      "tags": [
+        "world",
+        "capitals",
+        "asia",
+        "japan"
+      ],
+      "correctFr": "Tokyo",
+      "incorrectFr": [
+        "Kyoto",
+        "Ōsaka",
+        "Séoul"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the capital of Australia?",
+      "textFr": "Quelle est la capitale de l’Australie ?",
+      "correct": "Canberra",
+      "incorrect": [
+        "Sydney",
+        "Melbourne",
+        "Brisbane"
+      ],
+      "tags": [
+        "world",
+        "capitals",
+        "oceania",
+        "australia"
+      ],
+      "correctFr": "Canberra",
+      "incorrectFr": [
+        "Sidney",
+        "Melbourne",
+        "Brisbane"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the capital of Brazil?",
+      "textFr": "Quelle est la capitale du Brésil ?",
+      "correct": "Brasília",
+      "incorrect": [
+        "Rio de Janeiro",
+        "São Paulo",
+        "Salvador"
+      ],
+      "tags": [
+        "world",
+        "capitals",
+        "south-america",
+        "brazil"
+      ],
+      "correctFr": "Brasilia",
+      "incorrectFr": [
+        "Rio de Janeiro",
+        "São Paulo",
+        "Salvador"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the capital of Egypt?",
+      "textFr": "Quelle est la capitale de l’Égypte ?",
+      "correct": "Cairo",
+      "incorrect": [
+        "Alexandria",
+        "Luxor",
+        "Giza"
+      ],
+      "tags": [
+        "world",
+        "capitals",
+        "africa",
+        "egypt"
+      ],
+      "correctFr": "Le Caire",
+      "incorrectFr": [
+        "Alexandrie",
+        "Louxor",
+        "Gizeh"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which ancient wonder stands on the Giza plateau near Cairo?",
+      "textFr": "Quelle merveille antique se dresse sur le plateau de Gizeh près du Caire ?",
+      "correct": "Great Pyramid of Giza",
+      "incorrect": [
+        "Colossus of Rhodes",
+        "Hanging Gardens",
+        "Lighthouse of Alexandria"
+      ],
+      "tags": [
+        "world",
+        "history",
+        "egypt",
+        "landmarks"
+      ],
+      "correctFr": "Grande Pyramide de Gizeh",
+      "incorrectFr": [
+        "Colosse de Rhodes",
+        "Jardins suspendus",
+        "Phare d'Alexandrie"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which country is famous for the Great Wall?",
+      "textFr": "Quel pays est célèbre pour sa Grande Muraille ?",
+      "correct": "China",
+      "incorrect": [
+        "Japan",
+        "Mongolia",
+        "Korea"
+      ],
+      "tags": [
+        "world",
+        "china",
+        "landmarks",
+        "history"
+      ],
+      "correctFr": "Chine",
+      "incorrectFr": [
+        "Japon",
+        "Mongolie",
+        "Corée"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "In which country is the Taj Mahal located?",
+      "textFr": "Dans quel pays se trouve le Taj Mahal ?",
+      "correct": "India",
+      "incorrect": [
+        "Pakistan",
+        "Bangladesh",
+        "Nepal"
+      ],
+      "tags": [
+        "world",
+        "india",
+        "landmarks",
+        "architecture"
+      ],
+      "correctFr": "Inde",
+      "incorrectFr": [
+        "Pakistan",
+        "Bangladesh",
+        "Népal"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "In which country is the ancient Inca citadel of Machu Picchu?",
+      "textFr": "Dans quel pays se trouve la citadelle inca de Machu Picchu ?",
+      "correct": "Peru",
+      "incorrect": [
+        "Bolivia",
+        "Chile",
+        "Ecuador"
+      ],
+      "tags": [
+        "world",
+        "peru",
+        "history",
+        "landmarks"
+      ],
+      "correctFr": "Pérou",
+      "incorrectFr": [
+        "Bolivie",
+        "Chili",
+        "Équateur"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which continent is the coldest and driest on Earth?",
+      "textFr": "Quel continent est le plus froid et le plus sec de la Terre ?",
+      "correct": "Antarctica",
+      "incorrect": [
+        "Europe",
+        "Asia",
+        "North America"
+      ],
+      "tags": [
+        "world",
+        "geography",
+        "continents",
+        "antarctica"
+      ],
+      "correctFr": "Antarctique",
+      "incorrectFr": [
+        "Europe",
+        "Asie",
+        "Amérique du Nord"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "How many continents are commonly recognized in the standard seven-continent model?",
+      "textFr": "Combien de continents compte-t-on dans le modèle classique à sept continents ?",
+      "correct": "7",
+      "incorrect": [
+        "5",
+        "6",
+        "8"
+      ],
+      "tags": [
+        "world",
+        "geography",
+        "continents"
+      ],
+      "correctFr": "7",
+      "incorrectFr": [
+        "5",
+        "6",
+        "8"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which country is home to kangaroos and koalas in the wild?",
+      "textFr": "Quel pays abrite des kangourous et des koalas à l’état sauvage ?",
+      "correct": "Australia",
+      "incorrect": [
+        "New Zealand",
+        "South Africa",
+        "Indonesia"
+      ],
+      "tags": [
+        "world",
+        "wildlife",
+        "australia",
+        "nature"
+      ],
+      "correctFr": "Australie",
+      "incorrectFr": [
+        "Nouvelle-Zélande",
+        "Afrique du Sud",
+        "Indonésie"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which giant mammal is the largest animal ever known to live on Earth?",
+      "textFr": "Quel mammifère géant est le plus grand animal connu ayant jamais vécu sur Terre ?",
+      "correct": "Blue whale",
+      "incorrect": [
+        "African elephant",
+        "Fin whale",
+        "Whale shark"
+      ],
+      "tags": [
+        "world",
+        "nature",
+        "animals",
+        "records"
+      ],
+      "correctFr": "Baleine bleue",
+      "incorrectFr": [
+        "Éléphant d'Afrique",
+        "Rorqual commun",
+        "Requin baleine"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which imaginary line divides the Earth into the Northern and Southern Hemispheres?",
+      "textFr": "Quelle ligne imaginaire divise la Terre en hémisphères nord et sud ?",
+      "correct": "Equator",
+      "incorrect": [
+        "Prime Meridian",
+        "Tropic of Cancer",
+        "International Date Line"
+      ],
+      "tags": [
+        "world",
+        "geography",
+        "science"
+      ],
+      "correctFr": "Équateur",
+      "incorrectFr": [
+        "Premier méridien",
+        "Tropique du Cancer",
+        "Ligne de date internationale"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which gas makes up about 78% of Earth’s atmosphere?",
+      "textFr": "Quel gaz compose environ 78 % de l’atmosphère terrestre ?",
+      "correct": "Nitrogen",
+      "incorrect": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Argon"
+      ],
+      "tags": [
+        "world",
+        "science",
+        "nature"
+      ],
+      "correctFr": "Azote",
+      "incorrectFr": [
+        "Oxygène",
+        "Dioxyde de carbone",
+        "Argon"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the capital of Mexico?",
+      "textFr": "Quelle est la capitale du Mexique ?",
+      "correct": "Mexico City",
+      "incorrect": [
+        "Cancún",
+        "Guadalajara",
+        "Monterrey"
+      ],
+      "tags": [
+        "world",
+        "capitals",
+        "mexico",
+        "north-america"
+      ],
+      "correctFr": "Mexico",
+      "incorrectFr": [
+        "Cancún",
+        "Guadalajara",
+        "Monterrey"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the capital of Argentina?",
+      "textFr": "Quelle est la capitale de l’Argentine ?",
+      "correct": "Buenos Aires",
+      "incorrect": [
+        "Córdoba",
+        "Rosario",
+        "Santiago"
+      ],
+      "tags": [
+        "world",
+        "capitals",
+        "argentina",
+        "south-america"
+      ],
+      "correctFr": "Buenos Aires",
+      "incorrectFr": [
+        "Cordoue",
+        "Rosario",
+        "Saint-Jacques"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the capital of South Korea?",
+      "textFr": "Quelle est la capitale de la Corée du Sud ?",
+      "correct": "Seoul",
+      "incorrect": [
+        "Busan",
+        "Pyongyang",
+        "Incheon"
+      ],
+      "tags": [
+        "world",
+        "capitals",
+        "asia",
+        "korea"
+      ],
+      "correctFr": "Séoul",
+      "incorrectFr": [
+        "Pusan",
+        "Pyongyang",
+        "Incheon"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which country has the largest population in the world (surpassing China in 2023)?",
+      "textFr": "Quel pays possède la plus grande population du monde (ayant dépassé la Chine en 2023) ?",
+      "correct": "India",
+      "incorrect": [
+        "China",
+        "United States",
+        "Indonesia"
+      ],
+      "tags": [
+        "world",
+        "demographics",
+        "india",
+        "records"
+      ],
+      "correctFr": "Inde",
+      "incorrectFr": [
+        "Chine",
+        "États-Unis",
+        "Indonésie"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which rainforest in South America is the largest tropical rainforest in the world?",
+      "textFr": "Quelle forêt d’Amérique du Sud est la plus grande forêt tropicale du monde ?",
+      "correct": "Amazon Rainforest",
+      "incorrect": [
+        "Congo Rainforest",
+        "Daintree Rainforest",
+        "Valdivian Rainforest"
+      ],
+      "tags": [
+        "world",
+        "nature",
+        "south-america",
+        "records"
+      ],
+      "correctFr": "Forêt amazonienne",
+      "incorrectFr": [
+        "Forêt tropicale du Congo",
+        "Forêt tropicale de Daintree",
+        "Forêt tropicale valdivienne"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which currency is used in Japan?",
+      "textFr": "Quelle monnaie est utilisée au Japon ?",
+      "correct": "Yen",
+      "incorrect": [
+        "Won",
+        "Yuan",
+        "Baht"
+      ],
+      "tags": [
+        "world",
+        "currency",
+        "japan",
+        "asia"
+      ],
+      "correctFr": "Yens",
+      "incorrectFr": [
+        "Gagné",
+        "Yuan",
+        "Baht"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "Sydney is the capital city of Australia.",
+      "textFr": "Vrai ou faux : Sydney est la capitale de l’Australie.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "world",
+        "australia",
+        "capitals"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "Mount Everest sits on the border between Nepal and Tibet (China).",
+      "textFr": "Vrai ou faux : Le mont Everest se trouve à la frontière entre le Népal et le Tibet (Chine).",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "world",
+        "mountains",
+        "asia"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "Russia is the largest country in the world by total land area.",
+      "textFr": "Vrai ou faux : La Russie est le plus grand pays du monde par sa superficie.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "world",
+        "geography",
+        "records"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "easy",
+      "type": "geo",
+      "text": "Pin the Great Pyramid of Giza in Egypt.",
+      "textFr": "Placez la grande pyramide de Gizeh en Égypte.",
+      "geo": {
+        "lat": 29.9792,
+        "lng": 31.1342
+      },
+      "tags": [
+        "world",
+        "egypt",
+        "landmarks",
+        "map"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "easy",
+      "type": "geo",
+      "text": "Pin Tokyo, the capital of Japan.",
+      "textFr": "Placez Tokyo, la capitale du Japon.",
+      "geo": {
+        "lat": 35.6762,
+        "lng": 139.6503
+      },
+      "tags": [
+        "world",
+        "japan",
+        "capitals",
+        "map"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the capital of New Zealand?",
+      "textFr": "Quelle est la capitale de la Nouvelle-Zélande ?",
+      "correct": "Wellington",
+      "incorrect": [
+        "Auckland",
+        "Christchurch",
+        "Queenstown"
+      ],
+      "tags": [
+        "world",
+        "capitals",
+        "oceania",
+        "new-zealand"
+      ],
+      "correctFr": "Wellington",
+      "incorrectFr": [
+        "Auckland",
+        "Christchurch",
+        "Queenstown"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the capital of Turkey?",
+      "textFr": "Quelle est la capitale de la Turquie ?",
+      "correct": "Ankara",
+      "incorrect": [
+        "Istanbul",
+        "Izmir",
+        "Antalya"
+      ],
+      "tags": [
+        "world",
+        "capitals",
+        "turkey"
+      ],
+      "correctFr": "Ankara",
+      "incorrectFr": [
+        "Istanbul",
+        "Izmir",
+        "Antalya"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the capital of Thailand?",
+      "textFr": "Quelle est la capitale de la Thaïlande ?",
+      "correct": "Bangkok",
+      "incorrect": [
+        "Chiang Mai",
+        "Phuket",
+        "Pattaya"
+      ],
+      "tags": [
+        "world",
+        "capitals",
+        "asia",
+        "thailand"
+      ],
+      "correctFr": "Bangkok",
+      "incorrectFr": [
+        "Chiang Mai",
+        "Phuket",
+        "Pattaya"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the capital of Kenya?",
+      "textFr": "Quelle est la capitale du Kenya ?",
+      "correct": "Nairobi",
+      "incorrect": [
+        "Mombasa",
+        "Kampala",
+        "Dar es Salaam"
+      ],
+      "tags": [
+        "world",
+        "capitals",
+        "africa",
+        "kenya"
+      ],
+      "correctFr": "Nairobi",
+      "incorrectFr": [
+        "Mombasa",
+        "Kampala",
+        "Dar es Salam"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the capital of Morocco?",
+      "textFr": "Quelle est la capitale du Maroc ?",
+      "correct": "Rabat",
+      "incorrect": [
+        "Casablanca",
+        "Marrakesh",
+        "Tangier"
+      ],
+      "tags": [
+        "world",
+        "capitals",
+        "africa",
+        "morocco"
+      ],
+      "correctFr": "Rabat",
+      "incorrectFr": [
+        "Casablanca",
+        "Marrakech",
+        "Tanger"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the capital of Chile?",
+      "textFr": "Quelle est la capitale du Chili ?",
+      "correct": "Santiago",
+      "incorrect": [
+        "Valparaíso",
+        "Lima",
+        "Montevideo"
+      ],
+      "tags": [
+        "world",
+        "capitals",
+        "south-america",
+        "chile"
+      ],
+      "correctFr": "Saint-Jacques",
+      "incorrectFr": [
+        "Valparaiso",
+        "Lima",
+        "Montevidéo"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the capital of Colombia?",
+      "textFr": "Quelle est la capitale de la Colombie ?",
+      "correct": "Bogotá",
+      "incorrect": [
+        "Medellín",
+        "Cartagena",
+        "Cali"
+      ],
+      "tags": [
+        "world",
+        "capitals",
+        "south-america",
+        "colombia"
+      ],
+      "correctFr": "Bogota",
+      "incorrectFr": [
+        "Medellin",
+        "Carthagène",
+        "Cali"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the capital of Vietnam?",
+      "textFr": "Quelle est la capitale du Vietnam ?",
+      "correct": "Hanoi",
+      "incorrect": [
+        "Ho Chi Minh City",
+        "Da Nang",
+        "Hue"
+      ],
+      "tags": [
+        "world",
+        "capitals",
+        "asia",
+        "vietnam"
+      ],
+      "correctFr": "Hanoï",
+      "incorrectFr": [
+        "Hô Chi Minh-Ville",
+        "Đà Nẵng",
+        "Teinte"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which African river is traditionally considered the longest in Africa?",
+      "textFr": "Quel fleuve est traditionnellement considéré comme le plus long d’Afrique ?",
+      "correct": "Nile River",
+      "incorrect": [
+        "Congo River",
+        "Niger River",
+        "Zambezi River"
+      ],
+      "tags": [
+        "world",
+        "africa",
+        "rivers",
+        "geography"
+      ],
+      "correctFr": "Fleuve Nil",
+      "incorrectFr": [
+        "Fleuve Congo",
+        "Fleuve Niger",
+        "Fleuve Zambèze"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the deepest known point in Earth’s oceans?",
+      "textFr": "Quel est le point le plus profond connu dans les océans terrestres ?",
+      "correct": "Challenger Deep (Mariana Trench)",
+      "incorrect": [
+        "Puerto Rico Trench",
+        "Java Trench",
+        "Tonga Trench"
+      ],
+      "tags": [
+        "world",
+        "oceans",
+        "science",
+        "records"
+      ],
+      "correctFr": "Challenger Deep (Fosse des Mariannes)",
+      "incorrectFr": [
+        "Tranchée de Porto Rico",
+        "Tranchée Java",
+        "Tranchée des Tonga"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which canal connects the Atlantic Ocean and the Pacific Ocean across Central America?",
+      "textFr": "Quel canal relie l’océan Atlantique et l’océan Pacifique en Amérique centrale ?",
+      "correct": "Panama Canal",
+      "incorrect": [
+        "Suez Canal",
+        "Kiel Canal",
+        "Corinth Canal"
+      ],
+      "tags": [
+        "world",
+        "engineering",
+        "geography",
+        "trade"
+      ],
+      "correctFr": "Canal de Panama",
+      "incorrectFr": [
+        "Canal de Suez",
+        "Canal de Kiel",
+        "Canal de Corinthe"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which canal connects the Mediterranean Sea to the Red Sea?",
+      "textFr": "Quel canal relie la mer Méditerranée à la mer Rouge ?",
+      "correct": "Suez Canal",
+      "incorrect": [
+        "Panama Canal",
+        "Bosphorus",
+        "Strait of Hormuz"
+      ],
+      "tags": [
+        "world",
+        "engineering",
+        "egypt",
+        "trade"
+      ],
+      "correctFr": "Canal de Suez",
+      "incorrectFr": [
+        "Canal de Panama",
+        "Bosphore",
+        "Détroit d'Ormuz"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the world’s largest island (not counting continents like Australia)?",
+      "textFr": "Quelle est la plus grande île du monde (hors continents comme l’Australie) ?",
+      "correct": "Greenland",
+      "incorrect": [
+        "New Guinea",
+        "Borneo",
+        "Madagascar"
+      ],
+      "tags": [
+        "world",
+        "geography",
+        "islands",
+        "records"
+      ],
+      "correctFr": "Groenland",
+      "incorrectFr": [
+        "Nouvelle-Guinée",
+        "Bornéo",
+        "Madagascar"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which country has the most natural lakes in the world?",
+      "textFr": "Quel pays compte le plus de lacs naturels au monde ?",
+      "correct": "Canada",
+      "incorrect": [
+        "Finland",
+        "Russia",
+        "United States"
+      ],
+      "tags": [
+        "world",
+        "geography",
+        "lakes",
+        "records"
+      ],
+      "correctFr": "Canada",
+      "incorrectFr": [
+        "Finlande",
+        "Russie",
+        "États-Unis"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which mountain range is the longest continental mountain range in the world?",
+      "textFr": "Quelle chaîne de montagnes est la plus longue chaîne continentale au monde ?",
+      "correct": "The Andes",
+      "incorrect": [
+        "The Himalayas",
+        "Rocky Mountains",
+        "The Alps"
+      ],
+      "tags": [
+        "world",
+        "geography",
+        "mountains",
+        "south-america"
+      ],
+      "correctFr": "Les Andes",
+      "incorrectFr": [
+        "L'Himalaya",
+        "Montagnes Rocheuses",
+        "Les Alpes"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which country is famous for the ancient rock-cut city of Petra?",
+      "textFr": "Quel pays abrite la cité antique taillée dans la roche de Pétra ?",
+      "correct": "Jordan",
+      "incorrect": [
+        "Egypt",
+        "Israel",
+        "Saudi Arabia"
+      ],
+      "tags": [
+        "world",
+        "middle-east",
+        "landmarks",
+        "history"
+      ],
+      "correctFr": "Jordanie",
+      "incorrectFr": [
+        "Egypte",
+        "Israël",
+        "Arabie Saoudite"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which South American country has no coastline? (Pick one)",
+      "textFr": "Lequel de ces pays d’Amérique du Sud n’a pas d’accès à la mer ?",
+      "correct": "Bolivia",
+      "incorrect": [
+        "Peru",
+        "Ecuador",
+        "Uruguay"
+      ],
+      "tags": [
+        "world",
+        "south-america",
+        "geography"
+      ],
+      "correctFr": "Bolivie",
+      "incorrectFr": [
+        "Pérou",
+        "Équateur",
+        "Uruguay"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "In which ocean is the island nation of Madagascar located?",
+      "textFr": "Dans quel océan se trouve Madagascar ?",
+      "correct": "Indian Ocean",
+      "incorrect": [
+        "Atlantic Ocean",
+        "Pacific Ocean",
+        "Southern Ocean"
+      ],
+      "tags": [
+        "world",
+        "africa",
+        "islands",
+        "oceans"
+      ],
+      "correctFr": "Océan Indien",
+      "incorrectFr": [
+        "Océan Atlantique",
+        "Océan Pacifique",
+        "Océan Austral"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which ancient empire built the city of Angkor Wat in Cambodia?",
+      "textFr": "Quel ancien empire a construit le temple d’Angkor Vat au Cambodge ?",
+      "correct": "Khmer Empire",
+      "incorrect": [
+        "Majapahit Empire",
+        "Chola Empire",
+        "Ming Dynasty"
+      ],
+      "tags": [
+        "world",
+        "asia",
+        "history",
+        "cambodia"
+      ],
+      "correctFr": "Empire khmer",
+      "incorrectFr": [
+        "Empire Majapahit",
+        "Empire Chola",
+        "Dynastie Ming"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the highest mountain in Africa?",
+      "textFr": "Quelle est la plus haute montagne d’Afrique ?",
+      "correct": "Mount Kilimanjaro",
+      "incorrect": [
+        "Mount Kenya",
+        "Mount Stanley",
+        "Mount Atlas"
+      ],
+      "tags": [
+        "world",
+        "africa",
+        "mountains",
+        "records"
+      ],
+      "correctFr": "Mont Kilimandjaro",
+      "incorrectFr": [
+        "Mont Kenya",
+        "Mont Stanley",
+        "Mont Atlas"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which salt lake between Jordan and Israel is one of the saltiest bodies of water on Earth?",
+      "textFr": "Quel lac salé entre la Jordanie et Israël est l’un des plus salés de la Terre ?",
+      "correct": "Dead Sea",
+      "incorrect": [
+        "Caspian Sea",
+        "Red Sea",
+        "Aral Sea"
+      ],
+      "tags": [
+        "world",
+        "middle-east",
+        "nature",
+        "geography"
+      ],
+      "correctFr": "Mer Morte",
+      "incorrectFr": [
+        "Mer Caspienne",
+        "Mer Rouge",
+        "Mer d'Aral"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which country spans the most time zones (including overseas territories)?",
+      "textFr": "Quel pays couvre le plus grand nombre de fuseaux horaires (territoires d’outre-mer inclus) ?",
+      "correct": "France",
+      "incorrect": [
+        "Russia",
+        "United States",
+        "United Kingdom"
+      ],
+      "tags": [
+        "world",
+        "geography",
+        "time-zones",
+        "records"
+      ],
+      "correctFr": "France",
+      "incorrectFr": [
+        "Russie",
+        "États-Unis",
+        "Royaume-Uni"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the tallest uninterrupted waterfall in the world, located in Venezuela?",
+      "textFr": "Quelle est la plus haute chute d’eau ininterrompue du monde, située au Venezuela ?",
+      "correct": "Angel Falls",
+      "incorrect": [
+        "Victoria Falls",
+        "Iguazu Falls",
+        "Tugela Falls"
+      ],
+      "tags": [
+        "world",
+        "nature",
+        "waterfalls",
+        "south-america"
+      ],
+      "correctFr": "Chutes de l'Ange",
+      "incorrectFr": [
+        "Chutes Victoria",
+        "Chutes d'Iguazú",
+        "Chutes de Tugela"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which famous reef off the coast of Australia is the world’s largest coral reef system?",
+      "textFr": "Quel célèbre récif au large de l’Australie est le plus grand système corallien du monde ?",
+      "correct": "Great Barrier Reef",
+      "incorrect": [
+        "Mesoamerican Reef",
+        "Red Sea Reef",
+        "New Caledonia Barrier Reef"
+      ],
+      "tags": [
+        "world",
+        "australia",
+        "nature",
+        "oceans"
+      ],
+      "correctFr": "Grande barrière de corail",
+      "incorrectFr": [
+        "Récif mésoaméricain",
+        "Récif de la mer Rouge",
+        "Barrière de corail de Nouvelle-Calédonie"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the capital of South Africa’s executive branch (administrative capital)?",
+      "textFr": "Quelle est la capitale administrative (exécutive) de l’Afrique du Sud ?",
+      "correct": "Pretoria",
+      "incorrect": [
+        "Cape Town",
+        "Bloemfontein",
+        "Johannesburg"
+      ],
+      "tags": [
+        "world",
+        "capitals",
+        "africa",
+        "south-africa"
+      ],
+      "correctFr": "Prétoria",
+      "incorrectFr": [
+        "Le Cap",
+        "Bloemfontein",
+        "Johannesbourg"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which country is famous for the Galápagos Islands?",
+      "textFr": "Quel pays est célèbre pour les îles Galápagos ?",
+      "correct": "Ecuador",
+      "incorrect": [
+        "Colombia",
+        "Peru",
+        "Costa Rica"
+      ],
+      "tags": [
+        "world",
+        "south-america",
+        "nature",
+        "islands"
+      ],
+      "correctFr": "Équateur",
+      "incorrectFr": [
+        "Colombie",
+        "Pérou",
+        "Costa Rica"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the largest enclosed inland body of water on Earth?",
+      "textFr": "Quelle est la plus grande étendue d’eau intérieure fermée sur Terre ?",
+      "correct": "Caspian Sea",
+      "incorrect": [
+        "Lake Superior",
+        "Lake Victoria",
+        "Black Sea"
+      ],
+      "tags": [
+        "world",
+        "geography",
+        "lakes",
+        "records"
+      ],
+      "correctFr": "Mer Caspienne",
+      "incorrectFr": [
+        "Lac Supérieur",
+        "Lac Victoria",
+        "Mer Noire"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which planet in our solar system is known as the \"Red Planet\"?",
+      "textFr": "Quelle planète de notre système solaire est surnommée la « planète rouge » ?",
+      "correct": "Mars",
+      "incorrect": [
+        "Venus",
+        "Jupiter",
+        "Mercury"
+      ],
+      "tags": [
+        "world",
+        "science",
+        "space"
+      ],
+      "correctFr": "Mars",
+      "incorrectFr": [
+        "Vénus",
+        "Jupiter",
+        "Mercure"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the official language of Brazil?",
+      "textFr": "Quelle est la langue officielle du Brésil ?",
+      "correct": "Portuguese",
+      "incorrect": [
+        "Spanish",
+        "French",
+        "Italian"
+      ],
+      "tags": [
+        "world",
+        "language",
+        "brazil",
+        "south-america"
+      ],
+      "correctFr": "Portugais",
+      "incorrectFr": [
+        "Espagnol",
+        "Français",
+        "Italien"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which city hosted the first modern Olympic Games in 1896?",
+      "textFr": "Quelle ville a accueilli les premiers Jeux olympiques modernes en 1896 ?",
+      "correct": "Athens",
+      "incorrect": [
+        "Paris",
+        "London",
+        "Rome"
+      ],
+      "tags": [
+        "world",
+        "olympics",
+        "sports",
+        "history"
+      ],
+      "correctFr": "Athènes",
+      "incorrectFr": [
+        "Paris",
+        "Londres",
+        "Rome"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "Istanbul is the capital city of Turkey.",
+      "textFr": "Vrai ou faux : Istanbul est la capitale de la Turquie.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "world",
+        "turkey",
+        "capitals"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "Africa is the only continent located in all four hemispheres.",
+      "textFr": "Vrai ou faux : L’Afrique est le seul continent situé dans les quatre hémisphères.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "world",
+        "africa",
+        "geography"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "Portuguese is the official language of Brazil.",
+      "textFr": "Vrai ou faux : Le portugais est la langue officielle du Brésil.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "world",
+        "brazil",
+        "language"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Pin Machu Picchu in Peru.",
+      "textFr": "Placez le Machu Picchu au Pérou.",
+      "geo": {
+        "lat": -13.1631,
+        "lng": -72.545
+      },
+      "tags": [
+        "world",
+        "peru",
+        "landmarks",
+        "map"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Pin the Taj Mahal in Agra, India.",
+      "textFr": "Placez le Taj Mahal à Agra, en Inde.",
+      "geo": {
+        "lat": 27.1751,
+        "lng": 78.0421
+      },
+      "tags": [
+        "world",
+        "india",
+        "landmarks",
+        "map"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which lake in Siberia is the deepest freshwater lake in the world?",
+      "textFr": "Quel lac de Sibérie est le lac d’eau douce le plus profond du monde ?",
+      "correct": "Lake Baikal",
+      "incorrect": [
+        "Lake Tanganyika",
+        "Lake Superior",
+        "Lake Vostok"
+      ],
+      "tags": [
+        "world",
+        "geography",
+        "lakes",
+        "records"
+      ],
+      "correctFr": "Lac Baïkal",
+      "incorrectFr": [
+        "Lac Tanganyika",
+        "Lac Supérieur",
+        "Lac Vostok"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the capital of Kazakhstan?",
+      "textFr": "Quelle est la capitale du Kazakhstan ?",
+      "correct": "Astana",
+      "incorrect": [
+        "Almaty",
+        "Tashkent",
+        "Bishkek"
+      ],
+      "tags": [
+        "world",
+        "capitals",
+        "asia"
+      ],
+      "correctFr": "Astana",
+      "incorrectFr": [
+        "Almaty",
+        "Tachkent",
+        "Bichkek"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the capital of Mongolia?",
+      "textFr": "Quelle est la capitale de la Mongolie ?",
+      "correct": "Ulaanbaatar",
+      "incorrect": [
+        "Astana",
+        "Thimphu",
+        "Bishkek"
+      ],
+      "tags": [
+        "world",
+        "capitals",
+        "asia"
+      ],
+      "correctFr": "Oulan-Bator",
+      "incorrectFr": [
+        "Astana",
+        "Thimphou",
+        "Bichkek"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the capital of Sri Lanka (legislative capital)?",
+      "textFr": "Quelle est la capitale législative du Sri Lanka ?",
+      "correct": "Sri Jayawardenepura Kotte",
+      "incorrect": [
+        "Colombo",
+        "Kandy",
+        "Galle"
+      ],
+      "tags": [
+        "world",
+        "capitals",
+        "asia"
+      ],
+      "correctFr": "Sri Jayawardenepura Kotte",
+      "incorrectFr": [
+        "Colombo",
+        "Kandy",
+        "Galle"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the capital of Myanmar?",
+      "textFr": "Quelle est la capitale du Myanmar (Birmanie) ?",
+      "correct": "Naypyidaw",
+      "incorrect": [
+        "Yangon",
+        "Mandalay",
+        "Vientiane"
+      ],
+      "tags": [
+        "world",
+        "capitals",
+        "asia"
+      ],
+      "correctFr": "Naypyidaw",
+      "incorrectFr": [
+        "Rangoun",
+        "Mandalay",
+        "Vientiane"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the capital of Nigeria?",
+      "textFr": "Quelle est la capitale du Nigeria ?",
+      "correct": "Abuja",
+      "incorrect": [
+        "Lagos",
+        "Accra",
+        "Kano"
+      ],
+      "tags": [
+        "world",
+        "capitals",
+        "africa"
+      ],
+      "correctFr": "Abuja",
+      "incorrectFr": [
+        "Lagos",
+        "Accra",
+        "Kano"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the capital of Tanzania?",
+      "textFr": "Quelle est la capitale de la Tanzanie ?",
+      "correct": "Dodoma",
+      "incorrect": [
+        "Dar es Salaam",
+        "Zanzibar City",
+        "Arusha"
+      ],
+      "tags": [
+        "world",
+        "capitals",
+        "africa"
+      ],
+      "correctFr": "Dodoma",
+      "incorrectFr": [
+        "Dar es Salam",
+        "Ville de Zanzibar",
+        "Arusha"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the capital of Ethiopia?",
+      "textFr": "Quelle est la capitale de l’Éthiopie ?",
+      "correct": "Addis Ababa",
+      "incorrect": [
+        "Nairobi",
+        "Khartoum",
+        "Asmara"
+      ],
+      "tags": [
+        "world",
+        "capitals",
+        "africa"
+      ],
+      "correctFr": "Addis-Abeba",
+      "incorrectFr": [
+        "Nairobi",
+        "Khartoum",
+        "Asmara"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the capital of Ecuador?",
+      "textFr": "Quelle est la capitale de l’Équateur ?",
+      "correct": "Quito",
+      "incorrect": [
+        "Guayaquil",
+        "Bogotá",
+        "Lima"
+      ],
+      "tags": [
+        "world",
+        "capitals",
+        "south-america"
+      ],
+      "correctFr": "Quito",
+      "incorrectFr": [
+        "Guayaquil",
+        "Bogota",
+        "Lima"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the highest capital city in the world by seat of government?",
+      "textFr": "Quelle est la capitale administrative la plus haute du monde en altitude ?",
+      "correct": "La Paz, Bolivia",
+      "incorrect": [
+        "Quito, Ecuador",
+        "Bogotá, Colombia",
+        "Thimphu, Bhutan"
+      ],
+      "tags": [
+        "world",
+        "capitals",
+        "records",
+        "south-america"
+      ],
+      "correctFr": "La Paz, Bolivie",
+      "incorrectFr": [
+        "Quito, Équateur",
+        "Bogota, Colombie",
+        "Thimphou, Bhoutan"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which desert in northern Chile is the driest non-polar desert on Earth?",
+      "textFr": "Quel désert du nord du Chili est le désert non polaire le plus sec du monde ?",
+      "correct": "Atacama Desert",
+      "incorrect": [
+        "Namib Desert",
+        "Gobi Desert",
+        "Mojave Desert"
+      ],
+      "tags": [
+        "world",
+        "deserts",
+        "records",
+        "chile"
+      ],
+      "correctFr": "Désert d'Atacama",
+      "incorrectFr": [
+        "Désert du Namib",
+        "Désert de Gobi",
+        "Désert de Mojave"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which two countries are separated by the 38th parallel?",
+      "textFr": "Quels deux pays sont historiquement séparés par le 38e parallèle ?",
+      "correct": "North Korea and South Korea",
+      "incorrect": [
+        "India and Pakistan",
+        "Sudan and South Sudan",
+        "Vietnam and Laos"
+      ],
+      "tags": [
+        "world",
+        "asia",
+        "history",
+        "geography"
+      ],
+      "correctFr": "Corée du Nord et Corée du Sud",
+      "incorrectFr": [
+        "Inde et Pakistan",
+        "Soudan et Soudan du Sud",
+        "Vietnam et Laos"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which tiny Pacific island nation is the smallest independent republic in the world by area?",
+      "textFr": "Quel petit État insulaire du Pacifique est la plus petite république indépendante du monde par sa superficie ?",
+      "correct": "Nauru",
+      "incorrect": [
+        "Tuvalu",
+        "Palau",
+        "Samoa"
+      ],
+      "tags": [
+        "world",
+        "oceania",
+        "records",
+        "microstates"
+      ],
+      "correctFr": "Nauru",
+      "incorrectFr": [
+        "Tuvalu",
+        "Palaos",
+        "Samoa"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which African country was never formally colonized by a European power (aside from a brief Italian occupation)?",
+      "textFr": "Quel pays africain n’a jamais été durablement colonisé par une puissance européenne ?",
+      "correct": "Ethiopia",
+      "incorrect": [
+        "Kenya",
+        "Ghana",
+        "Senegal"
+      ],
+      "tags": [
+        "world",
+        "africa",
+        "history"
+      ],
+      "correctFr": "Ethiopie",
+      "incorrectFr": [
+        "Kenya",
+        "Ghana",
+        "Sénégal"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which ocean current warms Western Europe compared to latitudes in Canada?",
+      "textFr": "Quel courant océanique réchauffe l’Europe de l’Ouest par rapport aux mêmes latitudes au Canada ?",
+      "correct": "Gulf Stream (North Atlantic Drift)",
+      "incorrect": [
+        "Humboldt Current",
+        "Kuroshio Current",
+        "Benguela Current"
+      ],
+      "tags": [
+        "world",
+        "science",
+        "oceans",
+        "climate"
+      ],
+      "correctFr": "Gulf Stream (dérive de l'Atlantique Nord)",
+      "incorrectFr": [
+        "Courant de Humboldt",
+        "Courant de Kuroshio",
+        "Courant de Benguela"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which country has the most official languages (including sign language) in the world?",
+      "textFr": "Quel pays compte le plus grand nombre de langues officielles au monde ?",
+      "correct": "Bolivia",
+      "incorrect": [
+        "Switzerland",
+        "India",
+        "Canada"
+      ],
+      "tags": [
+        "world",
+        "language",
+        "records"
+      ],
+      "correctFr": "Bolivie",
+      "incorrectFr": [
+        "Suisse",
+        "Inde",
+        "Canada"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which line of longitude marks 0° and passes through Greenwich, London?",
+      "textFr": "Quelle ligne de longitude marque le 0° et passe par Greenwich à Londres ?",
+      "correct": "Prime Meridian",
+      "incorrect": [
+        "Equator",
+        "International Date Line",
+        "Tropic of Capricorn"
+      ],
+      "tags": [
+        "world",
+        "geography",
+        "science"
+      ],
+      "correctFr": "Premier méridien",
+      "incorrectFr": [
+        "Équateur",
+        "Ligne de date internationale",
+        "Tropique du Capricorne"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "In what year was the United Nations officially founded?",
+      "textFr": "En quelle année l’Organisation des Nations unies (ONU) a-t-elle été officiellement fondée ?",
+      "correct": "1945",
+      "incorrect": [
+        "1942",
+        "1948",
+        "1950"
+      ],
+      "tags": [
+        "world",
+        "history",
+        "politics"
+      ],
+      "correctFr": "1945",
+      "incorrectFr": [
+        "1942",
+        "1948",
+        "1950"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which ancient trade network connected China to the Mediterranean world?",
+      "textFr": "Quel ancien réseau commercial reliait la Chine à la Méditerranée ?",
+      "correct": "Silk Road",
+      "incorrect": [
+        "Amber Road",
+        "Spice Route",
+        "Trans-Saharan Route"
+      ],
+      "tags": [
+        "world",
+        "history",
+        "trade",
+        "asia"
+      ],
+      "correctFr": "Route de la Soie",
+      "incorrectFr": [
+        "Route de l'Ambre",
+        "Route des épices",
+        "Route transsaharienne"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which country is completely landlocked AND surrounded by South Africa?",
+      "textFr": "Quel pays est entièrement enclavé à l’intérieur de l’Afrique du Sud ?",
+      "correct": "Lesotho",
+      "incorrect": [
+        "Eswatini",
+        "Botswana",
+        "Namibia"
+      ],
+      "tags": [
+        "world",
+        "africa",
+        "geography"
+      ],
+      "correctFr": "Lesotho",
+      "incorrectFr": [
+        "Eswatini",
+        "Botswana",
+        "Namibie"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which river is the longest in Asia?",
+      "textFr": "Quel est le plus long fleuve d’Asie ?",
+      "correct": "Yangtze River",
+      "incorrect": [
+        "Yellow River",
+        "Mekong River",
+        "Ganges River"
+      ],
+      "tags": [
+        "world",
+        "asia",
+        "rivers",
+        "records"
+      ],
+      "correctFr": "Fleuve Yangtsé",
+      "incorrectFr": [
+        "Fleuve Jaune",
+        "Fleuve Mékong",
+        "Fleuve Gange"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "hard",
+      "type": "boolean",
+      "text": "Lake Baikal contains roughly 20% of the world’s unfrozen surface freshwater.",
+      "textFr": "Vrai ou faux : Le lac Baïkal contient environ 20 % de l’eau douce de surface non gelée de la planète.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "world",
+        "lakes",
+        "records",
+        "nature"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "hard",
+      "type": "boolean",
+      "text": "Papua New Guinea has more spoken languages than any other country.",
+      "textFr": "Vrai ou faux : La Papouasie-Nouvelle-Guinée compte plus de langues parlées que tout autre pays.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "world",
+        "language",
+        "records",
+        "oceania"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "hard",
+      "type": "boolean",
+      "text": "The Tropic of Cancer passes through South America.",
+      "textFr": "Vrai ou faux : Le tropique du Cancer traverse l’Amérique du Sud.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "world",
+        "geography",
+        "science"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "World",
+      "difficulty": "hard",
+      "type": "geo",
+      "text": "Pin Petra in southern Jordan.",
+      "textFr": "Placez Pétra dans le sud de la Jordanie.",
+      "geo": {
+        "lat": 30.3285,
+        "lng": 35.4444
+      },
+      "tags": [
+        "world",
+        "middle-east",
+        "landmarks",
+        "map"
+      ]
+    }
+  ]
+}

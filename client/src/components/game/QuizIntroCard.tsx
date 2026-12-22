@@ -17,6 +17,26 @@ interface Props {
   className?: string;
 }
 
+const NOISE_TAGS = new Set([
+  'easy',
+  'medium',
+  'hard',
+  'picture',
+  'reveal',
+  'blur',
+  'tiles',
+  'zoom',
+  'audio',
+  'video',
+  'map',
+  'ordering',
+  'matching',
+  'closest',
+  'closest_to',
+  'multiple',
+  'boolean',
+]);
+
 export function QuizIntroCard({
   intro,
   title,
@@ -40,7 +60,7 @@ export function QuizIntroCard({
       <div
         className={cn(
           'relative',
-          isRow ? 'min-h-[180px] sm:w-[320px] sm:shrink-0' : 'min-h-[200px] sm:min-h-[440px]',
+          isRow ? 'min-h-[150px] sm:w-[230px] sm:shrink-0' : 'min-h-[200px] sm:min-h-[440px]',
         )}
       >
         {intro?.coverImage ? (
@@ -117,12 +137,21 @@ export function QuizIntroCard({
                 );
               })}
             </div>
-            {intro.tags.length > 0 && (
-              <>
-                <div className="my-3 h-px bg-border" />
-                <TagChips tags={intro.tags} />
-              </>
-            )}
+            {(() => {
+              const cleanTags = intro.tags
+                .filter(([tag]) => !NOISE_TAGS.has(tag.toLowerCase()))
+                .sort((a, b) => b[1] - a[1]);
+              if (cleanTags.length === 0) return null;
+              return (
+                <>
+                  <div className="my-3 h-px bg-border" />
+                  <p className="mb-1.5 text-[0.7rem] font-semibold uppercase tracking-wider text-muted-foreground">
+                    Topics
+                  </p>
+                  <TagChips tags={cleanTags} max={8} />
+                </>
+              );
+            })()}
           </div>
         )}
 

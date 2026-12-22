@@ -1,6 +1,6 @@
 import { countBlanks, isSlideType } from '@/helpers';
 import { arrayMove } from '@/hooks/usePointerReorder';
-import type { ImportQuestion, QuestionType } from '@/types';
+import type { ImageRevealMode, ImportQuestion, QuestionType } from '@/types';
 
 export type ChangeFn = (field: keyof ImportQuestion, value: unknown) => void;
 
@@ -64,7 +64,13 @@ export function normalizeQuestion(q: ImportQuestion): ImportQuestion {
  */
 export function stripTrailingEmptyOptions(q: ImportQuestion): ImportQuestion {
   const type = q.questionType ?? 'multiple_choice';
-  if (type !== 'multiple_choice' && type !== 'multi_select' && type !== 'poll') return q;
+  if (
+    type !== 'multiple_choice' &&
+    type !== 'multi_select' &&
+    type !== 'poll' &&
+    type !== 'space_zoom'
+  )
+    return q;
   const opts = [...(q.options ?? [])];
   const referenced = (i: number) =>
     type === 'multi_select'
@@ -95,6 +101,10 @@ export function questionOps(q: ImportQuestion, onChange: ChangeFn) {
       onChange('correctIndices', undefined);
       onChange('mediaType', undefined);
       onChange('mediaUrl', undefined);
+      onChange('imageReveal', undefined);
+      onChange('imageRevealSec', undefined);
+      onChange('imageRevealTiles', undefined);
+      onChange('imageRevealIntensity', undefined);
       onChange('tags', undefined);
       if (t === 'standings_slide') {
         onChange('imageUrl', undefined);
@@ -123,11 +133,25 @@ export function questionOps(q: ImportQuestion, onChange: ChangeFn) {
     } else if (t === 'ordering') {
       if ((q.options ?? []).length < 2) onChange('options', ['', '', '']);
       onChange('correctIndices', undefined);
+    } else if (t === 'space_zoom') {
+      if ((q.options ?? []).length < 2) onChange('options', ['', '', '', '']);
+      onChange('correctIndices', undefined);
+      onChange('spaceZoomMode', q.spaceZoomMode ?? 'speed');
+      onChange('mediaType', undefined);
+      onChange('mediaUrl', undefined);
+      onChange('imageReveal', undefined);
+      onChange('imageRevealSec', undefined);
+      onChange('imageRevealTiles', undefined);
+      onChange('imageRevealIntensity', undefined);
     } else if (t === 'geo') {
       onChange('options', []);
       onChange('correctIndices', undefined);
       onChange('mediaType', undefined);
       onChange('mediaUrl', undefined);
+      onChange('imageReveal', undefined);
+      onChange('imageRevealSec', undefined);
+      onChange('imageRevealTiles', undefined);
+      onChange('imageRevealIntensity', undefined);
     } else if (t === 'matching') {
       if ((q.options ?? []).length < 2) {
         onChange('options', ['', '']);
@@ -231,16 +255,33 @@ export function questionOps(q: ImportQuestion, onChange: ChangeFn) {
     onChange('mediaUrl', undefined);
     onChange('mediaType', undefined);
     onChange('imageUrl', url || undefined);
+    if (!url) {
+      onChange('imageReveal', undefined);
+      onChange('imageRevealSec', undefined);
+      onChange('imageRevealTiles', undefined);
+      onChange('imageRevealIntensity', undefined);
+    }
+  }
+
+  function setImageReveal(mode: ImageRevealMode | undefined) {
+    onChange('imageReveal', mode);
+    if (!mode) onChange('imageRevealSec', undefined);
+    if (mode !== 'tiles') onChange('imageRevealTiles', undefined);
+    if (mode !== 'blur' && mode !== 'zoom') onChange('imageRevealIntensity', undefined);
   }
 
   function setYouTube(kind: 'audio' | 'video', url: string | undefined) {
     onChange('imageUrl', undefined);
+    onChange('imageReveal', undefined);
+    onChange('imageRevealSec', undefined);
     onChange('mediaType', url ? kind : undefined);
     onChange('mediaUrl', url || undefined);
   }
 
   function clearMedia() {
     onChange('imageUrl', undefined);
+    onChange('imageReveal', undefined);
+    onChange('imageRevealSec', undefined);
     onChange('mediaUrl', undefined);
     onChange('mediaType', undefined);
   }
@@ -259,6 +300,7 @@ export function questionOps(q: ImportQuestion, onChange: ChangeFn) {
     removeMatchPair,
     setBlankAccepted,
     setImage,
+    setImageReveal,
     setYouTube,
     clearMedia,
   };

@@ -1,0 +1,5012 @@
+{
+  "source": "Quizz Québec City & Québec Pack",
+  "sourceUrl": "https://www.quebec-cite.com",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "questions": [
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which iconic castle-like hotel overlooks Old Québec and the St. Lawrence River?",
+      "correct": "Château Frontenac",
+      "incorrect": [
+        "Fairmont Le Reine Elizabeth",
+        "Château Laurier",
+        "Manoir Richelieu"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "landmarks",
+        "hotels",
+        "architecture"
+      ],
+      "textFr": "Quel célèbre hôtel aux allures de château surplombe le Vieux-Québec et le fleuve Saint-Laurent ?",
+      "correctFr": "Château Frontenac",
+      "incorrectFr": [
+        "Fairmont Le Reine Elizabeth",
+        "Château-Laurier",
+        "Manoir Richelieu"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the capital city of the province of Québec?",
+      "correct": "Québec City",
+      "incorrect": [
+        "Montréal",
+        "Gatineau",
+        "Sherbrooke"
+      ],
+      "tags": [
+        "quebec",
+        "quebec-city",
+        "capitals",
+        "geography"
+      ],
+      "textFr": "Quelle est la capitale de la province de Québec ?",
+      "correctFr": "Québec",
+      "incorrectFr": [
+        "Montréal",
+        "Gatineau",
+        "Sherbrooke"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Who founded Québec City in 1608?",
+      "correct": "Samuel de Champlain",
+      "incorrect": [
+        "Jacques Cartier",
+        "René-Robert Cavelier de La Salle",
+        "Louis Jolliet"
+      ],
+      "tags": [
+        "quebec-city",
+        "history",
+        "new-france",
+        "founders"
+      ],
+      "textFr": "Qui a fondé la ville de Québec en 1608 ?",
+      "correctFr": "Samuel de Champlain",
+      "incorrectFr": [
+        "Jacques Cartier",
+        "René-Robert Cavelier de La Salle",
+        "Louis Jolliet"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which major river flows past Québec City?",
+      "correct": "St. Lawrence River",
+      "incorrect": [
+        "Ottawa River",
+        "Richelieu River",
+        "Mackenzie River"
+      ],
+      "tags": [
+        "quebec-city",
+        "geography",
+        "rivers",
+        "st-lawrence"
+      ],
+      "textFr": "Quel grand fleuve longe la ville de Québec ?",
+      "correctFr": "Fleuve Saint-Laurent",
+      "incorrectFr": [
+        "Rivière des Outaouais",
+        "Rivière Richelieu",
+        "Fleuve Mackenzie"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the official mascot of the Québec Winter Carnival (Carnaval de Québec)?",
+      "correct": "Bonhomme Carnaval",
+      "incorrect": [
+        "Monsieur Neige",
+        "Youppi!",
+        "Gilles le Flocon"
+      ],
+      "tags": [
+        "quebec-city",
+        "carnaval",
+        "winter",
+        "culture",
+        "festivals"
+      ],
+      "textFr": "Quelle est la mascotte officielle du Carnaval de Québec ?",
+      "correctFr": "Bonhomme Carnaval",
+      "incorrectFr": [
+        "Monsieur Neige",
+        "Youpi !",
+        "Gilles le Flocon"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which historic battleground in Québec City is now a famous urban park?",
+      "correct": "Plains of Abraham",
+      "incorrect": [
+        "Battlefields of Montréal",
+        "Parc Jean-Drapeau",
+        "Parc Mont-Royal"
+      ],
+      "tags": [
+        "quebec-city",
+        "history",
+        "parks",
+        "plains-of-abraham"
+      ],
+      "textFr": "Quel champ de bataille historique de Québec est aujourd’hui un célèbre parc urbain ?",
+      "correctFr": "Plaines d'Abraham",
+      "incorrectFr": [
+        "Champs de bataille de Montréal",
+        "Parc Jean-Drapeau",
+        "Parc Mont-Royal"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which famous waterfall just east of Québec City is taller than Niagara Falls?",
+      "correct": "Montmorency Falls",
+      "incorrect": [
+        "Chaudière Falls",
+        "Sainte-Anne Falls",
+        "Shoshone Falls"
+      ],
+      "tags": [
+        "quebec-city",
+        "nature",
+        "waterfalls",
+        "landmarks"
+      ],
+      "textFr": "Quelle célèbre chute d’eau située juste à l’est de Québec est plus haute que les chutes Niagara ?",
+      "correctFr": "Chute Montmorency",
+      "incorrectFr": [
+        "Chutes de la Chaudière",
+        "Chutes Sainte-Anne",
+        "Chutes de Shoshone"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the name of the charming cobblestone shopping street in Lower Town Québec City?",
+      "correct": "Rue du Petit-Champlain",
+      "incorrect": [
+        "Rue Sainte-Catherine",
+        "Grande Allée",
+        "Avenue Cartier"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "lower-town",
+        "streets",
+        "shopping"
+      ],
+      "textFr": "Comment s’appelle la charmante rue pavée commerçante de la Basse-Ville de Québec ?",
+      "correctFr": "Rue du Petit Champlain",
+      "incorrectFr": [
+        "Rue Sainte-Catherine",
+        "Grande Allée",
+        "Avenue Cartier"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What classic Québec dish consists of fries, cheese curds, and gravy?",
+      "correct": "Poutine",
+      "incorrect": [
+        "Tourtière",
+        "Cretons",
+        "Pâté chinois"
+      ],
+      "tags": [
+        "quebec",
+        "food",
+        "cuisine",
+        "culture"
+      ],
+      "textFr": "Quel plat classique québécois est composé de frites, de fromage en grains et de sauce brune ?",
+      "correctFr": "Poutine",
+      "incorrectFr": [
+        "Tourtière",
+        "Cretons",
+        "Pâté chinois"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which scenic boardwalk wraps around the front of the Château Frontenac?",
+      "correct": "Terrasse Dufferin",
+      "incorrect": [
+        "Promenade Samuel-De Champlain",
+        "Terrasse Saint-Denis",
+        "Boardwalk Laurier"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "landmarks",
+        "views"
+      ],
+      "textFr": "Quelle promenade panoramique longe la façade du Château Frontenac ?",
+      "correctFr": "Terrasse Dufferin",
+      "incorrectFr": [
+        "Promenade Samuel-De Champlain",
+        "Terrasse Saint Denis",
+        "Promenade Laurier"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the official language of Québec?",
+      "correct": "French",
+      "incorrect": [
+        "English",
+        "Bilingual French and English",
+        "Inuktitut"
+      ],
+      "tags": [
+        "quebec",
+        "language",
+        "culture",
+        "society"
+      ],
+      "textFr": "Quelle est la langue officielle du Québec ?",
+      "correctFr": "Français",
+      "incorrectFr": [
+        "Anglais",
+        "Bilingue français et anglais",
+        "Inuktitut"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What large island in the St. Lawrence River lies just east of Québec City and is famous for apples and strawberries?",
+      "correct": "Île d'Orléans",
+      "incorrect": [
+        "Île Sainte-Hélène",
+        "Île d’Anticosti",
+        "Île Perrot"
+      ],
+      "tags": [
+        "quebec-city",
+        "geography",
+        "islands",
+        "food",
+        "agritourism"
+      ],
+      "textFr": "Quelle grande île du Saint-Laurent juste à l’est de Québec est réputée pour ses pommes et ses fraises ?",
+      "correctFr": "Île d'Orléans",
+      "incorrectFr": [
+        "Île Sainte-Hélène",
+        "Île d'Anticosti",
+        "Île Perrot"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which famous red-and-green shuttle connects Old Québec directly across the river to Lévis?",
+      "correct": "Québec–Lévis Ferry",
+      "incorrect": [
+        "Métro de Québec",
+        "Saint-Laurent Tram",
+        "Orléans Express"
+      ],
+      "tags": [
+        "quebec-city",
+        "levis",
+        "transport",
+        "st-lawrence"
+      ],
+      "textFr": "Quelle célèbre navette relie le Vieux-Québec directement à Lévis sur la rive sud ?",
+      "correctFr": "Traversier Québec-Lévis",
+      "incorrectFr": [
+        "Métro de Québec",
+        "Tramway Saint-Laurent",
+        "Orléans Express"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the name of the ice hotel built each winter near Québec City?",
+      "correct": "Hôtel de Glace",
+      "incorrect": [
+        "Palais de Neige",
+        "Auberge d’Hiver",
+        "Château Boréal"
+      ],
+      "tags": [
+        "quebec-city",
+        "winter",
+        "tourism",
+        "hotels",
+        "valcartier"
+      ],
+      "textFr": "Comment s’appelle l’hôtel de glace construit chaque hiver près de Québec ?",
+      "correctFr": "Hôtel de Glace",
+      "incorrectFr": [
+        "Palais des Neiges",
+        "Auberge d'Hiver",
+        "Château Boréal"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What NHL team used to play in Québec City before relocating in 1995?",
+      "correct": "Québec Nordiques",
+      "incorrect": [
+        "Québec Citadelles",
+        "Québec Remparts",
+        "Québec Rafales"
+      ],
+      "tags": [
+        "quebec-city",
+        "sports",
+        "hockey",
+        "nhl",
+        "nordiques"
+      ],
+      "textFr": "Quelle équipe de la LNH jouait autrefois à Québec avant son déménagement en 1995 ?",
+      "correctFr": "Nordiques de Québec",
+      "incorrectFr": [
+        "Citadelles de Québec",
+        "Remparts de Québec",
+        "Rafale québécois"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which major outdoor music festival takes over Québec City every July?",
+      "correct": "Festival d’été de Québec (FEQ)",
+      "incorrect": [
+        "Osheaga",
+        "Francos de Montréal",
+        "Festival de Jazz"
+      ],
+      "tags": [
+        "quebec-city",
+        "music",
+        "festivals",
+        "summer",
+        "culture"
+      ],
+      "textFr": "Quel grand festival de musique extérieur anime Québec chaque mois de juillet ?",
+      "correctFr": "Festival d'été de Québec (FEQ)",
+      "incorrectFr": [
+        "Osheaga",
+        "Francos de Montréal",
+        "Festival de Jazz"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What cable-car lift connects Upper Town and Lower Town in Old Québec?",
+      "correct": "Old Québec Funicular",
+      "incorrect": [
+        "Montmorency Gondola",
+        "Frontenac Skyway",
+        "Cap-Diamant Lift"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "transport",
+        "landmarks"
+      ],
+      "textFr": "Quel transport sur câble relie la Haute-Ville et la Basse-Ville dans le Vieux-Québec ?",
+      "correctFr": "Funiculaire du Vieux-Québec",
+      "incorrectFr": [
+        "Télécabine Montmorency",
+        "Voie aérienne Frontenac",
+        "Ascenseur Cap-Diamant"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which massive star-shaped fortress stands on Cap Diamant in Québec City?",
+      "correct": "La Citadelle de Québec",
+      "incorrect": [
+        "Fort Chambly",
+        "Fort Henry",
+        "Fort Lennox"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "military",
+        "history",
+        "landmarks"
+      ],
+      "textFr": "Quelle immense forteresse en forme d’étoile se dresse sur le cap Diamant à Québec ?",
+      "correctFr": "La Citadelle de Québec",
+      "incorrectFr": [
+        "Fort-Chambly",
+        "Fort Henri",
+        "Fort-Lennox"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the name of the famous outdoor square in Lower Town where Samuel de Champlain founded the city?",
+      "correct": "Place Royale",
+      "incorrect": [
+        "Place d’Armes",
+        "Place d’Youville",
+        "Place Jacques-Cartier"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "lower-town",
+        "history"
+      ],
+      "textFr": "Comment s’appelle la place historique en Basse-Ville où Samuel de Champlain a fondé la ville ?",
+      "correctFr": "Place Royale",
+      "incorrectFr": [
+        "Place d'Armes",
+        "Place d'Youville",
+        "Place Jacques-Cartier"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which iconic white fleur-de-lis flag represents Québec?",
+      "correct": "Fleurdelisé",
+      "incorrect": [
+        "Red Ensign",
+        "Patriote Flag",
+        "Acadian Flag"
+      ],
+      "tags": [
+        "quebec",
+        "symbols",
+        "flags",
+        "culture"
+      ],
+      "textFr": "Quel drapeau blanc à fleurs de lys représente le Québec ?",
+      "correctFr": "Fleurdelisé",
+      "incorrectFr": [
+        "Pavillon rouge",
+        "Drapeau Patriote",
+        "Drapeau acadien"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What sweet Québec syrup is harvested from trees every spring at sugar shacks?",
+      "correct": "Maple syrup",
+      "incorrect": [
+        "Birch syrup",
+        "Pine honey",
+        "Spruce molasses"
+      ],
+      "tags": [
+        "quebec",
+        "food",
+        "traditions",
+        "maple",
+        "spring"
+      ],
+      "textFr": "Quel sirop sucré du Québec est récolté au printemps dans les cabanes à sucre ?",
+      "correctFr": "Sirop d'érable",
+      "incorrectFr": [
+        "Sirop de bouleau",
+        "Miel de pin",
+        "Mélasse d'épinette"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the French name for a traditional Québec sugar shack?",
+      "correct": "Cabane à sucre",
+      "incorrect": [
+        "Érablière d’hiver",
+        "Maison du sirop",
+        "Grange sucrée"
+      ],
+      "tags": [
+        "quebec",
+        "food",
+        "traditions",
+        "spring",
+        "culture"
+      ],
+      "textFr": "Comment appelle-t-on une cabane traditionnelle où l’on récolte et déguste le sirop d’érable au Québec ?",
+      "correctFr": "Cabane à sucre",
+      "incorrectFr": [
+        "Érablière d'hiver",
+        "Maison du sirop",
+        "Grange sucrée"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What color is Bonhomme Carnaval’s famous sash?",
+      "correct": "Arrow sash (multi-colored ceinture fléchée)",
+      "incorrect": [
+        "Solid gold",
+        "Plain black",
+        "Royal blue and white"
+      ],
+      "tags": [
+        "quebec-city",
+        "carnaval",
+        "traditions",
+        "symbols"
+      ],
+      "textFr": "De quel style est la célèbre ceinture de Bonhomme Carnaval ?",
+      "correctFr": "Ceinture fléchée (ceinture fléchée multicolore)",
+      "incorrectFr": [
+        "Or massif",
+        "Noir uni",
+        "Bleu roi et blanc"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What hat does Bonhomme Carnaval always wear?",
+      "correct": "A red tuque",
+      "incorrect": [
+        "A blue beret",
+        "A beaver fur cap",
+        "A yellow fedora"
+      ],
+      "tags": [
+        "quebec-city",
+        "carnaval",
+        "symbols",
+        "winter"
+      ],
+      "textFr": "Quel chapeau porte toujours Bonhomme Carnaval ?",
+      "correctFr": "Une tuque rouge",
+      "incorrectFr": [
+        "Un béret bleu",
+        "Une casquette en fourrure de castor",
+        "Un fedora jaune"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What popular junior hockey team is based in Québec City?",
+      "correct": "Québec Remparts",
+      "incorrect": [
+        "Québec Nordiques",
+        "Chicoutimi Saguenéens",
+        "Rimouski Océanic"
+      ],
+      "tags": [
+        "quebec-city",
+        "sports",
+        "hockey",
+        "qmjhl"
+      ],
+      "textFr": "Quelle équipe de hockey junior évolue à Québec ?",
+      "correctFr": "Remparts de Québec",
+      "incorrectFr": [
+        "Nordiques de Québec",
+        "Saguenéens de Chicoutimi",
+        "Océanic de Rimouski"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the motto on Québec’s license plates and coat of arms?",
+      "correct": "Je me souviens",
+      "incorrect": [
+        "Vive le Québec",
+        "Fort et libre",
+        "Fier et franc"
+      ],
+      "tags": [
+        "quebec",
+        "symbols",
+        "motto",
+        "culture"
+      ],
+      "textFr": "Quelle est la devise inscrite sur les plaques d’immatriculation et les armoiries du Québec ?",
+      "correctFr": "Je me souviens",
+      "incorrectFr": [
+        "Vive le Québec",
+        "Fort et libre",
+        "Fier et franc"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which famous boulevard outside the city walls is lined with cafés, restaurants, and nightlife?",
+      "correct": "Grande Allée",
+      "incorrect": [
+        "Boulevard René-Lévesque",
+        "Avenue Maguire",
+        "Rue Saint-Jean"
+      ],
+      "tags": [
+        "quebec-city",
+        "streets",
+        "nightlife",
+        "food",
+        "culture"
+      ],
+      "textFr": "Quel célèbre boulevard hors des murs regorge de cafés, restaurants et terrasses ?",
+      "correctFr": "Grande Allée",
+      "incorrectFr": [
+        "Boulevard René-Lévesque",
+        "Avenue Maguire",
+        "Rue Saint-Jean"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which large indoor arena in Québec City opened in 2015?",
+      "correct": "Videotron Centre",
+      "incorrect": [
+        "Colisée Pepsi",
+        "Bell Centre",
+        "Place Bell"
+      ],
+      "tags": [
+        "quebec-city",
+        "sports",
+        "venues",
+        "hockey",
+        "concerts"
+      ],
+      "textFr": "Quel grand amphithéâtre intérieur de Québec a ouvert ses portes en 2015 ?",
+      "correctFr": "Centre Vidéotron",
+      "incorrectFr": [
+        "Colisée Pepsi",
+        "Centre Bell",
+        "Place Cloche"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the name of the historic Catholic basilica-cathedral near Place d’Armes in Old Québec?",
+      "correct": "Notre-Dame de Québec",
+      "incorrect": [
+        "Saint-Joseph’s Oratory",
+        "Notre-Dame de Montréal",
+        "Sainte-Anne-de-Beaupré"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "religion",
+        "architecture"
+      ],
+      "textFr": "Comment s’appelle la basilique-cathédrale historique près de la place d’Armes dans le Vieux-Québec ?",
+      "correctFr": "Notre-Dame de Québec",
+      "incorrectFr": [
+        "L'Oratoire Saint-Joseph",
+        "Notre-Dame de Montréal",
+        "Sainte-Anne-de-Beaupré"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which major bridge connects Québec City to Lévis and the South Shore alongside the Québec Bridge?",
+      "correct": "Pierre Laporte Bridge",
+      "incorrect": [
+        "Jacques Cartier Bridge",
+        "Champlain Bridge",
+        "Laviolette Bridge"
+      ],
+      "tags": [
+        "quebec-city",
+        "bridges",
+        "transport",
+        "infrastructure"
+      ],
+      "textFr": "Quel grand pont relie Québec à la rive sud aux côtés du pont de Québec ?",
+      "correctFr": "Pont Pierre-Laporte",
+      "incorrectFr": [
+        "Pont Jacques-Cartier",
+        "Pont Champlain",
+        "Pont Laviolette"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the name of Québec City’s major university located in Sainte-Foy?",
+      "correct": "Université Laval",
+      "incorrect": [
+        "Université de Montréal",
+        "McGill University",
+        "Université de Sherbrooke"
+      ],
+      "tags": [
+        "quebec-city",
+        "sainte-foy",
+        "education",
+        "universities"
+      ],
+      "textFr": "Quelle grande université de Québec est située à Sainte-Foy ?",
+      "correctFr": "Université Laval",
+      "incorrectFr": [
+        "Université de Montréal",
+        "Université McGill",
+        "Université de Sherbrooke"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which famous historic wall surrounds Old Québec?",
+      "correct": "The Fortifications of Québec",
+      "incorrect": [
+        "The Ramparts of Lévis",
+        "The Champlain Citadel Wall",
+        "The Saint-Laurent Dike"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "history",
+        "unesco",
+        "architecture"
+      ],
+      "textFr": "Quel mur historique entoure le Vieux-Québec ?",
+      "correctFr": "Les fortifications de Québec",
+      "incorrectFr": [
+        "Les remparts de Lévis",
+        "Le mur de la citadelle Champlain",
+        "La digue du Saint-Laurent"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What animal is Québec’s official provincial bird?",
+      "correct": "Snowy owl",
+      "incorrect": [
+        "Common loon",
+        "Canada goose",
+        "Blue jay"
+      ],
+      "tags": [
+        "quebec",
+        "nature",
+        "symbols",
+        "wildlife"
+      ],
+      "textFr": "Quel est l’oiseau emblème officiel du Québec ?",
+      "correctFr": "Harfang des neiges",
+      "incorrectFr": [
+        "Plongeon huard",
+        "Bernache du Canada",
+        "Geai bleu"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What tree is the official floral/tree emblem of Québec?",
+      "correct": "Yellow birch",
+      "incorrect": [
+        "Sugar maple",
+        "Eastern white pine",
+        "Red oak"
+      ],
+      "tags": [
+        "quebec",
+        "nature",
+        "symbols",
+        "trees"
+      ],
+      "textFr": "Quel arbre est l’emblème officiel du Québec ?",
+      "correctFr": "Bouleau jaune",
+      "incorrectFr": [
+        "Érable à sucre",
+        "Pin blanc",
+        "Chêne rouge"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What flower is the official floral emblem of Québec?",
+      "correct": "Blue flag iris",
+      "incorrect": [
+        "White trillium",
+        "Wild rose",
+        "Fleur-de-lis"
+      ],
+      "tags": [
+        "quebec",
+        "nature",
+        "symbols",
+        "flowers"
+      ],
+      "textFr": "Quelle fleur est l’emblème floral officiel du Québec ?",
+      "correctFr": "Iris drapeau bleu",
+      "incorrectFr": [
+        "Trille blanc",
+        "Rose sauvage",
+        "Fleur de Lys"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which city lies on the south shore directly opposite Québec City?",
+      "correct": "Lévis",
+      "incorrect": [
+        "Trois-Rivières",
+        "Drummondville",
+        "Rimouski"
+      ],
+      "tags": [
+        "quebec-city",
+        "levis",
+        "geography",
+        "chaudiere-appalaches"
+      ],
+      "textFr": "Quelle ville se trouve sur la rive sud juste en face de Québec ?",
+      "correctFr": "Lévis",
+      "incorrectFr": [
+        "Trois-Rivières",
+        "Drummondville",
+        "Rimouski"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which famous ski resort is located about 40 minutes northeast of Québec City?",
+      "correct": "Mont-Sainte-Anne",
+      "incorrect": [
+        "Mont-Tremblant",
+        "Bromont",
+        "Owl’s Head"
+      ],
+      "tags": [
+        "quebec-city",
+        "sports",
+        "skiing",
+        "winter",
+        "nature"
+      ],
+      "textFr": "Quelle célèbre station de ski se trouve à environ 40 minutes au nord-est de Québec ?",
+      "correctFr": "Mont Sainte-Anne",
+      "incorrectFr": [
+        "Mont-Tremblant",
+        "Bromont",
+        "Tête de Chouette"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is Québec City’s main international airport called?",
+      "correct": "Québec City Jean Lesage International Airport",
+      "incorrect": [
+        "Pierre Elliott Trudeau Airport",
+        "Québec-Mirabel Airport",
+        "Saint-Hubert Airport"
+      ],
+      "tags": [
+        "quebec-city",
+        "transport",
+        "aviation",
+        "infrastructure"
+      ],
+      "textFr": "Comment s’appelle le principal aéroport international de Québec ?",
+      "correctFr": "Aéroport international Jean-Lesage de Québec",
+      "incorrectFr": [
+        "Aéroport Pierre-Elliott-Trudeau",
+        "Aéroport de Québec-Mirabel",
+        "Aéroport de Saint-Hubert"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What traditional savory meat pie is a staple of Québec holiday dinners?",
+      "correct": "Tourtière",
+      "incorrect": [
+        "Shepherd’s pie",
+        "Bannock",
+        "Rappie pie"
+      ],
+      "tags": [
+        "quebec",
+        "food",
+        "cuisine",
+        "holidays",
+        "traditions"
+      ],
+      "textFr": "Quel pâté à la viande traditionnel est un classique des Fêtes au Québec ?",
+      "correctFr": "Tourtière",
+      "incorrectFr": [
+        "Pâté chinois",
+        "Banique",
+        "Tarte à la rappie"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which large Québec City park stretches along the St. Lawrence River west of Old Québec?",
+      "correct": "Promenade Samuel-De Champlain",
+      "incorrect": [
+        "Parc de la Chute-Montmorency",
+        "Parc de la Rivière-Saint-Charles",
+        "Parc des Champs-de-Bataille"
+      ],
+      "tags": [
+        "quebec-city",
+        "parks",
+        "st-lawrence",
+        "outdoors"
+      ],
+      "textFr": "Quel grand parc riverain longe le Saint-Laurent à l’ouest du Vieux-Québec ?",
+      "correctFr": "Promenade Samuel-De Champlain",
+      "incorrectFr": [
+        "Parc de la Chute-Montmorency",
+        "Parc de la Rivière-Saint-Charles",
+        "Parc des Champs de Bataille"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What historic stone church sits in the center of Place Royale?",
+      "correct": "Église Notre-Dame-des-Victoires",
+      "incorrect": [
+        "Basilique Sainte-Anne",
+        "Église Saint-Roch",
+        "Chapelle des Jésuites"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "lower-town",
+        "religion",
+        "architecture"
+      ],
+      "textFr": "Quelle église historique en pierre se trouve au centre de la place Royale ?",
+      "correctFr": "Église Notre-Dame-des-Victoires",
+      "incorrectFr": [
+        "Basilique Sainte-Anne",
+        "Église Saint-Roch",
+        "Chapelle des Jésuites"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What colorful painted mural near Place Royale depicts 15 figures from Québec’s history?",
+      "correct": "La Fresque des Québécois",
+      "incorrect": [
+        "La Fresque du Petit-Champlain",
+        "La Murale de Champlain",
+        "La Fresque de la Rivière"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "art",
+        "murals",
+        "landmarks"
+      ],
+      "textFr": "Quelle grande fresque peinte près de la place Royale illustre 15 figures de l’histoire du Québec ?",
+      "correctFr": "La Fresque des Québécois",
+      "incorrectFr": [
+        "La Fresque du Petit-Champlain",
+        "La Murale de Champlain",
+        "La Fresque de la Rivière"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which neighborhood sits directly below the cliff of Old Québec and is known for tech, cafés, and restaurants?",
+      "correct": "Saint-Roch",
+      "incorrect": [
+        "Sillery",
+        "Charlesbourg",
+        "Cap-Rouge"
+      ],
+      "tags": [
+        "quebec-city",
+        "saint-roch",
+        "neighborhoods",
+        "food"
+      ],
+      "textFr": "Quel quartier situé au pied de la falaise du Vieux-Québec est connu pour la techno, les cafés et les restos ?",
+      "correctFr": "Saint Roch",
+      "incorrectFr": [
+        "Sillery",
+        "Charlesbourg",
+        "Cap Rouge"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the name of Québec’s legislature building on Parliament Hill in Québec City?",
+      "correct": "Parliament Building (Hôtel du Parlement)",
+      "incorrect": [
+        "Palais Montcalm",
+        "Hôtel de Ville",
+        "Édifice Price"
+      ],
+      "tags": [
+        "quebec-city",
+        "politics",
+        "architecture",
+        "landmarks"
+      ],
+      "textFr": "Comment s’appelle l’édifice du Parlement du Québec sur la colline Parlementaire ?",
+      "correctFr": "Édifice du Parlement (Hôtel du Parlement)",
+      "incorrectFr": [
+        "Palais Montcalm",
+        "Hôtel de Ville",
+        "Prix Édifice"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which major Québec City museum focuses on human history and culture near the Old Port?",
+      "correct": "Musée de la civilisation",
+      "incorrect": [
+        "Musée national des beaux-arts",
+        "Pointe-à-Callière",
+        "Musée McCord"
+      ],
+      "tags": [
+        "quebec-city",
+        "museums",
+        "old-port",
+        "culture"
+      ],
+      "textFr": "Quel grand musée de Québec près du Vieux-Port explore l’histoire humaine et la culture ?",
+      "correctFr": "Musée de la civilisation",
+      "incorrectFr": [
+        "Musée national des beaux-arts",
+        "Pointe-à-Callière",
+        "Musée McCord"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which art museum is located inside the Plains of Abraham park?",
+      "correct": "Musée national des beaux-arts du Québec (MNBAQ)",
+      "incorrect": [
+        "Musée de la civilisation",
+        "Musée de l’Amérique francophone",
+        "Musée des Beaux-Arts de Montréal"
+      ],
+      "tags": [
+        "quebec-city",
+        "museums",
+        "art",
+        "plains-of-abraham"
+      ],
+      "textFr": "Quel musée des beaux-arts est situé à l’intérieur des plaines d’Abraham ?",
+      "correctFr": "Musée national des beaux-arts du Québec (MNBAQ)",
+      "incorrectFr": [
+        "Musée de la civilisation",
+        "Musée de l'Amérique francophone",
+        "Musée des Beaux-Arts de Montréal"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the name of the famous public market in the Old Port area of Québec City?",
+      "correct": "Grand Marché de Québec",
+      "incorrect": [
+        "Marché Jean-Talon",
+        "Marché Atwater",
+        "Marché By"
+      ],
+      "tags": [
+        "quebec-city",
+        "food",
+        "markets",
+        "culture"
+      ],
+      "textFr": "Comment s’appelle le célèbre marché public situé dans le secteur d’ExpoCité à Québec ?",
+      "correctFr": "Grand Marché de Québec",
+      "incorrectFr": [
+        "Marché Jean-Talon",
+        "Marché Atwater",
+        "Marché Par"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What popular Québec maple treat is made by pouring hot syrup onto fresh snow?",
+      "correct": "Maple taffy (Tire d’érable)",
+      "incorrect": [
+        "Sucre à la crème",
+        "Pouding chômeur",
+        "Grands-pères"
+      ],
+      "tags": [
+        "quebec",
+        "food",
+        "maple",
+        "winter",
+        "traditions"
+      ],
+      "textFr": "Quelle friandise québécoise est faite en versant du sirop d’érable chaud sur la neige fraîche ?",
+      "correctFr": "Tire d'érable (Tire d'érable)",
+      "incorrectFr": [
+        "Sucre à la crème",
+        "Pouding Chômeur",
+        "Grands-pères"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the name of the historic train station in downtown Québec City?",
+      "correct": "Gare du Palais",
+      "incorrect": [
+        "Gare Centrale",
+        "Gare de Sainte-Foy",
+        "Gare Champlain"
+      ],
+      "tags": [
+        "quebec-city",
+        "transport",
+        "trains",
+        "architecture",
+        "old-port"
+      ],
+      "textFr": "Comment s’appelle la gare ferroviaire historique du centre-ville de Québec ?",
+      "correctFr": "Gare du Palais",
+      "incorrectFr": [
+        "Gare Centrale",
+        "Gare de Sainte-Foy",
+        "Gare Champlain"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What famous Québec dessert is a vanilla cake baked in hot maple or brown sugar sauce?",
+      "correct": "Pouding chômeur",
+      "incorrect": [
+        "Tarte au sucre",
+        "Pets de sœurs",
+        "Beigne d’antan"
+      ],
+      "tags": [
+        "quebec",
+        "food",
+        "desserts",
+        "cuisine"
+      ],
+      "textFr": "Quel dessert québécois classique est un gâteau cuit dans une sauce chaude au sirop d’érable ou à la cassonade ?",
+      "correctFr": "Pouding Chômeur",
+      "incorrectFr": [
+        "Tarte au sucre",
+        "Animaux de sœurs",
+        "Beigne d'antan"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which well-known lively street inside Saint-Jean-Baptiste is known for independent shops and cafés?",
+      "correct": "Rue Saint-Jean",
+      "incorrect": [
+        "Avenue Myrand",
+        "Boulevard Laurier",
+        "Rue Cartier"
+      ],
+      "tags": [
+        "quebec-city",
+        "saint-jean-baptiste",
+        "neighborhoods",
+        "streets",
+        "shopping"
+      ],
+      "textFr": "Quelle rue animée du quartier Saint-Jean-Baptiste est connue pour ses commerces indépendants ?",
+      "correctFr": "Rue Saint-Jean",
+      "incorrectFr": [
+        "Avenue Myrand",
+        "Boulevard Laurier",
+        "Rue Cartier"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which huge national park with steep river valleys sits just north of Québec City?",
+      "correct": "Parc national de la Jacques-Cartier",
+      "incorrect": [
+        "Parc national du Bic",
+        "Parc national de la Gaspésie",
+        "Parc national du Mont-Tremblant"
+      ],
+      "tags": [
+        "quebec-city",
+        "nature",
+        "parks",
+        "outdoors"
+      ],
+      "textFr": "Quel grand parc national aux vallées escarpées se trouve juste au nord de Québec ?",
+      "correctFr": "Parc national de la Jacques-Cartier",
+      "incorrectFr": [
+        "Parc national du Bic",
+        "Parc national de la Gaspésie",
+        "Parc national du Mont-Tremblant"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is Québec’s largest city by population?",
+      "correct": "Montréal",
+      "incorrect": [
+        "Québec City",
+        "Laval",
+        "Gatineau"
+      ],
+      "tags": [
+        "quebec",
+        "geography",
+        "cities",
+        "demographics"
+      ],
+      "textFr": "Quelle est la plus grande ville du Québec par sa population ?",
+      "correctFr": "Montréal",
+      "incorrectFr": [
+        "Québec",
+        "Laval",
+        "Gatineau"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which Québec City borough contains Université Laval and the large shopping malls on Boulevard Laurier?",
+      "correct": "Sainte-Foy–Sillery–Cap-Rouge",
+      "incorrect": [
+        "Beauport",
+        "Charlesbourg",
+        "La Haute-Saint-Charles"
+      ],
+      "tags": [
+        "quebec-city",
+        "sainte-foy",
+        "boroughs",
+        "geography"
+      ],
+      "textFr": "Quel arrondissement de Québec regroupe l’Université Laval et les centres commerciaux du boulevard Laurier ?",
+      "correctFr": "Sainte-Foy–Sillery–Cap-Rouge",
+      "incorrectFr": [
+        "Beauport",
+        "Charlesbourg",
+        "La Haute-Saint-Charles"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the French name for the steep break in the cliff between Upper and Lower Town?",
+      "correct": "Casse-Cou (Breakneck Steps)",
+      "incorrect": [
+        "Escalier Champlain",
+        "Escalier du Cap",
+        "Escalier Frontenac"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "lower-town",
+        "landmarks"
+      ],
+      "textFr": "Comment s’appelle le célèbre escalier escarpé entre la Haute-Ville et la Basse-Ville ?",
+      "correctFr": "Casse-Cou (Marches Cassées)",
+      "incorrectFr": [
+        "Escalier Champlain",
+        "Escalier du Cap",
+        "Escalier Frontenac"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which famous basilica northeast of Québec City is a major Catholic pilgrimage site?",
+      "correct": "Sainte-Anne-de-Beaupré",
+      "incorrect": [
+        "Notre-Dame-des-Victoires",
+        "Saint-Patrick’s Basilica",
+        "Chapelle Notre-Dame-de-Bon-Secours"
+      ],
+      "tags": [
+        "quebec-city",
+        "beaupre",
+        "religion",
+        "architecture",
+        "tourism"
+      ],
+      "textFr": "Quelle célèbre basilique au nord-est de Québec est un haut lieu de pèlerinage catholique ?",
+      "correctFr": "Sainte-Anne-de-Beaupré",
+      "incorrectFr": [
+        "Notre-Dame-des-Victoires",
+        "Basilique Saint-Patrick",
+        "Chapelle Notre-Dame-de-Bon-Secours"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which aquarium overlooks the St. Lawrence River near the bridges in Québec City?",
+      "correct": "Aquarium du Québec",
+      "incorrect": [
+        "Biodôme de Montréal",
+        "Musée Maritime du Québec",
+        "Centre de la Biodiversité"
+      ],
+      "tags": [
+        "quebec-city",
+        "sainte-foy",
+        "family",
+        "nature",
+        "animals"
+      ],
+      "textFr": "Quel aquarium surplombe le fleuve Saint-Laurent près des ponts à Québec ?",
+      "correctFr": "Aquarium du Québec",
+      "incorrectFr": [
+        "Biodôme de Montréal",
+        "Musée maritime du Québec",
+        "Centre de la Biodiversité"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the main summer pedestrian-friendly plaza next to the Capitole de Québec?",
+      "correct": "Place d’Youville",
+      "incorrect": [
+        "Place d’Armes",
+        "Place Royale",
+        "Place de Paris"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "culture",
+        "squares"
+      ],
+      "textFr": "Quelle grande place piétonne jouxte le Capitole de Québec ?",
+      "correctFr": "Place d'Youville",
+      "incorrectFr": [
+        "Place d'Armes",
+        "Place Royale",
+        "Place de Paris"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the famous holiday-season market held in Old Québec with wooden kiosks?",
+      "correct": "German Christmas Market (Marché de Noël allemand)",
+      "incorrect": [
+        "Marché d’hiver Champlain",
+        "Village du Père Noël",
+        "Fête des Neiges"
+      ],
+      "tags": [
+        "quebec-city",
+        "christmas",
+        "winter",
+        "markets",
+        "old-quebec"
+      ],
+      "textFr": "Comment s’appelle le célèbre marché des Fêtes aux kiosques en bois dans le Vieux-Québec ?",
+      "correctFr": "Marché de Noël allemand (Marché de Noël allemand)",
+      "incorrectFr": [
+        "Marché d'hiver Champlain",
+        "Village du Père Noël",
+        "Fête des Neiges"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "Old Québec is the only fortified city north of Mexico in North America.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "unesco",
+        "history",
+        "fortifications"
+      ],
+      "textFr": "Vrai ou faux : Le Vieux-Québec est la seule ville fortifiée au nord du Mexique en Amérique du Nord.",
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "Montmorency Falls is shorter than Niagara Falls.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "quebec-city",
+        "nature",
+        "waterfalls"
+      ],
+      "textFr": "Vrai ou faux : La chute Montmorency est moins haute que les chutes Niagara.",
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "The Château Frontenac is a historic hotel in Québec City.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "landmarks",
+        "hotels"
+      ],
+      "textFr": "Vrai ou faux : Le Château Frontenac est un hôtel historique de Québec.",
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "Québec City is larger in population than Montréal.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "quebec",
+        "quebec-city",
+        "montreal",
+        "geography"
+      ],
+      "textFr": "Vrai ou faux : La ville de Québec est plus peuplée que Montréal.",
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "The Québec Winter Carnival takes place every summer in July.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "quebec-city",
+        "carnaval",
+        "winter",
+        "festivals"
+      ],
+      "textFr": "Vrai ou faux : Le Carnaval de Québec a lieu chaque été en juillet.",
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "The St. Lawrence River separates Québec City from Lévis.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "quebec-city",
+        "levis",
+        "geography",
+        "rivers"
+      ],
+      "textFr": "Vrai ou faux : Le fleuve Saint-Laurent sépare Québec de Lévis.",
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "La Citadelle de Québec is still an active military installation today.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "quebec-city",
+        "military",
+        "citadelle",
+        "landmarks"
+      ],
+      "textFr": "Vrai ou faux : La Citadelle de Québec est toujours une base militaire active aujourd’hui.",
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "Poutine originated in Québec.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "quebec",
+        "food",
+        "culture",
+        "poutine"
+      ],
+      "textFr": "Vrai ou faux : La poutine est originaire du Québec.",
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "geo",
+      "text": "Pin the Château Frontenac in Old Québec City.",
+      "textFr": "Placez le Château Frontenac dans le Vieux-Québec.",
+      "geo": {
+        "lat": 46.8122,
+        "lng": -71.2052
+      },
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "landmarks",
+        "map"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "geo",
+      "text": "Pin Montmorency Falls near Québec City.",
+      "textFr": "Placez la chute Montmorency près de Québec.",
+      "geo": {
+        "lat": 46.8908,
+        "lng": -71.1476
+      },
+      "tags": [
+        "quebec-city",
+        "nature",
+        "waterfalls",
+        "map"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "geo",
+      "text": "Pin the Plains of Abraham in Québec City.",
+      "textFr": "Placez les plaines d’Abraham à Québec.",
+      "geo": {
+        "lat": 46.8006,
+        "lng": -71.2194
+      },
+      "tags": [
+        "quebec-city",
+        "history",
+        "parks",
+        "map"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "In what year did UNESCO name Historic District of Old Québec a World Heritage Site?",
+      "correct": "1985",
+      "incorrect": [
+        "1978",
+        "1992",
+        "2001"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "unesco",
+        "history"
+      ],
+      "textFr": "En quelle année l’UNESCO a-t-elle inscrit le Vieux-Québec au patrimoine mondial ?",
+      "correctFr": "1985",
+      "incorrectFr": [
+        "1978",
+        "1992",
+        "2001"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "In what year did the Battle of the Plains of Abraham take place?",
+      "correct": "1759",
+      "incorrect": [
+        "1763",
+        "1775",
+        "1749"
+      ],
+      "tags": [
+        "quebec-city",
+        "history",
+        "plains-of-abraham",
+        "military"
+      ],
+      "textFr": "En quelle année a eu lieu la bataille des plaines d’Abraham ?",
+      "correctFr": "1759",
+      "incorrectFr": [
+        "1763",
+        "1775",
+        "1749"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which two generals were fatally wounded at the Battle of the Plains of Abraham?",
+      "correct": "James Wolfe and Louis-Joseph de Montcalm",
+      "incorrect": [
+        "Samuel de Champlain and Edward Cornwallis",
+        "Guy Carleton and Richard Montgomery",
+        "Frontenac and William Phips"
+      ],
+      "tags": [
+        "quebec-city",
+        "history",
+        "plains-of-abraham",
+        "military"
+      ],
+      "textFr": "Quels deux généraux ont été mortellement blessés lors de la bataille des plaines d’Abraham ?",
+      "correctFr": "James Wolfe et Louis-Joseph de Montcalm",
+      "incorrectFr": [
+        "Samuel de Champlain et Edward Cornwallis",
+        "Guy Carleton et Richard Montgomery",
+        "Frontenac et William Phips"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which prominent Art Deco skyscraper in Old Québec is the tallest building inside the city walls?",
+      "correct": "Édifice Price",
+      "incorrect": [
+        "Édifice Marie-Guyart",
+        "Tour Jules-Dallaire",
+        "Hôtel Le Concorde"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "architecture",
+        "skyscrapers"
+      ],
+      "textFr": "Quel gratte-ciel Art déco du Vieux-Québec est le plus haut bâtiment à l’intérieur des murs ?",
+      "correctFr": "Prix Édifice",
+      "incorrectFr": [
+        "Édifice Marie-Guyart",
+        "Tour Jules-Dallaire",
+        "Hôtel Le Concorde"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the name of the tall tower offering panoramic views from the 31st floor near Parliament Hill?",
+      "correct": "Observatoire de la Capitale (Édifice Marie-Guyart)",
+      "incorrect": [
+        "Tour de la Citadelle",
+        "Tour Frontenac",
+        "Belvédère Saint-Roch"
+      ],
+      "tags": [
+        "quebec-city",
+        "landmarks",
+        "views",
+        "architecture"
+      ],
+      "textFr": "Comment s’appelle l’observatoire panoramique au 31e étage près de la colline Parlementaire ?",
+      "correctFr": "Observatoire de la Capitale (Édifice Marie-Guyart)",
+      "incorrectFr": [
+        "Tour de la Citadelle",
+        "Visite Frontenac",
+        "Belvédère Saint-Roch"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which famous Québec City neighborhood north of Saint-Roch is known for its tree-lined streets and Avenue 3e?",
+      "correct": "Limoilou",
+      "incorrect": [
+        "Sillery",
+        "Duberger",
+        "Vanier"
+      ],
+      "tags": [
+        "quebec-city",
+        "limoilou",
+        "neighborhoods",
+        "geography"
+      ],
+      "textFr": "Quel quartier au nord de Saint-Roch est célèbre pour la 3e Avenue et ses rues bordées d’arbres ?",
+      "correctFr": "Limoilou",
+      "incorrectFr": [
+        "Sillery",
+        "Duberger",
+        "Vanier"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which river flows through Limoilou and Saint-Roch before emptying into the St. Lawrence?",
+      "correct": "Saint-Charles River",
+      "incorrect": [
+        "Jacques-Cartier River",
+        "Chaudière River",
+        "Montmorency River"
+      ],
+      "tags": [
+        "quebec-city",
+        "rivers",
+        "limoilou",
+        "saint-roch",
+        "geography"
+      ],
+      "textFr": "Quelle rivière traverse Limoilou et Saint-Roch avant de se jeter dans le Saint-Laurent ?",
+      "correctFr": "Rivière Saint-Charles",
+      "incorrectFr": [
+        "Rivière Jacques-Cartier",
+        "Rivière Chaudière",
+        "Rivière Montmorency"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the name of the rotating rooftop restaurant at the top of Hôtel Le Concorde?",
+      "correct": "Ciel! Bistro-Bar",
+      "incorrect": [
+        "Le Parlementaire",
+        "Aux Anciens Canadiens",
+        "Bistro Boréal"
+      ],
+      "tags": [
+        "quebec-city",
+        "food",
+        "grande-allee",
+        "landmarks"
+      ],
+      "textFr": "Comment s’appelle le restaurant tournant au sommet de l’hôtel Le Concorde ?",
+      "correctFr": "Ciel ! Bistro-Bar",
+      "incorrectFr": [
+        "Le Parlementaire",
+        "Aux Anciens Canadiens",
+        "Bistro Boréal"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which famous Québec City monument at the top of Grande Allée honors soldiers with a soaring stone arch?",
+      "correct": "Porte Saint-Louis",
+      "incorrect": [
+        "Porte Saint-Jean",
+        "Porte Kent",
+        "Porte Prescott"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "fortifications",
+        "architecture"
+      ],
+      "textFr": "Quelle célèbre porte fortifiée enjambe la rue Saint-Louis en haut de la Grande Allée ?",
+      "correctFr": "Porte Saint-Louis",
+      "incorrectFr": [
+        "Porte Saint-Jean",
+        "Porte Kent",
+        "Porte Prescott"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which three fortified city gates lead directly into Old Québec today?",
+      "correct": "Porte Saint-Louis, Porte Saint-Jean, and Porte Kent",
+      "incorrect": [
+        "Porte Royale, Porte Saint-Jean, and Porte d’Youville",
+        "Porte Prescott, Porte Champlain, and Porte Saint-Louis",
+        "Porte Saint-Roch, Porte Kent, and Porte d’Armes"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "fortifications",
+        "history"
+      ],
+      "textFr": "Quelles trois portes fortifiées permettent d’entrer directement dans le Vieux-Québec aujourd’hui ?",
+      "correctFr": "Porte Saint-Louis, Porte Saint-Jean et Porte Kent",
+      "incorrectFr": [
+        "Porte Royale, Porte Saint-Jean et Porte d'Youville",
+        "Porte Prescott, Porte Champlain et Porte Saint-Louis",
+        "Porte Saint-Roch, Porte Kent et Porte d'Armes"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "How tall is Montmorency Falls?",
+      "correct": "83 metres (272 feet)",
+      "incorrect": [
+        "53 metres (174 feet)",
+        "112 metres (367 feet)",
+        "65 metres (213 feet)"
+      ],
+      "tags": [
+        "quebec-city",
+        "nature",
+        "waterfalls",
+        "geography"
+      ],
+      "textFr": "Quelle est la hauteur de la chute Montmorency ?",
+      "correctFr": "83 mètres (272 pieds)",
+      "incorrectFr": [
+        "53 mètres (174 pieds)",
+        "112 mètres (367 pieds)",
+        "65 mètres (213 pieds)"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the name of the historic 19th-century stone house in Old Québec now operating as a famous traditional restaurant?",
+      "correct": "Aux Anciens Canadiens (Maison Jacquet)",
+      "incorrect": [
+        "Maison Chevalier",
+        "Maison Kent",
+        "Manoir Montmorency"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "food",
+        "history",
+        "architecture"
+      ],
+      "textFr": "Quelle maison historique en pierre du Vieux-Québec abrite aujourd’hui un célèbre restaurant traditionnel ?",
+      "correctFr": "Aux Anciens Canadiens (Maison Jacquet)",
+      "incorrectFr": [
+        "Maison Chevalier",
+        "Maison Kent",
+        "Manoir Montmorency"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which famous historic regiment is permanently stationed at La Citadelle de Québec?",
+      "correct": "Royal 22e Régiment (The Van Doos)",
+      "incorrect": [
+        "Princess Patricia’s Light Infantry",
+        "Black Watch of Canada",
+        "Queen’s Own Rifles"
+      ],
+      "tags": [
+        "quebec-city",
+        "military",
+        "citadelle",
+        "history"
+      ],
+      "textFr": "Quel régiment historique est caserné de façon permanente à la Citadelle de Québec ?",
+      "correctFr": "Royal 22e Régiment (Les Van Doos)",
+      "incorrectFr": [
+        "Infanterie légère de la princesse Patricia",
+        "Montre noire du Canada",
+        "Les fusils de la Reine"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What animal serves as the ceremonial mascot of the Royal 22e Régiment at La Citadelle?",
+      "correct": "A goat (Batisse)",
+      "incorrect": [
+        "A beaver",
+        "A husky",
+        "A snowy owl"
+      ],
+      "tags": [
+        "quebec-city",
+        "military",
+        "citadelle",
+        "traditions",
+        "animals"
+      ],
+      "textFr": "Quel animal est la mascotte cérémonielle du Royal 22e Régiment à la Citadelle ?",
+      "correctFr": "Une chèvre (Batisse)",
+      "incorrectFr": [
+        "Un castor",
+        "Un husky",
+        "Un harfang des neiges"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which World War II conferences were held at the Château Frontenac in 1943 and 1944?",
+      "correct": "The Québec Conferences (Quadrant & Octagon)",
+      "incorrect": [
+        "The Yalta and Potsdam Conferences",
+        "The Tehran and Cairo Conferences",
+        "The Atlantic Charter Meetings"
+      ],
+      "tags": [
+        "quebec-city",
+        "history",
+        "wwii",
+        "chateau-frontenac",
+        "politics"
+      ],
+      "textFr": "Quelles conférences de la Seconde Guerre mondiale ont eu lieu au Château Frontenac en 1943 et 1944 ?",
+      "correctFr": "Les Conférences de Québec (Quadrant & Octogone)",
+      "incorrectFr": [
+        "Les conférences de Yalta et de Potsdam",
+        "Les conférences de Téhéran et du Caire",
+        "Les Rencontres de la Charte Atlantique"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which iconic performing arts venue in Québec City is home to the Orchestre symphonique de Québec?",
+      "correct": "Grand Théâtre de Québec",
+      "incorrect": [
+        "Le Capitole de Québec",
+        "Palais Montcalm",
+        "Théâtre La Bordée"
+      ],
+      "tags": [
+        "quebec-city",
+        "culture",
+        "music",
+        "theatre",
+        "architecture"
+      ],
+      "textFr": "Quelle grande salle de spectacle de Québec accueille l’Orchestre symphonique de Québec ?",
+      "correctFr": "Grand Théâtre de Québec",
+      "incorrectFr": [
+        "Le Capitole de Québec",
+        "Palais Montcalm",
+        "Théâtre La Bordée"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which historic concert hall sits right on Place d’Youville next to the old walls?",
+      "correct": "Palais Montcalm",
+      "incorrect": [
+        "Théâtre Capitole",
+        "Salle Albert-Rousseau",
+        "Impérial Bell"
+      ],
+      "tags": [
+        "quebec-city",
+        "culture",
+        "music",
+        "place-dyouville",
+        "architecture"
+      ],
+      "textFr": "Quelle salle de concert historique se dresse directement sur la place d’Youville ?",
+      "correctFr": "Palais Montcalm",
+      "incorrectFr": [
+        "Théâtre Capitole",
+        "Salle Albert-Rousseau",
+        "Cloche Impériale"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the name of the famous red-roof historic theatre on Place d’Youville that opened in 1903?",
+      "correct": "Le Capitole de Québec",
+      "incorrect": [
+        "Grand Théâtre de Québec",
+        "Théâtre Petit Champlain",
+        "Salle Sylvain-Lelièvre"
+      ],
+      "tags": [
+        "quebec-city",
+        "culture",
+        "theatre",
+        "old-quebec",
+        "history"
+      ],
+      "textFr": "Quel théâtre historique au toit rouge sur la place d’Youville a ouvert en 1903 ?",
+      "correctFr": "Le Capitole de Québec",
+      "incorrectFr": [
+        "Grand Théâtre de Québec",
+        "Théâtre Petit Champlain",
+        "Salle Sylvain-Lelièvre"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the name of Québec City’s administrative region?",
+      "correct": "Capitale-Nationale",
+      "incorrect": [
+        "Chaudière-Appalaches",
+        "Centre-du-Québec",
+        "Mauricie"
+      ],
+      "tags": [
+        "quebec-city",
+        "quebec",
+        "geography",
+        "regions"
+      ],
+      "textFr": "Comment s’appelle la région administrative de la ville de Québec ?",
+      "correctFr": "Capitale Nationale",
+      "incorrectFr": [
+        "Chaudière-Appalaches",
+        "Centre-du-Québec",
+        "Mauricie"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "How many boroughs (arrondissements) make up the City of Québec?",
+      "correct": "6",
+      "incorrect": [
+        "4",
+        "8",
+        "10"
+      ],
+      "tags": [
+        "quebec-city",
+        "geography",
+        "boroughs",
+        "politics"
+      ],
+      "textFr": "Combien d’arrondissements composent la ville de Québec ?",
+      "correctFr": "6",
+      "incorrectFr": [
+        "4",
+        "8",
+        "10"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Québec City borough includes the historic Jesuit neighborhood of Trait-Carré?",
+      "correct": "Charlesbourg",
+      "incorrect": [
+        "Beauport",
+        "Les Rivières",
+        "La Cité-Limoilou"
+      ],
+      "tags": [
+        "quebec-city",
+        "charlesbourg",
+        "boroughs",
+        "history",
+        "architecture"
+      ],
+      "textFr": "Quel arrondissement de Québec abrite le secteur historique du Trait-Carré ?",
+      "correctFr": "Charlesbourg",
+      "incorrectFr": [
+        "Beauport",
+        "Les Rivières",
+        "La Cité-Limoilou"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What unusual shape characterizes the historic Trait-Carré layout in Charlesbourg?",
+      "correct": "A star/radial square grid",
+      "incorrect": [
+        "A spiral",
+        "A triangle",
+        "Concentric circles"
+      ],
+      "tags": [
+        "quebec-city",
+        "charlesbourg",
+        "history",
+        "architecture",
+        "urban-planning"
+      ],
+      "textFr": "Quelle forme particulière caractérise le plan historique du Trait-Carré à Charlesbourg ?",
+      "correctFr": "Une grille carrée étoile/radiale",
+      "incorrectFr": [
+        "Une spirale",
+        "Un triangle",
+        "Cercles concentriques"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Who succeeded Régis Labeaume as mayor of Québec City in 2021?",
+      "correct": "Bruno Marchand",
+      "incorrect": [
+        "Marie-Josée Savard",
+        "Jean-Paul L’Allier",
+        "Andrée P. Boucher"
+      ],
+      "tags": [
+        "quebec-city",
+        "politics",
+        "mayors",
+        "history"
+      ],
+      "textFr": "Qui a succédé à Régis Labeaume comme maire de Québec en 2021 ?",
+      "correctFr": "Bruno Marchand",
+      "incorrectFr": [
+        "Marie-Josée Savard",
+        "Jean-Paul L'Allier",
+        "Andrée P. Boucher"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Who served as mayor of Québec City from 2007 to 2021 and led the 400th anniversary celebrations?",
+      "correct": "Régis Labeaume",
+      "incorrect": [
+        "Jean-Paul L’Allier",
+        "Jean Pelletier",
+        "Gilles Lamontagne"
+      ],
+      "tags": [
+        "quebec-city",
+        "politics",
+        "mayors",
+        "history"
+      ],
+      "textFr": "Qui a été maire de Québec de 2007 à 2021 et a mené les fêtes du 400e anniversaire ?",
+      "correctFr": "Régis Labeaume",
+      "incorrectFr": [
+        "Jean-Paul L'Allier",
+        "Jean Pelletier",
+        "Gilles Lamontagne"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What major anniversary did Québec City celebrate in 2008?",
+      "correct": "Its 400th anniversary",
+      "incorrect": [
+        "Its 350th anniversary",
+        "Its 500th anniversary",
+        "Its 250th anniversary"
+      ],
+      "tags": [
+        "quebec-city",
+        "history",
+        "celebrations",
+        "champlain"
+      ],
+      "textFr": "Quel grand anniversaire la ville de Québec a-t-elle célébré en 2008 ?",
+      "correctFr": "Son 400ème anniversaire",
+      "incorrectFr": [
+        "Son 350e anniversaire",
+        "Son 500ème anniversaire",
+        "Son 250e anniversaire"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which famous Canadian painter and Group of Seven contemporary lived near Québec City?",
+      "correct": "Cornelius Krieghoff",
+      "incorrect": [
+        "Emily Carr",
+        "Lawren Harris",
+        "Tom Thomson"
+      ],
+      "tags": [
+        "quebec-city",
+        "art",
+        "history",
+        "painting"
+      ],
+      "textFr": "Quel célèbre peintre canadien du XIXe siècle a vécu près de Québec ?",
+      "correctFr": "Corneille Krieghoff",
+      "incorrectFr": [
+        "Emily Carr",
+        "Lawren Harris",
+        "Tom Thomson"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which historic cemetery in Sillery is one of the oldest rural cemeteries in Canada?",
+      "correct": "Mount Hermon Cemetery",
+      "incorrect": [
+        "Notre-Dame-des-Neiges",
+        "Saint-Charles Cemetery",
+        "Belmont Cemetery"
+      ],
+      "tags": [
+        "quebec-city",
+        "sillery",
+        "history",
+        "landmarks"
+      ],
+      "textFr": "Quel cimetière historique de Sillery figure parmi les plus anciens cimetières ruraux du Canada ?",
+      "correctFr": "Cimetière du Mont Hermon",
+      "incorrectFr": [
+        "Notre-Dame-des-Neiges",
+        "Cimetière Saint-Charles",
+        "Cimetière de Belmont"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the name of the famous stone bridge across the St. Lawrence that holds the world record as the longest cantilever bridge?",
+      "correct": "Québec Bridge (Pont de Québec)",
+      "incorrect": [
+        "Pierre Laporte Bridge",
+        "Victoria Bridge",
+        "Confederation Bridge"
+      ],
+      "tags": [
+        "quebec-city",
+        "bridges",
+        "engineering",
+        "history",
+        "records"
+      ],
+      "textFr": "Quel pont de Québec détient le record du monde du plus long pont cantilever ?",
+      "correctFr": "Pont de Québec (Pont de Québec)",
+      "incorrectFr": [
+        "Pont Pierre-Laporte",
+        "Pont Victoria",
+        "Pont de la Confédération"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What happened during the construction of the Québec Bridge in 1907?",
+      "correct": "It collapsed, killing 75 workers",
+      "incorrect": [
+        "It opened two years early",
+        "A fire destroyed the north tower",
+        "It was struck by a battleship"
+      ],
+      "tags": [
+        "quebec-city",
+        "bridges",
+        "history",
+        "engineering"
+      ],
+      "textFr": "Qu’est-il arrivé lors de la construction du pont de Québec en 1907 ?",
+      "correctFr": "Il s'est effondré, tuant 75 ouvriers",
+      "incorrectFr": [
+        "Il a ouvert deux ans plus tôt",
+        "Un incendie détruit la tour nord",
+        "Il a été heurté par un cuirassé"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What does the Iron Ring worn by Canadian engineering graduates traditionally commemorate?",
+      "correct": "The 1907 collapse of the Québec Bridge",
+      "incorrect": [
+        "The opening of the St. Lawrence Seaway",
+        "The building of the CN Tower",
+        "The completion of the CPR"
+      ],
+      "tags": [
+        "quebec-city",
+        "bridges",
+        "engineering",
+        "canada",
+        "traditions"
+      ],
+      "textFr": "Que commémore traditionnellement l’anneau de fer porté par les ingénieurs canadiens ?",
+      "correctFr": "L'effondrement du pont de Québec en 1907",
+      "incorrectFr": [
+        "L'ouverture de la Voie maritime du Saint-Laurent",
+        "Le bâtiment de la Tour CN",
+        "L'achèvement du CPR"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "In what year did the Québec Bridge officially open to traffic?",
+      "correct": "1919",
+      "incorrect": [
+        "1909",
+        "1927",
+        "1935"
+      ],
+      "tags": [
+        "quebec-city",
+        "bridges",
+        "history",
+        "engineering"
+      ],
+      "textFr": "En quelle année le pont de Québec a-t-il officiellement ouvert à la circulation ?",
+      "correctFr": "1919",
+      "incorrectFr": [
+        "1909",
+        "1927",
+        "1935"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the name of the oldest surviving English-style Protestant cathedral outside the British Isles, located in Old Québec?",
+      "correct": "Cathedral of the Holy Trinity",
+      "incorrect": [
+        "Christ Church Cathedral",
+        "St. Matthew’s Church",
+        "Chalmers-Wesley United"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "religion",
+        "architecture",
+        "history"
+      ],
+      "textFr": "Quelle est la plus ancienne cathédrale protestante anglicane construite hors des îles Britanniques, située à Québec ?",
+      "correctFr": "Cathédrale de la Sainte Trinité",
+      "incorrectFr": [
+        "Cathédrale Christ Church",
+        "Église Saint-Matthieu",
+        "Chalmers-Wesley United"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What historic Scottish-themed cultural library and community center sits inside Old Québec?",
+      "correct": "Morrin Centre",
+      "incorrect": [
+        "Maison de la littérature",
+        "Bibliothèque Gabrielle-Roy",
+        "Institut Canadien"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "culture",
+        "libraries",
+        "history"
+      ],
+      "textFr": "Quel centre culturel et bibliothèque écossaise historique se trouve dans le Vieux-Québec ?",
+      "correctFr": "Centre Morrin",
+      "incorrectFr": [
+        "Maison de la littérature",
+        "Bibliothèque Gabrielle-Roy",
+        "Institut Canadien"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What was the Morrin Centre originally built to be in 1812?",
+      "correct": "A prison (Common Gaol)",
+      "incorrect": [
+        "A hospital",
+        "A bank",
+        "A theatre"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "history",
+        "architecture",
+        "morrin-centre"
+      ],
+      "textFr": "Quelle était la fonction originale du Morrin Centre construit en 1812 ?",
+      "correctFr": "Une prison (Common Gaol)",
+      "incorrectFr": [
+        "Un hôpital",
+        "Une banque",
+        "Un théâtre"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which literary landmark in Old Québec occupies the former Wesley Temple church?",
+      "correct": "Maison de la littérature",
+      "incorrect": [
+        "Morrin Centre",
+        "Bibliothèque Claire-Martin",
+        "Salon du Livre"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "literature",
+        "architecture",
+        "libraries"
+      ],
+      "textFr": "Quel lieu littéraire du Vieux-Québec occupe l’ancienne église Wesley Temple ?",
+      "correctFr": "Maison de la littérature",
+      "incorrectFr": [
+        "Centre Morrin",
+        "Bibliothèque Claire-Martin",
+        "Salon du Livre"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which famous Québécois writer created the novel \"Bonheur d’occasion\" (The Tin Flute)?",
+      "correct": "Gabrielle Roy",
+      "incorrect": [
+        "Michel Tremblay",
+        "Anne Hébert",
+        "Félix Leclerc"
+      ],
+      "tags": [
+        "quebec",
+        "literature",
+        "culture",
+        "authors"
+      ],
+      "textFr": "Quelle célèbre écrivaine québécoise a écrit « Bonheur d’occasion » ?",
+      "correctFr": "Gabrielle Roy",
+      "incorrectFr": [
+        "Michel Tremblay",
+        "Anne Hébert",
+        "Félix Leclerc"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the name of Québec City’s major central public library located in Saint-Roch?",
+      "correct": "Bibliothèque Gabrielle-Roy",
+      "incorrect": [
+        "Bibliothèque Saint-Jean",
+        "Bibliothèque Monique-Corriveau",
+        "Bibliothèque Paul-Aimé-Paiement"
+      ],
+      "tags": [
+        "quebec-city",
+        "saint-roch",
+        "libraries",
+        "culture"
+      ],
+      "textFr": "Comment s’appelle la grande bibliothèque centrale située dans Saint-Roch ?",
+      "correctFr": "Bibliothèque Gabrielle-Roy",
+      "incorrectFr": [
+        "Bibliothèque Saint-Jean",
+        "Bibliothèque Monique-Corriveau",
+        "Bibliothèque Paul-Aimé-Paiement"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which beloved Québec singer-songwriter famously lived on Île d’Orléans and has a memorial park there?",
+      "correct": "Félix Leclerc",
+      "incorrect": [
+        "Gilles Vigneault",
+        "Robert Charlebois",
+        "Jean Leloup"
+      ],
+      "tags": [
+        "quebec-city",
+        "ile-dorleans",
+        "music",
+        "culture"
+      ],
+      "textFr": "Quel célèbre auteur-compositeur-interprète québécois a vécu à l’île d’Orléans ?",
+      "correctFr": "Félix Leclerc",
+      "incorrectFr": [
+        "Gilles Vigneault",
+        "Robert Charlebois",
+        "Jean Leloup"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which famous Québec City street in the Montcalm district is known as an arts and dining corridor?",
+      "correct": "Avenue Cartier",
+      "incorrect": [
+        "Rue Maguire",
+        "Rue Saint-Paul",
+        "Avenue Myrand"
+      ],
+      "tags": [
+        "quebec-city",
+        "montcalm",
+        "neighborhoods",
+        "food",
+        "art"
+      ],
+      "textFr": "Quelle artère du quartier Montcalm est réputée pour les arts et la gastronomie ?",
+      "correctFr": "Avenue Cartier",
+      "incorrectFr": [
+        "Rue Maguire",
+        "Rue Saint-Paul",
+        "Avenue Myrand"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What giant colorful lampshades hang above Avenue Cartier in the Montcalm neighborhood?",
+      "correct": "Abat-jour (lampshades) displaying Québec art",
+      "incorrect": [
+        "Red paper lanterns",
+        "Blue fleur-de-lis banners",
+        "Solar snowflake rings"
+      ],
+      "tags": [
+        "quebec-city",
+        "montcalm",
+        "art",
+        "landmarks",
+        "streets"
+      ],
+      "textFr": "Quelles grandes structures colorées sont suspendues au-dessus de l’avenue Cartier ?",
+      "correctFr": "Abat-jour (abat-jour) exposant de l'art québécois",
+      "incorrectFr": [
+        "Lanternes en papier rouge",
+        "Bannières à fleurs de lys bleues",
+        "Anneaux de flocon de neige solaire"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which street in Old Port is famous for its antique shops and art galleries?",
+      "correct": "Rue Saint-Paul",
+      "incorrect": [
+        "Rue Sous-le-Cap",
+        "Rue du Trésor",
+        "Rue Buade"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-port",
+        "art",
+        "shopping",
+        "streets"
+      ],
+      "textFr": "Quelle rue du Vieux-Port est réputée pour ses antiquaires et ses galeries d’art ?",
+      "correctFr": "Rue Saint-Paul",
+      "incorrectFr": [
+        "Rue Sous-le-Cap",
+        "Rue du Trésor",
+        "Rue Buadé"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which narrow alley in Old Québec next to Château Frontenac is famous for outdoor local artists displaying paintings?",
+      "correct": "Rue du Trésor",
+      "incorrect": [
+        "Rue Cul-de-Sac",
+        "Rue des Carrières",
+        "Côte de la Montagne"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "art",
+        "streets",
+        "tourism"
+      ],
+      "textFr": "Quelle ruelle étroite du Vieux-Québec près du Château Frontenac rassemble des artistes en plein air ?",
+      "correctFr": "Rue du Trésor",
+      "incorrectFr": [
+        "Rue Cul-de-Sac",
+        "Rue des Carrières",
+        "Côte de la Montagne"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which steep street is said to be the narrowest street in North America, located in Lower Town?",
+      "correct": "Rue Sous-le-Cap",
+      "incorrect": [
+        "Rue du Petit-Champlain",
+        "Rue Saint-Pierre",
+        "Côte de la Fabrique"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "lower-town",
+        "records",
+        "streets"
+      ],
+      "textFr": "Quelle rue de la Basse-Ville est réputée être la plus étroite en Amérique du Nord ?",
+      "correctFr": "Rue Sous-le-Cap",
+      "incorrectFr": [
+        "Rue du Petit Champlain",
+        "Rue Saint-Pierre",
+        "Côte de la Fabrique"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "In what year did the Québec Nordiques play their final NHL season in Québec City?",
+      "correct": "1995",
+      "incorrect": [
+        "1992",
+        "1997",
+        "1989"
+      ],
+      "tags": [
+        "quebec-city",
+        "sports",
+        "hockey",
+        "nhl",
+        "nordiques"
+      ],
+      "textFr": "En quelle année les Nordiques de Québec ont-ils disputé leur dernière saison dans la LNH ?",
+      "correctFr": "1995",
+      "incorrectFr": [
+        "1992",
+        "1997",
+        "1989"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "To which U.S. city did the Québec Nordiques relocate in 1995?",
+      "correct": "Denver (Colorado Avalanche)",
+      "incorrect": [
+        "Carolina (Hurricanes)",
+        "Phoenix (Coyotes)",
+        "Nashville (Predators)"
+      ],
+      "tags": [
+        "quebec-city",
+        "sports",
+        "hockey",
+        "nhl",
+        "nordiques"
+      ],
+      "textFr": "Dans quelle ville américaine les Nordiques de Québec ont-ils déménagé en 1995 ?",
+      "correctFr": "Denver (Avalanche du Colorado)",
+      "incorrectFr": [
+        "Caroline (ouragans)",
+        "Phénix (Coyotes)",
+        "Nashville (Prédateurs)"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What jersey number did Joe Sakic wear for the Québec Nordiques?",
+      "correct": "19",
+      "incorrect": [
+        "26",
+        "9",
+        "16"
+      ],
+      "tags": [
+        "quebec-city",
+        "sports",
+        "hockey",
+        "nordiques",
+        "nhl"
+      ],
+      "textFr": "Quel numéro portait Joe Sakic avec les Nordiques de Québec ?",
+      "correctFr": "19",
+      "incorrectFr": [
+        "26",
+        "9",
+        "16"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which famous three Stastny brothers starred for the Québec Nordiques in the 1980s?",
+      "correct": "Peter, Anton, and Marian Stastny",
+      "incorrect": [
+        "Henrik, Daniel, and Jonas Stastny",
+        "Martin, Pavel, and Michal Stastny",
+        "Igor, Viktor, and Alex Stastny"
+      ],
+      "tags": [
+        "quebec-city",
+        "sports",
+        "hockey",
+        "nordiques",
+        "history"
+      ],
+      "textFr": "Quels trois frères célèbres ont brillé avec les Nordiques de Québec dans les années 1980 ?",
+      "correctFr": "Peter, Anton et Marian Stastny",
+      "incorrectFr": [
+        "Henrik, Daniel et Jonas Stastny",
+        "Martin, Pavel et Michal Stastny",
+        "Igor, Viktor et Alex Stastny"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Who was the famous architect who designed the Château Frontenac?",
+      "correct": "Bruce Price",
+      "incorrect": [
+        "Ernest Cormier",
+        "Frank Lloyd Wright",
+        "Thomas Fuller"
+      ],
+      "tags": [
+        "quebec-city",
+        "chateau-frontenac",
+        "architecture",
+        "history"
+      ],
+      "textFr": "Quel célèbre architecte a conçu le Château Frontenac ?",
+      "correctFr": "Bruce Prix",
+      "incorrectFr": [
+        "Ernest Cormier",
+        "Frank Lloyd Wright",
+        "Thomas Fuller"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "In what year did the Château Frontenac officially open?",
+      "correct": "1893",
+      "incorrect": [
+        "1885",
+        "1902",
+        "1879"
+      ],
+      "tags": [
+        "quebec-city",
+        "chateau-frontenac",
+        "history",
+        "hotels"
+      ],
+      "textFr": "En quelle année le Château Frontenac a-t-il officiellement ouvert ses portes ?",
+      "correctFr": "1893",
+      "incorrectFr": [
+        "1885",
+        "1902",
+        "1879"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which railway company built the Château Frontenac?",
+      "correct": "Canadian Pacific Railway",
+      "incorrect": [
+        "Canadian National Railway",
+        "Grand Trunk Railway",
+        "Via Rail"
+      ],
+      "tags": [
+        "quebec-city",
+        "chateau-frontenac",
+        "history",
+        "railways"
+      ],
+      "textFr": "Quelle compagnie ferroviaire a construit le Château Frontenac ?",
+      "correctFr": "Chemin de fer Canadien Pacifique",
+      "incorrectFr": [
+        "Chemin de fer national du Canada",
+        "Chemin de fer du Grand Tronc",
+        "Par chemin de fer"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the meaning of the Algonquin word \"kébec\" from which Québec gets its name?",
+      "correct": "Where the river narrows",
+      "incorrect": [
+        "City on the rock",
+        "Land of white snow",
+        "Place of many pines"
+      ],
+      "tags": [
+        "quebec",
+        "quebec-city",
+        "etymology",
+        "indigenous",
+        "history"
+      ],
+      "textFr": "Que signifie le mot algonquin « kébec » à l’origine du nom Québec ?",
+      "correctFr": "Où la rivière se rétrécit",
+      "incorrectFr": [
+        "Ville sur le rocher",
+        "Terre de neige blanche",
+        "Place de nombreux pins"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which First Nations community is located just northwest of Québec City (Wendake)?",
+      "correct": "Huron-Wendat Nation",
+      "incorrect": [
+        "Innu Nation",
+        "Mohawk Nation",
+        "Mi’kmaq Nation"
+      ],
+      "tags": [
+        "quebec-city",
+        "wendake",
+        "indigenous",
+        "culture",
+        "geography"
+      ],
+      "textFr": "Quelle communauté des Premières Nations est située juste au nord-ouest de Québec (Wendake) ?",
+      "correctFr": "Nation huronne-wendat",
+      "incorrectFr": [
+        "Nation Innue",
+        "Nation Mohawk",
+        "Nation Mi’kmaq"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the name of the cultural hotel-museum showcasing Huron-Wendat heritage in Wendake?",
+      "correct": "Hôtel-Musée Premières Nations",
+      "incorrect": [
+        "Musée des Abénakis",
+        "Maison des Hurons",
+        "Centre Culturel Innu"
+      ],
+      "tags": [
+        "quebec-city",
+        "wendake",
+        "indigenous",
+        "museums",
+        "culture"
+      ],
+      "textFr": "Comment s’appelle l’hôtel-musée consacré au patrimoine huron-wendat à Wendake ?",
+      "correctFr": "Hôtel-Musée Premières Nations",
+      "incorrectFr": [
+        "Musée des Abénakis",
+        "Maison des Hurons",
+        "Centre Culturel Innu"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which iconic fountain stands in front of the Québec Parliament Building on Place de l’Assemblée-Nationale?",
+      "correct": "Fontaine de Tourny",
+      "incorrect": [
+        "Fontaine de Champlain",
+        "Fontaine Frontenac",
+        "Fontaine de la Paix"
+      ],
+      "tags": [
+        "quebec-city",
+        "landmarks",
+        "parliament",
+        "art"
+      ],
+      "textFr": "Quelle célèbre fontaine trône devant l’Hôtel du Parlement du Québec ?",
+      "correctFr": "Fontaine de Tourny",
+      "incorrectFr": [
+        "Fontaine de Champlain",
+        "Fontaine Frontenac",
+        "Fontaine de la Paix"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "From which French city was the Fontaine de Tourny originally imported?",
+      "correct": "Bordeaux",
+      "incorrect": [
+        "Paris",
+        "Lyon",
+        "Nantes"
+      ],
+      "tags": [
+        "quebec-city",
+        "landmarks",
+        "france",
+        "history",
+        "art"
+      ],
+      "textFr": "De quelle ville française la fontaine de Tourny a-t-elle été importée ?",
+      "correctFr": "Bordeaux",
+      "incorrectFr": [
+        "Paris",
+        "Lyon",
+        "Nantes"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "How many parishes/villages sit on Île d’Orléans?",
+      "correct": "6",
+      "incorrect": [
+        "4",
+        "8",
+        "5"
+      ],
+      "tags": [
+        "quebec-city",
+        "ile-dorleans",
+        "geography",
+        "villages"
+      ],
+      "textFr": "Combien de municipalités/paroisses composent l’île d’Orléans ?",
+      "correctFr": "6",
+      "incorrectFr": [
+        "4",
+        "8",
+        "5"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "In what year did the bridge connecting Île d’Orléans to the mainland open?",
+      "correct": "1935",
+      "incorrect": [
+        "1920",
+        "1950",
+        "1965"
+      ],
+      "tags": [
+        "quebec-city",
+        "ile-dorleans",
+        "bridges",
+        "history"
+      ],
+      "textFr": "En quelle année le pont reliant l’île d’Orléans à la terre ferme a-t-il ouvert ?",
+      "correctFr": "1935",
+      "incorrectFr": [
+        "1920",
+        "1950",
+        "1965"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which public transit authority operates Québec City’s buses (including Métrobus routes 800 and 801)?",
+      "correct": "RTC (Réseau de transport de la Capitale)",
+      "incorrect": [
+        "STM",
+        "STL",
+        "STO"
+      ],
+      "tags": [
+        "quebec-city",
+        "transport",
+        "transit",
+        "rtc"
+      ],
+      "textFr": "Quel réseau de transport en commun exploite les autobus (dont les Métrobus 800 et 801) à Québec ?",
+      "correctFr": "RTC (Réseau de transport de la Capitale)",
+      "incorrectFr": [
+        "STM",
+        "STL",
+        "STO"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the name of the giant bronze monument right next to Château Frontenac on Terrasse Dufferin?",
+      "correct": "Samuel de Champlain Monument",
+      "incorrect": [
+        "Jacques Cartier Monument",
+        "Frontenac Monument",
+        "Wolfe Monument"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "monuments",
+        "champlain"
+      ],
+      "textFr": "Quel grand monument en bronze jouxte le Château Frontenac sur la terrasse Dufferin ?",
+      "correctFr": "Monument Samuel de Champlain",
+      "incorrectFr": [
+        "Monument Jacques-Cartier",
+        "Monument Frontenac",
+        "Monument Wolfe"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What happened in Québec City in 1968 that reshaped Québec politics with René Lévesque?",
+      "correct": "The founding of the Parti Québécois",
+      "incorrect": [
+        "The signing of the Meech Lake Accord",
+        "The first Quiet Revolution election",
+        "The creation of Hydro-Québec"
+      ],
+      "tags": [
+        "quebec",
+        "quebec-city",
+        "politics",
+        "history"
+      ],
+      "textFr": "Quel événement politique majeur a eu lieu à Québec en 1968 autour de René Lévesque ?",
+      "correctFr": "La fondation du Parti Québécois",
+      "incorrectFr": [
+        "La signature de l'Accord du lac Meech",
+        "Les premières élections de la Révolution tranquille",
+        "La création d'Hydro-Québec"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "In what year did Québec host its first Winter Carnival (Carnaval de Québec) in its modern uninterrupted form?",
+      "correct": "1955",
+      "incorrect": [
+        "1945",
+        "1967",
+        "1932"
+      ],
+      "tags": [
+        "quebec-city",
+        "carnaval",
+        "history",
+        "winter",
+        "festivals"
+      ],
+      "textFr": "En quelle année le Carnaval de Québec a-t-il débuté sous sa forme moderne ininterrompue ?",
+      "correctFr": "1955",
+      "incorrectFr": [
+        "1945",
+        "1967",
+        "1932"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the traditional alcoholic drink served at the Québec Winter Carnival inside a plastic cane?",
+      "correct": "Caribou",
+      "incorrect": [
+        "Sortilège",
+        "Cidre de glace",
+        "Blanche de Chambly"
+      ],
+      "tags": [
+        "quebec-city",
+        "carnaval",
+        "food",
+        "drinks",
+        "traditions"
+      ],
+      "textFr": "Quelle boisson alcoolisée traditionnelle est servie dans une canne en plastique au Carnaval de Québec ?",
+      "correctFr": "Caribou",
+      "incorrectFr": [
+        "Sortilège",
+        "Cidre de glace",
+        "Blanche de Chambly"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What exciting race during the Québec Winter Carnival pits teams paddling across the icy St. Lawrence River?",
+      "correct": "Canoe race (Course en canot)",
+      "incorrect": [
+        "Ice kayak sprint",
+        "Dog sled relay",
+        "Snowshoe crossing"
+      ],
+      "tags": [
+        "quebec-city",
+        "carnaval",
+        "sports",
+        "st-lawrence",
+        "winter"
+      ],
+      "textFr": "Quelle course spectaculaire du Carnaval oppose des équipes pagayant sur le Saint-Laurent glacé ?",
+      "correctFr": "Course de canoë (Course en canot)",
+      "incorrectFr": [
+        "Sprint en kayak de glace",
+        "Relais de traîneau à chiens",
+        "Traversée en raquettes"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which large shopping mall in Sainte-Foy is one of the biggest in eastern Canada?",
+      "correct": "Laurier Québec",
+      "incorrect": [
+        "Galeries de la Capitale",
+        "Place de la Cité",
+        "Place Ste-Foy"
+      ],
+      "tags": [
+        "quebec-city",
+        "sainte-foy",
+        "shopping",
+        "landmarks"
+      ],
+      "textFr": "Quel grand centre commercial de Sainte-Foy figure parmi les plus vastes de l’est du Canada ?",
+      "correctFr": "Laurier Québec",
+      "incorrectFr": [
+        "Galeries de la Capitale",
+        "Place de la Cité",
+        "Place Ste-Foy"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Québec City mall houses an indoor amusement park called Méga Parc?",
+      "correct": "Galeries de la Capitale",
+      "incorrect": [
+        "Laurier Québec",
+        "Place Ste-Foy",
+        "Fleur de Lys"
+      ],
+      "tags": [
+        "quebec-city",
+        "shopping",
+        "family",
+        "entertainment",
+        "les-rivieres"
+      ],
+      "textFr": "Quel centre commercial de Québec abrite le parc d’attractions intérieur Méga Parc ?",
+      "correctFr": "Galeries de la Capitale",
+      "incorrectFr": [
+        "Laurier Québec",
+        "Place Ste-Foy",
+        "Fleur de Lys"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the name of the famous outdoor cross-country skiing and hiking park in Charlesbourg/Stoneham?",
+      "correct": "Centre de plein air de Beauport / Stoneham",
+      "incorrect": [
+        "Parc du Domaine-de-Maizerets",
+        "Base de plein air Sainte-Foy",
+        "Parc Chauveau"
+      ],
+      "tags": [
+        "quebec-city",
+        "outdoors",
+        "parks",
+        "winter"
+      ],
+      "textFr": "Quel centre de plein air est prisé près de Beauport et Stoneham pour le ski et la randonnée ?",
+      "correctFr": "Centre de plein air de Beauport / Stoneham",
+      "incorrectFr": [
+        "Parc du Domaine-de-Maizerets",
+        "Base de plein air Sainte-Foy",
+        "Parc Chauveau"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which riverside historic estate in Limoilou/Beauport has gardens, trails, and an old manor?",
+      "correct": "Domaine de Maizerets",
+      "incorrect": [
+        "Villa Bagatelle",
+        "Parc du Bois-de-Coulonge",
+        "Domaine Cataraqui"
+      ],
+      "tags": [
+        "quebec-city",
+        "parks",
+        "history",
+        "limoilou",
+        "beauport"
+      ],
+      "textFr": "Quel domaine historique riverain à Limoilou/Beauport propose jardins et sentiers ?",
+      "correctFr": "Domaine de Maizerets",
+      "incorrectFr": [
+        "Villa Bagatelle",
+        "Parc du Bois-de-Coulonge",
+        "Domaine Cataraqui"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which historic villa overlooking the St. Lawrence in Sillery hosts gardens and art exhibitions?",
+      "correct": "Villa Bagatelle",
+      "incorrect": [
+        "Maison Hamel-Bruneau",
+        "Domaine Maizerets",
+        "Manoir Mauvide-Genest"
+      ],
+      "tags": [
+        "quebec-city",
+        "sillery",
+        "art",
+        "gardens",
+        "history"
+      ],
+      "textFr": "Quelle villa historique surplombant le Saint-Laurent à Sillery accueille jardins et expositions ?",
+      "correctFr": "Villa Bagatelle",
+      "incorrectFr": [
+        "Maison Hamel Bruneau",
+        "Domaine Maizerets",
+        "Manoir Mauvide-Genest"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "The Old Québec Funicular originally opened in 1879.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "transport",
+        "history"
+      ],
+      "textFr": "Vrai ou faux : Le funiculaire du Vieux-Québec a ouvert en 1879.",
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "The Québec City–Lévis ferry operates only in summer.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "quebec-city",
+        "levis",
+        "transport",
+        "winter"
+      ],
+      "textFr": "Vrai ou faux : Le traversier Québec–Lévis fonctionne uniquement l’été.",
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "Université Laval is the oldest center of higher education in Canada (tracing roots to 1663).",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "quebec-city",
+        "education",
+        "history",
+        "universities"
+      ],
+      "textFr": "Vrai ou faux : L’Université Laval est le plus ancien établissement d’enseignement supérieur au Canada (origines en 1663).",
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "The Royal 22e Régiment is the only all-Francophone regular infantry regiment in the Canadian Armed Forces.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "quebec-city",
+        "military",
+        "citadelle",
+        "canada"
+      ],
+      "textFr": "Vrai ou faux : Le Royal 22e Régiment est le seul régiment d’infanterie régulière entièrement francophone des Forces armées canadiennes.",
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "The Château Frontenac is the most photographed hotel in the world.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "quebec-city",
+        "chateau-frontenac",
+        "tourism",
+        "records"
+      ],
+      "textFr": "Vrai ou faux : Le Château Frontenac est l’hôtel le plus photographié au monde.",
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Pin the Québec Parliament Building (Hôtel du Parlement).",
+      "textFr": "Placez l’Hôtel du Parlement du Québec.",
+      "geo": {
+        "lat": 46.8087,
+        "lng": -71.2142
+      },
+      "tags": [
+        "quebec-city",
+        "politics",
+        "landmarks",
+        "map"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Pin the Québec Bridge (Pont de Québec).",
+      "textFr": "Placez le pont de Québec.",
+      "geo": {
+        "lat": 46.7461,
+        "lng": -71.2878
+      },
+      "tags": [
+        "quebec-city",
+        "bridges",
+        "landmarks",
+        "map"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which architect designed the Québec Parliament Building (Hôtel du Parlement)?",
+      "correct": "Eugène-Étienne Taché",
+      "incorrect": [
+        "Bruce Price",
+        "Thomas Baillairgé",
+        "Charles Baillairgé"
+      ],
+      "tags": [
+        "quebec-city",
+        "parliament",
+        "architecture",
+        "history"
+      ],
+      "textFr": "Quel architecte a conçu l’Hôtel du Parlement du Québec ?",
+      "correctFr": "Eugène-Étienne Taché",
+      "incorrectFr": [
+        "Bruce Prix",
+        "Thomas Baillairgé",
+        "Charles Baillairgé"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Who coined the motto \"Je me souviens\" inscribed above the main entrance of the Québec Parliament Building?",
+      "correct": "Eugène-Étienne Taché",
+      "incorrect": [
+        "Wilfrid Laurier",
+        "Louis-Hippolyte LaFontaine",
+        "Honoré Mercier"
+      ],
+      "tags": [
+        "quebec-city",
+        "symbols",
+        "motto",
+        "parliament",
+        "history"
+      ],
+      "textFr": "Qui a créé la devise « Je me souviens » gravée au-dessus de l’entrée du Parlement ?",
+      "correctFr": "Eugène-Étienne Taché",
+      "incorrectFr": [
+        "Wilfrid Laurier",
+        "Louis-Hippolyte LaFontaine",
+        "Honoré Mercier"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "In what year was the Québec Parliament Building completed?",
+      "correct": "1886",
+      "incorrect": [
+        "1877",
+        "1893",
+        "1901"
+      ],
+      "tags": [
+        "quebec-city",
+        "parliament",
+        "history",
+        "architecture"
+      ],
+      "textFr": "En quelle année la construction de l’Hôtel du Parlement du Québec a-t-elle été achevée ?",
+      "correctFr": "1886",
+      "incorrectFr": [
+        "1877",
+        "1893",
+        "1901"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Who led the failed American siege of Québec City on December 31, 1775?",
+      "correct": "Richard Montgomery and Benedict Arnold",
+      "incorrect": [
+        "George Washington and Henry Knox",
+        "Horatio Gates and John Stark",
+        "Ethan Allen and Philip Schuyler"
+      ],
+      "tags": [
+        "quebec-city",
+        "history",
+        "military",
+        "american-revolution"
+      ],
+      "textFr": "Qui a mené le siège américain manqué de Québec le 31 décembre 1775 ?",
+      "correctFr": "Richard Montgomery et Benedict Arnold",
+      "incorrectFr": [
+        "George Washington et Henry Knox",
+        "Horatio Gates et John Stark",
+        "Ethan Allen et Philip Schuyler"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which British governor successfully defended Québec City during the 1775–1776 American siege?",
+      "correct": "Guy Carleton",
+      "incorrect": [
+        "James Murray",
+        "Frederick Haldimand",
+        "Jeffrey Amherst"
+      ],
+      "tags": [
+        "quebec-city",
+        "history",
+        "military",
+        "american-revolution"
+      ],
+      "textFr": "Quel gouverneur britannique a défendu Québec avec succès durant le siège américain de 1775-1776 ?",
+      "correctFr": "Guy Carleton",
+      "incorrectFr": [
+        "James Murray",
+        "Frédéric Haldimand",
+        "Jeffrey Amherst"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "In what year did Samuel de Champlain die in Québec City?",
+      "correct": "1635",
+      "incorrect": [
+        "1629",
+        "1642",
+        "1618"
+      ],
+      "tags": [
+        "quebec-city",
+        "history",
+        "champlain",
+        "new-france"
+      ],
+      "textFr": "En quelle année Samuel de Champlain est-il mort à Québec ?",
+      "correctFr": "1635",
+      "incorrectFr": [
+        "1629",
+        "1642",
+        "1618"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which English privateers captured Québec City briefly in 1629 before returning it to France in 1632?",
+      "correct": "The Kirke brothers",
+      "incorrect": [
+        "Sir William Phips",
+        "Sir Francis Drake",
+        "James Wolfe"
+      ],
+      "tags": [
+        "quebec-city",
+        "history",
+        "new-france",
+        "military"
+      ],
+      "textFr": "Quels corsaires anglais ont brièvement pris Québec en 1629 avant de la rendre à la France en 1632 ?",
+      "correctFr": "Les frères Kirke",
+      "incorrectFr": [
+        "Sir William Phips",
+        "Monsieur Francis Drake",
+        "James Wolfe"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which treaty returned Québec City to France in 1632?",
+      "correct": "Treaty of Saint-Germain-en-Laye",
+      "incorrect": [
+        "Treaty of Utrecht",
+        "Treaty of Paris",
+        "Treaty of Ryswick"
+      ],
+      "tags": [
+        "quebec-city",
+        "history",
+        "treaties",
+        "new-france"
+      ],
+      "textFr": "Quel traité a rendu la ville de Québec à la France en 1632 ?",
+      "correctFr": "Traité de Saint-Germain-en-Laye",
+      "incorrectFr": [
+        "Traité d'Utrecht",
+        "Traité de Paris",
+        "Traité de Ryswick"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What famous defiant reply did Governor Frontenac give to Sir William Phips’s demand to surrender Québec City in 1690?",
+      "correct": "\"I will answer your general only by the mouths of my cannons\"",
+      "incorrect": [
+        "\"We shall never yield Cap Diamant\"",
+        "\"Tell Boston the river belongs to France\"",
+        "\"Let winter decide this siege\""
+      ],
+      "tags": [
+        "quebec-city",
+        "history",
+        "frontenac",
+        "quotes",
+        "military"
+      ],
+      "textFr": "Quelle réplique célèbre le gouverneur Frontenac a-t-il lancée à William Phips en 1690 ?",
+      "correctFr": "\"Je ne répondrai à votre général que par la gueule de mes canons\"",
+      "incorrectFr": [
+        "\"Nous ne céderons jamais le Cap Diamant\"",
+        "\"Dites à Boston que le fleuve appartient à la France\"",
+        "\"Laissons l'hiver décider de ce siège\""
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which French-Canadian hospital founded in 1639 in Québec City is the oldest north of Mexico?",
+      "correct": "Hôtel-Dieu de Québec",
+      "incorrect": [
+        "Hôtel-Dieu de Montréal",
+        "Hôpital Saint-Sacrement",
+        "Hôpital de l’Enfant-Jésus"
+      ],
+      "tags": [
+        "quebec-city",
+        "history",
+        "medicine",
+        "old-quebec",
+        "new-france"
+      ],
+      "textFr": "Quel hôpital fondé en 1639 à Québec est le plus ancien au nord du Mexique ?",
+      "correctFr": "Hôtel-Dieu de Québec",
+      "incorrectFr": [
+        "Hôtel-Dieu de Montréal",
+        "Hôpital Saint-Sacrement",
+        "Hôpital de l'Enfant-Jésus"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which Ursuline nun founded the first school for girls in North America in Québec City in 1639?",
+      "correct": "Marie de l’Incarnation",
+      "incorrect": [
+        "Marguerite Bourgeoys",
+        "Jeanne Mance",
+        "Kateri Tekakwitha"
+      ],
+      "tags": [
+        "quebec-city",
+        "history",
+        "education",
+        "religion",
+        "new-france"
+      ],
+      "textFr": "Quelle ursuline a fondé la première école pour filles en Amérique du Nord à Québec en 1639 ?",
+      "correctFr": "Marie de l'Incarnation",
+      "incorrectFr": [
+        "Marguerite Bourgeoys",
+        "Jeanne Mance",
+        "Kateri Tekakwitha"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which major 1760 battle took place just west of Québec City where French forces briefly defeated the British?",
+      "correct": "Battle of Sainte-Foy",
+      "incorrect": [
+        "Battle of Beauport",
+        "Battle of Montmorency",
+        "Battle of Cap-Rouge"
+      ],
+      "tags": [
+        "quebec-city",
+        "sainte-foy",
+        "history",
+        "military"
+      ],
+      "textFr": "Quelle grande bataille de 1760 a eu lieu à l’ouest de Québec où les Français ont brièvement battu les Britanniques ?",
+      "correctFr": "Bataille de Sainte-Foy",
+      "incorrectFr": [
+        "Bataille de Beauport",
+        "Bataille de Montmorency",
+        "Bataille de Cap-Rouge"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which British governor served from 1778 to 1786 and built the château that inspired the Château Haldimand?",
+      "correct": "Frederick Haldimand",
+      "incorrect": [
+        "Guy Carleton",
+        "James Murray",
+        "Lord Durham"
+      ],
+      "tags": [
+        "quebec-city",
+        "history",
+        "old-quebec",
+        "governors"
+      ],
+      "textFr": "Quel gouverneur britannique (1778-1786) a fait construire le château Haldimand ?",
+      "correctFr": "Frédéric Haldimand",
+      "incorrectFr": [
+        "Guy Carleton",
+        "James Murray",
+        "Seigneur Durham"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "In what year did the devastating Great Fire of Saint-Roch burn much of Lower Town Québec City?",
+      "correct": "1845",
+      "incorrect": [
+        "1812",
+        "1866",
+        "1891"
+      ],
+      "tags": [
+        "quebec-city",
+        "saint-roch",
+        "history",
+        "disasters"
+      ],
+      "textFr": "En quelle année le grand incendie de Saint-Roch a-t-il ravagé une grande partie de la Basse-Ville ?",
+      "correctFr": "1845",
+      "incorrectFr": [
+        "1812",
+        "1866",
+        "1891"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which two devastating fires struck Québec City within one month in 1845?",
+      "correct": "The Saint-Roch fire (May) and Saint-Jean fire (June)",
+      "incorrect": [
+        "The Old Port fire and Sillery fire",
+        "The Limoilou fire and Beauport fire",
+        "The Citadelle fire and Place Royale fire"
+      ],
+      "tags": [
+        "quebec-city",
+        "history",
+        "disasters",
+        "saint-roch"
+      ],
+      "textFr": "Quels deux grands incendies ont frappé Québec en moins d’un mois en 1845 ?",
+      "correctFr": "L'incendie Saint-Roch (mai) et l'incendie Saint-Jean (juin)",
+      "incorrectFr": [
+        "L'incendie du Vieux-Port et l'incendie de Sillery",
+        "L'incendie de Limoilou et l'incendie de Beauport",
+        "L'incendie de la Citadelle et l'incendie de la Place Royale"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What was the name of the historic hotel on the site of Château Frontenac before 1893?",
+      "correct": "Château Haldimand",
+      "incorrect": [
+        "Château Saint-Louis",
+        "Hôtel Champlain",
+        "Manoir Dufferin"
+      ],
+      "tags": [
+        "quebec-city",
+        "chateau-frontenac",
+        "history",
+        "old-quebec"
+      ],
+      "textFr": "Quel bâtiment historique occupait l’emplacement du Château Frontenac avant 1893 ?",
+      "correctFr": "Château Haldimand",
+      "incorrectFr": [
+        "Château Saint Louis",
+        "Hôtel Champlain",
+        "Manoir Dufferin"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What archaeological remains lie directly beneath Terrasse Dufferin?",
+      "correct": "Château Saint-Louis (former seat of governors)",
+      "incorrect": [
+        "The original Habitation of 1608",
+        "Montcalm’s winter barracks",
+        "The first railway depot"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "archaeology",
+        "history",
+        "chateau-frontenac"
+      ],
+      "textFr": "Quels vestiges archéologiques se trouvent directement sous la terrasse Dufferin ?",
+      "correctFr": "Château Saint-Louis (ancien siège des gouverneurs)",
+      "incorrectFr": [
+        "L'habitation originale de 1608",
+        "La caserne d'hiver de Montcalm",
+        "Le premier dépôt ferroviaire"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "In what year was the historic Notre-Dame de Québec basilica destroyed by fire and subsequently rebuilt?",
+      "correct": "1922",
+      "incorrect": [
+        "1899",
+        "1938",
+        "1911"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "religion",
+        "history",
+        "architecture"
+      ],
+      "textFr": "En quelle année la basilique Notre-Dame de Québec a-t-elle été incendiée puis reconstruite ?",
+      "correctFr": "1922",
+      "incorrectFr": [
+        "1899",
+        "1938",
+        "1911"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What special religious feature makes Notre-Dame de Québec unique in North America?",
+      "correct": "A Holy Door (Porte sainte), the first outside Europe",
+      "incorrect": [
+        "A floating altar",
+        "The oldest pipe organ in the Americas",
+        "A sunken crypt chapel"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "religion",
+        "history"
+      ],
+      "textFr": "Quelle caractéristique religieuse rend la basilique Notre-Dame de Québec unique en Amérique du Nord ?",
+      "correctFr": "Une Porte sainte, la première hors d'Europe",
+      "incorrectFr": [
+        "Un autel flottant",
+        "Le plus ancien orgue à tuyaux des Amériques",
+        "Une chapelle de crypte engloutie"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the height of the Édifice Price inside Old Québec?",
+      "correct": "82 metres (18 storeys)",
+      "incorrect": [
+        "64 metres (14 storeys)",
+        "105 metres (24 storeys)",
+        "120 metres (28 storeys)"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "architecture",
+        "skyscrapers"
+      ],
+      "textFr": "Quelle est la hauteur de l’édifice Price dans le Vieux-Québec ?",
+      "correctFr": "82 mètres (18 étages)",
+      "incorrectFr": [
+        "64 mètres (14 étages)",
+        "105 mètres (24 étages)",
+        "120 mètres (28 étages)"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "In what year did the Édifice Price open?",
+      "correct": "1930",
+      "incorrect": [
+        "1924",
+        "1939",
+        "1948"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "architecture",
+        "history"
+      ],
+      "textFr": "En quelle année l’édifice Price a-t-il ouvert ses portes ?",
+      "correctFr": "1930",
+      "incorrectFr": [
+        "1924",
+        "1939",
+        "1948"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What was the original name of the Séminaire de Québec founded by Bishop François de Laval?",
+      "correct": "Séminaire de Québec (1663)",
+      "incorrect": [
+        "Collège des Jésuites (1635)",
+        "Séminaire Saint-Sulpice (1657)",
+        "Collège Notre-Dame (1672)"
+      ],
+      "tags": [
+        "quebec-city",
+        "education",
+        "history",
+        "new-france"
+      ],
+      "textFr": "Comment s’appelait le séminaire fondé par Mgr François de Laval en 1663 ?",
+      "correctFr": "Séminaire de Québec (1663)",
+      "incorrectFr": [
+        "Collège des Jésuites (1635)",
+        "Séminaire Saint-Sulpice (1657)",
+        "Collège Notre-Dame (1672)"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which institution opened in Québec City in 1635, one year before Harvard College?",
+      "correct": "Collège des Jésuites",
+      "incorrect": [
+        "Séminaire de Québec",
+        "Université Laval",
+        "Morrin College"
+      ],
+      "tags": [
+        "quebec-city",
+        "history",
+        "education",
+        "new-france"
+      ],
+      "textFr": "Quelle institution a ouvert à Québec en 1635, un an avant Harvard ?",
+      "correctFr": "Collège des Jésuites",
+      "incorrectFr": [
+        "Séminaire de Québec",
+        "Université Laval",
+        "Collège Morrin"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "In what year did Université Laval receive its Royal Charter from Queen Victoria?",
+      "correct": "1852",
+      "incorrect": [
+        "1834",
+        "1867",
+        "1878"
+      ],
+      "tags": [
+        "quebec-city",
+        "education",
+        "universities",
+        "history"
+      ],
+      "textFr": "En quelle année l’Université Laval a-t-elle reçu sa charte royale de la reine Victoria ?",
+      "correctFr": "1852",
+      "incorrectFr": [
+        "1834",
+        "1867",
+        "1878"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which 1995 municipal leader helped revitalize Saint-Roch and Old Québec after decades of decline?",
+      "correct": "Jean-Paul L’Allier",
+      "incorrect": [
+        "Jean Pelletier",
+        "Régis Labeaume",
+        "Gilles Lamontagne"
+      ],
+      "tags": [
+        "quebec-city",
+        "politics",
+        "mayors",
+        "saint-roch",
+        "urban-planning"
+      ],
+      "textFr": "Quel maire de Québec a revitalisé Saint-Roch et le Vieux-Québec à partir des années 1990 ?",
+      "correctFr": "Jean-Paul L'Allier",
+      "incorrectFr": [
+        "Jean Pelletier",
+        "Régis Labeaume",
+        "Gilles Lamontagne"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "In what year did the major municipal merger expand Québec City to absorb Sainte-Foy, Charlesbourg, Beauport, and others?",
+      "correct": "2002",
+      "incorrect": [
+        "1998",
+        "2005",
+        "1991"
+      ],
+      "tags": [
+        "quebec-city",
+        "politics",
+        "history",
+        "boroughs"
+      ],
+      "textFr": "En quelle année la grande fusion municipale a-t-elle élargi la ville de Québec ?",
+      "correctFr": "2002",
+      "incorrectFr": [
+        "1998",
+        "2005",
+        "1991"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What major international political summit took place in Québec City in April 2001 behind a famous perimeter fence?",
+      "correct": "Summit of the Americas",
+      "incorrect": [
+        "G7 Summit",
+        "UN Climate Summit",
+        "Francophonie Summit"
+      ],
+      "tags": [
+        "quebec-city",
+        "politics",
+        "history",
+        "2001"
+      ],
+      "textFr": "Quel sommet international majeur a eu lieu à Québec en avril 2001 ?",
+      "correctFr": "Sommet des Amériques",
+      "incorrectFr": [
+        "Sommet du G7",
+        "Sommet des Nations Unies sur le climat",
+        "Sommet de la Francophonie"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "In what year did Québec City host the G7 Summit (in nearby La Malbaie / Charlevoix)?",
+      "correct": "2018",
+      "incorrect": [
+        "2015",
+        "2020",
+        "2012"
+      ],
+      "tags": [
+        "quebec",
+        "quebec-city",
+        "politics",
+        "g7"
+      ],
+      "textFr": "En quelle année le Québec a-t-il accueilli le sommet du G7 dans Charlevoix (La Malbaie) ?",
+      "correctFr": "2018",
+      "incorrectFr": [
+        "2015",
+        "2020",
+        "2012"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which famous 1864 political conference held in Québec City drafted the 72 Resolutions for Canadian Confederation?",
+      "correct": "Québec Conference (1864)",
+      "incorrect": [
+        "Charlottetown Conference",
+        "London Conference",
+        "Ottawa Convention"
+      ],
+      "tags": [
+        "quebec-city",
+        "canada",
+        "confederation",
+        "history",
+        "politics"
+      ],
+      "textFr": "Quelle conférence politique de 1864 tenue à Québec a rédigé les 72 résolutions menant à la Confédération ?",
+      "correctFr": "Conférence de Québec (1864)",
+      "incorrectFr": [
+        "Conférence de Charlottetown",
+        "Conférence de Londres",
+        "Congrès d'Ottawa"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which historic fort across the river in Lévis was built between 1865 and 1872 to protect Québec City from U.S. invasion?",
+      "correct": "Fort No. 1 (Lévis Forts)",
+      "incorrect": [
+        "Fort Henry",
+        "Fort York",
+        "Fort Frontenac"
+      ],
+      "tags": [
+        "quebec-city",
+        "levis",
+        "military",
+        "history",
+        "fortifications"
+      ],
+      "textFr": "Quel fort historique à Lévis a été construit entre 1865 et 1872 pour protéger Québec ?",
+      "correctFr": "Fort n°1 (Forts de Lévis)",
+      "incorrectFr": [
+        "Fort Henri",
+        "Fort-York",
+        "Fort Frontenac"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which French military engineer designed the early stone fortifications of Québec City?",
+      "correct": "Gaspard-Joseph Chaussegros de Léry",
+      "incorrect": [
+        "Sébastien Le Prestre de Vauban",
+        "Jacques-Nicolas Bellin",
+        "Jean Talon"
+      ],
+      "tags": [
+        "quebec-city",
+        "fortifications",
+        "military",
+        "history",
+        "architecture"
+      ],
+      "textFr": "Quel ingénieur militaire français a conçu les premières fortifications en pierre de Québec ?",
+      "correctFr": "Gaspard-Joseph Chaussegros de Léry",
+      "incorrectFr": [
+        "Sébastien Le Prestre de Vauban",
+        "Jacques-Nicolas Bellin",
+        "Jean-Talon"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which Intendant of New France (1665–1668) established the first brewery in Québec City?",
+      "correct": "Jean Talon",
+      "incorrect": [
+        "Gilles Hocquart",
+        "François Bigot",
+        "Charles Aubert"
+      ],
+      "tags": [
+        "quebec-city",
+        "history",
+        "new-france",
+        "beer",
+        "economy"
+      ],
+      "textFr": "Quel intendant de la Nouvelle-France a fondé la première brasserie à Québec ?",
+      "correctFr": "Jean-Talon",
+      "incorrectFr": [
+        "Gilles Hocquart",
+        "François Bigot",
+        "Charles Aubert"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the name of the historic shipyard / industrial area along the Saint-Charles River known for Québec’s 19th-century shipbuilding boom?",
+      "correct": "Saint-Roch & Saint-Sauveur shipyards",
+      "incorrect": [
+        "Sillery docks",
+        "Cap-Rouge cove",
+        "Beauport basin"
+      ],
+      "tags": [
+        "quebec-city",
+        "history",
+        "economy",
+        "saint-roch"
+      ],
+      "textFr": "Quel secteur riverain de la Saint-Charles a été un pôle majeur de la construction navale au XIXe siècle ?",
+      "correctFr": "Chantiers Saint-Roch et Saint-Sauveur",
+      "incorrectFr": [
+        "Quais de Sillery",
+        "Anse Cap-Rouge",
+        "Bassin de Beauport"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Who was the famous Québécois architect behind the Pierre-Lassonde Pavilion of the MNBAQ (opened 2016)?",
+      "correct": "OMA (Rem Koolhaas / Shohei Shigematsu)",
+      "incorrect": [
+        "Moshe Safdie",
+        "Frank Gehry",
+        "Zaha Hadid"
+      ],
+      "tags": [
+        "quebec-city",
+        "museums",
+        "architecture",
+        "art",
+        "mnbaq"
+      ],
+      "textFr": "Quel cabinet d’architecture a conçu le pavillon Pierre-Lassonde du MNBAQ ouvert en 2016 ?",
+      "correctFr": "OMA (Rem Koolhaas / Shohei Shigematsu)",
+      "incorrectFr": [
+        "Moshe Safdie",
+        "Franck Gehry",
+        "Zaha Hadid"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which Québec City building served as the official residence of the Lieutenant Governor of Québec until a 1966 fire?",
+      "correct": "Bois-de-Coulonge (Spencer Wood)",
+      "incorrect": [
+        "Villa Bagatelle",
+        "Château Frontenac",
+        "Hôtel du Parlement"
+      ],
+      "tags": [
+        "quebec-city",
+        "sillery",
+        "history",
+        "politics"
+      ],
+      "textFr": "Quel domaine servait de résidence officielle au lieutenant-gouverneur du Québec avant l’incendie de 1966 ?",
+      "correctFr": "Bois-de-Coulonge (Spencer Wood)",
+      "incorrectFr": [
+        "Villa Bagatelle",
+        "Château Frontenac",
+        "Hôtel du Parlement"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "In what year was the original Habitation de Québec built on Place Royale?",
+      "correct": "1608",
+      "incorrect": [
+        "1604",
+        "1615",
+        "1599"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "history",
+        "new-france"
+      ],
+      "textFr": "En quelle année la première Habitation de Québec a-t-elle été bâtie sur la place Royale ?",
+      "correctFr": "1608",
+      "incorrectFr": [
+        "1604",
+        "1615",
+        "1599"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Who donated the land in 1898 that became the modern Battlefields Park (Plains of Abraham)?",
+      "correct": "It was acquired by the federal government in 1908 for the 300th anniversary",
+      "incorrect": [
+        "Donated by the City of Lévis in 1898",
+        "Purchased by Université Laval in 1912",
+        "Gifted by the Canadian Pacific Railway in 1901"
+      ],
+      "tags": [
+        "quebec-city",
+        "plains-of-abraham",
+        "history",
+        "parks"
+      ],
+      "textFr": "Comment le terrain du parc des Champs-de-Bataille (plaines d’Abraham) est-il devenu parc national en 1908 ?",
+      "correctFr": "Il a été acquis par le gouvernement fédéral en 1908 pour le 300e anniversaire",
+      "incorrectFr": [
+        "Don de la Ville de Lévis en 1898",
+        "Acheté par l'Université Laval en 1912",
+        "Offert par le chemin de fer Canadien Pacifique en 1901"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which stone obelisk on the Plains of Abraham marks the spot where General Wolfe is said to have died?",
+      "correct": "Wolfe Monument",
+      "incorrect": [
+        "Montcalm Column",
+        "Champlain Obelisk",
+        "Frontenac Pillar"
+      ],
+      "tags": [
+        "quebec-city",
+        "plains-of-abraham",
+        "monuments",
+        "history"
+      ],
+      "textFr": "Quel obélisque de pierre sur les plaines d’Abraham marque l’endroit où le général Wolfe serait mort ?",
+      "correctFr": "Monument Wolfe",
+      "incorrectFr": [
+        "Colonne Montcalm",
+        "Obélisque de Champlain",
+        "Pilier Frontenac"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which historic monument in Governors’ Garden honors BOTH Wolfe and Montcalm together?",
+      "correct": "Wolfe–Montcalm Monument",
+      "incorrect": [
+        "Place d’Armes Obelisk",
+        "Battlefields Arch",
+        "Victory Column"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "monuments",
+        "history"
+      ],
+      "textFr": "Quel monument historique du jardin des Gouverneurs honore à la fois Wolfe et Montcalm ?",
+      "correctFr": "Monument Wolfe-Montcalm",
+      "incorrectFr": [
+        "Obélisque de la place d'Armes",
+        "Arche des champs de bataille",
+        "Colonne de la Victoire"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "In what year was the Pierre Laporte Bridge opened to traffic?",
+      "correct": "1970",
+      "incorrect": [
+        "1962",
+        "1976",
+        "1981"
+      ],
+      "tags": [
+        "quebec-city",
+        "bridges",
+        "history",
+        "infrastructure"
+      ],
+      "textFr": "En quelle année le pont Pierre-Laporte a-t-il été ouvert à la circulation ?",
+      "correctFr": "1970",
+      "incorrectFr": [
+        "1962",
+        "1976",
+        "1981"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Who was Pierre Laporte, after whom the suspension bridge in Québec City is named?",
+      "correct": "A Québec Deputy Premier and cabinet minister murdered during the 1970 October Crisis",
+      "incorrect": [
+        "A 19th-century mayor of Québec City",
+        "The chief engineer of the Québec Bridge",
+        "The founder of Université Laval"
+      ],
+      "tags": [
+        "quebec-city",
+        "quebec",
+        "history",
+        "politics",
+        "bridges"
+      ],
+      "textFr": "Qui était Pierre Laporte, en hommage à qui le pont suspendu de Québec est nommé ?",
+      "correctFr": "Un vice-premier ministre et ministre du Québec assassiné lors de la crise d'octobre 1970",
+      "incorrectFr": [
+        "Un maire de Québec au XIXe siècle",
+        "L'ingénieur en chef du pont de Québec",
+        "Le fondateur de l'Université Laval"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which famous Québec City church burned in 1922 and sits beside a reconstructed crypt with historic bishop tombs?",
+      "correct": "Notre-Dame de Québec Basilica-Cathedral",
+      "incorrect": [
+        "Église Saint-Jean-Baptiste",
+        "Église Saint-Dominique",
+        "Église Saint-Coeur-de-Marie"
+      ],
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "religion",
+        "history"
+      ],
+      "textFr": "Quelle célèbre église de Québec a brûlé en 1922 et abrite une crypte avec des tombes d’évêques ?",
+      "correctFr": "Basilique-cathédrale Notre-Dame de Québec",
+      "incorrectFr": [
+        "Église Saint-Jean-Baptiste",
+        "Église Saint-Dominique",
+        "Église Saint-Cœur-de-Marie"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which famous 1953 Alfred Hitchcock thriller was filmed extensively in Québec City?",
+      "correct": "I Confess",
+      "incorrect": [
+        "Vertigo",
+        "Dial M for Murder",
+        "Rope"
+      ],
+      "tags": [
+        "quebec-city",
+        "film",
+        "cinema",
+        "history",
+        "culture"
+      ],
+      "textFr": "Quel célèbre thriller d’Alfred Hitchcock (1953) a été largement tourné à Québec ?",
+      "correctFr": "J'avoue",
+      "incorrectFr": [
+        "Vertige",
+        "Composez M pour meurtre",
+        "Corde"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which actor starred as Father Michael Logan in Hitchcock’s Québec City film \"I Confess\"?",
+      "correct": "Montgomery Clift",
+      "incorrect": [
+        "Cary Grant",
+        "James Stewart",
+        "Gregory Peck"
+      ],
+      "tags": [
+        "quebec-city",
+        "film",
+        "cinema",
+        "history"
+      ],
+      "textFr": "Quel acteur incarnait le père Michael Logan dans le film « La Loi du silence » (I Confess) d’Hitchcock ?",
+      "correctFr": "Montgomery Clift",
+      "incorrectFr": [
+        "Cary Grant",
+        "James Stewart",
+        "Grégory Peck"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the maximum span of the Québec Bridge’s main central span?",
+      "correct": "549 metres (1,800 feet)",
+      "incorrect": [
+        "420 metres (1,378 feet)",
+        "680 metres (2,231 feet)",
+        "390 metres (1,280 feet)"
+      ],
+      "tags": [
+        "quebec-city",
+        "bridges",
+        "engineering",
+        "records"
+      ],
+      "textFr": "Quelle est la portée principale du pont de Québec ?",
+      "correctFr": "549 mètres (1 800 pieds)",
+      "incorrectFr": [
+        "420 mètres (1 378 pieds)",
+        "680 mètres (2 231 pieds)",
+        "390 mètres (1 280 pieds)"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "In what year did the Québec City Bridge suffer its SECOND fatal collapse (of the central span being hoisted)?",
+      "correct": "1916",
+      "incorrect": [
+        "1912",
+        "1919",
+        "1921"
+      ],
+      "tags": [
+        "quebec-city",
+        "bridges",
+        "history",
+        "engineering"
+      ],
+      "textFr": "En quelle année le pont de Québec a-t-il subi son deuxième effondrement mortel ?",
+      "correctFr": "1916",
+      "incorrectFr": [
+        "1912",
+        "1919",
+        "1921"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which river merges with the St. Lawrence at Cap-Rouge in western Québec City?",
+      "correct": "Cap-Rouge River",
+      "incorrect": [
+        "Chaudière River",
+        "Saint-Charles River",
+        "Montmorency River"
+      ],
+      "tags": [
+        "quebec-city",
+        "cap-rouge",
+        "rivers",
+        "geography"
+      ],
+      "textFr": "Quelle rivière se jette dans le Saint-Laurent à Cap-Rouge à l’ouest de Québec ?",
+      "correctFr": "Rivière Cap-Rouge",
+      "incorrectFr": [
+        "Rivière Chaudière",
+        "Rivière Saint-Charles",
+        "Rivière Montmorency"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which early French settlement existed briefly at Cap-Rouge in 1541–1543 under Jacques Cartier?",
+      "correct": "Charlesbourg-Royal",
+      "incorrect": [
+        "Port-Royal",
+        "Tadoussac",
+        "Sainte-Croix"
+      ],
+      "tags": [
+        "quebec-city",
+        "cap-rouge",
+        "history",
+        "jacques-cartier",
+        "new-france"
+      ],
+      "textFr": "Quel établissement français éphémère a existé à Cap-Rouge entre 1541 et 1543 sous Jacques Cartier ?",
+      "correctFr": "Charlesbourg-Royal",
+      "incorrectFr": [
+        "Port-Royal",
+        "Tadoussac",
+        "Sainte Croix"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which French nobleman accompanied Jacques Cartier to Charlesbourg-Royal in 1542?",
+      "correct": "Jean-François de La Rocque de Roberval",
+      "incorrect": [
+        "Samuel de Champlain",
+        "Paul Chomedey de Maisonneuve",
+        "Marquis de Tracy"
+      ],
+      "tags": [
+        "quebec-city",
+        "history",
+        "jacques-cartier",
+        "new-france"
+      ],
+      "textFr": "Quel noble français a accompagné Jacques Cartier à Charlesbourg-Royal en 1542 ?",
+      "correctFr": "Jean-François de La Rocque de Roberval",
+      "incorrectFr": [
+        "Samuel de Champlain",
+        "Paul Chomedey de Maisonneuve",
+        "Marquis de Tracy"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "boolean",
+      "text": "The original 1907 Québec Bridge collapse happened during construction of the south anchor arm.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "quebec-city",
+        "bridges",
+        "history",
+        "engineering"
+      ],
+      "textFr": "Vrai ou faux : L’effondrement de 1907 du pont de Québec s’est produit durant la construction de la travée sud.",
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "boolean",
+      "text": "The Château Frontenac has served as the official residence of the Premier of Québec.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "quebec-city",
+        "chateau-frontenac",
+        "politics"
+      ],
+      "textFr": "Vrai ou faux : Le Château Frontenac a servi de résidence officielle au premier ministre du Québec.",
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "boolean",
+      "text": "Hôtel-Dieu de Québec was founded in 1639 by the Augustinian nuns.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "quebec-city",
+        "history",
+        "medicine",
+        "new-france"
+      ],
+      "textFr": "Vrai ou faux : L’Hôtel-Dieu de Québec a été fondé en 1639 par les religieuses Augustines.",
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "boolean",
+      "text": "The 1763 Treaty of Paris ceded New France to Great Britain.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "quebec-city",
+        "quebec",
+        "history",
+        "treaties"
+      ],
+      "textFr": "Vrai ou faux : Le traité de Paris de 1763 a cédé la Nouvelle-France à la Grande-Bretagne.",
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "geo",
+      "text": "Pin the Morrin Centre in Old Québec.",
+      "textFr": "Placez le Morrin Centre dans le Vieux-Québec.",
+      "geo": {
+        "lat": 46.8124,
+        "lng": -71.2105
+      },
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "libraries",
+        "map"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "geo",
+      "text": "Pin La Citadelle de Québec.",
+      "textFr": "Placez la Citadelle de Québec.",
+      "geo": {
+        "lat": 46.8077,
+        "lng": -71.2067
+      },
+      "tags": [
+        "quebec-city",
+        "old-quebec",
+        "citadelle",
+        "map"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multi_select",
+      "text": "Trick question! Which statements are TRUE about the Québec Bridge (shown during its 1907 collapse)? Select all that apply.",
+      "textFr": "Question piège ! Quelles affirmations sont VRAIES à propos du pont de Québec (illustré lors de son effondrement de 1907) ? Cochez toutes les bonnes réponses.",
+      "options": [
+        "It collapsed in 1907 (75 workers killed)",
+        "It collapsed a second time in 1916 (13 workers killed)",
+        "It was replaced by the Pierre Laporte Bridge after collapsing",
+        "It is a suspension bridge"
+      ],
+      "correctIndices": [
+        0,
+        1
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Quebec_Bridge_Collapse_of_1907.jpg?width=900",
+      "tags": [
+        "picture",
+        "quebec-city",
+        "bridges",
+        "history",
+        "multi-select"
+      ],
+      "optionsFr": [
+        "Il s'effondre en 1907 (75 ouvriers tués)",
+        "Il s'effondre une seconde fois en 1916 (13 ouvriers tués)",
+        "Il a été remplacé par le pont Pierre Laporte après son effondrement",
+        "C'est un pont suspendu"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which of these Québec bridges collapsed twice during construction (in 1907 and 1916, killing 88 workers)? Shown here: the actual 1907 collapse.",
+      "textFr": "Lequel de ces ponts du Québec s’est effondré deux fois pendant sa construction (en 1907 et 1916, faisant 88 morts) ? Illustré ici : le véritable effondrement de 1907.",
+      "correct": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Pont_de_Qu%C3%A9bec_2026.jpg/960px-Pont_de_Qu%C3%A9bec_2026.jpg",
+      "incorrect": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/LaPorte_de_Quebec_%285802230245%29.jpg/960px-LaPorte_de_Quebec_%285802230245%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Jacques_Cartier_Bridge_2023b.jpg/960px-Jacques_Cartier_Bridge_2023b.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Pont_Champlain_-_2010-10.jpg/960px-Pont_Champlain_-_2010-10.jpg"
+      ],
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Quebec_Bridge_Collapse_of_1907.jpg?width=900",
+      "tags": [
+        "picture",
+        "quebec-city",
+        "bridges",
+        "history"
+      ],
+      "correctFr": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Pont_de_Qu%C3%A9bec_2026.jpg/960px-Pont_de_Qu%C3%A9bec_2026.jpg",
+      "incorrectFr": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/LaPorte_de_Quebec_%285802230245%29.jpg/960px-LaPorte_de_Quebec_%285802230245%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Jacques_Cartier_Bridge_2023b.jpg/960px-Jacques_Cartier_Bridge_2023b.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Pont_Champlain_-_2010-10.jpg/960px-Pont_Champlain_-_2010-10.jpg"
+      ]
+    }
+  ]
+}

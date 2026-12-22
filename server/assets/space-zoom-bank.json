@@ -1,0 +1,487 @@
+{
+  "source": "Quizz Space Zoom City Pack",
+  "sourceUrl": "https://www.openstreetmap.org",
+  "license": "ODbL / Public Domain",
+  "licenseUrl": "https://opendatacommons.org/licenses/odbl/",
+  "questions": [
+    {
+      "category": "Space Zoom",
+      "difficulty": "easy",
+      "type": "space_zoom",
+      "text": "Which city is this zooming in from space?",
+      "textFr": "Quelle ville voit-on en zoomant depuis l'espace ?",
+      "correct": "Paris",
+      "incorrect": [
+        "London",
+        "Brussels",
+        "Lyon"
+      ],
+      "geo": {
+        "lat": 48.8566,
+        "lng": 2.3522
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "space-zoom",
+        "cities",
+        "europe",
+        "france"
+      ],
+      "correctFr": "Paris",
+      "incorrectFr": [
+        "Londres",
+        "Bruxelles",
+        "Lyon"
+      ]
+    },
+    {
+      "category": "Space Zoom",
+      "difficulty": "easy",
+      "type": "space_zoom",
+      "text": "Which city is this zooming in from space?",
+      "textFr": "Quelle ville voit-on en zoomant depuis l'espace ?",
+      "correct": "Montréal",
+      "incorrect": [
+        "Toronto",
+        "Québec City",
+        "Ottawa"
+      ],
+      "geo": {
+        "lat": 45.5017,
+        "lng": -73.5673
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "space-zoom",
+        "cities",
+        "canada",
+        "quebec"
+      ],
+      "correctFr": "Montréal",
+      "incorrectFr": [
+        "Toronto",
+        "Québec",
+        "Ottawa"
+      ]
+    },
+    {
+      "category": "Space Zoom",
+      "difficulty": "easy",
+      "type": "space_zoom",
+      "text": "Which city is this zooming in from space?",
+      "textFr": "Quelle ville voit-on en zoomant depuis l'espace ?",
+      "correct": "New York City",
+      "incorrect": [
+        "Boston",
+        "Chicago",
+        "Miami"
+      ],
+      "geo": {
+        "lat": 40.7128,
+        "lng": -74.006
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "space-zoom",
+        "cities",
+        "usa",
+        "north-america"
+      ],
+      "correctFr": "New York",
+      "incorrectFr": [
+        "Boston",
+        "Chicago",
+        "Miami"
+      ]
+    },
+    {
+      "category": "Space Zoom",
+      "difficulty": "easy",
+      "type": "space_zoom",
+      "text": "Which city is this zooming in from space?",
+      "textFr": "Quelle ville voit-on en zoomant depuis l'espace ?",
+      "correct": "Venice",
+      "incorrect": [
+        "Florence",
+        "Naples",
+        "Marseille"
+      ],
+      "geo": {
+        "lat": 45.4408,
+        "lng": 12.3155
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "space-zoom",
+        "cities",
+        "europe",
+        "italy"
+      ],
+      "correctFr": "Venise",
+      "incorrectFr": [
+        "Florence",
+        "Naples",
+        "Marseille"
+      ]
+    },
+    {
+      "category": "Space Zoom",
+      "difficulty": "easy",
+      "type": "space_zoom",
+      "text": "Which city is this zooming in from space?",
+      "textFr": "Quelle ville voit-on en zoomant depuis l'espace ?",
+      "correct": "Tokyo",
+      "incorrect": [
+        "Osaka",
+        "Seoul",
+        "Shanghai"
+      ],
+      "geo": {
+        "lat": 35.6762,
+        "lng": 139.6503
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "space-zoom",
+        "cities",
+        "asia",
+        "japan"
+      ],
+      "correctFr": "Tokyo",
+      "incorrectFr": [
+        "Ōsaka",
+        "Séoul",
+        "Shanghai"
+      ]
+    },
+    {
+      "category": "Space Zoom",
+      "difficulty": "easy",
+      "type": "space_zoom",
+      "text": "Which city is this zooming in from space?",
+      "textFr": "Quelle ville voit-on en zoomant depuis l'espace ?",
+      "correct": "London",
+      "incorrect": [
+        "Dublin",
+        "Amsterdam",
+        "Manchester"
+      ],
+      "geo": {
+        "lat": 51.5072,
+        "lng": -0.1276
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "space-zoom",
+        "cities",
+        "europe",
+        "uk"
+      ],
+      "correctFr": "Londres",
+      "incorrectFr": [
+        "Dublin",
+        "Amsterdam",
+        "Manchester"
+      ]
+    },
+    {
+      "category": "Space Zoom",
+      "difficulty": "medium",
+      "type": "space_zoom",
+      "text": "Which city is this zooming in from space?",
+      "textFr": "Quelle ville voit-on en zoomant depuis l'espace ?",
+      "correct": "San Francisco",
+      "incorrect": [
+        "Los Angeles",
+        "Seattle",
+        "Vancouver"
+      ],
+      "geo": {
+        "lat": 37.7749,
+        "lng": -122.4194
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "space-zoom",
+        "cities",
+        "usa",
+        "north-america"
+      ],
+      "correctFr": "San Francisco",
+      "incorrectFr": [
+        "Los Angeles",
+        "Seattle",
+        "Vancouver"
+      ]
+    },
+    {
+      "category": "Space Zoom",
+      "difficulty": "medium",
+      "type": "space_zoom",
+      "text": "Which city is this zooming in from space?",
+      "textFr": "Quelle ville voit-on en zoomant depuis l'espace ?",
+      "correct": "Sydney",
+      "incorrect": [
+        "Melbourne",
+        "Auckland",
+        "Brisbane"
+      ],
+      "geo": {
+        "lat": -33.8688,
+        "lng": 151.2093
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "space-zoom",
+        "cities",
+        "oceania",
+        "australia"
+      ],
+      "correctFr": "Sidney",
+      "incorrectFr": [
+        "Melbourne",
+        "Auckland",
+        "Brisbane"
+      ]
+    },
+    {
+      "category": "Space Zoom",
+      "difficulty": "medium",
+      "type": "space_zoom",
+      "text": "Which city is this zooming in from space?",
+      "textFr": "Quelle ville voit-on en zoomant depuis l'espace ?",
+      "correct": "Dubai",
+      "incorrect": [
+        "Doha",
+        "Abu Dhabi",
+        "Muscat"
+      ],
+      "geo": {
+        "lat": 25.2048,
+        "lng": 55.2708
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "space-zoom",
+        "cities",
+        "middle-east"
+      ],
+      "correctFr": "Dubaï",
+      "incorrectFr": [
+        "Doha",
+        "Abou Dhabi",
+        "Mascate"
+      ]
+    },
+    {
+      "category": "Space Zoom",
+      "difficulty": "medium",
+      "type": "space_zoom",
+      "text": "Which city is this zooming in from space?",
+      "textFr": "Quelle ville voit-on en zoomant depuis l'espace ?",
+      "correct": "Rio de Janeiro",
+      "incorrect": [
+        "São Paulo",
+        "Lisbon",
+        "Buenos Aires"
+      ],
+      "geo": {
+        "lat": -22.9068,
+        "lng": -43.1729
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "space-zoom",
+        "cities",
+        "south-america",
+        "brazil"
+      ],
+      "correctFr": "Rio de Janeiro",
+      "incorrectFr": [
+        "São Paulo",
+        "Lisbonne",
+        "Buenos Aires"
+      ]
+    },
+    {
+      "category": "Space Zoom",
+      "difficulty": "medium",
+      "type": "space_zoom",
+      "text": "Which city is this zooming in from space?",
+      "textFr": "Quelle ville voit-on en zoomant depuis l'espace ?",
+      "correct": "Cairo",
+      "incorrect": [
+        "Alexandria",
+        "Casablanca",
+        "Baghdad"
+      ],
+      "geo": {
+        "lat": 30.0444,
+        "lng": 31.2357
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "space-zoom",
+        "cities",
+        "africa",
+        "egypt"
+      ],
+      "correctFr": "Le Caire",
+      "incorrectFr": [
+        "Alexandrie",
+        "Casablanca",
+        "Bagdad"
+      ]
+    },
+    {
+      "category": "Space Zoom",
+      "difficulty": "medium",
+      "type": "space_zoom",
+      "text": "Which city is this zooming in from space?",
+      "textFr": "Quelle ville voit-on en zoomant depuis l'espace ?",
+      "correct": "Barcelona",
+      "incorrect": [
+        "Madrid",
+        "Valencia",
+        "Nice"
+      ],
+      "geo": {
+        "lat": 41.3874,
+        "lng": 2.1686
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "space-zoom",
+        "cities",
+        "europe",
+        "spain"
+      ],
+      "correctFr": "Barcelone",
+      "incorrectFr": [
+        "Madrid",
+        "Valence",
+        "Agréable"
+      ]
+    },
+    {
+      "category": "Space Zoom",
+      "difficulty": "hard",
+      "type": "space_zoom",
+      "text": "Which city is this zooming in from space?",
+      "textFr": "Quelle ville voit-on en zoomant depuis l'espace ?",
+      "correct": "Amsterdam",
+      "incorrect": [
+        "Copenhagen",
+        "Rotterdam",
+        "Hamburg"
+      ],
+      "geo": {
+        "lat": 52.3676,
+        "lng": 4.9041
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "space-zoom",
+        "cities",
+        "europe",
+        "netherlands"
+      ],
+      "correctFr": "Amsterdam",
+      "incorrectFr": [
+        "Copenhague",
+        "Rotterdam",
+        "Hambourg"
+      ]
+    },
+    {
+      "category": "Space Zoom",
+      "difficulty": "hard",
+      "type": "space_zoom",
+      "text": "Which city is this zooming in from space?",
+      "textFr": "Quelle ville voit-on en zoomant depuis l'espace ?",
+      "correct": "Istanbul",
+      "incorrect": [
+        "Athens",
+        "Beirut",
+        "Thessaloniki"
+      ],
+      "geo": {
+        "lat": 41.0082,
+        "lng": 28.9784
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "space-zoom",
+        "cities",
+        "europe",
+        "asia",
+        "turkey"
+      ],
+      "correctFr": "Istanbul",
+      "incorrectFr": [
+        "Athènes",
+        "Beyrouth",
+        "Thessalonique"
+      ]
+    },
+    {
+      "category": "Space Zoom",
+      "difficulty": "hard",
+      "type": "space_zoom",
+      "text": "Which city is this zooming in from space?",
+      "textFr": "Quelle ville voit-on en zoomant depuis l'espace ?",
+      "correct": "Singapore",
+      "incorrect": [
+        "Hong Kong",
+        "Kuala Lumpur",
+        "Bangkok"
+      ],
+      "geo": {
+        "lat": 1.3521,
+        "lng": 103.8198
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "space-zoom",
+        "cities",
+        "asia"
+      ],
+      "correctFr": "Singapour",
+      "incorrectFr": [
+        "Hong Kong",
+        "Kuala Lumpur",
+        "Bangkok"
+      ]
+    },
+    {
+      "category": "Space Zoom",
+      "difficulty": "hard",
+      "type": "space_zoom",
+      "text": "Which city is this zooming in from space?",
+      "textFr": "Quelle ville voit-on en zoomant depuis l'espace ?",
+      "correct": "Rome",
+      "incorrect": [
+        "Milan",
+        "Madrid",
+        "Athens"
+      ],
+      "geo": {
+        "lat": 41.9028,
+        "lng": 12.4964
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "space-zoom",
+        "cities",
+        "europe",
+        "italy"
+      ],
+      "correctFr": "Rome",
+      "incorrectFr": [
+        "Milan",
+        "Madrid",
+        "Athènes"
+      ]
+    }
+  ]
+}

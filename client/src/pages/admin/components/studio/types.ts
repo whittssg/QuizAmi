@@ -17,6 +17,7 @@ export const TYPE_SHORT: Record<QuestionType, string> = {
   fill_blank: 'Blank',
   ordering: 'Order',
   geo: 'Map',
+  space_zoom: 'Space',
   matching: 'Match',
   poll: 'Poll',
   title_slide: 'Title',

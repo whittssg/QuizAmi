@@ -1,4 +1,4 @@
-import { ArrowLeft, ArrowRight, Check, Eye, SkipForward, X } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Check, Eye, SkipForward, Sparkles, X } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { QuestionReveal } from '@/components/game/QuestionReveal';
 import { SlideDisplay } from '@/components/game/SlideDisplay';
@@ -52,6 +52,7 @@ export function QuizPreviewModal({ title, questions, onClose }: Props) {
   const [closestSubmitted, setClosestSubmitted] = useState(false);
   const [fillAnswers, setFillAnswers] = useState<string[]>([]);
   const [chosenPoint, setChosenPoint] = useState<{ lat: number; lng: number } | null>(null);
+  const [chosenOrder, setChosenOrder] = useState<string[] | null>(null);
 
   const timer = useCountdown(0);
   // Guards the auto-reveal: only fire once the timer has actually ticked above 0
@@ -74,6 +75,7 @@ export function QuizPreviewModal({ title, questions, onClose }: Props) {
     setClosestSubmitted(false);
     setFillAnswers([]);
     setChosenPoint(null);
+    setChosenOrder(null);
     if (type === 'closest_to') {
       const min = q.rangeMin ?? 0;
       const max = q.rangeMax ?? 100;
@@ -101,6 +103,11 @@ export function QuizPreviewModal({ title, questions, onClose }: Props) {
       options: q.options ?? [],
       timeSec: q.timeSec ?? 20,
       imageUrl: q.imageUrl,
+      imageReveal: q.imageReveal,
+      imageRevealSec: q.imageRevealSec,
+      imageRevealTiles: q.imageRevealTiles,
+      imageRevealIntensity: q.imageRevealIntensity,
+      soundEffect: q.soundEffect,
       explanation: q.explanation,
       questionType: type,
       correctAnswer: q.correctAnswer,
@@ -108,6 +115,8 @@ export function QuizPreviewModal({ title, questions, onClose }: Props) {
       rangeMax: q.rangeMax,
       mediaUrl: q.mediaUrl,
       mediaType: q.mediaType,
+      geo: q.geo ?? undefined,
+      spaceZoomMode: q.spaceZoomMode,
       blankCount: q.blanks?.length ?? countBlanks(q.text),
       // Shuffle so the preview matches what a player actually sees — the real
       // game never sends the right column in options order (see seededPerm
@@ -134,6 +143,7 @@ export function QuizPreviewModal({ title, questions, onClose }: Props) {
     switch (type) {
       case 'multiple_choice':
       case 'true_false':
+      case 'space_zoom':
         return selectedIndex === q.correctIndex;
       case 'multi_select': {
         const want = [...(q.correctIndices ?? [])].sort().join(',');
@@ -149,6 +159,9 @@ export function QuizPreviewModal({ title, questions, onClose }: Props) {
           accepted.some((a) => norm(a) === norm(fillAnswers[i] ?? '')),
         );
       }
+      case 'ordering':
+        if (!chosenOrder || chosenOrder.length === 0) return null;
+        return (q.options ?? []).every((item, i) => chosenOrder[i] === item);
       default:
         return null;
     }
@@ -248,7 +261,7 @@ export function QuizPreviewModal({ title, questions, onClose }: Props) {
         )}
       </div>
 
-      <div className="pb-32 sm:pb-28">
+      <div className="preview-stage pb-24 sm:pb-24">
         {isSlide ? (
           <PageVCenter>
             <SlideDisplay
@@ -287,7 +300,10 @@ export function QuizPreviewModal({ title, questions, onClose }: Props) {
               setFillAnswers(a);
               reveal();
             }}
-            onOrderSubmit={() => reveal()}
+            onOrderSubmit={(ord) => {
+              setChosenOrder(ord.map((idx) => (q.options ?? [])[idx] ?? ''));
+              reveal();
+            }}
             onGeoSubmit={(lat, lng) => {
               setChosenPoint({ lat, lng });
               reveal();
@@ -295,42 +311,88 @@ export function QuizPreviewModal({ title, questions, onClose }: Props) {
             onMatchingSubmit={() => reveal()}
           />
         ) : (
-          <PageVCenter>
-            <div className="mx-auto w-full max-w-[700px]">
-              {payload.mediaType ? (
-                <QuestionMedia url={payload.mediaUrl} kind={payload.mediaType} className="mb-3" />
-              ) : (
-                showImage && <QuestionImage src={q.imageUrl} className="question-image mb-3" />
-              )}
-              <div className="question-text mb-4 text-center">
-                <QuestionText text={q.text} />
-              </div>
-              {v !== null && (
-                <div
-                  className={`mb-4 rounded-lg px-4 py-2 text-center font-semibold ${
-                    v ? 'bg-ok/15 text-ok' : 'bg-bad/15 text-bad'
-                  }`}
-                >
-                  {v ? (
-                    <span className="inline-flex items-center justify-center gap-1.5">
-                      <Check className="size-4" /> Correct
-                    </span>
-                  ) : (
-                    <span className="inline-flex items-center justify-center gap-1.5">
-                      <X className="size-4" /> Incorrect
-                    </span>
-                  )}
-                </div>
-              )}
-              <QuestionReveal
-                results={results}
-                myChosenIndex={selectedIndex}
-                myChosenIndices={selectedIndices}
-                myChosenPoint={chosenPoint}
-                animate
+          <div className="relative flex min-h-dvh flex-1 flex-col items-center justify-center px-4 py-16 sm:px-6">
+            <div aria-hidden className="pointer-events-none fixed inset-0 overflow-hidden">
+              <div
+                className="absolute -top-28 left-1/2 size-[460px] -translate-x-1/2 rounded-full blur-3xl"
+                style={{
+                  background: 'color-mix(in srgb, var(--accent) 20%, transparent)',
+                }}
               />
             </div>
-          </PageVCenter>
+
+            <div className="relative z-10 w-full max-w-[760px] overflow-hidden rounded-[32px] border border-border/60 bg-[var(--surface2)]/95 shadow-[0_28px_70px_-20px_rgba(15,23,42,0.22)] backdrop-blur-xl">
+              {/* Theme-native celebratory hero header band */}
+              <div
+                className="relative overflow-hidden px-6 py-5 text-center sm:px-8 sm:py-6"
+                style={{
+                  background: 'linear-gradient(135deg, var(--accent) 0%, var(--accent2) 100%)',
+                  color: 'var(--primary-foreground)',
+                }}
+              >
+                <div
+                  aria-hidden
+                  className="pointer-events-none absolute -top-12 -right-12 size-44 rounded-full bg-white/15 blur-2xl"
+                />
+                <div
+                  aria-hidden
+                  className="pointer-events-none absolute -bottom-14 -left-10 size-40 rounded-full bg-black/15 blur-2xl"
+                />
+                <div className="relative z-10">
+                  <div className="mb-2.5 flex justify-center">
+                    <span
+                      className="inline-flex items-center gap-1.5 rounded-full bg-[var(--surface2)] px-4 py-1 text-xs font-extrabold shadow-sm"
+                      style={{
+                        color:
+                          v === true
+                            ? 'var(--success)'
+                            : v === false
+                              ? 'var(--warn)'
+                              : 'var(--accent)',
+                      }}
+                    >
+                      {v === true ? (
+                        <>
+                          <Check className="size-3.5 stroke-[3]" /> Nailed it!
+                        </>
+                      ) : v === false ? (
+                        <>
+                          <Sparkles className="size-3.5" /> Nice try!
+                        </>
+                      ) : (
+                        <>
+                          <Sparkles className="size-3.5" /> Answer Reveal
+                        </>
+                      )}
+                    </span>
+                  </div>
+                  <div className="text-xl leading-snug font-extrabold tracking-tight sm:text-2xl">
+                    <QuestionText text={q.text} />
+                  </div>
+                </div>
+              </div>
+
+              <div className="p-5 sm:p-7">
+                {payload.mediaType ? (
+                  <QuestionMedia url={payload.mediaUrl} kind={payload.mediaType} className="mb-5" />
+                ) : (
+                  showImage &&
+                  type !== 'space_zoom' && (
+                    <QuestionImage src={q.imageUrl} className="question-image mb-5 rounded-2xl" />
+                  )
+                )}
+
+                <QuestionReveal
+                  results={results}
+                  myChosenIndex={selectedIndex}
+                  myChosenIndices={selectedIndices}
+                  myChosenPoint={chosenPoint}
+                  myChosenOrder={chosenOrder}
+                  animate
+                />
+              </div>
+            </div>
+          </div>
         )}
       </div>
     </div>

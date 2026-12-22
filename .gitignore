@@ -16,3 +16,5 @@ docs
 
 # Runtime data (config with secrets, sqlite db)
 data/
+quizami-reddit-reel.mp4
+package-lock.json

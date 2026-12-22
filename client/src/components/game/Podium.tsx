@@ -45,8 +45,14 @@ export function Podium({
   useEffect(() => {
     if (!sequenced) return;
     const at = (ms: number, fn: () => void) => timers.current.push(setTimeout(fn, ms));
-    at(800, () => setStage(1));
-    at(2000, () => setStage(2));
+    at(800, () => {
+      sound.play('podiumStep');
+      setStage(1);
+    });
+    at(2000, () => {
+      sound.play('podiumStep');
+      setStage(2);
+    });
     at(2600, () => {
       setStage(3);
       sound.play('drumroll');

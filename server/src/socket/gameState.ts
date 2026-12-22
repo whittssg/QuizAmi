@@ -1,4 +1,18 @@
-import type { DbPlayer, DbQuestion, DbSession, GameSettings, LeaderboardEntry } from '../types';
+import type {
+  DbPlayer,
+  DbQuestion,
+  DbSession,
+  GameSettings,
+  LeaderboardEntry,
+  TeamScoreEntry,
+} from '../types';
+
+export const TEAM_DEFS = [
+  { name: 'Red', color: '#e21b3c' },
+  { name: 'Blue', color: '#1368ce' },
+  { name: 'Green', color: '#26890c' },
+  { name: 'Gold', color: '#d89e00' },
+] as const;
 import type { TranslationsByLocale } from './localization';
 
 type SessionSeed = Pick<
@@ -43,6 +57,13 @@ export function createActiveSession(
     gameSettings: defaultGameSettings(),
     playerJokersUsed: new Map(),
     playerFiftyFiftyIndices: new Map(),
+    teamCount: 0,
+    playerTeams: new Map(),
+    paused: false,
+    pausedRemainingMs: null,
+    prevRanks: new Map(),
+    bestStreaks: new Map(),
+    answerTimesMs: new Map(),
     // Per-game seed so answer options shuffle differently each game, but stay
     // stable within the game. Derived from the session id (not Math.random())
     // so a cold rebuild after a server restart recomputes the SAME permutation —
@@ -95,6 +116,18 @@ export interface ActiveSession {
   playerJokersUsed: Map<number, { pass: boolean; fiftyFifty: boolean }>;
   // Per-player 50/50 eliminated indices for the current question (reset per question)
   playerFiftyFiftyIndices: Map<number, number[]>;
+  // Optional team mode: 0 = solo, 2-4 = split into teams
+  teamCount: number;
+  playerTeams: Map<number, number>;
+  // Host pause/resume state for the live question timer
+  paused: boolean;
+  pausedRemainingMs: number | null;
+  // Previous round rank per player (for "Biggest climb" callout)
+  prevRanks: Map<number, number>;
+  // Best consecutive correct streak per player (for final podium awards)
+  bestStreaks: Map<number, number>;
+  // `${questionId}:${playerId}` → answer time in ms (for Fastest & Speed Demon)
+  answerTimesMs: Map<string, number>;
   // Random seed mixed into the per-question answer-option shuffle (see shuffle.ts)
   answerSeed: number;
 }
@@ -164,6 +197,7 @@ export function getOrCreateAnsweredSet(state: ActiveSession, questionId: number)
 export function buildLeaderboard(
   players: DbPlayer[],
   playerAvatars?: Map<number, string>,
+  playerTeams?: Map<number, number>,
 ): Array<LeaderboardEntry & { avatar: string | undefined }> {
   return players.map((p, i) => ({
     rank: i + 1,
@@ -171,5 +205,28 @@ export function buildLeaderboard(
     username: p.username,
     totalScore: p.total_score,
     avatar: playerAvatars?.get(p.id),
+    teamIndex: playerTeams?.get(p.id) ?? p.team_index ?? null,
   }));
+}
+
+/** Aggregate players into ranked team totals when team mode is enabled. */
+export function buildTeamLeaderboard(
+  state: ActiveSession,
+  players: DbPlayer[],
+): TeamScoreEntry[] | undefined {
+  if (!state.teamCount || state.teamCount < 2) return undefined;
+  const buckets: TeamScoreEntry[] = Array.from({ length: state.teamCount }, (_, idx) => ({
+    teamIndex: idx,
+    name: TEAM_DEFS[idx]?.name ?? `Team ${idx + 1}`,
+    color: TEAM_DEFS[idx]?.color ?? '#6366f1',
+    totalScore: 0,
+    memberCount: 0,
+  }));
+  for (const p of players) {
+    const ti = state.playerTeams.get(p.id) ?? p.team_index;
+    if (ti === null || ti === undefined || ti < 0 || ti >= buckets.length) continue;
+    buckets[ti].totalScore += p.total_score;
+    buckets[ti].memberCount += 1;
+  }
+  return buckets.sort((a, b) => b.totalScore - a.totalScore || a.teamIndex - b.teamIndex);
 }

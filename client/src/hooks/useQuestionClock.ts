@@ -50,7 +50,35 @@ export function useQuestionClock() {
     [clearSwitch, readTimer, answerTimer],
   );
 
+  const pause = useCallback(
+    (remainingSec: number) => {
+      clearSwitch();
+      readTimer.stop();
+      answerTimer.reset(remainingSec);
+      setReading(false);
+    },
+    [clearSwitch, readTimer, answerTimer],
+  );
+
+  const resume = useCallback(
+    (remainingSec: number) => {
+      clearSwitch();
+      readTimer.reset(0);
+      setReading(false);
+      answerTimer.start(remainingSec);
+    },
+    [clearSwitch, readTimer, answerTimer],
+  );
+
   useEffect(() => clearSwitch, [clearSwitch]);
 
-  return { seconds: answerTimer.seconds, reading, readLeft: readTimer.seconds, begin, stop };
+  return {
+    seconds: answerTimer.seconds,
+    reading,
+    readLeft: readTimer.seconds,
+    begin,
+    stop,
+    pause,
+    resume,
+  };
 }

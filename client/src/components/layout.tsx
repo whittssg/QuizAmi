@@ -15,7 +15,7 @@ export function PageCenter({ children, className }: { children: ReactNode; class
   return (
     <div
       className={cn(
-        'flex min-h-screen flex-1 flex-col items-center justify-center p-4 sm:p-6',
+        'flex min-h-dvh flex-1 flex-col items-center justify-center p-4 sm:p-6',
         className,
       )}
     >
@@ -28,7 +28,7 @@ export function PageVCenter({ children, className }: { children: ReactNode; clas
   return (
     <div
       className={cn(
-        'flex min-h-screen flex-1 flex-col items-center justify-center px-4 py-8',
+        'flex min-h-dvh flex-1 flex-col items-center justify-center px-4 py-8',
         className,
       )}
     >
@@ -39,7 +39,7 @@ export function PageVCenter({ children, className }: { children: ReactNode; clas
 
 export function MainContent({ children, className }: { children: ReactNode; className?: string }) {
   return (
-    <div className={cn('mx-auto w-full max-w-6xl flex-1 px-4 py-5 sm:p-6', className)}>
+    <div className={cn('w-full flex-1 px-4 py-6 sm:px-8', className)}>
       {children}
     </div>
   );

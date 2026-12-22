@@ -1,0 +1,2438 @@
+{
+  "source": "Quizz Classic Video Games Pack (EN/FR)",
+  "sourceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "questions": [
+    {
+      "category": "Classic Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which arcade game features a yellow circle eating pellets in a maze?",
+      "textFr": "Quel jeu d’arcade met en scène un rond jaune qui mange des pastilles dans un labyrinthe ?",
+      "correct": "Pac-Man",
+      "incorrect": [
+        "Dig Dug",
+        "Q*bert",
+        "Galaga"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "arcade"
+      ],
+      "correctFr": "Pac-Man",
+      "incorrectFr": [
+        "Creuser Creusé",
+        "Q*bert",
+        "Galaga"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the name of the plumber hero in Nintendo’s flagship platformer?",
+      "textFr": "Comment s’appelle le héros plombier de la série phare de Nintendo ?",
+      "correct": "Mario",
+      "incorrect": [
+        "Link",
+        "Sonic",
+        "Crash"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "nintendo"
+      ],
+      "correctFr": "Mario",
+      "incorrectFr": [
+        "Lien",
+        "Sonique",
+        "Accident"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Who is the main playable hero in The Legend of Zelda series?",
+      "textFr": "Quel est le héros principal jouable dans la série The Legend of Zelda ?",
+      "correct": "Link",
+      "incorrect": [
+        "Zelda",
+        "Ganon",
+        "Navi"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "zelda",
+        "nintendo"
+      ],
+      "correctFr": "Lien",
+      "incorrectFr": [
+        "Zelda",
+        "Ganon",
+        "Navi"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which company created Sonic the Hedgehog as its mascot?",
+      "textFr": "Quelle entreprise a créé Sonic le hérisson comme mascotte ?",
+      "correct": "Sega",
+      "incorrect": [
+        "Nintendo",
+        "Atari",
+        "Capcom"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "sega"
+      ],
+      "correctFr": "Séga",
+      "incorrectFr": [
+        "Nintendo",
+        "Atari",
+        "Capcom"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "In Tetris, how many squares make up each falling Tetromino?",
+      "textFr": "Dans Tetris, combien de carrés composent chaque pièce (tétromino) ?",
+      "correct": "4",
+      "incorrect": [
+        "3",
+        "5",
+        "6"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "puzzle"
+      ],
+      "correctFr": "4",
+      "incorrectFr": [
+        "3",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which giant ape kidnapped Pauline in the 1981 arcade classic?",
+      "textFr": "Quel gorille géant a kidnappé Pauline dans le classique d’arcade de 1981 ?",
+      "correct": "Donkey Kong",
+      "incorrect": [
+        "King Kong",
+        "Diddy Kong",
+        "Rampage"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "arcade",
+        "nintendo"
+      ],
+      "correctFr": "Âne Kong",
+      "incorrectFr": [
+        "Roi Kong",
+        "Diddy Kong",
+        "Déchaînement"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which early Atari arcade game simulated table tennis?",
+      "textFr": "Quel célèbre jeu d’arcade Atari simulait le tennis de table ?",
+      "correct": "Pong",
+      "incorrect": [
+        "Breakout",
+        "Asteroids",
+        "Missile Command"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "atari",
+        "arcade"
+      ],
+      "correctFr": "Pong",
+      "incorrectFr": [
+        "Évasion",
+        "Astéroïdes",
+        "Commandement des missiles"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "In Street Fighter II, what is Ryu’s signature energy fireball called?",
+      "textFr": "Dans Street Fighter II, comment s’appelle la boule d’énergie signature de Ryu ?",
+      "correct": "Hadouken",
+      "incorrect": [
+        "Shoryuken",
+        "Sonic Boom",
+        "Yoga Fire"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "fighting",
+        "capcom"
+      ],
+      "correctFr": "Hadouken",
+      "incorrectFr": [
+        "Shoryuken",
+        "Boum sonique",
+        "Feu de yoga"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the name of the green dinosaur companion who first appeared in Super Mario World?",
+      "textFr": "Comment s’appelle le dinosaure vert apparu pour la première fois dans Super Mario World ?",
+      "correct": "Yoshi",
+      "incorrect": [
+        "Bowser",
+        "Toad",
+        "Koopa"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "nintendo",
+        "mario"
+      ],
+      "correctFr": "Yoshi",
+      "incorrectFr": [
+        "Bowser",
+        "Crapaud",
+        "Koopa"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which classic FPS game introduced the BFG 9000 weapon?",
+      "textFr": "Quel jeu de tir classique à la première personne a introduit l’arme BFG 9000 ?",
+      "correct": "Doom",
+      "incorrect": [
+        "Quake",
+        "Duke Nukem 3D",
+        "Half-Life"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "fps",
+        "pc"
+      ],
+      "correctFr": "Destin",
+      "incorrectFr": [
+        "Tremblement de terre",
+        "Duc Nukem 3D",
+        "Demi-vie"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which handheld Nintendo console launched in 1989 with Tetris bundled in?",
+      "textFr": "Quelle console portable Nintendo est sortie en 1989 avec Tetris inclus ?",
+      "correct": "Game Boy",
+      "incorrect": [
+        "Game Gear",
+        "Game Boy Advance",
+        "Atari Lynx"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "consoles",
+        "nintendo"
+      ],
+      "correctFr": "Gameboy",
+      "incorrectFr": [
+        "Équipement de jeu",
+        "Game Boy Avance",
+        "Atari Lynx"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Who created Tetris in 1984?",
+      "textFr": "Qui a créé Tetris en 1984 ?",
+      "correct": "Alexey Pajitnov",
+      "incorrect": [
+        "Shigeru Miyamoto",
+        "Toru Iwatani",
+        "Hironobu Sakaguchi"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "puzzle",
+        "history"
+      ],
+      "correctFr": "Alexeï Pajitnov",
+      "incorrectFr": [
+        "Shigeru Miyamoto",
+        "Toru Iwatani",
+        "Hironobu Sakaguchi"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which PlayStation RPG features Cloud Strife and Sephiroth?",
+      "textFr": "Quel RPG de la PlayStation met en scène Cloud Strife et Sephiroth ?",
+      "correct": "Final Fantasy VII",
+      "incorrect": [
+        "Chrono Trigger",
+        "Xenogears",
+        "Final Fantasy IX"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "rpg",
+        "playstation"
+      ],
+      "correctFr": "Final Fantasy VII",
+      "incorrectFr": [
+        "Déclencheur Chrono",
+        "Xénoengrenages",
+        "Final Fantasy IX"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the famous Konami Code ending sequence?",
+      "textFr": "Quelle est la célèbre séquence finale du Konami Code ?",
+      "correct": "B, A (then Start)",
+      "incorrect": [
+        "A, B, X, Y",
+        "X, O, Square",
+        "Start, Select"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "trivia"
+      ],
+      "correctFr": "B, A (puis Démarrer)",
+      "incorrectFr": [
+        "A, B, X, Y",
+        "X, O, Carré",
+        "Démarrer, sélectionner"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What are the four ghosts in Pac-Man named in English?",
+      "textFr": "Comment s’appellent les quatre fantômes de Pac-Man en anglais ?",
+      "correct": "Blinky, Pinky, Inky, Clyde",
+      "incorrect": [
+        "Binky, Winky, Slinky, Clyde",
+        "Red, Pink, Blue, Sue",
+        "Chomp, Blinky, Inky, Dash"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "arcade",
+        "pacman"
+      ],
+      "correctFr": "Blinky, Pinky, Inky, Clyde",
+      "incorrectFr": [
+        "Binky, Winky, Slinky, Clyde",
+        "Rouge, rose, bleu, Sue",
+        "Chomp, Blinky, Inky, Dash"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which 1998 Nintendo 64 stealth/shooter was developed by Rare?",
+      "textFr": "Quel célèbre jeu de tir sorti en 1997/1998 sur Nintendo 64 a été développé par Rare ?",
+      "correct": "GoldenEye 007",
+      "incorrect": [
+        "Quake II",
+        "Turok",
+        "TimeSplitters"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "n64",
+        "fps"
+      ],
+      "correctFr": "Oeil d'or 007",
+      "incorrectFr": [
+        "Séisme II",
+        "Tourok",
+        "Répartiteurs de temps"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the name of the protagonist in the original Metroid?",
+      "textFr": "Comment s’appelle la protagoniste du premier jeu Metroid ?",
+      "correct": "Samus Aran",
+      "incorrect": [
+        "Lara Croft",
+        "Jill Valentine",
+        "Ripley"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "nintendo",
+        "metroid"
+      ],
+      "correctFr": "Samus Aran",
+      "incorrectFr": [
+        "Lara Croft",
+        "Jill Valentin",
+        "Ripley"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Capcom horror classic takes place inside the Spencer Mansion?",
+      "textFr": "Quel classique d’horreur de Capcom se déroule dans le manoir Spencer ?",
+      "correct": "Resident Evil",
+      "incorrect": [
+        "Silent Hill",
+        "Alone in the Dark",
+        "Dino Crisis"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "horror",
+        "capcom"
+      ],
+      "correctFr": "Résident Mal",
+      "incorrectFr": [
+        "Colline silencieuse",
+        "Seul dans le noir",
+        "Crise des dinosaures"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which console was Sega’s 16-bit rival to the Super Nintendo (called Mega Drive outside North America)?",
+      "textFr": "Quelle console 16 bits de Sega (appelée Mega Drive hors Amérique du Nord) rivalisait avec la Super Nintendo ?",
+      "correct": "Sega Genesis",
+      "incorrect": [
+        "Sega Saturn",
+        "Sega Dreamcast",
+        "Sega Master System"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "consoles",
+        "sega"
+      ],
+      "correctFr": "Sega Genèse",
+      "incorrectFr": [
+        "Sega Saturne",
+        "Sega Dreamcast",
+        "Système maître Sega"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "In Mortal Kombat, who yells 'Get over here!'?",
+      "textFr": "Dans Mortal Kombat, quel personnage crie « Get over here! » ?",
+      "correct": "Scorpion",
+      "incorrect": [
+        "Sub-Zero",
+        "Raiden",
+        "Johnny Cage"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "fighting"
+      ],
+      "correctFr": "Scorpion",
+      "incorrectFr": [
+        "Sous zéro",
+        "Raiden",
+        "Johnny Cage"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Valve FPS introduced silent scientist Gordon Freeman?",
+      "textFr": "Quel jeu de tir de Valve a introduit le scientifique silencieux Gordon Freeman ?",
+      "correct": "Half-Life",
+      "incorrect": [
+        "Portal",
+        "Doom II",
+        "System Shock"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "pc",
+        "fps"
+      ],
+      "correctFr": "Demi-vie",
+      "incorrectFr": [
+        "Portail",
+        "Destin II",
+        "Choc du système"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which 1995 SNES RPG features time travel across eras like Prehistory and 2300 AD?",
+      "textFr": "Quel RPG de la Super Nintendo sorti en 1995 repose sur le voyage dans le temps à travers plusieurs époques ?",
+      "correct": "Chrono Trigger",
+      "incorrect": [
+        "Secret of Mana",
+        "EarthBound",
+        "Super Mario RPG"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "snes",
+        "rpg"
+      ],
+      "correctFr": "Déclencheur Chrono",
+      "incorrectFr": [
+        "Secret de mana",
+        "Lié à la Terre",
+        "Super Mario RPG"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What was the first video game character to appear in a playable 3D platformer flagship on N64?",
+      "textFr": "Quel personnage a porté le célèbre jeu de plateforme 3D de lancement sur Nintendo 64 ?",
+      "correct": "Mario (Super Mario 64)",
+      "incorrect": [
+        "Banjo",
+        "Crash Bandicoot",
+        "Spyro"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "n64",
+        "mario"
+      ],
+      "correctFr": "Mario (Super Mario 64)",
+      "incorrectFr": [
+        "Banjo",
+        "Crash Bandicoot",
+        "Spyro"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Naughty Dog marsupial became an unofficial mascot for the original PlayStation?",
+      "textFr": "Quel marsupial créé par Naughty Dog est devenu une mascotte emblématique de la première PlayStation ?",
+      "correct": "Crash Bandicoot",
+      "incorrect": [
+        "Spyro",
+        "Ratchet",
+        "Rayman"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "playstation"
+      ],
+      "correctFr": "Crash Bandicoot",
+      "incorrectFr": [
+        "Spyro",
+        "Cliquet",
+        "Rayman"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Who directed both The Legend of Zelda: Ocarina of Time and Super Mario Bros.?",
+      "textFr": "Qui est le créateur emblématique derrière Super Mario Bros. et The Legend of Zelda ?",
+      "correct": "Shigeru Miyamoto",
+      "incorrect": [
+        "Gunpei Yokoi",
+        "Masahiro Sakurai",
+        "Hideo Kojima"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "nintendo",
+        "creators"
+      ],
+      "correctFr": "Shigeru Miyamoto",
+      "incorrectFr": [
+        "Gunpei Yokoi",
+        "Masahiro Sakurai",
+        "Hideo Kojima"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which 1982 Atari 2600 game is famously associated with a landfill burial in New Mexico?",
+      "textFr": "Quel jeu Atari 2600 de 1982 est célèbre pour avoir été enfoui dans une décharge au Nouveau-Mexique ?",
+      "correct": "E.T. the Extra-Terrestrial",
+      "incorrect": [
+        "Pac-Man",
+        "Superman",
+        "Raiders of the Lost Ark"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "atari",
+        "history"
+      ],
+      "correctFr": "E.T. l'extraterrestre",
+      "incorrectFr": [
+        "Pac-Man",
+        "Superman",
+        "Les aventuriers de l'arche perdue"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What was the Japanese title of the game released outside Japan as Super Mario Bros. 2?",
+      "textFr": "Quel était le titre japonais du jeu sorti hors du Japon sous le nom de Super Mario Bros. 2 ?",
+      "correct": "Yume Kōjō: Doki Doki Panic",
+      "incorrect": [
+        "Super Mario USA: The Lost Levels",
+        "Mario’s Adventure",
+        "Super Mario Bros. Special"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "mario",
+        "history"
+      ],
+      "correctFr": "Yume Kōjō : Panique Doki Doki",
+      "incorrectFr": [
+        "Super Mario USA : Les niveaux perdus",
+        "L'aventure de Mario",
+        "Super Mario Bros. Spécial"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which company released the Dreamcast console in 1998/1999?",
+      "textFr": "Quelle entreprise a sorti la console Dreamcast en 1998/1999 ?",
+      "correct": "Sega",
+      "incorrect": [
+        "Sony",
+        "Nintendo",
+        "SNK"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "consoles",
+        "sega"
+      ],
+      "correctFr": "Séga",
+      "incorrectFr": [
+        "Sony",
+        "Nintendo",
+        "SNK"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Who created the Metal Gear stealth franchise?",
+      "textFr": "Qui a créé la série de jeux d’infiltration Metal Gear ?",
+      "correct": "Hideo Kojima",
+      "incorrect": [
+        "Shinji Mikami",
+        "Fumito Ueda",
+        "Yu Suzuki"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "creators",
+        "konami"
+      ],
+      "correctFr": "Hideo Kojima",
+      "incorrectFr": [
+        "Shinji Mikami",
+        "Fumito Ueda",
+        "Yu Suzuki"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which 1978 arcade game by Tomohiro Nishikado popularized the shoot ’em up genre?",
+      "textFr": "Quel jeu d’arcade de 1978 créé par Tomohiro Nishikado a popularisé le genre shoot ’em up ?",
+      "correct": "Space Invaders",
+      "incorrect": [
+        "Galaxian",
+        "Defender",
+        "Tempest"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "arcade",
+        "history"
+      ],
+      "correctFr": "Envahisseurs de l'espace",
+      "incorrectFr": [
+        "Galaxien",
+        "Défenseur",
+        "Tempête"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "In Castlevania: Symphony of the Night, who is the main playable protagonist?",
+      "textFr": "Dans Castlevania: Symphony of the Night, qui est le personnage principal jouable ?",
+      "correct": "Alucard",
+      "incorrect": [
+        "Simon Belmont",
+        "Richter Belmont",
+        "Dracula"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "playstation",
+        "konami"
+      ],
+      "correctFr": "Alucard",
+      "incorrectFr": [
+        "Simon Belmont",
+        "Richter Belmont",
+        "Dracula"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What was Mario’s original name in the 1981 Donkey Kong arcade game?",
+      "textFr": "Quel était le nom original de Mario dans le jeu d’arcade Donkey Kong de 1981 ?",
+      "correct": "Jumpman",
+      "incorrect": [
+        "Mr. Video",
+        "Plumber Joe",
+        "Redcap"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "mario",
+        "history"
+      ],
+      "correctFr": "Sautman",
+      "incorrectFr": [
+        "M. Vidéo",
+        "Joe le plombier",
+        "Bonnet rouge"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "In the first Legend of Zelda game, the character you control is named Zelda.",
+      "textFr": "Dans le premier jeu The Legend of Zelda, le personnage que l’on contrôle s’appelle Zelda.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "zelda"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "Pac-Man was originally called Puck-Man in Japan.",
+      "textFr": "Pac-Man s’appelait à l’origine Puck-Man au Japon.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "arcade",
+        "pacman"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "The original PlayStation used cartridges instead of CDs.",
+      "textFr": "La première PlayStation utilisait des cartouches au lieu de CD.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "playstation",
+        "consoles"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "The original Doom source code was released to the public in the late 1990s.",
+      "textFr": "Le code source du premier Doom a été publié pour le grand public à la fin des années 1990.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "doom",
+        "pc"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "Nintendo originally started in the 19th century selling playing cards.",
+      "textFr": "Nintendo a commencé au XIXe siècle en vendant des cartes à jouer.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "nintendo",
+        "history"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "Samus Aran is revealed to be a woman at the end of the original Metroid.",
+      "textFr": "On découvre à la fin du premier Metroid que Samus Aran est une femme.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "metroid"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "hard",
+      "type": "boolean",
+      "text": "Sonic the Hedgehog made his debut on the Sega Master System before the Genesis.",
+      "textFr": "Sonic le hérisson a fait ses débuts sur Sega Master System avant la Genesis/Mega Drive.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "sega",
+        "sonic"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "hard",
+      "type": "boolean",
+      "text": "The Nintendo 64 used optical discs for its games.",
+      "textFr": "La Nintendo 64 utilisait des disques optiques pour ses jeux.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "n64",
+        "consoles"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "easy",
+      "type": "ordering",
+      "text": "Put these Nintendo home consoles in chronological order of release (oldest first).",
+      "textFr": "Placez ces consoles de salon Nintendo en ordre chronologique de sortie (de la plus ancienne à la plus récente).",
+      "options": [
+        "NES",
+        "Super Nintendo",
+        "Nintendo 64",
+        "GameCube"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "nintendo",
+        "ordering"
+      ],
+      "optionsFr": [
+        "NES",
+        "Super-Nintendo",
+        "Nintendo 64",
+        "GameCube"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these iconic arcade games in chronological order of release (oldest first).",
+      "textFr": "Placez ces jeux d’arcade emblématiques en ordre chronologique de sortie (du plus ancien au plus récent).",
+      "options": [
+        "Pong",
+        "Space Invaders",
+        "Pac-Man",
+        "Street Fighter II"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "arcade",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Pong",
+        "Envahisseurs de l'espace",
+        "Pac-Man",
+        "Combattant de rue II"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these Sega home consoles in chronological order of release (oldest first).",
+      "textFr": "Placez ces consoles de salon Sega en ordre chronologique de sortie (de la plus ancienne à la plus récente).",
+      "options": [
+        "Master System",
+        "Genesis / Mega Drive",
+        "Saturn",
+        "Dreamcast"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "sega",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Système maître",
+        "Genèse / Mega Drive",
+        "Saturne",
+        "Dreamcast"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these PlayStation games in chronological order of release (oldest first).",
+      "textFr": "Placez ces jeux PlayStation en ordre chronologique de sortie (du plus ancien au plus récent).",
+      "options": [
+        "Crash Bandicoot",
+        "Final Fantasy VII",
+        "Metal Gear Solid",
+        "Silent Hill"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "playstation",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Crash Bandicoot",
+        "Final Fantasy VII",
+        "Engrenage métallique solide",
+        "Colline silencieuse"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "hard",
+      "type": "ordering",
+      "text": "Put these Nintendo handhelds in chronological order of release (oldest first).",
+      "textFr": "Placez ces consoles portables Nintendo en ordre chronologique de sortie (de la plus ancienne à la plus récente).",
+      "options": [
+        "Game Boy",
+        "Game Boy Color",
+        "Game Boy Advance",
+        "Nintendo DS"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "nintendo",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Gameboy",
+        "Couleur Game Boy",
+        "Game Boy Avance",
+        "Nintendo-DS"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "hard",
+      "type": "ordering",
+      "text": "Put these Legend of Zelda games in chronological order of release (oldest first).",
+      "textFr": "Placez ces jeux The Legend of Zelda en ordre chronologique de sortie (du plus ancien au plus récent).",
+      "options": [
+        "The Legend of Zelda",
+        "A Link to the Past",
+        "Ocarina of Time",
+        "The Wind Waker"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "zelda",
+        "ordering"
+      ],
+      "optionsFr": [
+        "La légende de Zelda",
+        "Un lien vers le passé",
+        "Ocarina du temps",
+        "Le réveilleur de vent"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "easy",
+      "type": "matching",
+      "text": "Match each classic hero to their game franchise.",
+      "textFr": "Associez chaque héros classique à sa franchise de jeu.",
+      "options": [
+        "Link",
+        "Samus Aran",
+        "Sonic",
+        "Lara Croft"
+      ],
+      "matches": [
+        "The Legend of Zelda",
+        "Metroid",
+        "Sonic the Hedgehog",
+        "Tomb Raider"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "matching"
+      ],
+      "optionsFr": [
+        "Lien",
+        "Samus Aran",
+        "Sonique",
+        "Lara Croft"
+      ],
+      "matchesFr": [
+        "La légende de Zelda",
+        "Métroïde",
+        "Sonic le hérisson",
+        "Pilleur de tombes"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "easy",
+      "type": "matching",
+      "text": "Match each classic console to its manufacturer.",
+      "textFr": "Associez chaque console classique à son fabricant.",
+      "options": [
+        "PlayStation",
+        "SNES",
+        "Genesis",
+        "Atari 2600"
+      ],
+      "matches": [
+        "Sony",
+        "Nintendo",
+        "Sega",
+        "Atari"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "consoles",
+        "matching"
+      ],
+      "optionsFr": [
+        "PlayStation",
+        "SNES",
+        "Genèse",
+        "Atari2600"
+      ],
+      "matchesFr": [
+        "Sony",
+        "Nintendo",
+        "Séga",
+        "Atari"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each villain to the classic series they appear in.",
+      "textFr": "Associez chaque méchant à la série classique dans laquelle il apparaît.",
+      "options": [
+        "Bowser",
+        "Dr. Robotnik",
+        "Ganondorf",
+        "Sephiroth"
+      ],
+      "matches": [
+        "Super Mario",
+        "Sonic the Hedgehog",
+        "The Legend of Zelda",
+        "Final Fantasy VII"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "matching"
+      ],
+      "optionsFr": [
+        "Bowser",
+        "Dr Robotnik",
+        "Ganondorf",
+        "Séphiroth"
+      ],
+      "matchesFr": [
+        "Super Mario",
+        "Sonic le hérisson",
+        "La légende de Zelda",
+        "Final Fantasy VII"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each classic game to its studio/publisher.",
+      "textFr": "Associez chaque jeu classique à son studio ou éditeur.",
+      "options": [
+        "Doom",
+        "Street Fighter II",
+        "Half-Life",
+        "Final Fantasy VII"
+      ],
+      "matches": [
+        "id Software",
+        "Capcom",
+        "Valve",
+        "Square"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "matching"
+      ],
+      "optionsFr": [
+        "Destin",
+        "Combattant de rue II",
+        "Demi-vie",
+        "Final Fantasy VII"
+      ],
+      "matchesFr": [
+        "Logiciel d'identification",
+        "Capcom",
+        "Soupape",
+        "Carré"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each fighting game character to their franchise.",
+      "textFr": "Associez chaque combattant à sa franchise de jeu de combat.",
+      "options": [
+        "Ryu",
+        "Scorpion",
+        "Kazuya Mishima",
+        "Terry Bogard"
+      ],
+      "matches": [
+        "Street Fighter",
+        "Mortal Kombat",
+        "Tekken",
+        "Fatal Fury"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "fighting",
+        "matching"
+      ],
+      "optionsFr": [
+        "Ryû",
+        "Scorpion",
+        "Kazuya Mishima",
+        "Terry Bogard"
+      ],
+      "matchesFr": [
+        "Combattant de rue",
+        "Combat mortel",
+        "Tekken",
+        "Fureur fatale"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "hard",
+      "type": "matching",
+      "text": "Match each creator to their iconic classic game.",
+      "textFr": "Associez chaque créateur à son jeu classique emblématique.",
+      "options": [
+        "Toru Iwatani",
+        "Alexey Pajitnov",
+        "Hideo Kojima",
+        "John Romero"
+      ],
+      "matches": [
+        "Pac-Man",
+        "Tetris",
+        "Metal Gear",
+        "Doom"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "creators",
+        "matching"
+      ],
+      "optionsFr": [
+        "Toru Iwatani",
+        "Alexeï Pajitnov",
+        "Hideo Kojima",
+        "Jean Romero"
+      ],
+      "matchesFr": [
+        "Pac-Man",
+        "Tétris",
+        "Engrenage métallique",
+        "Destin"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "easy",
+      "type": "closest_to",
+      "text": "In what year was Pac-Man released in arcades?",
+      "textFr": "En quelle année Pac-Man est-il sorti en salle d’arcade ?",
+      "correct": "1980",
+      "rangeMin": 1970,
+      "rangeMax": 1995,
+      "tags": [
+        "gaming",
+        "classic",
+        "pacman",
+        "closest"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "easy",
+      "type": "closest_to",
+      "text": "In what year was the original Super Mario Bros. released on the NES in Japan?",
+      "textFr": "En quelle année le premier Super Mario Bros. est-il sorti au Japon ?",
+      "correct": "1985",
+      "rangeMin": 1975,
+      "rangeMax": 1995,
+      "tags": [
+        "gaming",
+        "classic",
+        "mario",
+        "closest"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "In what year did the original PlayStation launch in Japan?",
+      "textFr": "En quelle année la première PlayStation est-elle sortie au Japon ?",
+      "correct": "1994",
+      "rangeMin": 1985,
+      "rangeMax": 2005,
+      "tags": [
+        "gaming",
+        "classic",
+        "playstation",
+        "closest"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "In what year was Doom (the original PC game) released?",
+      "textFr": "En quelle année le premier Doom est-il sorti sur PC ?",
+      "correct": "1993",
+      "rangeMin": 1985,
+      "rangeMax": 2005,
+      "tags": [
+        "gaming",
+        "classic",
+        "doom",
+        "closest"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "hard",
+      "type": "closest_to",
+      "text": "How many stars can you collect in total in Super Mario 64?",
+      "textFr": "Combien d’étoiles peut-on récupérer au total dans Super Mario 64 ?",
+      "correct": "120",
+      "rangeMin": 50,
+      "rangeMax": 200,
+      "tags": [
+        "gaming",
+        "classic",
+        "mario",
+        "n64",
+        "closest"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "easy",
+      "type": "geo",
+      "text": "Where is Nintendo’s global headquarters?",
+      "textFr": "Où se trouve le siège social mondial de Nintendo ?",
+      "geo": {
+        "lat": 34.969,
+        "lng": 135.756
+      },
+      "tags": [
+        "gaming",
+        "classic",
+        "nintendo",
+        "map"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Where was Tetris created (Moscow)?",
+      "textFr": "Dans quelle ville Tetris a-t-il été créé (Moscou) ?",
+      "geo": {
+        "lat": 55.7558,
+        "lng": 37.6173
+      },
+      "tags": [
+        "gaming",
+        "classic",
+        "tetris",
+        "map"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Where is Tokyo’s famous Akihabara retro gaming & electronics district?",
+      "textFr": "Où se trouve le célèbre quartier du jeu rétro et de l’électronique d’Akihabara à Tokyo ?",
+      "geo": {
+        "lat": 35.6984,
+        "lng": 139.7731
+      },
+      "tags": [
+        "gaming",
+        "classic",
+        "japan",
+        "map"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Name this iconic 1980s grey-box home console.",
+      "textFr": "Nommez cette console grise emblématique des années 1980.",
+      "correct": "Nintendo Entertainment System (NES)",
+      "incorrect": [
+        "Super Nintendo",
+        "Atari 7800",
+        "Sega Master System"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/NES-Console-Set.png/960px-NES-Console-Set.png",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "gaming",
+        "classic",
+        "nintendo",
+        "consoles"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "soundEffect": "heartbeat",
+      "correctFr": "Système de divertissement Nintendo (NES)",
+      "incorrectFr": [
+        "Super-Nintendo",
+        "Atari7800",
+        "Système maître Sega"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Identify this legendary 16-bit Nintendo console.",
+      "textFr": "Identifiez cette légendaire console 16 bits de Nintendo.",
+      "correct": "Super Nintendo (SNES)",
+      "incorrect": [
+        "NES",
+        "Nintendo 64",
+        "GameCube"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/SNES-Mod1-Console-Set.png/960px-SNES-Mod1-Console-Set.png",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "gaming",
+        "classic",
+        "nintendo",
+        "consoles"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 4,
+      "correctFr": "Super Nintendo (SNES)",
+      "incorrectFr": [
+        "NES",
+        "Nintendo 64",
+        "GameCube"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which 1989 monochrome handheld revolutionized portable gaming?",
+      "textFr": "Quelle console portable monochrome de 1989 a révolutionné le jeu nomade ?",
+      "correct": "Game Boy",
+      "incorrect": [
+        "Game Gear",
+        "Atari Lynx",
+        "Neo Geo Pocket"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Game-Boy-FL.png/960px-Game-Boy-FL.png",
+      "tags": [
+        "picture",
+        "reveal",
+        "zoom",
+        "gaming",
+        "classic",
+        "nintendo",
+        "handheld"
+      ],
+      "imageReveal": "zoom",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Gameboy",
+      "incorrectFr": [
+        "Équipement de jeu",
+        "Atari Lynx",
+        "Poche Néo Géo"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Name this purple cube-shaped Nintendo console.",
+      "textFr": "Nommez cette console cubique violette de Nintendo.",
+      "correct": "Nintendo GameCube",
+      "incorrect": [
+        "Dreamcast",
+        "Xbox",
+        "Nintendo 64"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/GameCube-Console-Set.png/960px-GameCube-Console-Set.png",
+      "tags": [
+        "picture",
+        "gaming",
+        "classic",
+        "nintendo",
+        "consoles"
+      ],
+      "correctFr": "Nintendo GameCube",
+      "incorrectFr": [
+        "Dreamcast",
+        "Xbox",
+        "Nintendo 64"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Identify this classic 16-bit Sega console (Mega Drive in Europe/Japan).",
+      "textFr": "Identifiez cette console 16 bits classique de Sega (Mega Drive en Europe/Japon).",
+      "correct": "Sega Genesis / Mega Drive",
+      "incorrect": [
+        "Sega Saturn",
+        "Sega Dreamcast",
+        "TurboGrafx-16"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Sega-Mega-Drive-JP-Mk1-Console-Set.jpg/960px-Sega-Mega-Drive-JP-Mk1-Console-Set.jpg",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "gaming",
+        "classic",
+        "sega",
+        "consoles"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Sega Genesis/Méga Drive",
+      "incorrectFr": [
+        "Sega Saturne",
+        "Sega Dreamcast",
+        "TurboGrafx-16"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which wood-paneled 1977 console brought arcade hits into living rooms?",
+      "textFr": "Quelle console à façade en bois de 1977 a amené l’arcade dans les salons ?",
+      "correct": "Atari 2600",
+      "incorrect": [
+        "Intellivision",
+        "ColecoVision",
+        "NES"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Atari-2600-Wood-4Sw-Set.png/960px-Atari-2600-Wood-4Sw-Set.png",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "gaming",
+        "classic",
+        "atari",
+        "consoles"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 4,
+      "correctFr": "Atari2600",
+      "incorrectFr": [
+        "Intellivision",
+        "ColecoVision",
+        "NES"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Name this horizontal purple 32-bit Nintendo handheld.",
+      "textFr": "Nommez cette console portable horizontale 32 bits de Nintendo.",
+      "correct": "Game Boy Advance",
+      "incorrect": [
+        "Game Boy Color",
+        "Game Gear",
+        "Nintendo DS"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Nintendo-Game-Boy-Advance-Purple-FL.png/960px-Nintendo-Game-Boy-Advance-Purple-FL.png",
+      "tags": [
+        "picture",
+        "gaming",
+        "classic",
+        "nintendo",
+        "handheld"
+      ],
+      "correctFr": "Game Boy Avance",
+      "incorrectFr": [
+        "Couleur Game Boy",
+        "Équipement de jeu",
+        "Nintendo-DS"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Identify this iconic dual-screen clamshell handheld.",
+      "textFr": "Identifiez cette célèbre console portable pliante à double écran.",
+      "correct": "Nintendo DS",
+      "incorrect": [
+        "PSP",
+        "Game Boy Advance SP",
+        "PS Vita"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Nintendo-DS-Fat-Blue.png/960px-Nintendo-DS-Fat-Blue.png",
+      "tags": [
+        "picture",
+        "reveal",
+        "zoom",
+        "gaming",
+        "classic",
+        "nintendo",
+        "handheld"
+      ],
+      "imageReveal": "zoom",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Nintendo-DS",
+      "incorrectFr": [
+        "PSP",
+        "Game Boy Advance SP",
+        "PSVita"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which 32-bit Sega disc console preceded the Dreamcast?",
+      "textFr": "Quelle console CD 32 bits de Sega a précédé la Dreamcast ?",
+      "correct": "Sega Saturn",
+      "incorrect": [
+        "Sega Genesis",
+        "3DO",
+        "Neo Geo CD"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Sega-Saturn-Console-Set-Mk2.png/960px-Sega-Saturn-Console-Set-Mk2.png",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "gaming",
+        "classic",
+        "sega",
+        "consoles"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Sega Saturne",
+      "incorrectFr": [
+        "Sega Genèse",
+        "3DO",
+        "CD Néo Géo"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which rare 1989 color handheld was Atari’s answer to the Game Boy?",
+      "textFr": "Quelle rare console portable couleur de 1989 était la réponse d’Atari à la Game Boy ?",
+      "correct": "Atari Lynx",
+      "incorrect": [
+        "Sega Game Gear",
+        "TurboExpress",
+        "WonderSwan"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Atari-Lynx-I-Handheld.jpg/960px-Atari-Lynx-I-Handheld.jpg",
+      "tags": [
+        "picture",
+        "gaming",
+        "classic",
+        "atari",
+        "handheld"
+      ],
+      "correctFr": "Atari Lynx",
+      "incorrectFr": [
+        "Équipement de jeu Sega",
+        "TurboExpress",
+        "MerveilleuxCygne"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Name this battery-hungry backlit color handheld by Sega.",
+      "textFr": "Nommez cette console portable couleur rétroéclairée de Sega.",
+      "correct": "Sega Game Gear",
+      "incorrect": [
+        "Atari Lynx",
+        "Game Boy Color",
+        "Neo Geo Pocket Color"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Sega-Game-Gear-WB.png/960px-Sega-Game-Gear-WB.png",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "gaming",
+        "classic",
+        "sega",
+        "handheld"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 4,
+      "correctFr": "Équipement de jeu Sega",
+      "incorrectFr": [
+        "Atari Lynx",
+        "Couleur Game Boy",
+        "Couleur de poche Neo Geo"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which infamous red-and-black tabletop 3D headset flopped in 1995?",
+      "textFr": "Quel célèbre casque 3D rouge et noir sur pied a fait un flop en 1995 ?",
+      "correct": "Nintendo Virtual Boy",
+      "incorrect": [
+        "Sega 32X",
+        "Jaguar VR",
+        "Power Glove"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Virtual-Boy-Set.png/960px-Virtual-Boy-Set.png",
+      "tags": [
+        "picture",
+        "gaming",
+        "classic",
+        "nintendo",
+        "history"
+      ],
+      "soundEffect": "drumroll",
+      "correctFr": "Garçon virtuel Nintendo",
+      "incorrectFr": [
+        "Séga 32X",
+        "Jaguar VR",
+        "Gant de puissance"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What type of coin-operated gaming hardware is pictured here?",
+      "textFr": "Quel type de machine de jeu à pièces est illustré ici ?",
+      "correct": "Arcade cabinet",
+      "incorrect": [
+        "Pinball table",
+        "Vending machine",
+        "Home console"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Fliperama.jpg/960px-Fliperama.jpg",
+      "tags": [
+        "picture",
+        "gaming",
+        "classic",
+        "arcade"
+      ],
+      "correctFr": "Armoire d'arcade",
+      "incorrectFr": [
+        "Table de flipper",
+        "Distributeur automatique",
+        "Console de salon"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Listen to this classic chiptune — which game does it belong to?",
+      "textFr": "Écoutez cette musique rétro — de quel jeu provient-elle ?",
+      "correct": "Super Mario Bros.",
+      "incorrect": [
+        "Sonic the Hedgehog",
+        "Mega Man",
+        "Kirby"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=iy3qq7zc4EY",
+      "mediaType": "audio",
+      "tags": [
+        "audio",
+        "gaming",
+        "classic",
+        "mario",
+        "nintendo"
+      ],
+      "correctFr": "Super Mario Bros.",
+      "incorrectFr": [
+        "Sonic le hérisson",
+        "Méga homme",
+        "Kirby"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which famous puzzle game plays this melody (\"Korobeiniki\")?",
+      "textFr": "Quel célèbre jeu de puzzle utilise cette mélodie (« Korobeiniki ») ?",
+      "correct": "Tetris",
+      "incorrect": [
+        "Dr. Mario",
+        "Columns",
+        "Puyo Puyo"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=NmCCQxVBfyM",
+      "mediaType": "audio",
+      "tags": [
+        "audio",
+        "gaming",
+        "classic",
+        "puzzle"
+      ],
+      "correctFr": "Tétris",
+      "incorrectFr": [
+        "Dr Mario",
+        "Colonnes",
+        "Puyo Puyo"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Listen carefully — which arcade classic starts with this jingle?",
+      "textFr": "Écoutez bien — quel classique d’arcade démarre par ce jingle ?",
+      "correct": "Pac-Man",
+      "incorrect": [
+        "Donkey Kong",
+        "Galaga",
+        "Frogger"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=rnf0q1zOTXs",
+      "mediaType": "audio",
+      "tags": [
+        "audio",
+        "gaming",
+        "classic",
+        "arcade"
+      ],
+      "correctFr": "Pac-Man",
+      "incorrectFr": [
+        "Âne Kong",
+        "Galaga",
+        "Grenouille"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which Nintendo adventure franchise opens with this iconic fanfare?",
+      "textFr": "Quelle série d’aventure Nintendo s’ouvre sur cette fanfare emblématique ?",
+      "correct": "The Legend of Zelda",
+      "incorrect": [
+        "Metroid",
+        "Castlevania",
+        "Final Fantasy"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=uyMKWJ5e1kg",
+      "mediaType": "audio",
+      "tags": [
+        "audio",
+        "gaming",
+        "classic",
+        "zelda",
+        "nintendo"
+      ],
+      "correctFr": "La légende de Zelda",
+      "incorrectFr": [
+        "Métroïde",
+        "Castlevania",
+        "Finale Fantaisie"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Name the iconic first zone featuring this upbeat Genesis melody.",
+      "textFr": "Nommez le célèbre premier niveau associé à cette mélodie entraînante.",
+      "correct": "Green Hill Zone (Sonic the Hedgehog)",
+      "incorrect": [
+        "World 1-1 (Mario)",
+        "Emerald Coast",
+        "Chemical Plant Zone"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=G-i8HYi1QH0",
+      "mediaType": "audio",
+      "tags": [
+        "audio",
+        "gaming",
+        "classic",
+        "sega",
+        "sonic"
+      ],
+      "correctFr": "Zone Green Hill (Sonic le hérisson)",
+      "incorrectFr": [
+        "Monde 1-1 (Mario)",
+        "Côte d'Émeraude",
+        "Zone d'usine chimique"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which classic Capcom fighter is famous for this character theme?",
+      "textFr": "Quel grand jeu de combat Capcom est célèbre pour ce thème de personnage ?",
+      "correct": "Street Fighter II (Ryu)",
+      "incorrect": [
+        "Mortal Kombat",
+        "Tekken 2",
+        "Fatal Fury"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=wkdz9hl-cVQ",
+      "mediaType": "audio",
+      "tags": [
+        "audio",
+        "gaming",
+        "classic",
+        "fighting",
+        "capcom"
+      ],
+      "correctFr": "Street Fighter II (Ryu)",
+      "incorrectFr": [
+        "Combat mortel",
+        "Tekken2",
+        "Fureur fatale"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "easy",
+      "type": "geo",
+      "text": "Where is Sunnyvale, California — birthplace of Atari?",
+      "textFr": "Où se trouve Sunnyvale, en Californie — berceau d’Atari ?",
+      "geo": {
+        "lat": 37.3688,
+        "lng": -122.0363
+      },
+      "tags": [
+        "gaming",
+        "classic",
+        "atari",
+        "map"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Where is Osaka, Japan — home to Capcom’s headquarters?",
+      "textFr": "Où se trouve Osaka, au Japon — siège social de Capcom ?",
+      "geo": {
+        "lat": 34.6937,
+        "lng": 135.5023
+      },
+      "tags": [
+        "gaming",
+        "classic",
+        "capcom",
+        "map"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Where is Bellevue, Washington — headquarters of Valve (Half-Life, Steam)?",
+      "textFr": "Où se trouve Bellevue, dans l’État de Washington — siège de Valve ?",
+      "geo": {
+        "lat": 47.6101,
+        "lng": -122.2015
+      },
+      "tags": [
+        "gaming",
+        "classic",
+        "pc",
+        "map"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "hard",
+      "type": "geo",
+      "text": "Where is Twycross, England — home of Rare (GoldenEye 007, Donkey Kong Country)?",
+      "textFr": "Où se trouve Twycross, en Angleterre — studio historique de Rare ?",
+      "geo": {
+        "lat": 52.648,
+        "lng": -1.5015
+      },
+      "tags": [
+        "gaming",
+        "classic",
+        "rare",
+        "map"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "hard",
+      "type": "geo",
+      "text": "Where is Mesquite/Dallas, Texas — birthplace of id Software (Doom, Quake)?",
+      "textFr": "Où se trouve la région de Dallas, au Texas — berceau d’id Software (Doom, Quake) ?",
+      "geo": {
+        "lat": 32.7767,
+        "lng": -96.797
+      },
+      "tags": [
+        "gaming",
+        "classic",
+        "doom",
+        "map"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "easy",
+      "type": "ordering",
+      "text": "Put these main Super Mario platformers in chronological order of release (oldest first).",
+      "textFr": "Placez ces jeux Super Mario en ordre chronologique de sortie (du plus ancien au plus récent).",
+      "options": [
+        "Super Mario Bros.",
+        "Super Mario World",
+        "Super Mario 64",
+        "Super Mario Sunshine"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "mario",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Super Mario Bros.",
+        "Super Mario Monde",
+        "Super Mario 64",
+        "Super Mario Soleil"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these id Software shooters in chronological order of release (oldest first).",
+      "textFr": "Placez ces jeux de tir d’id Software par ordre chronologique de sortie.",
+      "options": [
+        "Wolfenstein 3D",
+        "Doom",
+        "Quake",
+        "Doom 3"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "fps",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Wolfenstein 3D",
+        "Destin",
+        "Tremblement de terre",
+        "Destin 3"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these classic Pokémon generations in order of original release (earliest first).",
+      "textFr": "Placez ces générations classiques de Pokémon par ordre chronologique de sortie.",
+      "options": [
+        "Red / Blue",
+        "Gold / Silver",
+        "Ruby / Sapphire",
+        "Diamond / Pearl"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "pokemon",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Rouge / Bleu",
+        "Or / Argent",
+        "Rubis / Saphir",
+        "Diamant / Perle"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "hard",
+      "type": "ordering",
+      "text": "Put these Final Fantasy entries in chronological order of release (oldest first).",
+      "textFr": "Placez ces jeux Final Fantasy par ordre chronologique de sortie.",
+      "options": [
+        "Final Fantasy IV",
+        "Final Fantasy VI",
+        "Final Fantasy VII",
+        "Final Fantasy X"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "rpg",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Final Fantasy IV",
+        "Final Fantasy VI",
+        "Final Fantasy VII",
+        "Final Fantasy X"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "easy",
+      "type": "matching",
+      "text": "Match each classic game to its signature sound or item.",
+      "textFr": "Associez chaque jeu classique à son objet ou élément emblématique.",
+      "options": [
+        "Super Mario",
+        "The Legend of Zelda",
+        "Sonic",
+        "Pac-Man"
+      ],
+      "matches": [
+        "Power Mushroom",
+        "Triforce",
+        "Gold Rings",
+        "Power Pellet"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "matching"
+      ],
+      "optionsFr": [
+        "Super Mario",
+        "La légende de Zelda",
+        "Sonique",
+        "Pac-Man"
+      ],
+      "matchesFr": [
+        "Champignon de puissance",
+        "Triforce",
+        "Bagues en or",
+        "Pellet de puissance"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each classic console to a signature flagship game.",
+      "textFr": "Associez chaque console classique à son jeu phare.",
+      "options": [
+        "N64",
+        "PlayStation",
+        "Sega Genesis",
+        "Dreamcast"
+      ],
+      "matches": [
+        "GoldenEye 007",
+        "Metal Gear Solid",
+        "Sonic the Hedgehog",
+        "Shenmue"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "consoles",
+        "matching"
+      ],
+      "optionsFr": [
+        "N64",
+        "PlayStation",
+        "Sega Genèse",
+        "Dreamcast"
+      ],
+      "matchesFr": [
+        "Oeil d'or 007",
+        "Engrenage métallique solide",
+        "Sonic le hérisson",
+        "Shenmue"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each iconic composer to their classic franchise.",
+      "textFr": "Associez chaque compositeur culte à sa franchise classique.",
+      "options": [
+        "Koji Kondo",
+        "Nobuo Uematsu",
+        "Yuzo Koshiro",
+        "Akira Yamaoka"
+      ],
+      "matches": [
+        "Super Mario / Zelda",
+        "Final Fantasy",
+        "Streets of Rage",
+        "Silent Hill"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "music",
+        "matching"
+      ],
+      "optionsFr": [
+        "Koji Kondo",
+        "Nobuo Uematsu",
+        "Yuzō Koshiro",
+        "Akira Yamaoka"
+      ],
+      "matchesFr": [
+        "Super Mario / Zelda",
+        "Finale Fantaisie",
+        "Les rues de la rage",
+        "Colline silencieuse"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "hard",
+      "type": "matching",
+      "text": "Match each retro handheld to its manufacturer.",
+      "textFr": "Associez chaque console portable rétro à son fabricant.",
+      "options": [
+        "Game Boy",
+        "Game Gear",
+        "Atari Lynx",
+        "Neo Geo Pocket"
+      ],
+      "matches": [
+        "Nintendo",
+        "Sega",
+        "Atari",
+        "SNK"
+      ],
+      "tags": [
+        "gaming",
+        "classic",
+        "handheld",
+        "matching"
+      ],
+      "optionsFr": [
+        "Gameboy",
+        "Équipement de jeu",
+        "Atari Lynx",
+        "Poche Néo Géo"
+      ],
+      "matchesFr": [
+        "Nintendo",
+        "Séga",
+        "Atari",
+        "SNK"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "easy",
+      "type": "closest_to",
+      "text": "In what year was Tetris originally created by Alexey Pajitnov?",
+      "textFr": "En quelle année Tetris a-t-il été créé par Alexeï Pajitnov ?",
+      "correct": "1984",
+      "rangeMin": 1975,
+      "rangeMax": 1995,
+      "tags": [
+        "gaming",
+        "classic",
+        "tetris",
+        "closest"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "In what year did the Nintendo 64 launch in Japan/North America?",
+      "textFr": "En quelle année la Nintendo 64 est-elle sortie ?",
+      "correct": "1996",
+      "rangeMin": 1990,
+      "rangeMax": 2004,
+      "tags": [
+        "gaming",
+        "classic",
+        "n64",
+        "closest"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "How many original Pokémon species were in the very first generation (Red/Blue)?",
+      "textFr": "Combien de Pokémon existaient dans la toute première génération (Rouge/Bleu) ?",
+      "correct": "151",
+      "rangeMin": 100,
+      "rangeMax": 250,
+      "tags": [
+        "gaming",
+        "classic",
+        "pokemon",
+        "closest"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "In what year was Half-Life originally released on PC?",
+      "textFr": "En quelle année le premier Half-Life est-il sorti sur PC ?",
+      "correct": "1998",
+      "rangeMin": 1990,
+      "rangeMax": 2006,
+      "tags": [
+        "gaming",
+        "classic",
+        "pc",
+        "closest"
+      ]
+    },
+    {
+      "category": "Classic Video Games",
+      "difficulty": "hard",
+      "type": "closest_to",
+      "text": "In what year was the Atari 2600 launched in North America?",
+      "textFr": "En quelle année l’Atari 2600 est-elle sortie en Amérique du Nord ?",
+      "correct": "1977",
+      "rangeMin": 1970,
+      "rangeMax": 1986,
+      "tags": [
+        "gaming",
+        "classic",
+        "atari",
+        "closest"
+      ]
+    }
+  ]
+}

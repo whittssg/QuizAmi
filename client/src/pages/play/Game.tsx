@@ -1,11 +1,14 @@
 import { useEffect, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
+import { AmbientEffect } from '@/components/AmbientEffect';
+import { ReactionBar } from '@/components/game/PartyWidgets';
 import { SlideDisplay } from '@/components/game/SlideDisplay';
 import { StreakBadge } from '@/components/game/StreakBadge';
 import { PageVCenter } from '@/components/layout';
 import { MuteToggle } from '@/components/MuteToggle';
 import { useAuth } from '@/context/AuthContext';
 import { clearPlayerSession, loadPlayerSession } from '@/helpers/playerSession';
+import { useApplyTheme } from '@/hooks/useApplyTheme';
 import { useCountdown } from '@/hooks/useCountdown';
 import { useQuestionClock } from '@/hooks/useQuestionClock';
 import { sound } from '@/lib/sound';
@@ -70,6 +73,7 @@ export default function Game() {
   const [results, setResults] = useState<QuestionResults | null>(null);
   const [slide, setSlide] = useState<SlidePayload | null>(null);
   const [finalBoard, setFinalBoard] = useState<GameEndedPayload['leaderboard']>([]);
+  const [finalAwards, setFinalAwards] = useState<GameEndedPayload['awards']>(undefined);
   const [countdownSec, setCountdownSec] = useState(3);
   const [answeredCount, setAnsweredCount] = useState(0);
   const [totalPlayers, setTotalPlayers] = useState(0);
@@ -88,6 +92,9 @@ export default function Game() {
     sound.setSuppressed(presentationMode);
     return () => sound.setSuppressed(false);
   }, [presentationMode]);
+
+  // Apply per-quiz theme, background style, and sound pack during the session.
+  useApplyTheme(quizIntro?.theme, quizIntro?.bgStyle);
 
   useEffect(() => {
     if (!playerId) navigate('/play', { replace: true });
@@ -124,6 +131,7 @@ export default function Game() {
   useSocketEvent<{ eliminatedIndices: number[] }>('player:joker-5050-applied', (data) => {
     setEliminatedIndices(data.eliminatedIndices);
     setJokersUsed((prev) => ({ ...prev, fiftyFifty: true }));
+    sound.play('joker');
   });
 
   useSocketEvent<{ answeredCount: number; totalPlayers: number }>('game:answer-count', (data) => {
@@ -152,6 +160,7 @@ export default function Game() {
     setPhase('question');
     autoAdvanceTimer.stop();
     questionTimer.begin(data);
+    sound.play(data.isDoublePoints ? 'doublePoints' : 'whoosh');
   });
 
   useSocketEvent<{ isCorrect: boolean; score: number; wasPassJoker?: boolean; streak?: number }>(
@@ -161,6 +170,7 @@ export default function Game() {
       setAnswerResult(data);
       setPhase('answered');
       questionTimer.stop();
+      sound.play(data.wasPassJoker ? 'joker' : 'lock');
     },
   );
 
@@ -180,8 +190,23 @@ export default function Game() {
     autoAdvanceTimer.stop();
   });
 
+  useSocketEvent<{ remainingSec: number }>('game:timer-paused', (data) => {
+    questionTimer.pause(data.remainingSec);
+    sound.play('pause');
+  });
+  useSocketEvent<{ remainingSec: number }>('game:timer-resumed', (data) => {
+    questionTimer.resume(data.remainingSec);
+    sound.play('resume');
+  });
+  useSocketEvent<{ remainingSec: number; paused: boolean }>('game:timer-extended', (data) => {
+    if (data.paused) questionTimer.pause(data.remainingSec);
+    else questionTimer.resume(data.remainingSec);
+    sound.play('extend');
+  });
+
   useSocketEvent<GameEndedPayload>('game:ended', (data) => {
     setFinalBoard(data.leaderboard);
+    setFinalAwards(data.awards);
     questionTimer.stop();
     autoAdvanceTimer.stop();
     setReconnecting(false);
@@ -205,8 +230,28 @@ export default function Game() {
     if (!socket.connected) socket.connect();
     socket.on('connect', rejoin);
     if (socket.connected) rejoin();
+
+    const onDisconnect = () => setReconnecting(true);
+    socket.on('disconnect', onDisconnect);
+
+    // Re-sync immediately when a player returns from switching tabs or apps.
+    const onVisible = () => {
+      if (document.visibilityState !== 'visible') return;
+      if (!socket.connected) {
+        setReconnecting(true);
+        socket.connect();
+      } else {
+        rejoin();
+      }
+    };
+    document.addEventListener('visibilitychange', onVisible);
+    window.addEventListener('focus', onVisible);
+
     return () => {
       socket.off('connect', rejoin);
+      socket.off('disconnect', onDisconnect);
+      document.removeEventListener('visibilitychange', onVisible);
+      window.removeEventListener('focus', onVisible);
     };
   }, [socket, playerId, username, token]);
 
@@ -310,7 +355,11 @@ export default function Game() {
 
   function commitStreakOnReveal() {
     if (!answerResult || answerResult.wasPassJoker) return;
-    setStreak(answerResult.isCorrect ? (answerResult.streak ?? 0) : 0);
+    const next = answerResult.isCorrect ? (answerResult.streak ?? 0) : 0;
+    setStreak(next);
+    if (answerResult.isCorrect && next >= 2) {
+      sound.play('streak');
+    }
   }
 
   const showStreak = phase === 'question' || phase === 'answered' || phase === 'results';
@@ -385,14 +434,28 @@ export default function Game() {
         />
       );
 
+  function sendReaction(emoji: string) {
+    if (!effectiveSessionId || !playerId) return;
+    socket.emit('player:reaction', {
+      sessionId: effectiveSessionId,
+      playerId,
+      emoji,
+    });
+  }
+
     if (phase === 'results' && results)
       return (
-        <ResultsScreen
-          results={results}
-          playerId={playerId}
-          autoAdvanceLeft={autoAdvanceTimer.seconds}
-          onReveal={commitStreakOnReveal}
-        />
+        <>
+          <ResultsScreen
+            results={results}
+            playerId={playerId}
+            autoAdvanceLeft={autoAdvanceTimer.seconds}
+            onReveal={commitStreakOnReveal}
+          />
+          <div className="fixed inset-x-0 bottom-3 z-40 flex justify-center">
+            <ReactionBar onReact={sendReaction} />
+          </div>
+        </>
       );
 
     if (phase === 'slide' && slide)
@@ -403,7 +466,18 @@ export default function Game() {
       );
 
     if (phase === 'podium')
-      return <PodiumScreen leaderboard={finalBoard} onContinue={() => setPhase('ended')} />;
+      return (
+        <>
+          <PodiumScreen
+            leaderboard={finalBoard}
+            awards={finalAwards}
+            onContinue={() => setPhase('ended')}
+          />
+          <div className="fixed inset-x-0 bottom-3 z-40 flex justify-center">
+            <ReactionBar onReact={sendReaction} />
+          </div>
+        </>
+      );
 
     if (phase === 'ended')
       return (
@@ -422,6 +496,18 @@ export default function Game() {
 
   return (
     <>
+      <AmbientEffect effect={quizIntro?.ambientEffect} bgImage={quizIntro?.bgImage} />
+      {reconnecting && phase !== 'waiting' && (
+        <div className="fixed inset-x-0 top-3 z-[300] flex justify-center px-4">
+          <button
+            type="button"
+            onClick={() => window.location.reload()}
+            className="inline-flex cursor-pointer items-center gap-2 rounded-full border border-amber-300 bg-amber-50 px-4 py-1.5 text-xs font-bold text-amber-900 shadow-lg"
+          >
+            Reconnecting… Tap to refresh &amp; rejoin
+          </button>
+        </div>
+      )}
       {renderScreen()}
       {/* Hidden while answering: it would sit on top of the bottom-left choice. */}
       {!presentationMode && phase !== 'question' && (

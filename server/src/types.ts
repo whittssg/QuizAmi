@@ -1,8 +1,38 @@
+export type ThemeId =
+  | 'indigo-light'
+  | 'slate-dark'
+  | 'olive-light'
+  | 'sunset'
+  | 'emerald'
+  | 'christmas'
+  | 'halloween'
+  | 'ocean'
+  | 'neon'
+  | 'retro';
+
+export type BgStyle = 'solid' | 'gradient' | 'dots' | 'grid';
+
+export type AmbientEffect = 'none' | 'snow' | 'sparkles' | 'embers';
+
+export interface TeamScoreEntry {
+  teamIndex: number;
+  name: string;
+  color: string;
+  totalScore: number;
+  memberCount: number;
+}
+
 export interface GameSettings {
   baseScore?: number;
   streakBonusEnabled?: boolean;
   streakBonusBase?: number;
   showLeaderboardAfterQuestion?: boolean;
+  /** Optional Team Mode: 0/undefined = solo, 2–4 = split players into teams. */
+  teamCount?: number;
+  /** Optional per-game override for results auto-advance seconds (0 = manual). */
+  resultsAutoAdvanceSec?: number;
+  /** Pure knowledge mode: no countdown timer, waits for everyone to answer, no speed bonus. */
+  untimedMode?: boolean;
   jokersEnabled: { pass: boolean; fiftyFifty: boolean };
 }
 
@@ -27,6 +57,8 @@ export interface AppConfig {
   /** Show the "next quiz maker" random picker on the final podium screen */
   /** Base URL phones use to reach this app (QR/join link). Empty = host's browser origin. */
   publicUrl: string;
+  /** Default visual theme applied across the app when a quiz doesn't override it. */
+  defaultTheme: ThemeId;
 }
 
 export type AuthRole = 'super_admin' | 'user';
@@ -46,6 +78,7 @@ export type QuestionType =
   | 'fill_blank'
   | 'ordering'
   | 'geo'
+  | 'space_zoom'
   | 'matching'
   /** Opinion vote: options like multiple choice, but no correct answer and no points. */
   | 'poll'
@@ -63,6 +96,34 @@ export interface GeoPoint {
   lng: number;
 }
 
+/** Scoring rule for Space Zoom questions: everyone scored by speed, or first correct wins immediately. */
+export type SpaceZoomMode = 'speed' | 'first_correct';
+
+/** Progressive image reveal mode shown during the question timer. */
+export type ImageRevealMode = 'blur' | 'tiles' | 'zoom';
+
+export type ImageRevealIntensity = 'light' | 'medium' | 'intense';
+
+export type QuestionSoundEffect =
+  | 'heartbeat'
+  | 'drumroll'
+  | 'fanfare'
+  | 'doublePoints'
+  | 'countdown'
+  | 'go'
+  | 'whoosh'
+  | 'timesUp'
+  | 'streak'
+  | 'joker'
+  | 'extend'
+  | 'slide'
+  | 'podiumStep'
+  | 'award'
+  | 'pop'
+  | 'lock'
+  | 'correct'
+  | 'wrong';
+
 export interface QuizQuestion {
   text: string;
   options: string[];
@@ -71,6 +132,17 @@ export interface QuizQuestion {
   baseScore: number;
   timeSec?: number;
   imageUrl?: string;
+  imageReveal?: ImageRevealMode;
+  /** Optional seconds for the reveal to finish (defaults to the full question timer). */
+  imageRevealSec?: number;
+  /** Optional tile grid dimension (3, 4, or 6) when imageReveal === 'tiles'. */
+  imageRevealTiles?: number;
+  /** Optional blur/zoom starting intensity preset ('light' | 'medium' | 'intense'). */
+  imageRevealIntensity?: ImageRevealIntensity;
+  /** Optional dramatic sound cue played when this question starts. */
+  soundEffect?: QuestionSoundEffect;
+  /** space_zoom: scoring rule ('speed' default, or 'first_correct' ends immediately on first right answer). */
+  spaceZoomMode?: SpaceZoomMode;
   explanation?: string;
   rangeMin?: number;
   rangeMax?: number;
@@ -94,6 +166,11 @@ export interface QuizImportPayload {
   coverImage?: string;
   /** The language the quiz is authored in (locale code, e.g. "fr"). Defaults to French. */
   language?: string;
+  /** Optional per-quiz theme override. */
+  theme?: ThemeId | null;
+  bgStyle?: BgStyle | null;
+  bgImage?: string | null;
+  ambientEffect?: AmbientEffect | null;
   questions: QuizQuestion[];
 }
 
@@ -133,6 +210,10 @@ export interface QuizIntro {
   /** Ordered [questionType, count] pairs present in this quiz. */
   typeCounts: Array<[QuestionType, number]>;
   totalTimeSec: number;
+  theme?: ThemeId | null;
+  bgStyle?: BgStyle | null;
+  bgImage?: string | null;
+  ambientEffect?: AmbientEffect | null;
 }
 
 export interface DbQuiz {
@@ -141,6 +222,10 @@ export interface DbQuiz {
   description: string;
   cover_image: string | null;
   language: string;
+  theme: ThemeId | null;
+  bg_style: BgStyle | null;
+  bg_image: string | null;
+  ambient_effect: AmbientEffect | null;
   created_at: string;
   question_count?: number;
   owner_id: number | null;
@@ -158,6 +243,11 @@ export interface DbQuestion {
   time_sec: number;
   order_index: number;
   image_url: string | null;
+  image_reveal: ImageRevealMode | null;
+  image_reveal_sec: number | null;
+  image_reveal_tiles: number | null;
+  image_reveal_intensity: ImageRevealIntensity | null;
+  sound_effect: QuestionSoundEffect | null;
   explanation: string | null;
   range_min: number | null;
   range_max: number | null;
@@ -167,6 +257,7 @@ export interface DbQuestion {
   media_type: string | null;
   blanks: string | null; // JSON string[][], used for fill_blank
   geo: string | null; // JSON GeoPoint {x,y}, used for geo
+  space_zoom_mode?: SpaceZoomMode | null; // 'speed' | 'first_correct', used for space_zoom
   matches: string | null; // JSON string[], index-aligned with options, used for matching
   tags: string | null; // JSON string[] of free-form labels
 }
@@ -196,6 +287,7 @@ export interface DbPlayer {
   user_id?: number | null;
   avatar?: string | null;
   locale?: string | null;
+  team_index?: number | null;
 }
 
 export interface DbUser {
@@ -261,4 +353,5 @@ export interface LeaderboardEntry {
   username: string;
   totalScore: number;
   playerId: number;
+  teamIndex?: number | null;
 }

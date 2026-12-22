@@ -1,0 +1,2548 @@
+{
+  "source": "Quizz Animals & Nature Pack",
+  "sourceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "questions": [
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the fastest land animal on Earth?",
+      "textFr": "Quel est l’animal terrestre le plus rapide du monde ?",
+      "correct": "Cheetah",
+      "incorrect": [
+        "Lion",
+        "Pronghorn",
+        "Greyhound"
+      ],
+      "tags": [
+        "animals",
+        "records",
+        "wildlife"
+      ],
+      "correctFr": "Guépard",
+      "incorrectFr": [
+        "Lion",
+        "Pronghorn",
+        "Lévrier"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which giant marine mammal is the largest animal ever known to exist?",
+      "textFr": "Quel mammifère marin est le plus grand animal ayant jamais existé ?",
+      "correct": "Blue whale",
+      "incorrect": [
+        "Orca",
+        "Humpback whale",
+        "Great white shark"
+      ],
+      "tags": [
+        "animals",
+        "oceans",
+        "records"
+      ],
+      "correctFr": "Baleine bleue",
+      "incorrectFr": [
+        "Orque",
+        "Baleine à bosse",
+        "Grand requin blanc"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "How many legs does a spider have?",
+      "textFr": "Combien de pattes possède une araignée ?",
+      "correct": "8",
+      "incorrect": [
+        "6",
+        "10",
+        "12"
+      ],
+      "tags": [
+        "animals",
+        "insects",
+        "nature"
+      ],
+      "correctFr": "8",
+      "incorrectFr": [
+        "6",
+        "10",
+        "12"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which bird is famous for not being able to fly and living in Antarctica?",
+      "textFr": "Quel oiseau ne sait pas voler et vit en Antarctique ?",
+      "correct": "Penguin",
+      "incorrect": [
+        "Ostrich",
+        "Puffin",
+        "Albatross"
+      ],
+      "tags": [
+        "animals",
+        "birds",
+        "antarctica"
+      ],
+      "correctFr": "Pingouin",
+      "incorrectFr": [
+        "Autruche",
+        "Macareux moine",
+        "Albatros"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is a baby kangaroo called?",
+      "textFr": "Comment appelle-t-on un bébé kangourou ?",
+      "correct": "Joey",
+      "incorrect": [
+        "Cub",
+        "Pup",
+        "Calf"
+      ],
+      "tags": [
+        "animals",
+        "australia",
+        "wildlife"
+      ],
+      "correctFr": "Joey",
+      "incorrectFr": [
+        "Petit",
+        "Chiot",
+        "Veau"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which animal is known as the \"King of the Jungle\"?",
+      "textFr": "Quel animal est surnommé le « roi de la jungle » ?",
+      "correct": "Lion",
+      "incorrect": [
+        "Tiger",
+        "Gorilla",
+        "Jaguar"
+      ],
+      "tags": [
+        "animals",
+        "wildlife"
+      ],
+      "correctFr": "Lion",
+      "incorrectFr": [
+        "Tigre",
+        "Gorille",
+        "Jaguar"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which animal has the longest neck of any living mammal?",
+      "textFr": "Quel animal possède le plus long cou parmi les mammifères ?",
+      "correct": "Giraffe",
+      "incorrect": [
+        "Camel",
+        "Ostrich",
+        "Llama"
+      ],
+      "tags": [
+        "animals",
+        "africa",
+        "records"
+      ],
+      "correctFr": "Girafe",
+      "incorrectFr": [
+        "Chameau",
+        "Autruche",
+        "Lama"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What color is a polar bear’s skin underneath its white fur?",
+      "textFr": "De quelle couleur est la peau d’un ours polaire sous sa fourrure blanche ?",
+      "correct": "Black",
+      "incorrect": [
+        "Pink",
+        "White",
+        "Brown"
+      ],
+      "tags": [
+        "animals",
+        "arctic",
+        "science"
+      ],
+      "correctFr": "Noir",
+      "incorrectFr": [
+        "Rose",
+        "Blanc",
+        "Marron"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which insect produces honey?",
+      "textFr": "Quel insecte produit du miel ?",
+      "correct": "Honeybee",
+      "incorrect": [
+        "Wasp",
+        "Butterfly",
+        "Ladybug"
+      ],
+      "tags": [
+        "animals",
+        "insects",
+        "nature"
+      ],
+      "correctFr": "Abeille",
+      "incorrectFr": [
+        "Guêpe",
+        "Papillon",
+        "Coccinelle"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "How many hearts does an octopus have?",
+      "textFr": "Combien de cœurs possède une pieuvre ?",
+      "correct": "3",
+      "incorrect": [
+        "1",
+        "2",
+        "4"
+      ],
+      "tags": [
+        "animals",
+        "oceans",
+        "science"
+      ],
+      "correctFr": "3",
+      "incorrectFr": [
+        "1",
+        "2",
+        "4"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which planet is closest to the Sun?",
+      "textFr": "Quelle planète est la plus proche du Soleil ?",
+      "correct": "Mercury",
+      "incorrect": [
+        "Venus",
+        "Mars",
+        "Earth"
+      ],
+      "tags": [
+        "science",
+        "space"
+      ],
+      "correctFr": "Mercure",
+      "incorrectFr": [
+        "Vénus",
+        "Mars",
+        "Terre"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which large planet is famous for its bright rings?",
+      "textFr": "Quelle grande planète est célèbre pour ses anneaux brillants ?",
+      "correct": "Saturn",
+      "incorrect": [
+        "Jupiter",
+        "Uranus",
+        "Neptune"
+      ],
+      "tags": [
+        "science",
+        "space"
+      ],
+      "correctFr": "Saturne",
+      "incorrectFr": [
+        "Jupiter",
+        "Uranus",
+        "Neptune"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What do caterpillars turn into?",
+      "textFr": "En quoi les chenilles se transforment-elles ?",
+      "correct": "Butterflies (or moths)",
+      "incorrect": [
+        "Dragonflies",
+        "Bees",
+        "Beetles"
+      ],
+      "tags": [
+        "animals",
+        "insects",
+        "nature"
+      ],
+      "correctFr": "Papillons (ou mites)",
+      "incorrectFr": [
+        "Libellules",
+        "Abeilles",
+        "Coléoptères"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the tallest living land animal?",
+      "textFr": "Quel est le plus grand animal terrestre vivant en hauteur ?",
+      "correct": "Giraffe",
+      "incorrect": [
+        "African elephant",
+        "Moose",
+        "Bison"
+      ],
+      "tags": [
+        "animals",
+        "records",
+        "wildlife"
+      ],
+      "correctFr": "Girafe",
+      "incorrectFr": [
+        "Éléphant d'Afrique",
+        "Orignal",
+        "Bisons"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which famous black-and-white bear mainly eats bamboo?",
+      "textFr": "Quel célèbre ours noir et blanc mange principalement du bambou ?",
+      "correct": "Giant panda",
+      "incorrect": [
+        "Polar bear",
+        "Grizzly bear",
+        "Koala"
+      ],
+      "tags": [
+        "animals",
+        "asia",
+        "wildlife"
+      ],
+      "correctFr": "Panda géant",
+      "incorrectFr": [
+        "Ours polaire",
+        "Grizzli",
+        "Koala"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What do you call a group of lions?",
+      "textFr": "Comment appelle-t-on un groupe de lions (en anglais : pride) ?",
+      "correct": "Pride",
+      "incorrect": [
+        "Pack",
+        "Herd",
+        "Flock"
+      ],
+      "tags": [
+        "animals",
+        "language",
+        "wildlife"
+      ],
+      "correctFr": "Fierté",
+      "incorrectFr": [
+        "Emballer",
+        "Troupeau",
+        "Troupeau"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which ocean creature has eight arms?",
+      "textFr": "Quelle créature marine possède huit bras ?",
+      "correct": "Octopus",
+      "incorrect": [
+        "Crab",
+        "Starfish",
+        "Seahorse"
+      ],
+      "tags": [
+        "animals",
+        "oceans"
+      ],
+      "correctFr": "Poulpe",
+      "incorrectFr": [
+        "Crabe",
+        "Étoile de mer",
+        "Hippocampe"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What type of animal is a dolphin?",
+      "textFr": "Quel type d’animal est le dauphin ?",
+      "correct": "Mammal",
+      "incorrect": [
+        "Fish",
+        "Reptile",
+        "Amphibian"
+      ],
+      "tags": [
+        "animals",
+        "oceans",
+        "science"
+      ],
+      "correctFr": "Mammifère",
+      "incorrectFr": [
+        "Poisson",
+        "Reptiles",
+        "Amphibien"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which bird can rotate its head up to about 270 degrees?",
+      "textFr": "Quel oiseau peut tourner la tête jusqu’à environ 270 degrés ?",
+      "correct": "Owl",
+      "incorrect": [
+        "Eagle",
+        "Parrot",
+        "Flamingo"
+      ],
+      "tags": [
+        "animals",
+        "birds",
+        "nature"
+      ],
+      "correctFr": "Chouette",
+      "incorrectFr": [
+        "Aigle",
+        "Perroquet",
+        "Flamant rose"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the name of the galaxy we live in?",
+      "textFr": "Comment s’appelle la galaxie dans laquelle nous vivons ?",
+      "correct": "Milky Way",
+      "incorrect": [
+        "Andromeda",
+        "Whirlpool",
+        "Sombrero"
+      ],
+      "tags": [
+        "science",
+        "space"
+      ],
+      "correctFr": "Voie lactée",
+      "incorrectFr": [
+        "Andromède",
+        "Bain à remous",
+        "Sombrero"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which mammal is the only one capable of true sustained flight?",
+      "textFr": "Quel est le seul mammifère capable de voler réellement ?",
+      "correct": "Bat",
+      "incorrect": [
+        "Flying squirrel",
+        "Sugar glider",
+        "Colugo"
+      ],
+      "tags": [
+        "animals",
+        "science",
+        "nature"
+      ],
+      "correctFr": "Chauve-souris",
+      "incorrectFr": [
+        "Écureuil volant",
+        "Planeur de sucre",
+        "Colugo"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "How many bones does a shark have?",
+      "textFr": "Combien d’os possède un requin ?",
+      "correct": "0 (they have cartilage)",
+      "incorrect": [
+        "56",
+        "112",
+        "206"
+      ],
+      "tags": [
+        "animals",
+        "oceans",
+        "science"
+      ],
+      "correctFr": "0 (ils ont du cartilage)",
+      "incorrectFr": [
+        "56",
+        "112",
+        "206"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "A group of flamingos is called a \"flamboyance\".",
+      "textFr": "Vrai ou faux : En anglais, un groupe de flamants roses s’appelle une « flamboyance ».",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "animals",
+        "birds",
+        "fun-facts"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "Koalas are actually bears.",
+      "textFr": "Vrai ou faux : Les koalas sont en réalité des ours.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "animals",
+        "australia",
+        "science"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "Penguins live naturally at the North Pole.",
+      "textFr": "Vrai ou faux : Les manchots vivent naturellement au pôle Nord.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "animals",
+        "birds",
+        "geography"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which animal can sleep standing up and locks its leg joints to stay upright?",
+      "textFr": "Quel animal peut dormir debout grâce au verrouillage de ses articulations ?",
+      "correct": "Horse",
+      "incorrect": [
+        "Dog",
+        "Bear",
+        "Kangaroo"
+      ],
+      "tags": [
+        "animals",
+        "science"
+      ],
+      "correctFr": "Cheval",
+      "incorrectFr": [
+        "Chien",
+        "Ours",
+        "Kangourou"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which animal has the strongest bite force of any living animal?",
+      "textFr": "Quel animal possède la mâchoire la plus puissante au monde ?",
+      "correct": "Saltwater crocodile",
+      "incorrect": [
+        "Great white shark",
+        "Lion",
+        "Hippopotamus"
+      ],
+      "tags": [
+        "animals",
+        "records",
+        "wildlife"
+      ],
+      "correctFr": "Crocodile d'eau salée",
+      "incorrectFr": [
+        "Grand requin blanc",
+        "Lion",
+        "Hippopotame"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the only bird that can fly backward?",
+      "textFr": "Quel est le seul oiseau capable de voler à reculons ?",
+      "correct": "Hummingbird",
+      "incorrect": [
+        "Kingfisher",
+        "Falcon",
+        "Swallow"
+      ],
+      "tags": [
+        "animals",
+        "birds",
+        "records"
+      ],
+      "correctFr": "Colibri",
+      "incorrectFr": [
+        "Martin-pêcheur",
+        "Faucon",
+        "Avaler"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which mammal lays eggs?",
+      "textFr": "Quel mammifère pond des œufs ?",
+      "correct": "Platypus (and echidna)",
+      "incorrect": [
+        "Otter",
+        "Wombat",
+        "Beaver"
+      ],
+      "tags": [
+        "animals",
+        "australia",
+        "science"
+      ],
+      "correctFr": "Ornithorynque (et échidné)",
+      "incorrectFr": [
+        "Loutre",
+        "Wombat",
+        "Castor"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the largest living species of lizard?",
+      "textFr": "Quelle est la plus grande espèce de lézard vivante ?",
+      "correct": "Komodo dragon",
+      "incorrect": [
+        "Green iguana",
+        "Gila monster",
+        "Nile monitor"
+      ],
+      "tags": [
+        "animals",
+        "reptiles",
+        "records"
+      ],
+      "correctFr": "Dragon de Komodo",
+      "incorrectFr": [
+        "Iguane vert",
+        "Monstre de Gila",
+        "Moniteur du Nil"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which planet in our solar system rotates on its side?",
+      "textFr": "Quelle planète de notre système solaire tourne pratiquement sur le côté ?",
+      "correct": "Uranus",
+      "incorrect": [
+        "Neptune",
+        "Venus",
+        "Saturn"
+      ],
+      "tags": [
+        "science",
+        "space"
+      ],
+      "correctFr": "Uranus",
+      "incorrectFr": [
+        "Neptune",
+        "Vénus",
+        "Saturne"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which is the largest moon of Saturn?",
+      "textFr": "Quelle est la plus grande lune de Saturne ?",
+      "correct": "Titan",
+      "incorrect": [
+        "Europa",
+        "Ganymede",
+        "Phobos"
+      ],
+      "tags": [
+        "science",
+        "space"
+      ],
+      "correctFr": "Titane",
+      "incorrectFr": [
+        "Europe",
+        "Ganymède",
+        "Phobos"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What part of the human body contains the smallest bones?",
+      "textFr": "Quelle partie du corps humain contient les plus petits os ?",
+      "correct": "The ear",
+      "incorrect": [
+        "The nose",
+        "The fingers",
+        "The toes"
+      ],
+      "tags": [
+        "science",
+        "human-body"
+      ],
+      "correctFr": "L'oreille",
+      "incorrectFr": [
+        "Le nez",
+        "Les doigts",
+        "Les orteils"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which tree species includes the tallest living trees on Earth?",
+      "textFr": "Quelle espèce d’arbre comprend les plus grands arbres vivants de la Terre ?",
+      "correct": "Coast redwood",
+      "incorrect": [
+        "Giant sequoia",
+        "Douglas fir",
+        "Baobab"
+      ],
+      "tags": [
+        "nature",
+        "trees",
+        "records"
+      ],
+      "correctFr": "Séquoia à feuilles d'if",
+      "incorrectFr": [
+        "Séquoia géant",
+        "Sapin de Douglas",
+        "Baobab"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the hard outer shell of an insect called?",
+      "textFr": "Comment s’appelle la carapace externe dure d’un insecte ?",
+      "correct": "Exoskeleton",
+      "incorrect": [
+        "Endoskeleton",
+        "Carapace scale",
+        "Epidermis"
+      ],
+      "tags": [
+        "science",
+        "insects"
+      ],
+      "correctFr": "Exosquelette",
+      "incorrectFr": [
+        "Endosquelette",
+        "Écaille de carapace",
+        "Épiderme"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which marine animal is famous for changing its skin color and texture to camouflage?",
+      "textFr": "Quel animal marin est célèbre pour changer de couleur et de texture pour se camoufler ?",
+      "correct": "Octopus / Cuttlefish",
+      "incorrect": [
+        "Lobster",
+        "Manta ray",
+        "Narwhal"
+      ],
+      "tags": [
+        "animals",
+        "oceans",
+        "science"
+      ],
+      "correctFr": "Poulpe / Seiche",
+      "incorrectFr": [
+        "Homard",
+        "Raie manta",
+        "Narval"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which dinosaur name means \"Tyrant Lizard King\"?",
+      "textFr": "Quel nom de dinosaure signifie « roi des lézards tyrans » ?",
+      "correct": "Tyrannosaurus rex",
+      "incorrect": [
+        "Triceratops",
+        "Velociraptor",
+        "Stegosaurus"
+      ],
+      "tags": [
+        "dinosaurs",
+        "science",
+        "history"
+      ],
+      "correctFr": "Tyrannosaure rex",
+      "incorrectFr": [
+        "Tricératops",
+        "Vélociraptor",
+        "Stégosaure"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the largest species of deer in the world (iconic in Québec)?",
+      "textFr": "Quelle est la plus grande espèce de cervidés au monde (très présente au Québec) ?",
+      "correct": "Moose (Orignal)",
+      "incorrect": [
+        "Elk",
+        "Caribou",
+        "Red deer"
+      ],
+      "tags": [
+        "animals",
+        "quebec",
+        "canada",
+        "records"
+      ],
+      "correctFr": "Orignal (original)",
+      "incorrectFr": [
+        "Wapiti",
+        "Caribou",
+        "Cerf élaphe"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Arctic whale is famous for its long spiral tusk?",
+      "textFr": "Quelle baleine de l’Arctique est célèbre pour sa longue défense en spirale ?",
+      "correct": "Narwhal",
+      "incorrect": [
+        "Beluga",
+        "Orca",
+        "Bowhead whale"
+      ],
+      "tags": [
+        "animals",
+        "arctic",
+        "oceans",
+        "canada"
+      ],
+      "correctFr": "Narval",
+      "incorrectFr": [
+        "Béluga",
+        "Orque",
+        "Baleine boréale"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "How long is an elephant’s pregnancy (roughly)?",
+      "textFr": "Combien de temps dure environ la gestation d’un éléphant ?",
+      "correct": "About 22 months",
+      "incorrect": [
+        "About 9 months",
+        "About 12 months",
+        "About 15 months"
+      ],
+      "tags": [
+        "animals",
+        "records",
+        "science"
+      ],
+      "correctFr": "Environ 22 mois",
+      "incorrectFr": [
+        "Environ 9 mois",
+        "Environ 12 mois",
+        "Environ 15 mois"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which animal has blue blood?",
+      "textFr": "Quel animal possède du sang bleu ?",
+      "correct": "Octopus (and horseshoe crab)",
+      "incorrect": [
+        "Giraffe",
+        "Dolphin",
+        "Penguin"
+      ],
+      "tags": [
+        "animals",
+        "science",
+        "fun-facts"
+      ],
+      "correctFr": "Poulpe (et limule)",
+      "incorrectFr": [
+        "Girafe",
+        "Dauphin",
+        "Pingouin"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What gas do plants absorb from the air during photosynthesis?",
+      "textFr": "Quel gaz les plantes absorbent-elles durant la photosynthèse ?",
+      "correct": "Carbon dioxide (CO₂)",
+      "incorrect": [
+        "Oxygen",
+        "Nitrogen",
+        "Helium"
+      ],
+      "tags": [
+        "science",
+        "nature",
+        "plants"
+      ],
+      "correctFr": "Dioxyde de carbone (CO₂)",
+      "incorrectFr": [
+        "Oxygène",
+        "Azote",
+        "Hélium"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which metal is liquid at room temperature?",
+      "textFr": "Quel métal est liquide à température ambiante ?",
+      "correct": "Mercury",
+      "incorrect": [
+        "Gallium",
+        "Lead",
+        "Sodium"
+      ],
+      "tags": [
+        "science",
+        "chemistry"
+      ],
+      "correctFr": "Mercure",
+      "incorrectFr": [
+        "Gallium",
+        "Diriger",
+        "Sodium"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the hardest naturally occurring mineral on the Mohs scale?",
+      "textFr": "Quel est le minéral naturel le plus dur sur l’échelle de Mohs ?",
+      "correct": "Diamond",
+      "incorrect": [
+        "Quartz",
+        "Ruby",
+        "Topaz"
+      ],
+      "tags": [
+        "science",
+        "geology",
+        "records"
+      ],
+      "correctFr": "Diamant",
+      "incorrectFr": [
+        "Quartz",
+        "Rubis",
+        "Topaze"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which animal sleeps the most hours per day (up to 20–22 hours)?",
+      "textFr": "Quel animal dort le plus d’heures par jour (jusqu’à 20-22 heures) ?",
+      "correct": "Koala",
+      "incorrect": [
+        "Dog",
+        "Lion",
+        "Sloth"
+      ],
+      "tags": [
+        "animals",
+        "records",
+        "fun-facts"
+      ],
+      "correctFr": "Koala",
+      "incorrectFr": [
+        "Chien",
+        "Lion",
+        "Paresseux"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which bird migrates the farthest every year (pole to pole)?",
+      "textFr": "Quel oiseau effectue la plus longue migration annuelle (d’un pôle à l’autre) ?",
+      "correct": "Arctic tern",
+      "incorrect": [
+        "Canada goose",
+        "Albatross",
+        "Stork"
+      ],
+      "tags": [
+        "animals",
+        "birds",
+        "records"
+      ],
+      "correctFr": "Sterne arctique",
+      "incorrectFr": [
+        "Bernache du Canada",
+        "Albatros",
+        "Cigogne"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the study of earthquakes called?",
+      "textFr": "Comment s’appelle l’étude des tremblements de terre ?",
+      "correct": "Seismology",
+      "incorrect": [
+        "Meteorology",
+        "Volcanology",
+        "Geology"
+      ],
+      "tags": [
+        "science",
+        "nature"
+      ],
+      "correctFr": "Sismologie",
+      "incorrectFr": [
+        "Météorologie",
+        "Volcanologie",
+        "Géologie"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "Bananas are botanically classified as berries.",
+      "textFr": "Vrai ou faux : En botanique, les bananes sont des baies.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "science",
+        "plants",
+        "fun-facts"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "Venus is the hottest planet in our solar system.",
+      "textFr": "Vrai ou faux : Vénus est la planète la plus chaude de notre système solaire.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "science",
+        "space"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "A starfish has a brain in the center of its body.",
+      "textFr": "Vrai ou faux : Une étoile de mer possède un cerveau au centre de son corps.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "animals",
+        "oceans",
+        "science"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which jellyfish species is famously called the \"immortal jellyfish\"?",
+      "textFr": "Quelle espèce de méduse est surnommée la « méduse immortelle » ?",
+      "correct": "Turritopsis dohrnii",
+      "incorrect": [
+        "Box jellyfish",
+        "Moon jellyfish",
+        "Portuguese man o’ war"
+      ],
+      "tags": [
+        "animals",
+        "oceans",
+        "science"
+      ],
+      "correctFr": "Turritopsis dohrnii",
+      "incorrectFr": [
+        "Méduse-boîte",
+        "Méduse lunaire",
+        "Homme de guerre portugais"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which animal has the largest eyes in the animal kingdom?",
+      "textFr": "Quel animal possède les plus grands yeux du règne animal ?",
+      "correct": "Colossal squid",
+      "incorrect": [
+        "Blue whale",
+        "Elephant",
+        "Ostrich"
+      ],
+      "tags": [
+        "animals",
+        "oceans",
+        "records"
+      ],
+      "correctFr": "Calmar colossal",
+      "incorrectFr": [
+        "Baleine bleue",
+        "Éléphant",
+        "Autruche"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the approximate speed of light in a vacuum?",
+      "textFr": "Quelle est la vitesse approximative de la lumière dans le vide ?",
+      "correct": "300,000 km/s",
+      "incorrect": [
+        "150,000 km/s",
+        "30,000 km/s",
+        "1,000,000 km/s"
+      ],
+      "tags": [
+        "science",
+        "physics",
+        "space"
+      ],
+      "correctFr": "300 000 km/s",
+      "incorrectFr": [
+        "150 000 km/s",
+        "30 000 km/s",
+        "1 000 000 km/s"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which chemical element has the symbol \"W\"?",
+      "textFr": "Quel élément chimique porte le symbole « W » ?",
+      "correct": "Tungsten",
+      "incorrect": [
+        "Tin",
+        "Mercury",
+        "Silver"
+      ],
+      "tags": [
+        "science",
+        "chemistry"
+      ],
+      "correctFr": "Tungstène",
+      "incorrectFr": [
+        "Étain",
+        "Mercure",
+        "Argent"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "How many chambers does a cow’s stomach have?",
+      "textFr": "Combien de compartiments possède l’estomac d’une vache ?",
+      "correct": "4",
+      "incorrect": [
+        "2",
+        "3",
+        "5"
+      ],
+      "tags": [
+        "animals",
+        "science"
+      ],
+      "correctFr": "4",
+      "incorrectFr": [
+        "2",
+        "3",
+        "5"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which mammal has the highest blood pressure?",
+      "textFr": "Quel mammifère possède la pression artérielle la plus élevée ?",
+      "correct": "Giraffe",
+      "incorrect": [
+        "Blue whale",
+        "Cheetah",
+        "Elephant"
+      ],
+      "tags": [
+        "animals",
+        "science",
+        "records"
+      ],
+      "correctFr": "Girafe",
+      "incorrectFr": [
+        "Baleine bleue",
+        "Guépard",
+        "Éléphant"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the only planet in our solar system that spins clockwise (retrograde rotation) along with Uranus?",
+      "textFr": "Quelle planète tourne dans le sens inverse (rétrograde) de la plupart des planètes, en plus d’Uranus ?",
+      "correct": "Venus",
+      "incorrect": [
+        "Mars",
+        "Jupiter",
+        "Neptune"
+      ],
+      "tags": [
+        "science",
+        "space"
+      ],
+      "correctFr": "Vénus",
+      "incorrectFr": [
+        "Mars",
+        "Jupiter",
+        "Neptune"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which living bird lays the largest eggs relative to its body size?",
+      "textFr": "Quel oiseau pond le plus gros œuf par rapport à la taille de son corps ?",
+      "correct": "Kiwi",
+      "incorrect": [
+        "Ostrich",
+        "Emu",
+        "Albatross"
+      ],
+      "tags": [
+        "animals",
+        "birds",
+        "records"
+      ],
+      "correctFr": "Kiwi",
+      "incorrectFr": [
+        "Autruche",
+        "émeu",
+        "Albatros"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "hard",
+      "type": "boolean",
+      "text": "Sharks existed on Earth before trees.",
+      "textFr": "Vrai ou faux : Les requins existaient sur Terre avant les arbres.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "science",
+        "history",
+        "animals"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "hard",
+      "type": "boolean",
+      "text": "Wombat poop is cube-shaped.",
+      "textFr": "Vrai ou faux : Les excréments du wombat ont une forme de cube.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "animals",
+        "australia",
+        "fun-facts"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Name this elusive big cat native to Central Asian mountains.",
+      "textFr": "Nommez ce grand félin discret originaire des montagnes d’Asie centrale.",
+      "correct": "Snow leopard",
+      "incorrect": [
+        "Clouded leopard",
+        "Lynx",
+        "Jaguar"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Irbis4.JPG/960px-Irbis4.JPG",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "animals",
+        "nature",
+        "mammals"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "soundEffect": "heartbeat",
+      "correctFr": "Léopard des neiges",
+      "incorrectFr": [
+        "Léopard nébuleux",
+        "Lynx",
+        "Jaguar"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Identify this reddish, ringed-tail bamboo eater.",
+      "textFr": "Identifiez cet animal roux à queue annelée amateur de bambou.",
+      "correct": "Red panda",
+      "incorrect": [
+        "Raccoon",
+        "Coati",
+        "Tanuki"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Red_Panda_%2824986761703%29.jpg/960px-Red_Panda_%2824986761703%29.jpg",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "animals",
+        "nature",
+        "mammals"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 4,
+      "correctFr": "Panda roux",
+      "incorrectFr": [
+        "Raton laveur",
+        "Coati",
+        "Tanuki"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which egg-laying mammal with a duck-like bill is pictured here?",
+      "textFr": "Quel mammifère ovipare à bec de canard est illustré ici ?",
+      "correct": "Platypus",
+      "incorrect": [
+        "Echidna",
+        "Otter",
+        "Beaver"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Duck-billed_platypus_%28Ornithorhynchus_anatinus%29_Scottsdale.jpg/960px-Duck-billed_platypus_%28Ornithorhynchus_anatinus%29_Scottsdale.jpg",
+      "tags": [
+        "picture",
+        "reveal",
+        "zoom",
+        "animals",
+        "nature",
+        "australia"
+      ],
+      "imageReveal": "zoom",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Ornithorynque",
+      "incorrectFr": [
+        "Échidné",
+        "Loutre",
+        "Castor"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Name this feathery-gilled Mexican amphibian famous for regenerating limbs.",
+      "textFr": "Nommez cet amphibien mexicain à branchies plumeuses célèbre pour régénérer ses membres.",
+      "correct": "Axolotl",
+      "incorrect": [
+        "Newt",
+        "Mudpuppy",
+        "Gecko"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Axolotl_ganz.jpg/960px-Axolotl_ganz.jpg",
+      "tags": [
+        "picture",
+        "animals",
+        "nature",
+        "amphibians"
+      ],
+      "correctFr": "Axolotl",
+      "incorrectFr": [
+        "Triton",
+        "Chiot de boue",
+        "Gecko"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which Arctic whale is nicknamed the \"unicorn of the sea\"?",
+      "textFr": "Quelle baleine de l’Arctique est surnommée la « licorne des mers » ?",
+      "correct": "Narwhal",
+      "incorrect": [
+        "Beluga",
+        "Orca",
+        "Sperm whale"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/%D0%9D%D0%B0%D1%80%D0%B2%D0%B0%D0%BB_%D0%B2_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B5.jpg/960px-%D0%9D%D0%B0%D1%80%D0%B2%D0%B0%D0%BB_%D0%B2_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B5.jpg",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "animals",
+        "nature",
+        "arctic"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Narval",
+      "incorrectFr": [
+        "Béluga",
+        "Orque",
+        "Cachalot"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Identify the tallest and heaviest of all living penguin species.",
+      "textFr": "Identifiez la plus grande et la plus lourde de toutes les espèces de manchots.",
+      "correct": "Emperor penguin",
+      "incorrect": [
+        "King penguin",
+        "Adélie penguin",
+        "Rockhopper penguin"
+      ],
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Aptenodytes_forsteri_-Snow_Hill_Island%2C_Antarctica_-adults_and_juvenile-8.jpg",
+      "tags": [
+        "picture",
+        "animals",
+        "nature",
+        "birds"
+      ],
+      "correctFr": "Manchot empereur",
+      "incorrectFr": [
+        "Manchot royal",
+        "Manchot Adélie",
+        "Manchot sauteur"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What natural light display caused by solar particles is shown here?",
+      "textFr": "Quel phénomène lumineux naturel causé par des particules solaires voit-on ici ?",
+      "correct": "Aurora borealis (Northern lights)",
+      "incorrect": [
+        "Noctilucent clouds",
+        "Zodiacal light",
+        "Lightning sprite"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Aurora_borealis_over_Eielson_Air_Force_Base%2C_Alaska.jpg/960px-Aurora_borealis_over_Eielson_Air_Force_Base%2C_Alaska.jpg",
+      "tags": [
+        "picture",
+        "reveal",
+        "zoom",
+        "nature",
+        "sky"
+      ],
+      "imageReveal": "zoom",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Aurores boréales (aurores boréales)",
+      "incorrectFr": [
+        "Nuages nocturnes",
+        "Lumière zodiacale",
+        "Lutin de foudre"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Name this massive Arizona gorge carved by the Colorado River.",
+      "textFr": "Nommez cette immense gorge d’Arizona creusée par le fleuve Colorado.",
+      "correct": "Grand Canyon",
+      "incorrect": [
+        "Bryce Canyon",
+        "Monument Valley",
+        "Antelope Canyon"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Canyon_River_Tree_%28165872763%29.jpeg/960px-Canyon_River_Tree_%28165872763%29.jpeg",
+      "tags": [
+        "picture",
+        "nature",
+        "usa",
+        "landmarks"
+      ],
+      "correctFr": "Grand Canyon",
+      "incorrectFr": [
+        "Bryce Canyon",
+        "Vallée des Monuments",
+        "Canyon des antilopes"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What giant species of tree is the massive General Sherman?",
+      "textFr": "À quelle espèce géante d’arbre appartient l’immense General Sherman ?",
+      "correct": "Giant sequoia",
+      "incorrect": [
+        "Baobab",
+        "Sitka spruce",
+        "Banyan"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/General_Sherman_1469870071.jpg/960px-General_Sherman_1469870071.jpg",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "nature",
+        "trees"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 4,
+      "correctFr": "Séquoia géant",
+      "incorrectFr": [
+        "Baobab",
+        "épicéa de Sitka",
+        "Banian"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Identify the world’s largest living rodent.",
+      "textFr": "Identifiez le plus grand rongeur vivant au monde.",
+      "correct": "Capybara",
+      "incorrect": [
+        "Nutria",
+        "Beaver",
+        "Wombat"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Capybaracropped.jpg/960px-Capybaracropped.jpg",
+      "tags": [
+        "picture",
+        "animals",
+        "nature",
+        "mammals"
+      ],
+      "correctFr": "Capybara",
+      "incorrectFr": [
+        "Nutria",
+        "Castor",
+        "Wombat"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which mammal is completely covered in protective keratin scales?",
+      "textFr": "Quel mammifère est entièrement recouvert d’écailles protectrices en kératine ?",
+      "correct": "Pangolin",
+      "incorrect": [
+        "Armadillo",
+        "Aardvark",
+        "Echidna"
+      ],
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/Eupholidota.jpg",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "animals",
+        "nature",
+        "mammals"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Pangolin",
+      "incorrectFr": [
+        "Tatou",
+        "Oryctérope",
+        "Échidné"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Name this largest living species of lizard, native to Indonesia.",
+      "textFr": "Nommez la plus grande espèce de lézard vivant au monde, originaire d’Indonésie.",
+      "correct": "Komodo dragon",
+      "incorrect": [
+        "Gila monster",
+        "Green iguana",
+        "Nile monitor"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/202306_Varanus_komodoensis.jpg/960px-202306_Varanus_komodoensis.jpg",
+      "tags": [
+        "picture",
+        "animals",
+        "nature",
+        "reptiles"
+      ],
+      "correctFr": "Dragon de Komodo",
+      "incorrectFr": [
+        "Monstre de Gila",
+        "Iguane vert",
+        "Moniteur du Nil"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which smiling Australian marsupial lives on Rottnest Island?",
+      "textFr": "Quel marsupial australien souriant vit sur l’île de Rottnest ?",
+      "correct": "Quokka",
+      "incorrect": [
+        "Wombat",
+        "Koala",
+        "Bandicoot"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Setonix_brachyurus_on_Rottnest_Island_1.jpg/960px-Setonix_brachyurus_on_Rottnest_Island_1.jpg",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "animals",
+        "nature",
+        "australia"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 4,
+      "correctFr": "Quokka",
+      "incorrectFr": [
+        "Wombat",
+        "Koala",
+        "Bandicoot"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Name this prehistoric-looking African stork with a massive shoe-shaped bill.",
+      "textFr": "Nommez cet oiseau africain à l’allure préhistorique et au bec massif en forme de sabot.",
+      "correct": "Shoebill",
+      "incorrect": [
+        "Marabou stork",
+        "Cassowary",
+        "Great blue heron"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Balaeniceps_rex_-Ueno_Zoo%2C_Tokyo%2C_Japan-8a.jpg/960px-Balaeniceps_rex_-Ueno_Zoo%2C_Tokyo%2C_Japan-8a.jpg",
+      "tags": [
+        "picture",
+        "reveal",
+        "zoom",
+        "animals",
+        "nature",
+        "birds"
+      ],
+      "imageReveal": "zoom",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Bec-en-sabot",
+      "incorrectFr": [
+        "Cigogne marabout",
+        "Casoar",
+        "Grand héron bleu"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which slow-moving tree-dwelling mammal is pictured here?",
+      "textFr": "Quel mammifère arboricole très lent est illustré ici ?",
+      "correct": "Three-toed sloth",
+      "incorrect": [
+        "Koala",
+        "Slow loris",
+        "Tarsier"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Bradypus.jpg/960px-Bradypus.jpg",
+      "tags": [
+        "picture",
+        "animals",
+        "nature",
+        "mammals"
+      ],
+      "correctFr": "Paresseux à trois doigts",
+      "incorrectFr": [
+        "Koala",
+        "Loris lent",
+        "Tarsier"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Name this sleek apex predator native exclusively to Madagascar.",
+      "textFr": "Nommez ce prédateur agile originaire exclusivement de Madagascar.",
+      "correct": "Fossa",
+      "incorrect": [
+        "Caracal",
+        "Genet",
+        "Serval"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Cryptoprocta_Ferox.JPG/960px-Cryptoprocta_Ferox.JPG",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "animals",
+        "nature",
+        "madagascar"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Fosse",
+      "incorrectFr": [
+        "Caracal",
+        "Genet",
+        "Serval"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Listen to this haunting underwater song — which animal makes it?",
+      "textFr": "Écoutez ce chant sous-marin envoûtant — quel animal le produit ?",
+      "correct": "Humpback whale",
+      "incorrect": [
+        "Bottlenose dolphin",
+        "Walrus",
+        "Emperor penguin"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=sjkxUA041nM",
+      "mediaType": "audio",
+      "tags": [
+        "audio",
+        "animals",
+        "ocean"
+      ],
+      "correctFr": "Baleine à bosse",
+      "incorrectFr": [
+        "Grand dauphin",
+        "Morse",
+        "Manchot empereur"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which wild mammal is producing this sound?",
+      "textFr": "Quel mammifère sauvage produit ce son ?",
+      "correct": "Gray wolf",
+      "incorrect": [
+        "Red fox",
+        "Mountain lion",
+        "Elk"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=LYzH-PNBxC0",
+      "mediaType": "audio",
+      "tags": [
+        "audio",
+        "animals",
+        "mammals"
+      ],
+      "correctFr": "Loup gris",
+      "incorrectFr": [
+        "Renard roux",
+        "Lion de montagne",
+        "Wapiti"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which iconic northern lake bird makes this eerie wailing call?",
+      "textFr": "Quel oiseau emblématique des lacs du Nord émet ce cri caractéristique ?",
+      "correct": "Common loon",
+      "incorrect": [
+        "Great horned owl",
+        "Bald eagle",
+        "Canada goose"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=LGFqkCc1Hgg",
+      "mediaType": "audio",
+      "tags": [
+        "audio",
+        "animals",
+        "birds",
+        "canada"
+      ],
+      "soundEffect": "drumroll",
+      "correctFr": "Plongeon huard",
+      "incorrectFr": [
+        "Grand-duc d'Amérique",
+        "Pygargue à tête blanche",
+        "Bernache du Canada"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Australian bird is famous for this laughing call?",
+      "textFr": "Quel oiseau australien est célèbre pour ce cri ressemblant à un rire ?",
+      "correct": "Kookaburra",
+      "incorrect": [
+        "Cockatoo",
+        "Lyrebird",
+        "Magpie"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=7jW7A2glZbk",
+      "mediaType": "audio",
+      "tags": [
+        "audio",
+        "animals",
+        "birds",
+        "australia"
+      ],
+      "correctFr": "Kookaburra",
+      "incorrectFr": [
+        "Cacatoès",
+        "Oiseau Lyre",
+        "Pie"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Listen closely — which big cat produces this roar?",
+      "textFr": "Écoutez bien — quel grand félin pousse ce rugissement ?",
+      "correct": "Lion",
+      "incorrect": [
+        "Cheetah",
+        "Leopard",
+        "Snow leopard"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=9VTDUfxCYxU",
+      "mediaType": "audio",
+      "tags": [
+        "audio",
+        "animals",
+        "mammals"
+      ],
+      "correctFr": "Lion",
+      "incorrectFr": [
+        "Guépard",
+        "Léopard",
+        "Léopard des neiges"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "ordering",
+      "text": "Put these animals in order from smallest average adult body weight to largest.",
+      "textFr": "Placez ces animaux du plus léger au plus lourd à l’âge adulte.",
+      "options": [
+        "House mouse",
+        "Red fox",
+        "African lion",
+        "Blue whale"
+      ],
+      "tags": [
+        "animals",
+        "nature",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Souris domestique",
+        "Renard roux",
+        "Lion d'Afrique",
+        "Baleine bleue"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these land animals in order from slowest to fastest top sprint speed.",
+      "textFr": "Placez ces animaux terrestres du plus lent au plus rapide en vitesse de pointe.",
+      "options": [
+        "Three-toed sloth",
+        "Giant tortoise",
+        "Human",
+        "Cheetah"
+      ],
+      "tags": [
+        "animals",
+        "nature",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Paresseux à trois doigts",
+        "Tortue géante",
+        "Humain",
+        "Guépard"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each unique animal to the region where it is native.",
+      "textFr": "Associez chaque animal unique à sa région d’origine.",
+      "options": [
+        "Platypus",
+        "Lemur / Fossa",
+        "Axolotl",
+        "Giant panda"
+      ],
+      "matches": [
+        "Australia",
+        "Madagascar",
+        "Mexico",
+        "China"
+      ],
+      "tags": [
+        "animals",
+        "nature",
+        "matching"
+      ],
+      "optionsFr": [
+        "Ornithorynque",
+        "Lémurien / Fossa",
+        "Axolotl",
+        "Panda géant"
+      ],
+      "matchesFr": [
+        "Australie",
+        "Madagascar",
+        "Mexique",
+        "Chine"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "geo",
+      "text": "Where is the Galápagos archipelago, famous for Darwin’s finches and giant tortoises?",
+      "textFr": "Où se trouve l’archipel des Galápagos, célèbre pour les pinsons de Darwin et ses tortues géantes ?",
+      "geo": {
+        "lat": -0.9538,
+        "lng": -90.9656
+      },
+      "tags": [
+        "animals",
+        "nature",
+        "map"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Where is the Great Barrier Reef, the world’s largest coral reef system?",
+      "textFr": "Où se trouve la Grande Barrière de corail, le plus grand récif corallien du monde ?",
+      "geo": {
+        "lat": -18.2871,
+        "lng": 147.6992
+      },
+      "tags": [
+        "nature",
+        "ocean",
+        "map"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "geo",
+      "text": "Where is the Serengeti National Park (Tanzania), famous for the Great Migration?",
+      "textFr": "Où se trouve le parc national du Serengeti (Tanzanie), célèbre pour sa grande migration ?",
+      "geo": {
+        "lat": -2.3333,
+        "lng": 34.8333
+      },
+      "tags": [
+        "animals",
+        "nature",
+        "africa",
+        "map"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "geo",
+      "text": "Where is Yellowstone National Park, the world’s first national park?",
+      "textFr": "Où se trouve le parc national de Yellowstone, premier parc national au monde ?",
+      "geo": {
+        "lat": 44.428,
+        "lng": -110.5885
+      },
+      "tags": [
+        "nature",
+        "usa",
+        "map"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Where is Madagascar, the island famous for lemurs and fossas?",
+      "textFr": "Où se trouve Madagascar, île célèbre pour ses lémuriens et ses fossas ?",
+      "geo": {
+        "lat": -18.7669,
+        "lng": 46.8691
+      },
+      "tags": [
+        "animals",
+        "nature",
+        "map"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Where is Komodo Island (Indonesia), home of the Komodo dragon?",
+      "textFr": "Où se trouve l’île de Komodo (Indonésie), habitat du dragon de Komodo ?",
+      "geo": {
+        "lat": -8.5891,
+        "lng": 119.4414
+      },
+      "tags": [
+        "animals",
+        "nature",
+        "map"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Where is Rottnest Island (Western Australia), famous for quokkas?",
+      "textFr": "Où se trouve l’île de Rottnest (Australie), célèbre pour ses quokkas ?",
+      "geo": {
+        "lat": -32.0062,
+        "lng": 115.5123
+      },
+      "tags": [
+        "animals",
+        "nature",
+        "australia",
+        "map"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "hard",
+      "type": "geo",
+      "text": "Where is Sequoia National Park (California), home of the giant General Sherman tree?",
+      "textFr": "Où se trouve le parc national de Sequoia (Californie), abritant le General Sherman ?",
+      "geo": {
+        "lat": 36.4864,
+        "lng": -118.5658
+      },
+      "tags": [
+        "nature",
+        "trees",
+        "map"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "ordering",
+      "text": "Put these big cats in order from smallest average weight to largest.",
+      "textFr": "Placez ces félins du plus petit au plus grand poids moyen.",
+      "options": [
+        "Domestic cat",
+        "Snow leopard",
+        "African lion",
+        "Siberian tiger"
+      ],
+      "tags": [
+        "animals",
+        "mammals",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Chat domestique",
+        "Léopard des neiges",
+        "Lion d'Afrique",
+        "Tigre de Sibérie"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these marine animals in order from smallest to largest length.",
+      "textFr": "Placez ces animaux marins du plus petit au plus grand.",
+      "options": [
+        "Clownfish",
+        "Bottlenose dolphin",
+        "Great white shark",
+        "Blue whale"
+      ],
+      "tags": [
+        "animals",
+        "ocean",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Poisson clown",
+        "Grand dauphin",
+        "Grand requin blanc",
+        "Baleine bleue"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these bird species in order from smallest to largest.",
+      "textFr": "Placez ces espèces d’oiseaux de la plus petite à la plus grande.",
+      "options": [
+        "Hummingbird",
+        "Common loon",
+        "Emperor penguin",
+        "Ostrich"
+      ],
+      "tags": [
+        "animals",
+        "birds",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Colibri",
+        "Plongeon huard",
+        "Manchot empereur",
+        "Autruche"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "hard",
+      "type": "ordering",
+      "text": "Put these stages of a butterfly’s metamorphosis in order.",
+      "textFr": "Placez ces étapes de la métamorphose d’un papillon dans l’ordre.",
+      "options": [
+        "Egg",
+        "Larva (caterpillar)",
+        "Pupa (chrysalis)",
+        "Adult butterfly"
+      ],
+      "tags": [
+        "animals",
+        "insects",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Oeuf",
+        "Larve (chenille)",
+        "Nymphe (chrysalide)",
+        "Papillon adulte"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "matching",
+      "text": "Match each animal to its baby’s name in English.",
+      "textFr": "Associez chaque animal au nom de son petit en anglais.",
+      "options": [
+        "Cat",
+        "Dog",
+        "Horse",
+        "Kangaroo"
+      ],
+      "matches": [
+        "Kitten",
+        "Puppy",
+        "Foal",
+        "Joey"
+      ],
+      "tags": [
+        "animals",
+        "matching"
+      ],
+      "optionsFr": [
+        "Chat",
+        "Chien",
+        "Cheval",
+        "Kangourou"
+      ],
+      "matchesFr": [
+        "Chaton",
+        "Chiot",
+        "Poulain",
+        "Joey"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "matching",
+      "text": "Match each animal to its collective noun in English.",
+      "textFr": "Associez chaque animal au nom de son groupe en anglais.",
+      "options": [
+        "Lion",
+        "Wolf",
+        "Fish",
+        "Crow"
+      ],
+      "matches": [
+        "Pride",
+        "Pack",
+        "School",
+        "Murder"
+      ],
+      "tags": [
+        "animals",
+        "matching"
+      ],
+      "optionsFr": [
+        "Lion",
+        "Loup",
+        "Poisson",
+        "Corbeau"
+      ],
+      "matchesFr": [
+        "Fierté",
+        "Emballer",
+        "École",
+        "Meurtre"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each animal to its biological class.",
+      "textFr": "Associez chaque animal à sa classe biologique.",
+      "options": [
+        "Axolotl",
+        "Komodo dragon",
+        "Narwhal",
+        "Shoebill"
+      ],
+      "matches": [
+        "Amphibian",
+        "Reptile",
+        "Mammal",
+        "Bird"
+      ],
+      "tags": [
+        "animals",
+        "biology",
+        "matching"
+      ],
+      "optionsFr": [
+        "Axolotl",
+        "Dragon de Komodo",
+        "Narval",
+        "Bec-en-sabot"
+      ],
+      "matchesFr": [
+        "Amphibien",
+        "Reptiles",
+        "Mammifère",
+        "Oiseau"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each biome to a signature plant or tree.",
+      "textFr": "Associez chaque biome à une plante ou un arbre emblématique.",
+      "options": [
+        "Desert",
+        "Boreal forest",
+        "Savanna",
+        "Tropical rainforest"
+      ],
+      "matches": [
+        "Saguaro cactus",
+        "Black spruce",
+        "Baobab / Acacia",
+        "Kapok tree"
+      ],
+      "tags": [
+        "nature",
+        "plants",
+        "matching"
+      ],
+      "optionsFr": [
+        "Désert",
+        "Forêt boréale",
+        "Savane",
+        "Forêt tropicale humide"
+      ],
+      "matchesFr": [
+        "Cactus saguaro",
+        "Épinette noire",
+        "Baobab / Acacia",
+        "Kapokier"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "hard",
+      "type": "matching",
+      "text": "Match each unusual animal adaptation to the species famous for it.",
+      "textFr": "Associez chaque adaptation animale étonnante à l’espèce qui la possède.",
+      "options": [
+        "Limb regeneration",
+        "Keratin body scales",
+        "Venomous ankle spur",
+        "Spiral tooth tusk"
+      ],
+      "matches": [
+        "Axolotl",
+        "Pangolin",
+        "Male platypus",
+        "Narwhal"
+      ],
+      "tags": [
+        "animals",
+        "science",
+        "matching"
+      ],
+      "optionsFr": [
+        "Régénération des membres",
+        "Balance corporelle à la kératine",
+        "Éperon venimeux de la cheville",
+        "Défense de dent en spirale"
+      ],
+      "matchesFr": [
+        "Axolotl",
+        "Pangolin",
+        "Ornithorynque mâle",
+        "Narval"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "easy",
+      "type": "closest_to",
+      "text": "Roughly how many kilometers per hour can a cheetah reach at top speed?",
+      "textFr": "Quelle est environ la vitesse maximale d’un guépard (en km/h) ?",
+      "correct": "110",
+      "rangeMin": 50,
+      "rangeMax": 180,
+      "tags": [
+        "animals",
+        "mammals",
+        "closest"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "How many vertebrae are in a giraffe’s long neck?",
+      "textFr": "Combien de vertèbres compte le long cou d’une girafe ?",
+      "correct": "7",
+      "rangeMin": 3,
+      "rangeMax": 20,
+      "tags": [
+        "animals",
+        "biology",
+        "closest"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "How many months does an African elephant’s pregnancy last (roughly)?",
+      "textFr": "Combien de mois dure environ la gestation d’un éléphant d’Afrique ?",
+      "correct": "22",
+      "rangeMin": 9,
+      "rangeMax": 36,
+      "tags": [
+        "animals",
+        "mammals",
+        "closest"
+      ]
+    },
+    {
+      "category": "Animals & Nature",
+      "difficulty": "hard",
+      "type": "closest_to",
+      "text": "Roughly how many meters tall is the General Sherman giant sequoia?",
+      "textFr": "Quelle est environ la hauteur du séquoia géant General Sherman (en mètres) ?",
+      "correct": "84",
+      "rangeMin": 40,
+      "rangeMax": 140,
+      "tags": [
+        "nature",
+        "trees",
+        "closest"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1887 @@
+{
+  "source": "Quizz Health & Medicine Pack (EN/FR)",
+  "sourceUrl": "https://www.who.int",
+  "license": "CC0 / Public Domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "questions": [
+    {
+      "category": "Health & Medicine",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Which organ produces insulin to regulate blood sugar levels?",
+      "textFr": "Quel organe produit l’insuline pour réguler la glycémie ?",
+      "correct": "Pancreas",
+      "incorrect": [
+        "Liver",
+        "Kidney",
+        "Spleen"
+      ],
+      "tags": [
+        "health",
+        "anatomy",
+        "endocrinology"
+      ],
+      "correctFr": "Pancréas",
+      "incorrectFr": [
+        "Foie",
+        "Rein",
+        "Rate"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Which vitamin does the human skin produce when exposed to sunlight?",
+      "textFr": "Quelle vitamine la peau humaine produit-elle lorsqu’elle est exposée au soleil ?",
+      "correct": "Vitamin D",
+      "incorrect": [
+        "Vitamin C",
+        "Vitamin B12",
+        "Vitamin K"
+      ],
+      "tags": [
+        "health",
+        "nutrition",
+        "vitamins"
+      ],
+      "correctFr": "Vitamine D",
+      "incorrectFr": [
+        "Vitamine C",
+        "Vitamine B12",
+        "Vitamine K"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "text": "What is the largest organ of the human body?",
+      "textFr": "Quel est le plus grand organe du corps humain ?",
+      "correct": "Skin",
+      "incorrect": [
+        "Liver",
+        "Lungs",
+        "Brain"
+      ],
+      "tags": [
+        "health",
+        "anatomy"
+      ],
+      "correctFr": "Peau",
+      "incorrectFr": [
+        "Foie",
+        "Poumons",
+        "Cerveau"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Which blood type is known as the universal red-blood-cell donor?",
+      "textFr": "Quel groupe sanguin est surnommé le « donneur universel » de globules rouges ?",
+      "correct": "O negative (O−)",
+      "incorrect": [
+        "AB positive (AB+)",
+        "O positive (O+)",
+        "A negative (A−)"
+      ],
+      "tags": [
+        "health",
+        "blood"
+      ],
+      "correctFr": "O négatif (O−)",
+      "incorrectFr": [
+        "AB positif (AB+)",
+        "O positif (O+)",
+        "Un négatif (A−)"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Who discovered penicillin in 1928, sparking the era of modern antibiotics?",
+      "textFr": "Qui a découvert la pénicilline en 1928, ouvrant l’ère des antibiotiques ?",
+      "correct": "Alexander Fleming",
+      "incorrect": [
+        "Louis Pasteur",
+        "Jonas Salk",
+        "Edward Jenner"
+      ],
+      "tags": [
+        "health",
+        "history",
+        "medicine"
+      ],
+      "correctFr": "Alexandre Fleming",
+      "incorrectFr": [
+        "Louis Pasteur",
+        "Jonas Salk",
+        "Édouard Jenner"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Which part of the brain primarily controls balance and coordination?",
+      "textFr": "Quelle partie du cerveau contrôle principalement l’équilibre et la coordination ?",
+      "correct": "Cerebellum",
+      "incorrect": [
+        "Hippocampus",
+        "Amygdala",
+        "Brainstem"
+      ],
+      "tags": [
+        "health",
+        "neurology",
+        "brain"
+      ],
+      "correctFr": "Cervelet",
+      "incorrectFr": [
+        "Hippocampe",
+        "Amygdale",
+        "Tronc cérébral"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Which valve separates the left atrium from the left ventricle of the heart?",
+      "textFr": "Quelle valve sépare l’oreillette gauche du ventricule gauche du cœur ?",
+      "correct": "Mitral (bicuspid) valve",
+      "incorrect": [
+        "Tricuspid valve",
+        "Pulmonary valve",
+        "Aortic valve"
+      ],
+      "tags": [
+        "health",
+        "cardiology",
+        "heart"
+      ],
+      "correctFr": "Valve mitrale (bicuspide)",
+      "incorrectFr": [
+        "Valve tricuspide",
+        "Valvule pulmonaire",
+        "Valve aortique"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "text": "What is the medical term for abnormally low potassium levels in the blood?",
+      "textFr": "Quel est le terme médical pour un taux anormalement bas de potassium dans le sang ?",
+      "correct": "Hypokalemia",
+      "incorrect": [
+        "Hyponatremia",
+        "Hypocalcemia",
+        "Hyperkalemia"
+      ],
+      "tags": [
+        "health",
+        "clinical",
+        "terminology"
+      ],
+      "correctFr": "Hypokaliémie",
+      "incorrectFr": [
+        "Hyponatrémie",
+        "Hypocalcémie",
+        "Hyperkaliémie"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Which mineral is essential for hemoglobin to carry oxygen in red blood cells?",
+      "textFr": "Quel minéral est essentiel à l’hémoglobine pour transporter l’oxygène dans le sang ?",
+      "correct": "Iron",
+      "incorrect": [
+        "Calcium",
+        "Magnesium",
+        "Zinc"
+      ],
+      "tags": [
+        "health",
+        "nutrition",
+        "blood"
+      ],
+      "correctFr": "Fer",
+      "incorrectFr": [
+        "Calcium",
+        "Magnésium",
+        "Zinc"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Which cranial nerve is responsible for the sense of smell?",
+      "textFr": "Quel nerf crânien est responsable de l’odorat ?",
+      "correct": "Olfactory nerve (CN I)",
+      "incorrect": [
+        "Optic nerve (CN II)",
+        "Vagus nerve (CN X)",
+        "Trigeminal nerve (CN V)"
+      ],
+      "tags": [
+        "health",
+        "neurology",
+        "anatomy"
+      ],
+      "correctFr": "Nerf olfactif (CN I)",
+      "incorrectFr": [
+        "Nerf optique (CN II)",
+        "Nerf vague (CN X)",
+        "Nerf trijumeau (CN V)"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "true_false",
+      "difficulty": "easy",
+      "text": "Antibiotics are effective against viral infections like the common cold.",
+      "textFr": "Les antibiotiques sont efficaces contre les infections virales comme le rhume.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "health",
+        "pharmacology"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "true_false",
+      "difficulty": "easy",
+      "text": "The human heart has four chambers.",
+      "textFr": "Le cœur humain possède quatre cavités.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "health",
+        "cardiology"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "true_false",
+      "difficulty": "easy",
+      "text": "Humans are born with more bones than they have as adults.",
+      "textFr": "Les bébés naissent avec plus d’os qu’un adulte.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "health",
+        "anatomy"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "true_false",
+      "difficulty": "medium",
+      "text": "The liver is the only human internal organ capable of naturally regenerating lost tissue.",
+      "textFr": "Le foie est le seul organe interne humain capable de régénérer naturellement ses tissus.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "health",
+        "anatomy"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "true_false",
+      "difficulty": "medium",
+      "text": "Your stomach acid is strong enough to dissolve razor-thin metal over time.",
+      "textFr": "L’acide gastrique est assez puissant pour corroder lentement une lame fine de métal.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "health",
+        "digestion"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "true_false",
+      "difficulty": "medium",
+      "text": "Type 1 diabetes is primarily caused by eating too much sugar.",
+      "textFr": "Le diabète de type 1 est principalement causé par une consommation excessive de sucre.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "health",
+        "endocrinology"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "true_false",
+      "difficulty": "hard",
+      "text": "The left lung is slightly smaller than the right lung to make room for the heart.",
+      "textFr": "Le poumon gauche est légèrement plus petit que le droit pour laisser place au cœur.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "health",
+        "pulmonology"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "true_false",
+      "difficulty": "hard",
+      "text": "Most of the body’s serotonin is produced inside the brain.",
+      "textFr": "La majeure partie de la sérotonine du corps est produite dans le cerveau.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "health",
+        "neurology",
+        "gut"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "true_false",
+      "difficulty": "medium",
+      "text": "A normal resting adult heart rate generally falls between 60 and 100 beats per minute.",
+      "textFr": "La fréquence cardiaque normale d’un adulte au repos se situe entre 60 et 100 battements/min.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "health",
+        "vitals"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "true_false",
+      "difficulty": "hard",
+      "text": "The cornea of the eye contains no blood vessels.",
+      "textFr": "La cornée de l’œil ne contient aucun vaisseau sanguin.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "health",
+        "ophthalmology"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "multi_select",
+      "difficulty": "easy",
+      "text": "Which of these are fat-soluble vitamins?",
+      "textFr": "Lesquelles de ces vitamines sont liposolubles ?",
+      "options": [
+        "Vitamin A",
+        "Vitamin D",
+        "Vitamin E",
+        "Vitamin C"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "tags": [
+        "health",
+        "nutrition"
+      ],
+      "optionsFr": [
+        "Vitamine A",
+        "Vitamine D",
+        "Vitamine E",
+        "Vitamine C"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "multi_select",
+      "difficulty": "easy",
+      "text": "Which of these are considered classic vital signs checked during a medical exam?",
+      "textFr": "Lesquels font partie des signes vitaux classiques mesurés lors d’un examen ?",
+      "options": [
+        "Blood pressure",
+        "Heart rate",
+        "Body temperature",
+        "Eye colour"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "tags": [
+        "health",
+        "vitals"
+      ],
+      "optionsFr": [
+        "Pression artérielle",
+        "Fréquence cardiaque",
+        "Température corporelle",
+        "Couleur des yeux"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "multi_select",
+      "difficulty": "medium",
+      "text": "Which of these bones are found inside the human middle ear?",
+      "textFr": "Lesquels de ces osselets se trouvent dans l’oreille moyenne humaine ?",
+      "options": [
+        "Malleus (hammer)",
+        "Incus (anvil)",
+        "Stapes (stirrup)",
+        "Hyoid"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "tags": [
+        "health",
+        "anatomy"
+      ],
+      "optionsFr": [
+        "Malleus (marteau)",
+        "Enclume (enclume)",
+        "Étrier (étrier)",
+        "Hyoïde"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "multi_select",
+      "difficulty": "medium",
+      "text": "Which of these diseases are caused by viruses (not bacteria)?",
+      "textFr": "Lesquelles de ces maladies sont causées par des virus (et non des bactéries) ?",
+      "options": [
+        "Influenza",
+        "Measles",
+        "Rabies",
+        "Tuberculosis"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "tags": [
+        "health",
+        "infectious-disease"
+      ],
+      "optionsFr": [
+        "Grippe",
+        "Rougeole",
+        "Rage",
+        "Tuberculose"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "multi_select",
+      "difficulty": "medium",
+      "text": "Which of these are major chambers of the human heart?",
+      "textFr": "Lesquelles sont des cavités du cœur humain ?",
+      "options": [
+        "Right atrium",
+        "Left ventricle",
+        "Left atrium",
+        "Pulmonary lobe"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "tags": [
+        "health",
+        "cardiology"
+      ],
+      "optionsFr": [
+        "Oreillette droite",
+        "Ventricule gauche",
+        "Atrium gauche",
+        "Lobe pulmonaire"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "multi_select",
+      "difficulty": "hard",
+      "text": "Which of these organs belong to the endocrine (hormone) system?",
+      "textFr": "Lesquels de ces organes font partie du système endocrinien ?",
+      "options": [
+        "Thyroid",
+        "Adrenal glands",
+        "Pituitary gland",
+        "Gallbladder"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "tags": [
+        "health",
+        "endocrinology"
+      ],
+      "optionsFr": [
+        "Thyroïde",
+        "Glandes surrénales",
+        "Glande pituitaire",
+        "Vésicule biliaire"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "multi_select",
+      "difficulty": "hard",
+      "text": "Which of these are warning signs in the FAST stroke recognition acronym?",
+      "textFr": "Lesquels correspondent aux signes d’AVC de l’acronyme FAST (VITE) ?",
+      "options": [
+        "Face drooping",
+        "Arm weakness",
+        "Speech difficulty",
+        "Rash on legs"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "tags": [
+        "health",
+        "emergency"
+      ],
+      "optionsFr": [
+        "Visage tombant",
+        "Faiblesse du bras",
+        "Difficulté d'élocution",
+        "Éruption cutanée sur les jambes"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "multi_select",
+      "difficulty": "medium",
+      "text": "Which of these are macronutrients that supply calories to the body?",
+      "textFr": "Lesquels sont des macronutriments fournissant des calories ?",
+      "options": [
+        "Carbohydrates",
+        "Proteins",
+        "Fats",
+        "Electrolytes"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "tags": [
+        "health",
+        "nutrition"
+      ],
+      "optionsFr": [
+        "Glucides",
+        "Protéines",
+        "Graisses",
+        "Électrolytes"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "multi_select",
+      "difficulty": "hard",
+      "text": "Which of these are lobes of the human cerebral cortex?",
+      "textFr": "Lesquels sont des lobes du cortex cérébral humain ?",
+      "options": [
+        "Frontal lobe",
+        "Parietal lobe",
+        "Occipital lobe",
+        "Ventral lobe"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "tags": [
+        "health",
+        "neurology"
+      ],
+      "optionsFr": [
+        "Lobe frontal",
+        "Lobe pariétal",
+        "Lobe occipital",
+        "Lobe ventral"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "multi_select",
+      "difficulty": "easy",
+      "text": "Which of these help protect against cardiovascular disease?",
+      "textFr": "Lesquels aident à réduire le risque de maladies cardiovasculaires ?",
+      "options": [
+        "Regular exercise",
+        "Not smoking",
+        "Adequate sleep",
+        "High trans-fat diet"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "tags": [
+        "health",
+        "prevention"
+      ],
+      "optionsFr": [
+        "Exercice régulier",
+        "Ne pas fumer",
+        "Un sommeil suffisant",
+        "Régime riche en gras trans"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "closest_to",
+      "difficulty": "easy",
+      "text": "How many bones does a typical adult human skeleton have?",
+      "textFr": "Combien d’os compte le squelette d’un adulte humain ?",
+      "correct": "206",
+      "rangeMin": 120,
+      "rangeMax": 320,
+      "tags": [
+        "health",
+        "anatomy"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "closest_to",
+      "difficulty": "easy",
+      "text": "What is normal human body temperature in degrees Celsius (enter nearest whole number)?",
+      "textFr": "Quelle est la température corporelle humaine normale en °C (nombre entier le plus proche) ?",
+      "correct": "37",
+      "rangeMin": 30,
+      "rangeMax": 45,
+      "tags": [
+        "health",
+        "vitals"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "closest_to",
+      "difficulty": "easy",
+      "text": "How many permanent adult teeth do most humans have (including wisdom teeth)?",
+      "textFr": "Combien de dents permanentes un adulte possède-t-il normalement (dents de sagesse incluses) ?",
+      "correct": "32",
+      "rangeMin": 16,
+      "rangeMax": 48,
+      "tags": [
+        "health",
+        "dental"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "closest_to",
+      "difficulty": "medium",
+      "text": "Approximately how many litres of blood does an average adult human body contain?",
+      "textFr": "Environ combien de litres de sang contient le corps d’un adulte moyen ?",
+      "correct": "5",
+      "rangeMin": 1,
+      "rangeMax": 12,
+      "tags": [
+        "health",
+        "blood"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "closest_to",
+      "difficulty": "medium",
+      "text": "How many pairs of ribs do most humans have?",
+      "textFr": "Combien de paires de côtes la plupart des humains possèdent-ils ?",
+      "correct": "12",
+      "rangeMin": 6,
+      "rangeMax": 24,
+      "tags": [
+        "health",
+        "anatomy"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "closest_to",
+      "difficulty": "medium",
+      "text": "How many chromosomes are inside a typical human body cell?",
+      "textFr": "Combien de chromosomes contient une cellule humaine typique ?",
+      "correct": "46",
+      "rangeMin": 20,
+      "rangeMax": 80,
+      "tags": [
+        "health",
+        "genetics"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "closest_to",
+      "difficulty": "hard",
+      "text": "How many pairs of cranial nerves emerge directly from the human brain?",
+      "textFr": "Combien de paires de nerfs crâniens émergent directement du cerveau humain ?",
+      "correct": "12",
+      "rangeMin": 4,
+      "rangeMax": 24,
+      "tags": [
+        "health",
+        "neurology"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "closest_to",
+      "difficulty": "hard",
+      "text": "At what systolic blood pressure (mmHg) is normal adult blood pressure typically centered?",
+      "textFr": "Autour de quelle pression systolique (mmHg) se situe une tension artérielle adulte normale ?",
+      "correct": "120",
+      "rangeMin": 80,
+      "rangeMax": 180,
+      "tags": [
+        "health",
+        "vitals"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "closest_to",
+      "difficulty": "medium",
+      "text": "In what year was the first successful human heart transplant performed by Christiaan Barnard?",
+      "textFr": "En quelle année a eu lieu la première greffe cardiaque humaine réussie (Christiaan Barnard) ?",
+      "correct": "1967",
+      "rangeMin": 1940,
+      "rangeMax": 1995,
+      "tags": [
+        "health",
+        "history"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "closest_to",
+      "difficulty": "hard",
+      "text": "Approximately how many individual vertebrae make up the adult human spine?",
+      "textFr": "Environ combien de vertèbres composent la colonne vertébrale humaine adulte ?",
+      "correct": "33",
+      "rangeMin": 15,
+      "rangeMax": 55,
+      "tags": [
+        "health",
+        "anatomy"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "ordering",
+      "difficulty": "easy",
+      "text": "Order the path food takes through the digestive system (first to last).",
+      "textFr": "Placez le trajet des aliments dans le système digestif (du premier au dernier).",
+      "options": [
+        "Esophagus",
+        "Stomach",
+        "Small intestine",
+        "Large intestine"
+      ],
+      "tags": [
+        "health",
+        "digestion"
+      ],
+      "optionsFr": [
+        "Œsophage",
+        "Estomac",
+        "Intestin grêle",
+        "Gros intestin"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "ordering",
+      "difficulty": "medium",
+      "text": "Order the path air takes when you inhale (outside to bloodstream).",
+      "textFr": "Placez le trajet de l’air lors de l’inspiration (de l’extérieur vers le sang).",
+      "options": [
+        "Trachea",
+        "Bronchi",
+        "Bronchioles",
+        "Alveoli"
+      ],
+      "tags": [
+        "health",
+        "pulmonology"
+      ],
+      "optionsFr": [
+        "Trachée",
+        "Bronches",
+        "Bronchioles",
+        "Alvéoles"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "ordering",
+      "difficulty": "easy",
+      "text": "Order the segments of the human spine from TOP (neck) to BOTTOM.",
+      "textFr": "Placez les segments de la colonne vertébrale de HAUT en BAS.",
+      "options": [
+        "Cervical",
+        "Thoracic",
+        "Lumbar",
+        "Sacral"
+      ],
+      "tags": [
+        "health",
+        "anatomy"
+      ],
+      "optionsFr": [
+        "Cervicale",
+        "Thoracique",
+        "Lombaire",
+        "Sacré"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "ordering",
+      "difficulty": "medium",
+      "text": "Order the layers of human skin from OUTERMOST to DEEPEST.",
+      "textFr": "Placez les couches de la peau de la PLUS externe à la PLUS profonde.",
+      "options": [
+        "Epidermis",
+        "Dermis",
+        "Subcutaneous tissue (hypodermis)",
+        "Underlying muscle"
+      ],
+      "tags": [
+        "health",
+        "dermatology"
+      ],
+      "optionsFr": [
+        "Épiderme",
+        "Derme",
+        "Tissu sous-cutané (hypoderme)",
+        "Muscle sous-jacent"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "ordering",
+      "difficulty": "hard",
+      "text": "Order these major medical milestones from EARLIEST to MOST RECENT.",
+      "textFr": "Placez ces avancées médicales de la PLUS ancienne à la PLUS récente.",
+      "options": [
+        "Smallpox vaccine (Jenner)",
+        "Discovery of penicillin",
+        "First human heart transplant",
+        "First mRNA COVID-19 vaccines approved"
+      ],
+      "tags": [
+        "health",
+        "history"
+      ],
+      "optionsFr": [
+        "Vaccin contre la variole (Jenner)",
+        "Découverte de la pénicilline",
+        "Première transplantation cardiaque humaine",
+        "Les premiers vaccins à ARNm contre la COVID-19 sont approuvés"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "ordering",
+      "difficulty": "medium",
+      "text": "Order these blood vessels from HIGHEST to LOWEST typical blood pressure.",
+      "textFr": "Placez ces vaisseaux sanguins de la pression la PLUS élevée à la PLUS basse.",
+      "options": [
+        "Aorta",
+        "Arterioles",
+        "Capillaries",
+        "Vena cava"
+      ],
+      "tags": [
+        "health",
+        "cardiology"
+      ],
+      "optionsFr": [
+        "Aorte",
+        "Artérioles",
+        "Capillaires",
+        "Veine cave"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "ordering",
+      "difficulty": "hard",
+      "text": "Order the stages of the human sleep cycle (awake to deepest restorative dreaming phase).",
+      "textFr": "Placez les phases du cycle du sommeil (éveil vers sommeil profond/paradoxal).",
+      "options": [
+        "Light sleep (N1)",
+        "Consolidation (N2)",
+        "Deep slow-wave sleep (N3)",
+        "REM sleep"
+      ],
+      "tags": [
+        "health",
+        "sleep"
+      ],
+      "optionsFr": [
+        "Sommeil léger (N1)",
+        "Consolidation (N2)",
+        "Sommeil profond lent (N3)",
+        "Sommeil paradoxal"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "ordering",
+      "difficulty": "easy",
+      "text": "Order these organs/parts from HEAD to TOE.",
+      "textFr": "Placez ces parties du corps de la TÊTE aux PIEDS.",
+      "options": [
+        "Larynx",
+        "Diaphragm",
+        "Appendix",
+        "Achilles tendon"
+      ],
+      "tags": [
+        "health",
+        "anatomy"
+      ],
+      "optionsFr": [
+        "Larynx",
+        "Diaphragme",
+        "Annexe",
+        "Tendon d'Achille"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "ordering",
+      "difficulty": "hard",
+      "text": "Order these biological levels from SMALLEST to LARGEST.",
+      "textFr": "Placez ces niveaux biologiques du PLUS petit au PLUS grand.",
+      "options": [
+        "Molecule (DNA)",
+        "Cell",
+        "Tissue",
+        "Organ"
+      ],
+      "tags": [
+        "health",
+        "biology"
+      ],
+      "optionsFr": [
+        "Molécule (ADN)",
+        "Cellule",
+        "Tissu",
+        "Orgue"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "ordering",
+      "difficulty": "medium",
+      "text": "Order these common injuries from LEAST severe to MOST severe degree of burn.",
+      "textFr": "Placez ces brûlures de la MOINS grave à la PLUS grave.",
+      "options": [
+        "Superficial erythema (1st degree)",
+        "Blistering dermis (2nd degree)",
+        "Full-thickness skin loss (3rd degree)",
+        "Muscle & bone damage (4th degree)"
+      ],
+      "tags": [
+        "health",
+        "emergency"
+      ],
+      "optionsFr": [
+        "Érythème superficiel (1er degré)",
+        "Derme boursouflé (2e degré)",
+        "Perte cutanée de toute l’épaisseur (3e degré)",
+        "Dommages musculaires et osseux (4e degré)"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "matching",
+      "difficulty": "easy",
+      "text": "Match each medical specialist to what they treat.",
+      "textFr": "Associez chaque spécialiste médical à son domaine.",
+      "options": [
+        "Cardiologist",
+        "Dermatologist",
+        "Neurologist",
+        "Ophthalmologist"
+      ],
+      "matches": [
+        "Heart & blood vessels",
+        "Skin, hair & nails",
+        "Brain & nerves",
+        "Eyes & vision"
+      ],
+      "tags": [
+        "health",
+        "specialties"
+      ],
+      "optionsFr": [
+        "Cardiologue",
+        "Dermatologue",
+        "Neurologue",
+        "Ophtalmologiste"
+      ],
+      "matchesFr": [
+        "Coeur et vaisseaux sanguins",
+        "Peau, cheveux et ongles",
+        "Cerveau et nerfs",
+        "Yeux et vision"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "matching",
+      "difficulty": "easy",
+      "text": "Match each vitamin deficiency to its classic condition.",
+      "textFr": "Associez chaque carence vitaminique à sa maladie classique.",
+      "options": [
+        "Vitamin C",
+        "Vitamin D",
+        "Vitamin B1 (thiamine)",
+        "Vitamin A"
+      ],
+      "matches": [
+        "Scurvy",
+        "Rickets",
+        "Beriberi",
+        "Night blindness"
+      ],
+      "tags": [
+        "health",
+        "nutrition"
+      ],
+      "optionsFr": [
+        "Vitamine C",
+        "Vitamine D",
+        "Vitamine B1 (thiamine)",
+        "Vitamine A"
+      ],
+      "matchesFr": [
+        "Scorbut",
+        "Rachitisme",
+        "Béribéri",
+        "Cécité nocturne"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "matching",
+      "difficulty": "medium",
+      "text": "Match each organ to its primary hormone or secretion.",
+      "textFr": "Associez chaque organe à sa principale sécrétion.",
+      "options": [
+        "Pancreas",
+        "Thyroid",
+        "Liver",
+        "Adrenal cortex"
+      ],
+      "matches": [
+        "Insulin",
+        "Thyroxine (T4)",
+        "Bile",
+        "Cortisol"
+      ],
+      "tags": [
+        "health",
+        "endocrinology"
+      ],
+      "optionsFr": [
+        "Pancréas",
+        "Thyroïde",
+        "Foie",
+        "Cortex surrénalien"
+      ],
+      "matchesFr": [
+        "Insuline",
+        "Thyroxine (T4)",
+        "Bile",
+        "Cortisol"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "matching",
+      "difficulty": "medium",
+      "text": "Match each bone to where it is located.",
+      "textFr": "Associez chaque os à son emplacement.",
+      "options": [
+        "Femur",
+        "Clavicle",
+        "Scapula",
+        "Patella"
+      ],
+      "matches": [
+        "Thigh",
+        "Collarbone",
+        "Shoulder blade",
+        "Kneecap"
+      ],
+      "tags": [
+        "health",
+        "anatomy"
+      ],
+      "optionsFr": [
+        "Fémur",
+        "Clavicule",
+        "Omoplate",
+        "Rotule"
+      ],
+      "matchesFr": [
+        "Cuisse",
+        "Clavicule",
+        "Omoplate",
+        "Rotule"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "matching",
+      "difficulty": "medium",
+      "text": "Match each medical pioneer to their breakthrough.",
+      "textFr": "Associez chaque pionnier médical à sa découverte.",
+      "options": [
+        "Edward Jenner",
+        "Louis Pasteur",
+        "Alexander Fleming",
+        "Jonas Salk"
+      ],
+      "matches": [
+        "Smallpox vaccine",
+        "Pasteurization & germ theory",
+        "Penicillin",
+        "Polio vaccine"
+      ],
+      "tags": [
+        "health",
+        "history"
+      ],
+      "optionsFr": [
+        "Édouard Jenner",
+        "Louis Pasteur",
+        "Alexandre Fleming",
+        "Jonas Salk"
+      ],
+      "matchesFr": [
+        "Vaccin contre la variole",
+        "Pasteurisation et théorie des germes",
+        "Pénicilline",
+        "Vaccin contre la polio"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "matching",
+      "difficulty": "hard",
+      "text": "Match each diagnostic tool to what it measures.",
+      "textFr": "Associez chaque outil médical à ce qu’il mesure.",
+      "options": [
+        "Sphygmomanometer",
+        "Spirometer",
+        "Otoscope",
+        "Electrocardiograph (ECG)"
+      ],
+      "matches": [
+        "Blood pressure",
+        "Lung capacity & airflow",
+        "Inside the ear canal",
+        "Electrical heart rhythm"
+      ],
+      "tags": [
+        "health",
+        "clinical"
+      ],
+      "optionsFr": [
+        "Tensiomètre",
+        "Spiromètre",
+        "Otoscope",
+        "Électrocardiographe (ECG)"
+      ],
+      "matchesFr": [
+        "Pression artérielle",
+        "Capacité pulmonaire et débit d'air",
+        "À l'intérieur du conduit auditif",
+        "Rythme cardiaque électrique"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "matching",
+      "difficulty": "hard",
+      "text": "Match each prefix to its medical meaning.",
+      "textFr": "Associez chaque préfixe à sa signification médicale.",
+      "options": [
+        "Hyper-",
+        "Brady-",
+        "Hema-",
+        "Osteo-"
+      ],
+      "matches": [
+        "Excessive / above normal",
+        "Slow",
+        "Blood",
+        "Bone"
+      ],
+      "tags": [
+        "health",
+        "terminology"
+      ],
+      "optionsFr": [
+        "Hyper-",
+        "Brady-",
+        "Héma-",
+        "Ostéo-"
+      ],
+      "matchesFr": [
+        "Excessif/au-dessus de la normale",
+        "Lent",
+        "Du sang",
+        "Os"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "matching",
+      "difficulty": "medium",
+      "text": "Match each neurotransmitter to its primary role.",
+      "textFr": "Associez chaque neurotransmetteur à son rôle principal.",
+      "options": [
+        "Dopamine",
+        "Melatonin",
+        "Adrenaline",
+        "Acetylcholine"
+      ],
+      "matches": [
+        "Reward & motivation",
+        "Sleep-wake rhythm",
+        "Fight-or-flight response",
+        "Muscle contraction"
+      ],
+      "tags": [
+        "health",
+        "neurology"
+      ],
+      "optionsFr": [
+        "Dopamine",
+        "Mélatonine",
+        "Adrénaline",
+        "Acétylcholine"
+      ],
+      "matchesFr": [
+        "Récompense et motivation",
+        "Rythme veille-sommeil",
+        "Réponse de combat ou de fuite",
+        "Contraction musculaire"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "matching",
+      "difficulty": "hard",
+      "text": "Match each blood component to its main job.",
+      "textFr": "Associez chaque composant du sang à sa fonction.",
+      "options": [
+        "Red blood cells",
+        "White blood cells",
+        "Platelets",
+        "Plasma"
+      ],
+      "matches": [
+        "Carry oxygen",
+        "Fight infection",
+        "Form blood clots",
+        "Transport nutrients & hormones"
+      ],
+      "tags": [
+        "health",
+        "blood"
+      ],
+      "optionsFr": [
+        "Globules rouges",
+        "Globules blancs",
+        "Plaquettes",
+        "Plasma"
+      ],
+      "matchesFr": [
+        "Transporter de l'oxygène",
+        "Combattre les infections",
+        "Former des caillots de sang",
+        "Transporter les nutriments et les hormones"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "matching",
+      "difficulty": "easy",
+      "text": "Match each common medical acronym to its meaning.",
+      "textFr": "Associez chaque acronyme médical à sa signification.",
+      "options": [
+        "MRI",
+        "CPR",
+        "BMI",
+        "WHO"
+      ],
+      "matches": [
+        "Magnetic Resonance Imaging",
+        "Cardiopulmonary Resuscitation",
+        "Body Mass Index",
+        "World Health Organization"
+      ],
+      "tags": [
+        "health",
+        "general"
+      ],
+      "optionsFr": [
+        "IRM",
+        "RCR",
+        "IMC",
+        "OMS"
+      ],
+      "matchesFr": [
+        "Imagerie par résonance magnétique",
+        "Réanimation cardio-pulmonaire",
+        "Indice de masse corporelle",
+        "Organisation mondiale de la santé"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "geo",
+      "difficulty": "medium",
+      "text": "Pin Geneva, headquarters of the World Health Organization (WHO).",
+      "textFr": "Placez votre épingle sur Genève, siège de l’Organisation mondiale de la santé (OMS).",
+      "geo": {
+        "lat": 46.2333,
+        "lng": 6.1342
+      },
+      "tags": [
+        "health",
+        "who",
+        "europe"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "geo",
+      "difficulty": "medium",
+      "text": "Pin Paris, home of the historic Pasteur Institute.",
+      "textFr": "Placez votre épingle sur Paris, où se trouve l’Institut Pasteur.",
+      "geo": {
+        "lat": 48.8403,
+        "lng": 2.3112
+      },
+      "tags": [
+        "health",
+        "history",
+        "france"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "geo",
+      "difficulty": "hard",
+      "text": "Pin Rochester, Minnesota, home of the world-famous Mayo Clinic.",
+      "textFr": "Placez votre épingle sur Rochester (Minnesota), siège de la célèbre Mayo Clinic.",
+      "geo": {
+        "lat": 44.0225,
+        "lng": -92.4669
+      },
+      "tags": [
+        "health",
+        "hospitals",
+        "usa"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "geo",
+      "difficulty": "hard",
+      "text": "Pin Baltimore, Maryland, home of Johns Hopkins Hospital.",
+      "textFr": "Placez votre épingle sur Baltimore (Maryland), siège de l’hôpital Johns Hopkins.",
+      "geo": {
+        "lat": 39.2974,
+        "lng": -76.5924
+      },
+      "tags": [
+        "health",
+        "hospitals",
+        "usa"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "geo",
+      "difficulty": "hard",
+      "text": "Pin Stockholm, Sweden, where the Nobel Prize in Medicine is awarded.",
+      "textFr": "Placez votre épingle sur Stockholm, où est décerné le prix Nobel de médecine.",
+      "geo": {
+        "lat": 59.3489,
+        "lng": 18.027
+      },
+      "tags": [
+        "health",
+        "nobel",
+        "europe"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "geo",
+      "difficulty": "medium",
+      "text": "Pin Montréal, home of the McGill University Health Centre & CHUM.",
+      "textFr": "Placez votre épingle sur Montréal, siège du CUSM et du CHUM.",
+      "geo": {
+        "lat": 45.5113,
+        "lng": -73.5579
+      },
+      "tags": [
+        "health",
+        "quebec",
+        "canada"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "geo",
+      "difficulty": "hard",
+      "text": "Pin Atlanta, Georgia, headquarters of the U.S. CDC.",
+      "textFr": "Placez votre épingle sur Atlanta (Géorgie), siège du CDC américain.",
+      "geo": {
+        "lat": 33.7995,
+        "lng": -84.3277
+      },
+      "tags": [
+        "health",
+        "public-health",
+        "usa"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "geo",
+      "difficulty": "hard",
+      "text": "Pin Cape Town, South Africa, site of the first human heart transplant.",
+      "textFr": "Placez votre épingle sur Le Cap (Afrique du Sud), lieu de la 1re greffe cardiaque.",
+      "geo": {
+        "lat": -33.9412,
+        "lng": 18.4628
+      },
+      "tags": [
+        "health",
+        "history",
+        "africa"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "geo",
+      "difficulty": "medium",
+      "text": "Pin London, where John Snow traced the 1854 cholera pump outbreak.",
+      "textFr": "Placez votre épingle sur Londres, où John Snow a résolu l’épidémie de choléra de 1854.",
+      "geo": {
+        "lat": 51.5133,
+        "lng": -0.1367
+      },
+      "tags": [
+        "health",
+        "epidemiology",
+        "uk"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "geo",
+      "difficulty": "hard",
+      "text": "Pin Toronto, where insulin was discovered in 1921 (Banting & Best).",
+      "textFr": "Placez votre épingle sur Toronto, où l’insuline fut découverte en 1921.",
+      "geo": {
+        "lat": 43.6629,
+        "lng": -79.3957
+      },
+      "tags": [
+        "health",
+        "history",
+        "canada"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "space_zoom",
+      "difficulty": "medium",
+      "text": "Space Zoom — which city hosts the World Health Organization (WHO) HQ?",
+      "textFr": "Zoom depuis l’espace — quelle ville accueille le siège de l’OMS ?",
+      "correct": "Geneva",
+      "incorrect": [
+        "Zurich",
+        "Vienna",
+        "Brussels"
+      ],
+      "geo": {
+        "lat": 46.2333,
+        "lng": 6.1342
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "health",
+        "space-zoom",
+        "who"
+      ],
+      "correctFr": "Genève",
+      "incorrectFr": [
+        "Zurich",
+        "Vienne",
+        "Bruxelles"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "space_zoom",
+      "difficulty": "easy",
+      "text": "Space Zoom — which city is where insulin was discovered in 1921?",
+      "textFr": "Zoom depuis l’espace — dans quelle ville l’insuline a-t-elle été découverte ?",
+      "correct": "Toronto",
+      "incorrect": [
+        "Montréal",
+        "Boston",
+        "Chicago"
+      ],
+      "geo": {
+        "lat": 43.6629,
+        "lng": -79.3957
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "health",
+        "space-zoom",
+        "canada"
+      ],
+      "correctFr": "Toronto",
+      "incorrectFr": [
+        "Montréal",
+        "Boston",
+        "Chicago"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "space_zoom",
+      "difficulty": "medium",
+      "text": "Space Zoom — which city awards the Nobel Prize in Physiology or Medicine?",
+      "textFr": "Zoom depuis l’espace — quelle ville décerne le prix Nobel de médecine ?",
+      "correct": "Stockholm",
+      "incorrect": [
+        "Oslo",
+        "Copenhagen",
+        "Helsinki"
+      ],
+      "geo": {
+        "lat": 59.3489,
+        "lng": 18.027
+      },
+      "spaceZoomMode": "first_correct",
+      "tags": [
+        "health",
+        "space-zoom",
+        "europe"
+      ],
+      "correctFr": "Stockholm",
+      "incorrectFr": [
+        "Oslo",
+        "Copenhague",
+        "Helsinki"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "space_zoom",
+      "difficulty": "medium",
+      "text": "Space Zoom — which city is home to the CDC headquarters?",
+      "textFr": "Zoom depuis l’espace — quelle ville abrite le siège du CDC ?",
+      "correct": "Atlanta",
+      "incorrect": [
+        "Houston",
+        "Dallas",
+        "Charlotte"
+      ],
+      "geo": {
+        "lat": 33.7995,
+        "lng": -84.3277
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "health",
+        "space-zoom",
+        "usa"
+      ],
+      "correctFr": "Atlanta",
+      "incorrectFr": [
+        "Houston",
+        "Dallas",
+        "Charlotte"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "space_zoom",
+      "difficulty": "hard",
+      "text": "Space Zoom — which city is home to Johns Hopkins Hospital?",
+      "textFr": "Zoom depuis l’espace — quelle ville abrite l’hôpital Johns Hopkins ?",
+      "correct": "Baltimore",
+      "incorrect": [
+        "Philadelphia",
+        "Washington, D.C.",
+        "Boston"
+      ],
+      "geo": {
+        "lat": 39.2974,
+        "lng": -76.5924
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "health",
+        "space-zoom",
+        "usa"
+      ],
+      "correctFr": "Baltimore",
+      "incorrectFr": [
+        "Philadelphie",
+        "Washington, D.C.",
+        "Boston"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "space_zoom",
+      "difficulty": "easy",
+      "text": "Space Zoom — which city hosts the Pasteur Institute?",
+      "textFr": "Zoom depuis l’espace — quelle ville abrite l’Institut Pasteur ?",
+      "correct": "Paris",
+      "incorrect": [
+        "Lyon",
+        "Brussels",
+        "Lille"
+      ],
+      "geo": {
+        "lat": 48.8403,
+        "lng": 2.3112
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "health",
+        "space-zoom",
+        "france"
+      ],
+      "correctFr": "Paris",
+      "incorrectFr": [
+        "Lyon",
+        "Bruxelles",
+        "Lille"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "space_zoom",
+      "difficulty": "medium",
+      "text": "Space Zoom — which city saw the first human heart transplant in 1967?",
+      "textFr": "Zoom depuis l’espace — quelle ville a vu la 1re greffe du cœur en 1967 ?",
+      "correct": "Cape Town",
+      "incorrect": [
+        "Johannesburg",
+        "Durban",
+        "Cairo"
+      ],
+      "geo": {
+        "lat": -33.9412,
+        "lng": 18.4628
+      },
+      "spaceZoomMode": "first_correct",
+      "tags": [
+        "health",
+        "space-zoom",
+        "africa"
+      ],
+      "correctFr": "Le Cap",
+      "incorrectFr": [
+        "Johannesbourg",
+        "Durban",
+        "Le Caire"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "space_zoom",
+      "difficulty": "easy",
+      "text": "Space Zoom — which Québec city is home to the CHUM super-hospital?",
+      "textFr": "Zoom depuis l’espace — quelle ville du Québec abrite le CHUM ?",
+      "correct": "Montréal",
+      "incorrect": [
+        "Québec City",
+        "Laval",
+        "Sherbrooke"
+      ],
+      "geo": {
+        "lat": 45.5113,
+        "lng": -73.5579
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "health",
+        "space-zoom",
+        "quebec"
+      ],
+      "correctFr": "Montréal",
+      "incorrectFr": [
+        "Québec",
+        "Laval",
+        "Sherbrooke"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "space_zoom",
+      "difficulty": "hard",
+      "text": "Space Zoom — which city is home to Great Ormond Street Hospital & penicillin’s discovery?",
+      "textFr": "Zoom depuis l’espace — quelle ville est liée à la découverte de la pénicilline (St Mary’s) ?",
+      "correct": "London",
+      "incorrect": [
+        "Edinburgh",
+        "Manchester",
+        "Dublin"
+      ],
+      "geo": {
+        "lat": 51.5174,
+        "lng": -0.174
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "health",
+        "space-zoom",
+        "uk"
+      ],
+      "correctFr": "Londres",
+      "incorrectFr": [
+        "Édimbourg",
+        "Manchester",
+        "Dublin"
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "type": "space_zoom",
+      "difficulty": "hard",
+      "text": "Space Zoom — which Massachusetts city is famed for Mass General & Harvard Medical School?",
+      "textFr": "Zoom depuis l’espace — quelle ville abrite Harvard Medical School et Mass General ?",
+      "correct": "Boston",
+      "incorrect": [
+        "New York City",
+        "Chicago",
+        "Philadelphia"
+      ],
+      "geo": {
+        "lat": 42.3626,
+        "lng": -71.0686
+      },
+      "spaceZoomMode": "first_correct",
+      "tags": [
+        "health",
+        "space-zoom",
+        "usa"
+      ],
+      "correctFr": "Boston",
+      "incorrectFr": [
+        "New York",
+        "Chicago",
+        "Philadelphie"
+      ]
+    }
+  ]
+}

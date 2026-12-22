@@ -1,0 +1,3113 @@
+{
+  "source": "Apple iTunes Preview API (30s clips)",
+  "sourceUrl": "https://www.apple.com/itunes/",
+  "license": "30-second promotional previews",
+  "licenseUrl": "https://www.apple.com/legal/internet-services/itunes/",
+  "questions": [
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "Jailhouse Rock",
+      "incorrect": [
+        "Billie Jean",
+        "Mr. Blue Sky",
+        "drivers license"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/42/b7/7a42b76d-538b-7450-a683-9b7dc6480d5a/mzaf_18006447134026521705.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "1950s"
+      ],
+      "correctFr": "Jailhouse Rock",
+      "incorrectFr": [
+        "Billie Jean",
+        "Mr. Blue Sky",
+        "drivers license"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "Chuck Berry",
+      "incorrect": [
+        "Bee Gees",
+        "Bob Dylan",
+        "Bill Withers"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/31/de/0431de3c-165d-4535-3261-4fdedfb5f835/mzaf_11239983760230901169.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "1950s"
+      ],
+      "correctFr": "Chuck Berry",
+      "incorrectFr": [
+        "Bee Gees",
+        "Bob Dylan",
+        "Bill Withers"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "1960s",
+      "incorrect": [
+        "1950s",
+        "2010s",
+        "1970s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/ad/fb/18adfbac-3fbd-756c-d259-6daf41f902f2/mzaf_12768986125082088263.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "1960s"
+      ],
+      "correctFr": "Années 1960",
+      "incorrectFr": [
+        "Années 1950",
+        "Années 2010",
+        "Années 1970"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "Hey Jude",
+      "incorrect": [
+        "Hotel California",
+        "Wannabe",
+        "I Wanna Dance with Somebody"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3d/08/f5/3d08f5d7-1e0a-99d9-1085-d50ecc972bb9/mzaf_1689604474306790314.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "1960s"
+      ],
+      "correctFr": "Hey Jude",
+      "incorrectFr": [
+        "Hotel California",
+        "Wannabe",
+        "I Wanna Dance with Somebody"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "The Beatles",
+      "incorrect": [
+        "Green Day",
+        "R.E.M.",
+        "Earth, Wind & Fire"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/65/7c/26657c20-9fec-56d6-55ff-61a76996f19b/mzaf_6128091568231335556.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "1960s"
+      ],
+      "correctFr": "The Beatles",
+      "incorrectFr": [
+        "Green Day",
+        "R.E.M.",
+        "Earth, Wind & Fire"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "1960s",
+      "incorrect": [
+        "1950s",
+        "2000s",
+        "1970s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/69/2d/d1692d74-fe32-c676-7a1d-00deacae1644/mzaf_11316115358642175957.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "1960s"
+      ],
+      "correctFr": "Années 1960",
+      "incorrectFr": [
+        "Années 1950",
+        "Années 2000",
+        "Années 1970"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "Let It Be",
+      "incorrect": [
+        "Jump",
+        "Stayin’ Alive",
+        "Johnny B. Goode"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/76/fd/6076fd8f-422a-d5e3-7b02-5953bc93cfbd/mzaf_3945462995290301839.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "1970s"
+      ],
+      "correctFr": "Let It Be",
+      "incorrectFr": [
+        "Jump",
+        "Stayin’ Alive",
+        "Johnny B. Goode"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "The Rolling Stones",
+      "incorrect": [
+        "Haddaway",
+        "Daft Punk",
+        "Whitney Houston"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/4d/28/ee4d28cd-a465-1334-2863-efda9ea9669b/mzaf_8440807812349084607.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "1960s"
+      ],
+      "correctFr": "The Rolling Stones",
+      "incorrectFr": [
+        "Haddaway",
+        "Daft Punk",
+        "Whitney Houston"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "1960s",
+      "incorrect": [
+        "2010s",
+        "1990s",
+        "1980s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/f5/ec/daf5ece2-6853-c6a4-d481-389001453f75/mzaf_3869995397273029315.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "1960s"
+      ],
+      "correctFr": "Années 1960",
+      "incorrectFr": [
+        "Années 2010",
+        "Années 1990",
+        "Années 1980"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "Respect",
+      "incorrect": [
+        "Tiny Dancer",
+        "Bohemian Rhapsody",
+        "Billie Jean"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/74/40/997440f5-f543-165d-321a-5a64245a6c1c/mzaf_7740075940996149397.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "1960s"
+      ],
+      "correctFr": "Respect",
+      "incorrectFr": [
+        "Tiny Dancer",
+        "Bohemian Rhapsody",
+        "Billie Jean"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "Marvin Gaye",
+      "incorrect": [
+        "Cyndi Lauper",
+        "The Notorious B.I.G.",
+        "Arctic Monkeys"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/72/c1/4f/72c14f79-d8e3-430f-2176-f2286e4751e5/mzaf_13395093971665465215.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "1960s"
+      ],
+      "correctFr": "Marvin Gaye",
+      "incorrectFr": [
+        "Cyndi Lauper",
+        "The Notorious B.I.G.",
+        "Arctic Monkeys"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "1960s",
+      "incorrect": [
+        "2000s",
+        "1990s",
+        "1980s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4f/a1/b2/4fa1b2fe-7f99-8a4c-72a9-0804c77f2b58/mzaf_7135940363914090298.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "1960s"
+      ],
+      "correctFr": "Années 1960",
+      "incorrectFr": [
+        "Années 2000",
+        "Années 1990",
+        "Années 1980"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "Mrs. Robinson",
+      "incorrect": [
+        "Basket Case",
+        "...Baby One More Time",
+        "Highway to Hell"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/34/a1/dc34a184-84c0-fc47-712a-bb1ac83dec72/mzaf_4775604353249705315.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "1960s"
+      ],
+      "correctFr": "Mrs. Robinson",
+      "incorrectFr": [
+        "Basket Case",
+        "...Baby One More Time",
+        "Highway to Hell"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "Frank Sinatra",
+      "incorrect": [
+        "Haddaway",
+        "Electric Light Orchestra",
+        "Lionel Richie"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/30/08/8830086e-a020-d902-6c9f-90dfeec6e1d4/mzaf_14335189078733210073.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "1960s"
+      ],
+      "correctFr": "Frank Sinatra",
+      "incorrectFr": [
+        "Haddaway",
+        "Electric Light Orchestra",
+        "Lionel Richie"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "1960s",
+      "incorrect": [
+        "1970s",
+        "2000s",
+        "1990s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/28/3e/f0283e36-b2b5-ae0d-5276-9b55535cbdf4/mzaf_12728860797817529355.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "1960s"
+      ],
+      "correctFr": "Années 1960",
+      "incorrectFr": [
+        "Années 1970",
+        "Années 2000",
+        "Années 1990"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "(Sittin’ On) The Dock of the Bay",
+      "incorrect": [
+        "Stand by Me",
+        "I Want It That Way",
+        "Alors on danse"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/3b/79/5f3b7985-3c63-28d2-01fe-22c39b38befc/mzaf_4209889687118077384.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "1960s"
+      ],
+      "correctFr": "(Sittin’ On) The Dock of the Bay",
+      "incorrectFr": [
+        "Stand by Me",
+        "I Want It That Way",
+        "Alors on danse"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "Johnny Cash",
+      "incorrect": [
+        "Aretha Franklin",
+        "Elton John",
+        "Daft Punk"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/12/68/2c126894-fd6b-b37c-d556-6d91bd8c0875/mzaf_17832761364720403968.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "1960s"
+      ],
+      "correctFr": "Johnny Cash",
+      "incorrectFr": [
+        "Aretha Franklin",
+        "Elton John",
+        "Daft Punk"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "1960s",
+      "incorrect": [
+        "1990s",
+        "1950s",
+        "1970s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/b3/ef/99b3ef00-3e74-5dfa-0d2e-4128ef5a9f0c/mzaf_12879689053309664622.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "1960s"
+      ],
+      "correctFr": "Années 1960",
+      "incorrectFr": [
+        "Années 1990",
+        "Années 1950",
+        "Années 1970"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "Oh, Pretty Woman",
+      "incorrect": [
+        "Ain’t No Mountain High Enough",
+        "Wonderwall",
+        "I Want It That Way"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/45/c5/bc45c5e4-61d9-8074-df34-6117fb8146c2/mzaf_17905078581365919431.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "1960s"
+      ],
+      "correctFr": "Oh, Pretty Woman",
+      "incorrectFr": [
+        "Ain’t No Mountain High Enough",
+        "Wonderwall",
+        "I Want It That Way"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "Creedence Clearwater Revival",
+      "incorrect": [
+        "Louis Armstrong",
+        "Nirvana",
+        "Eagles"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/cf/9b/88cf9b97-7928-2224-fe4d-50a547f11108/mzaf_12339983999995871857.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "1960s"
+      ],
+      "correctFr": "Creedence Clearwater Revival",
+      "incorrectFr": [
+        "Louis Armstrong",
+        "Nirvana",
+        "Eagles"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "1960s",
+      "incorrect": [
+        "1950s",
+        "2010s",
+        "1980s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/82/ea/ad82ea83-8048-3a06-6004-4f4dc7a710dc/mzaf_483167435383327667.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "1960s"
+      ],
+      "correctFr": "Années 1960",
+      "incorrectFr": [
+        "Années 1950",
+        "Années 2010",
+        "Années 1980"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "Like a Rolling Stone",
+      "incorrect": [
+        "Hot Stuff",
+        "Say So",
+        "Rasputin"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/68/b1/a568b1af-ff36-c4c4-f8b4-f1ffe5484c3a/mzaf_7213634674974695928.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "1960s"
+      ],
+      "correctFr": "Like a Rolling Stone",
+      "incorrectFr": [
+        "Hot Stuff",
+        "Say So",
+        "Rasputin"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "Jimi Hendrix",
+      "incorrect": [
+        "Johnny Cash",
+        "Eagles",
+        "Electric Light Orchestra"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/ba/6a/bfba6aa6-40a8-f2f8-8246-2e51041fb0cf/mzaf_10404999512672940742.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "1960s"
+      ],
+      "correctFr": "Jimi Hendrix",
+      "incorrectFr": [
+        "Johnny Cash",
+        "Eagles",
+        "Electric Light Orchestra"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "1960s",
+      "incorrect": [
+        "1990s",
+        "1970s",
+        "1980s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/9c/ab/469cab52-5172-836a-51e7-cd1f07f03eae/mzaf_17818829706463057918.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "1960s"
+      ],
+      "correctFr": "Années 1960",
+      "incorrectFr": [
+        "Années 1990",
+        "Années 1970",
+        "Années 1980"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "Signed, Sealed, Delivered",
+      "incorrect": [
+        "Levitating",
+        "What Is Love",
+        "All Night Long"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/14/ab/7d14abfe-9517-b3ca-e74b-3c756c7a7fba/mzaf_6269386496697229374.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "1970s"
+      ],
+      "correctFr": "Signed, Sealed, Delivered",
+      "incorrectFr": [
+        "Levitating",
+        "What Is Love",
+        "All Night Long"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "Queen",
+      "incorrect": [
+        "Stromae",
+        "Gloria Gaynor",
+        "AC/DC"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/83/09/4b8309c3-e3b2-10bd-ea80-ec017d832503/mzaf_9752264660400108875.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "1970s"
+      ],
+      "correctFr": "Queen",
+      "incorrectFr": [
+        "Stromae",
+        "Gloria Gaynor",
+        "AC/DC"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "1970s",
+      "incorrect": [
+        "1950s",
+        "1980s",
+        "1990s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/09/8a/5a/098a5a86-64e8-c5dc-1361-69bb8bfae005/mzaf_16847470439783324197.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "1970s"
+      ],
+      "correctFr": "Années 1970",
+      "incorrectFr": [
+        "Années 1950",
+        "Années 1980",
+        "Années 1990"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "We Will Rock You",
+      "incorrect": [
+        "Rocket Man",
+        "Hello",
+        "Ain’t No Sunshine"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/62/97/2862970f-14bb-0e63-64b4-bf6fe00cdc0e/mzaf_1237273429870231608.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "1970s"
+      ],
+      "correctFr": "We Will Rock You",
+      "incorrectFr": [
+        "Rocket Man",
+        "Hello",
+        "Ain’t No Sunshine"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "ABBA",
+      "incorrect": [
+        "Prince",
+        "Daft Punk",
+        "Bob Marley"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/b1/63/ecb163bc-aff2-4dd2-d40b-c044f0b9fa4d/mzaf_4358783485405794088.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "1970s"
+      ],
+      "correctFr": "ABBA",
+      "incorrectFr": [
+        "Prince",
+        "Daft Punk",
+        "Bob Marley"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "1970s",
+      "incorrect": [
+        "1990s",
+        "1950s",
+        "2020s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b6/11/b6/b611b634-d2ea-3413-19be-b3c19daddfe5/mzaf_11228048896593074702.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "1970s"
+      ],
+      "correctFr": "Années 1970",
+      "incorrectFr": [
+        "Années 1990",
+        "Années 1950",
+        "Années 2020"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "Gimme! Gimme! Gimme!",
+      "incorrect": [
+        "My Name Is",
+        "California Love",
+        "Livin’ on a Prayer"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/15/3d/5a153d97-6516-6002-2b38-4fec70a10c32/mzaf_10077693738786116788.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "1970s"
+      ],
+      "correctFr": "Gimme! Gimme! Gimme!",
+      "incorrectFr": [
+        "My Name Is",
+        "California Love",
+        "Livin’ on a Prayer"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "Bee Gees",
+      "incorrect": [
+        "Elvis Presley",
+        "The Notorious B.I.G.",
+        "Fleetwood Mac"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/b7/30/75b730e8-541d-980d-54d4-f111ae9aece8/mzaf_732787148297582194.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "1970s"
+      ],
+      "correctFr": "Bee Gees",
+      "incorrectFr": [
+        "Elvis Presley",
+        "The Notorious B.I.G.",
+        "Fleetwood Mac"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "1970s",
+      "incorrect": [
+        "2020s",
+        "1990s",
+        "1980s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/49/2d/44/492d441e-f0ce-5c3a-dcc6-3a892d2600f2/mzaf_2765278844043228646.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "1970s"
+      ],
+      "correctFr": "Années 1970",
+      "incorrectFr": [
+        "Années 2020",
+        "Années 1990",
+        "Années 1980"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "Hotel California",
+      "incorrect": [
+        "Rocket Man",
+        "One More Time",
+        "Juicy"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/7d/84/7b7d84d1-52e9-7fac-0a4b-8fde4dc5acaa/mzaf_3506302354204978680.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "1970s"
+      ],
+      "correctFr": "Hotel California",
+      "incorrectFr": [
+        "Rocket Man",
+        "One More Time",
+        "Juicy"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "Fleetwood Mac",
+      "incorrect": [
+        "Stromae",
+        "Smash Mouth",
+        "Spice Girls"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b6/5a/4b/b65a4b6f-54dd-ee99-0b36-98e27d5b5dd8/mzaf_13813391014293209258.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "1970s"
+      ],
+      "correctFr": "Fleetwood Mac",
+      "incorrectFr": [
+        "Stromae",
+        "Smash Mouth",
+        "Spice Girls"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "1970s",
+      "incorrect": [
+        "1990s",
+        "2000s",
+        "1980s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/37/68/d1376853-ec1e-cce0-4ac9-2e98fc9d9c51/mzaf_7672022765745493173.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "1970s"
+      ],
+      "correctFr": "Années 1970",
+      "incorrectFr": [
+        "Années 1990",
+        "Années 2000",
+        "Années 1980"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "Rocket Man",
+      "incorrect": [
+        "Ain’t No Mountain High Enough",
+        "Stop! In the Name of Love",
+        "Ain’t No Sunshine"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8c/09/6d/8c096da7-10b6-422b-51b6-f1f97a66380d/mzaf_5290536375751623365.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "1970s"
+      ],
+      "correctFr": "Rocket Man",
+      "incorrectFr": [
+        "Ain’t No Mountain High Enough",
+        "Stop! In the Name of Love",
+        "Ain’t No Sunshine"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "Elton John",
+      "incorrect": [
+        "Madonna",
+        "Oasis",
+        "The Supremes"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/ef/06/87ef06d1-c939-4839-0c3e-87ed5c78c707/mzaf_8816137546959893922.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "1970s"
+      ],
+      "correctFr": "Elton John",
+      "incorrectFr": [
+        "Madonna",
+        "Oasis",
+        "The Supremes"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "1970s",
+      "incorrect": [
+        "1950s",
+        "1990s",
+        "2000s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/22/a3/af22a300-39a6-71fd-2933-b09ab5b896cb/mzaf_1685297233127594181.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "1970s"
+      ],
+      "correctFr": "Années 1970",
+      "incorrectFr": [
+        "Années 1950",
+        "Années 1990",
+        "Années 2000"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "Heroes",
+      "incorrect": [
+        "We Will Rock You",
+        "One More Time",
+        "Light My Fire"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/f3/12/1ff3122a-eb3e-373d-d524-cfe00de9b19a/mzaf_8446634475827049231.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "1970s"
+      ],
+      "correctFr": "Heroes",
+      "incorrectFr": [
+        "We Will Rock You",
+        "One More Time",
+        "Light My Fire"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "Stevie Wonder",
+      "incorrect": [
+        "Lionel Richie",
+        "Jimi Hendrix",
+        "Spice Girls"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/59/4b/88/594b880c-4744-0510-775c-73d8b06567e8/mzaf_14855748840810986812.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "1970s"
+      ],
+      "correctFr": "Stevie Wonder",
+      "incorrectFr": [
+        "Lionel Richie",
+        "Jimi Hendrix",
+        "Spice Girls"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "1970s",
+      "incorrect": [
+        "2020s",
+        "1990s",
+        "2010s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/40/66/e74066a0-d000-1896-cd2e-7b2bc97393ad/mzaf_6935563640938257821.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "1970s"
+      ],
+      "correctFr": "Années 1970",
+      "incorrectFr": [
+        "Années 2020",
+        "Années 1990",
+        "Années 2010"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "Y.M.C.A.",
+      "incorrect": [
+        "Imagine",
+        "Basket Case",
+        "Dreams"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/a2/55/60a25534-09a7-36ee-7fb0-ce4b54577efb/mzaf_7314337828041624355.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "1970s"
+      ],
+      "correctFr": "Y.M.C.A.",
+      "incorrectFr": [
+        "Imagine",
+        "Basket Case",
+        "Dreams"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "Blondie",
+      "incorrect": [
+        "2Pac",
+        "Guns N’ Roses",
+        "Ed Sheeran"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/46/d8/4646d8fd-86d7-fbaa-c1e2-8e41fbe92618/mzaf_4475341847035934850.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "1970s"
+      ],
+      "correctFr": "Blondie",
+      "incorrectFr": [
+        "2Pac",
+        "Guns N’ Roses",
+        "Ed Sheeran"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "1970s",
+      "incorrect": [
+        "1980s",
+        "2010s",
+        "1960s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/73/b0/ca73b075-9f43-5ba2-4a9c-494d2e2b1d6e/mzaf_16835053037302358726.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "1970s"
+      ],
+      "correctFr": "Années 1970",
+      "incorrectFr": [
+        "Années 1980",
+        "Années 2010",
+        "Années 1960"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "Another Brick in the Wall",
+      "incorrect": [
+        "Purple Haze",
+        "Another One Bites the Dust",
+        "Imagine"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8a/21/41/8a214193-f9e0-fbeb-aad5-6ca8b8420dbb/mzaf_2628810625325580575.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "1970s"
+      ],
+      "correctFr": "Another Brick in the Wall",
+      "incorrectFr": [
+        "Purple Haze",
+        "Another One Bites the Dust",
+        "Imagine"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "Led Zeppelin",
+      "incorrect": [
+        "The Police",
+        "Spice Girls",
+        "Glass Animals"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/e9/c8/a2e9c8fb-e282-9e9d-b5f9-d44fadb07e1e/mzaf_13939222705716798166.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "1970s"
+      ],
+      "correctFr": "Led Zeppelin",
+      "incorrectFr": [
+        "The Police",
+        "Spice Girls",
+        "Glass Animals"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "1970s",
+      "incorrect": [
+        "1950s",
+        "2000s",
+        "2020s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/9d/07/be9d07a7-0e2b-7973-a503-87e12c564d22/mzaf_11577128408735924283.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "1970s"
+      ],
+      "correctFr": "Années 1970",
+      "incorrectFr": [
+        "Années 1950",
+        "Années 2000",
+        "Années 2020"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "Highway to Hell",
+      "incorrect": [
+        "Good Vibrations",
+        "Basket Case",
+        "Uptown Funk"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/54/a9/d054a909-fe00-757a-b5fb-3760ea7cdf13/mzaf_15087080229874880055.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "1970s"
+      ],
+      "correctFr": "Highway to Hell",
+      "incorrectFr": [
+        "Good Vibrations",
+        "Basket Case",
+        "Uptown Funk"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "Bob Marley",
+      "incorrect": [
+        "Spice Girls",
+        "Madonna",
+        "AC/DC"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/fc/90/affc9056-e658-fe90-0f07-a8790d1d7265/mzaf_9608562567489878696.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "1970s"
+      ],
+      "correctFr": "Bob Marley",
+      "incorrectFr": [
+        "Spice Girls",
+        "Madonna",
+        "AC/DC"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "1970s",
+      "incorrect": [
+        "2000s",
+        "1960s",
+        "2020s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/4e/8c/7d4e8ced-a37b-fab9-c66a-f3b4d6f043cb/mzaf_1566428042492234227.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "1970s"
+      ],
+      "correctFr": "Années 1970",
+      "incorrectFr": [
+        "Années 2000",
+        "Années 1960",
+        "Années 2020"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "What’s Going On",
+      "incorrect": [
+        "Eye of the Tiger",
+        "Jailhouse Rock",
+        "Uptown Funk"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/08/f3/f4/08f3f452-b24f-e25b-92bc-15850f1bdc6a/mzaf_14002930736666872327.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "1970s"
+      ],
+      "correctFr": "What’s Going On",
+      "incorrectFr": [
+        "Eye of the Tiger",
+        "Jailhouse Rock",
+        "Uptown Funk"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "Electric Light Orchestra",
+      "incorrect": [
+        "Survivor",
+        "Stromae",
+        "Creedence Clearwater Revival"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/be/c1/49bec1bf-966c-50c2-7001-64718518fc8c/mzaf_4179090796100725975.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "1970s"
+      ],
+      "correctFr": "Electric Light Orchestra",
+      "incorrectFr": [
+        "Survivor",
+        "Stromae",
+        "Creedence Clearwater Revival"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "1970s",
+      "incorrect": [
+        "1980s",
+        "1950s",
+        "2000s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/ef/d6/64efd6bd-6d64-1eb8-c369-c8c364a91286/mzaf_15898822718298618699.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "1970s"
+      ],
+      "correctFr": "Années 1970",
+      "incorrectFr": [
+        "Années 1980",
+        "Années 1950",
+        "Années 2000"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "Sweet Home Alabama",
+      "incorrect": [
+        "Levitating",
+        "Purple Haze",
+        "Another Brick in the Wall"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3c/6d/b5/3c6db5f7-9d5f-0207-f0ae-c64a70ffd186/mzaf_17818188901638567993.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "1970s"
+      ],
+      "correctFr": "Sweet Home Alabama",
+      "incorrectFr": [
+        "Levitating",
+        "Purple Haze",
+        "Another Brick in the Wall"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "Bill Withers",
+      "incorrect": [
+        "The Police",
+        "Eagles",
+        "Olivia Rodrigo"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c1/97/a5/c197a504-bc13-0709-3f6f-904026c782dd/mzaf_11719507637175591282.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "1970s"
+      ],
+      "correctFr": "Bill Withers",
+      "incorrectFr": [
+        "The Police",
+        "Eagles",
+        "Olivia Rodrigo"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "1970s",
+      "incorrect": [
+        "1980s",
+        "2010s",
+        "2020s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/e4/51/8ee451b3-a74e-25fa-be4e-09ce04a39df0/mzaf_13595078232063121698.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "1970s"
+      ],
+      "correctFr": "Années 1970",
+      "incorrectFr": [
+        "Années 1980",
+        "Années 2010",
+        "Années 2020"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "Hot Stuff",
+      "incorrect": [
+        "My Girl",
+        "All Night Long",
+        "What’s Going On"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/3c/28/333c2803-51c5-4bc6-d841-3f36a22e8f1f/mzaf_7814669585703286529.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "1970s"
+      ],
+      "correctFr": "Hot Stuff",
+      "incorrectFr": [
+        "My Girl",
+        "All Night Long",
+        "What’s Going On"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "Boney M.",
+      "incorrect": [
+        "Bob Dylan",
+        "Eminem",
+        "50 Cent"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3e/e6/5d/3ee65dc9-5aea-8ecc-556b-1015749f8ecb/mzaf_6928009551814511431.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "1970s"
+      ],
+      "correctFr": "Boney M.",
+      "incorrectFr": [
+        "Bob Dylan",
+        "Eminem",
+        "50 Cent"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "1980s",
+      "incorrect": [
+        "2020s",
+        "1970s",
+        "2010s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/bc/8a/dcbc8a3e-4ce1-c00d-cc02-eda2212053c7/mzaf_8347559338388601510.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "1980s"
+      ],
+      "correctFr": "Années 1980",
+      "incorrectFr": [
+        "Années 2020",
+        "Années 1970",
+        "Années 2010"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "Beat It",
+      "incorrect": [
+        "What Is Love",
+        "Tiny Dancer",
+        "Highway to Hell"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/cd/46/88cd46bd-dba7-1dc2-a63b-e8c111ac4fc3/mzaf_4042555053237612653.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "1980s"
+      ],
+      "correctFr": "Beat It",
+      "incorrectFr": [
+        "What Is Love",
+        "Tiny Dancer",
+        "Highway to Hell"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "Michael Jackson",
+      "incorrect": [
+        "Elvis Presley",
+        "The Police",
+        "Otis Redding"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/8c/cb/588ccb9a-ab79-4a38-43b5-d4c24ea42859/mzaf_2083607504726567992.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "1980s"
+      ],
+      "correctFr": "Michael Jackson",
+      "incorrectFr": [
+        "Elvis Presley",
+        "The Police",
+        "Otis Redding"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "1980s",
+      "incorrect": [
+        "2000s",
+        "2020s",
+        "1950s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/03/4f/f2034f41-707f-7111-bc63-e5d3cf7f2240/mzaf_17215043934336702540.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "1980s"
+      ],
+      "correctFr": "Années 1980",
+      "incorrectFr": [
+        "Années 2000",
+        "Années 2020",
+        "Années 1950"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "Livin’ on a Prayer",
+      "incorrect": [
+        "Enjoy the Silence",
+        "Stand by Me",
+        "Boulevard of Broken Dreams"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b9/21/dd/b921dd04-16b2-ac16-c848-9b43b44a4880/mzaf_8082971053956070223.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "1980s"
+      ],
+      "correctFr": "Livin’ on a Prayer",
+      "incorrectFr": [
+        "Enjoy the Silence",
+        "Stand by Me",
+        "Boulevard of Broken Dreams"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "Guns N’ Roses",
+      "incorrect": [
+        "Ed Sheeran",
+        "Doja Cat",
+        "Jimi Hendrix"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/cb/f3/0dcbf381-7cbf-78b8-7f74-d5789adf65a1/mzaf_17081805577020235844.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "1980s"
+      ],
+      "correctFr": "Guns N’ Roses",
+      "incorrectFr": [
+        "Ed Sheeran",
+        "Doja Cat",
+        "Jimi Hendrix"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "1980s",
+      "incorrect": [
+        "1970s",
+        "2000s",
+        "2010s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/d6/51/8dd65169-ee3e-9fac-5166-8dbb18eddd9e/mzaf_13860079520336234165.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "1980s"
+      ],
+      "correctFr": "Années 1980",
+      "incorrectFr": [
+        "Années 1970",
+        "Années 2000",
+        "Années 2010"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "Material Girl",
+      "incorrect": [
+        "Gimme! Gimme! Gimme!",
+        "Jump",
+        "Thriller"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/ee/ec/52eeec98-6c48-2279-c2d4-ee30e1cb5773/mzaf_1260343774460561650.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "1980s"
+      ],
+      "correctFr": "Material Girl",
+      "incorrectFr": [
+        "Gimme! Gimme! Gimme!",
+        "Jump",
+        "Thriller"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "Cyndi Lauper",
+      "incorrect": [
+        "The Police",
+        "Pharrell Williams",
+        "The Weeknd"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/1d/ed/951ded3d-4e31-1452-42b6-cc36070a2204/mzaf_10794841548233618528.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "1980s"
+      ],
+      "correctFr": "Cyndi Lauper",
+      "incorrectFr": [
+        "The Police",
+        "Pharrell Williams",
+        "The Weeknd"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "1980s",
+      "incorrect": [
+        "1970s",
+        "2010s",
+        "2000s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/67/fd/7b67fd07-6a7a-0362-135c-878ac5799f2c/mzaf_11309521725869189721.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "1980s"
+      ],
+      "correctFr": "Années 1980",
+      "incorrectFr": [
+        "Années 1970",
+        "Années 2010",
+        "Années 2000"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "Purple Rain",
+      "incorrect": [
+        "Roxanne",
+        "Happy",
+        "Rocket Man"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/70/9b/4a709b41-3c29-626a-ca69-44aa907f4705/mzaf_14388295257133509788.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "1980s"
+      ],
+      "correctFr": "Purple Rain",
+      "incorrectFr": [
+        "Roxanne",
+        "Happy",
+        "Rocket Man"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "The Police",
+      "incorrect": [
+        "Nirvana",
+        "Britney Spears",
+        "Billy Joel"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/b4/79/6cb47947-0860-8788-95b1-a2b0a908f342/mzaf_4654925634744235278.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "1980s"
+      ],
+      "correctFr": "The Police",
+      "incorrectFr": [
+        "Nirvana",
+        "Britney Spears",
+        "Billy Joel"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "1980s",
+      "incorrect": [
+        "1990s",
+        "2010s",
+        "1970s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/fa/9e/fefa9edd-c023-4d1c-1012-08bfb0ec69e6/mzaf_4651653238471209843.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "1980s"
+      ],
+      "correctFr": "Années 1980",
+      "incorrectFr": [
+        "Années 1990",
+        "Années 2010",
+        "Années 1970"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "Never Gonna Give You Up",
+      "incorrect": [
+        "...Baby One More Time",
+        "Hot Stuff",
+        "What a Wonderful World"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/ff/3a/62ff3abe-bc6d-a7d0-31b0-71cbec9aaa24/mzaf_13802296211720217737.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "1980s"
+      ],
+      "correctFr": "Never Gonna Give You Up",
+      "incorrectFr": [
+        "...Baby One More Time",
+        "Hot Stuff",
+        "What a Wonderful World"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "Depeche Mode",
+      "incorrect": [
+        "The Beach Boys",
+        "Stromae",
+        "Lionel Richie"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/ea/96/ebea965e-31b5-b75d-9e9b-260e35a7013c/mzaf_11893712329603215445.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "1990s"
+      ],
+      "correctFr": "Depeche Mode",
+      "incorrectFr": [
+        "The Beach Boys",
+        "Stromae",
+        "Lionel Richie"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "1980s",
+      "incorrect": [
+        "2020s",
+        "2000s",
+        "1970s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/bb/d8/7cbbd80c-29a1-6142-d0f3-de33e8569a0e/mzaf_12978360432335063808.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "1980s"
+      ],
+      "correctFr": "Années 1980",
+      "incorrectFr": [
+        "Années 2020",
+        "Années 2000",
+        "Années 1970"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "Maneater",
+      "incorrect": [
+        "Sweet Child O’ Mine",
+        "(I Can’t Get No) Satisfaction",
+        "Gimme! Gimme! Gimme!"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/dd/26/8edd265d-15ca-2bfb-1506-41fce4a94639/mzaf_18153453911737166607.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "1980s"
+      ],
+      "correctFr": "Maneater",
+      "incorrectFr": [
+        "Sweet Child O’ Mine",
+        "(I Can’t Get No) Satisfaction",
+        "Gimme! Gimme! Gimme!"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "Van Halen",
+      "incorrect": [
+        "Eminem",
+        "Celine Dion",
+        "Depeche Mode"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/fa/f1/89faf128-b7de-808a-6893-4fc730dcfbe4/mzaf_10903024022773138434.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "1980s"
+      ],
+      "correctFr": "Van Halen",
+      "incorrectFr": [
+        "Eminem",
+        "Celine Dion",
+        "Depeche Mode"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "1980s",
+      "incorrect": [
+        "1960s",
+        "2020s",
+        "1990s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/b9/9d/82b99d0c-9007-cfaf-1358-f90f6512378d/mzaf_4937461800498353733.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "1980s"
+      ],
+      "correctFr": "Années 1980",
+      "incorrectFr": [
+        "Années 1960",
+        "Années 2020",
+        "Années 1990"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "Another One Bites the Dust",
+      "incorrect": [
+        "What Is Love",
+        "Every Breath You Take",
+        "Billie Jean"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/75/d7/5d/75d75df3-f914-0bb4-87a8-ad98db94c7ed/mzaf_17554542485020964696.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "1980s"
+      ],
+      "correctFr": "Another One Bites the Dust",
+      "incorrectFr": [
+        "What Is Love",
+        "Every Breath You Take",
+        "Billie Jean"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "Nirvana",
+      "incorrect": [
+        "Britney Spears",
+        "Aretha Franklin",
+        "Depeche Mode"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/49/4e/65494e02-b6d3-26d8-6b0c-9bd98dcf4d5d/mzaf_7665413316386155700.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "1990s"
+      ],
+      "correctFr": "Nirvana",
+      "incorrectFr": [
+        "Britney Spears",
+        "Aretha Franklin",
+        "Depeche Mode"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "1990s",
+      "incorrect": [
+        "2020s",
+        "1980s",
+        "1970s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/16/93/ab16933c-6203-3db9-9da9-513ff1c8496d/mzaf_16993612140334549994.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "1990s"
+      ],
+      "correctFr": "Années 1990",
+      "incorrectFr": [
+        "Années 2020",
+        "Années 1980",
+        "Années 1970"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "Wannabe",
+      "incorrect": [
+        "I Will Survive",
+        "California Love",
+        "Ring of Fire"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/cb/c6/dbcbc688-8277-b365-8deb-1da3c30da079/mzaf_7842872759474974048.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "1990s"
+      ],
+      "correctFr": "Wannabe",
+      "incorrectFr": [
+        "I Will Survive",
+        "California Love",
+        "Ring of Fire"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "Backstreet Boys",
+      "incorrect": [
+        "Adele",
+        "Gloria Gaynor",
+        "Madonna"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/cd/f8/12cdf81c-f174-cd45-9a56-9b2388df9e63/mzaf_2642298639219088626.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "1990s"
+      ],
+      "correctFr": "Backstreet Boys",
+      "incorrectFr": [
+        "Adele",
+        "Gloria Gaynor",
+        "Madonna"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "1990s",
+      "incorrect": [
+        "1970s",
+        "1980s",
+        "2020s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/ef/e5/2aefe5c7-e83b-07b1-227e-117347aa3006/mzaf_11333878250757508664.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "1990s"
+      ],
+      "correctFr": "Années 1990",
+      "incorrectFr": [
+        "Années 1970",
+        "Années 1980",
+        "Années 2020"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "I Will Always Love You",
+      "incorrect": [
+        "Johnny B. Goode",
+        "Livin’ on a Prayer",
+        "Fly Me to the Moon"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/d2/1a/03d21aca-c69e-09af-03ef-118004e68ab5/mzaf_17408932698913708736.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "1990s"
+      ],
+      "correctFr": "I Will Always Love You",
+      "incorrectFr": [
+        "Johnny B. Goode",
+        "Livin’ on a Prayer",
+        "Fly Me to the Moon"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "Celine Dion",
+      "incorrect": [
+        "Aretha Franklin",
+        "Spice Girls",
+        "Creedence Clearwater Revival"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ad/10/9c/ad109c62-aa02-8345-bfcc-b50f98345475/mzaf_3279697888712975539.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "1990s"
+      ],
+      "correctFr": "Celine Dion",
+      "incorrectFr": [
+        "Aretha Franklin",
+        "Spice Girls",
+        "Creedence Clearwater Revival"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "1990s",
+      "incorrect": [
+        "1950s",
+        "2010s",
+        "1970s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/d7/cb/59d7cbad-8695-6bef-5784-05d678ad22ad/mzaf_10240892877744551995.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "1990s"
+      ],
+      "correctFr": "Années 1990",
+      "incorrectFr": [
+        "Années 1950",
+        "Années 2010",
+        "Années 1970"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "Basket Case",
+      "incorrect": [
+        "Boulevard of Broken Dreams",
+        "Y.M.C.A.",
+        "(I Can’t Get No) Satisfaction"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/2b/fe/d32bfe59-ce6f-2130-7445-589be60c4b17/mzaf_14529423277593289725.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "1990s"
+      ],
+      "correctFr": "Basket Case",
+      "incorrectFr": [
+        "Boulevard of Broken Dreams",
+        "Y.M.C.A.",
+        "(I Can’t Get No) Satisfaction"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "Smash Mouth",
+      "incorrect": [
+        "Simon & Garfunkel",
+        "Blondie",
+        "Bill Withers"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/03/ef/b003ef4c-1a22-6b15-e851-fb106ad96a3b/mzaf_3320656447657988367.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "1990s"
+      ],
+      "correctFr": "Smash Mouth",
+      "incorrectFr": [
+        "Simon & Garfunkel",
+        "Blondie",
+        "Bill Withers"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "1990s",
+      "incorrect": [
+        "1950s",
+        "2000s",
+        "2010s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/ee/70/06ee70ca-c0f6-783c-1935-e0be0f3228d4/mzaf_1437283987200939868.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "1990s"
+      ],
+      "correctFr": "Années 1990",
+      "incorrectFr": [
+        "Années 1950",
+        "Années 2000",
+        "Années 2010"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "What Is Love",
+      "incorrect": [
+        "Fly Me to the Moon",
+        "Tiny Dancer",
+        "Signed, Sealed, Delivered"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/ea/52/89ea5203-802f-2158-614c-8c7d5cedd3df/mzaf_13828661315018209252.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "1990s"
+      ],
+      "correctFr": "What Is Love",
+      "incorrectFr": [
+        "Fly Me to the Moon",
+        "Tiny Dancer",
+        "Signed, Sealed, Delivered"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "2Pac",
+      "incorrect": [
+        "Mark Ronson",
+        "a-ha",
+        "Fleetwood Mac"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/c3/5d/25c35d8e-13a2-a67a-5750-9c8fac55ad3b/mzaf_81027516995072444.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "1990s"
+      ],
+      "correctFr": "2Pac",
+      "incorrectFr": [
+        "Mark Ronson",
+        "a-ha",
+        "Fleetwood Mac"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "1990s",
+      "incorrect": [
+        "2010s",
+        "2020s",
+        "1950s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/6d/7f/f56d7f43-da8a-b3c0-4f3f-741fd52e8c5e/mzaf_3169077857080724107.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "1990s"
+      ],
+      "correctFr": "Années 1990",
+      "incorrectFr": [
+        "Années 2010",
+        "Années 2020",
+        "Années 1950"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "My Name Is",
+      "incorrect": [
+        "Hot Stuff",
+        "Let It Be",
+        "Hey Jude"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/9c/7a/2b9c7afe-e995-98dc-d6ed-a58c2ff00e55/mzaf_10156670260921994139.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "1990s"
+      ],
+      "correctFr": "My Name Is",
+      "incorrectFr": [
+        "Hot Stuff",
+        "Let It Be",
+        "Hey Jude"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "Eminem",
+      "incorrect": [
+        "Roy Orbison",
+        "Blondie",
+        "Celine Dion"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/5a/61/135a6154-8ca2-0523-1fa2-f4ac0ea9e1e7/mzaf_13242749689945681184.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "2000s"
+      ],
+      "correctFr": "Eminem",
+      "incorrectFr": [
+        "Roy Orbison",
+        "Blondie",
+        "Celine Dion"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "2000s",
+      "incorrect": [
+        "1950s",
+        "1960s",
+        "2020s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/45/22/7b452241-882c-409b-3a9b-23306b14286a/mzaf_8588243939716013218.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "2000s"
+      ],
+      "correctFr": "Années 2000",
+      "incorrectFr": [
+        "Années 1950",
+        "Années 1960",
+        "Années 2020"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "In Da Club",
+      "incorrect": [
+        "What a Wonderful World",
+        "What’s Going On",
+        "September"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/6a/04/6e6a0436-3bd4-1f71-02df-6bcffe76e636/mzaf_3291234595362168142.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "2000s"
+      ],
+      "correctFr": "In Da Club",
+      "incorrectFr": [
+        "What a Wonderful World",
+        "What’s Going On",
+        "September"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "Green Day",
+      "incorrect": [
+        "Bee Gees",
+        "Elvis Presley",
+        "Guns N’ Roses"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/d0/23/52d0231b-b13d-e73b-aeb7-1c74488bd391/mzaf_15558090661647349499.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "2000s"
+      ],
+      "correctFr": "Green Day",
+      "incorrectFr": [
+        "Bee Gees",
+        "Elvis Presley",
+        "Guns N’ Roses"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "2000s",
+      "incorrect": [
+        "1990s",
+        "1950s",
+        "2010s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/93/d8/5d93d83f-ad1e-da4d-1d79-9937bdff24ec/mzaf_14396932211949300852.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "2000s"
+      ],
+      "correctFr": "Années 2000",
+      "incorrectFr": [
+        "Années 1990",
+        "Années 1950",
+        "Années 2010"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "Uptown Funk",
+      "incorrect": [
+        "September",
+        "Levitating",
+        "What Is Love"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/99/1f/91991fe5-aa77-87e4-edbc-6d68c95e5f18/mzaf_10685317694850942114.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "2010s"
+      ],
+      "correctFr": "Uptown Funk",
+      "incorrectFr": [
+        "September",
+        "Levitating",
+        "What Is Love"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "Pharrell Williams",
+      "incorrect": [
+        "Van Halen",
+        "Survivor",
+        "The Doors"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/a0/19/eda019cf-2794-66d1-208d-2e2e74c26c3d/mzaf_16469762943852039623.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "2010s"
+      ],
+      "correctFr": "Pharrell Williams",
+      "incorrectFr": [
+        "Van Halen",
+        "Survivor",
+        "The Doors"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "2010s",
+      "incorrect": [
+        "1960s",
+        "2000s",
+        "1980s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/7e/9d/107e9dc0-c13b-eace-2486-84a3c694b075/mzaf_6267923862748965591.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "2010s"
+      ],
+      "correctFr": "Années 2010",
+      "incorrectFr": [
+        "Années 1960",
+        "Années 2000",
+        "Années 1980"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "Shape of You",
+      "incorrect": [
+        "Do I Wanna Know?",
+        "Material Girl",
+        "Don’t Stop Me Now"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/c7/4f/44c74f0d-72dc-6143-d4d0-ba14d661ca0d/mzaf_9566898362556366703.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "2010s"
+      ],
+      "correctFr": "Shape of You",
+      "incorrectFr": [
+        "Do I Wanna Know?",
+        "Material Girl",
+        "Don’t Stop Me Now"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "Katy Perry",
+      "incorrect": [
+        "Van Halen",
+        "Daryl Hall & John Oates",
+        "Daft Punk"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/27/3b/ab273b22-1eb1-dd49-5332-5ef70c35683b/mzaf_4912325324633099647.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "2010s"
+      ],
+      "correctFr": "Katy Perry",
+      "incorrectFr": [
+        "Van Halen",
+        "Daryl Hall & John Oates",
+        "Daft Punk"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "2010s",
+      "incorrect": [
+        "1950s",
+        "1970s",
+        "2000s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/cd/50/1ecd50b2-343b-c570-d976-7e089e56e0a5/mzaf_7391966967236748397.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "2010s"
+      ],
+      "correctFr": "Années 2010",
+      "incorrectFr": [
+        "Années 1950",
+        "Années 1970",
+        "Années 2000"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "Do I Wanna Know?",
+      "incorrect": [
+        "Sweet Child O’ Mine",
+        "Lose Control",
+        "Livin’ on a Prayer"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/cb/ba/71cbbaa1-016b-0e73-dfc2-9f4ede9ddfc0/mzaf_16266777024198047150.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "2010s"
+      ],
+      "correctFr": "Do I Wanna Know?",
+      "incorrectFr": [
+        "Sweet Child O’ Mine",
+        "Lose Control",
+        "Livin’ on a Prayer"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "Dua Lipa",
+      "incorrect": [
+        "Guns N’ Roses",
+        "Mark Ronson",
+        "Green Day"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/59/dc/4d/59dc4dda-93ff-8f1c-c536-f005f6ea6af5/mzaf_3066686759813252385.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "2020s"
+      ],
+      "correctFr": "Dua Lipa",
+      "incorrectFr": [
+        "Guns N’ Roses",
+        "Mark Ronson",
+        "Green Day"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "2010s",
+      "incorrect": [
+        "1960s",
+        "2000s",
+        "1980s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/2b/cf/8d2bcff6-d284-7c4e-d6e3-9d70d019236a/mzaf_13222308322329291378.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "2010s"
+      ],
+      "correctFr": "Années 2010",
+      "incorrectFr": [
+        "Années 1960",
+        "Années 2000",
+        "Années 1980"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "drivers license",
+      "incorrect": [
+        "Say So",
+        "Tiny Dancer",
+        "Yesterday"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/36/62/61/366261be-0996-d73d-de6f-03417867c800/mzaf_8201528327761821135.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "2020s"
+      ],
+      "correctFr": "drivers license",
+      "incorrectFr": [
+        "Say So",
+        "Tiny Dancer",
+        "Yesterday"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "Taylor Swift",
+      "incorrect": [
+        "The Notorious B.I.G.",
+        "Oasis",
+        "Gloria Gaynor"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/56/2a/1d562a07-dc5f-a9c0-1f36-2051a8c14eb7/mzaf_7214829135431340590.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "2020s"
+      ],
+      "correctFr": "Taylor Swift",
+      "incorrectFr": [
+        "The Notorious B.I.G.",
+        "Oasis",
+        "Gloria Gaynor"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "2010s",
+      "incorrect": [
+        "1970s",
+        "1950s",
+        "2020s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/47/3c/ff473c7d-528e-0086-de52-6028bcb62973/mzaf_9830857886973437464.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "2010s"
+      ],
+      "correctFr": "Années 2010",
+      "incorrectFr": [
+        "Années 1970",
+        "Années 1950",
+        "Années 2020"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "Heat Waves",
+      "incorrect": [
+        "Eye of the Tiger",
+        "We Will Rock You",
+        "Girls Just Want to Have Fun"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/4c/b9/a34cb911-40fc-5f0c-e862-14bd171a77aa/mzaf_384792072030970151.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "2020s"
+      ],
+      "correctFr": "Heat Waves",
+      "incorrectFr": [
+        "Eye of the Tiger",
+        "We Will Rock You",
+        "Girls Just Want to Have Fun"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Listen to this audio clip — who performs this song?",
+      "textFr": "Écoutez cet extrait audio — qui interprète cette chanson ?",
+      "correct": "Teddy Swims",
+      "incorrect": [
+        "The Beatles",
+        "Queen",
+        "Black Sabbath"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/65/d6/9f65d67d-db40-d7da-c954-9a23d28dfe1a/mzaf_7625794503195542708.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "artist",
+        "2020s"
+      ],
+      "correctFr": "Teddy Swims",
+      "incorrectFr": [
+        "The Beatles",
+        "Queen",
+        "Black Sabbath"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Listen to this audio clip — which decade was this song originally released in?",
+      "textFr": "Écoutez cet extrait audio — dans quelle décennie cette chanson est-elle sortie ?",
+      "correct": "2000s",
+      "incorrect": [
+        "1960s",
+        "1950s",
+        "2020s"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/84/ae/8784ae2b-8e39-0053-23ad-940bf2f69d87/mzaf_16356168226426243495.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "decade",
+        "2000s"
+      ],
+      "correctFr": "Années 2000",
+      "incorrectFr": [
+        "Années 1960",
+        "Années 1950",
+        "Années 2020"
+      ]
+    },
+    {
+      "category": "Music Audio",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Listen to this audio clip — what is the name of this song?",
+      "textFr": "Écoutez cet extrait audio — quel est le titre de cette chanson ?",
+      "correct": "Papaoutai",
+      "incorrect": [
+        "What’s Going On",
+        "Smells Like Teen Spirit",
+        "Rasputin"
+      ],
+      "mediaUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/20/69/f6206921-106b-5f68-ea61-2329050cd306/mzaf_4001545940005169400.plus.aac.p.m4a",
+      "mediaType": "audio",
+      "tags": [
+        "music",
+        "audio",
+        "song-title",
+        "2010s"
+      ],
+      "correctFr": "Papaoutai",
+      "incorrectFr": [
+        "What’s Going On",
+        "Smells Like Teen Spirit",
+        "Rasputin"
+      ]
+    }
+  ]
+}

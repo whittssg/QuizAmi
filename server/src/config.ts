@@ -29,6 +29,7 @@ const DEFAULTS: AppConfig = {
   resultsAutoAdvanceSec: 0,
   questionReadSec: 5,
   publicUrl: '',
+  defaultTheme: 'indigo-light',
 };
 
 export function loadConfig(): AppConfig {

@@ -37,7 +37,7 @@ export function LobbyPlayers({ players }: { players: PlayerInfo[] }) {
         players.map((p, i) => (
           <div
             key={p.id}
-            className="relative flex items-center gap-2.5 rounded-full border border-border bg-[var(--surface2)] py-2 pl-2 pr-5"
+            className="relative flex items-center gap-2.5 rounded-full border border-border/60 bg-[var(--surface2)]/95 py-2 pr-5 pl-2 shadow-[0_8px_22px_-10px_rgba(15,23,42,0.18)] backdrop-blur-md transition-transform hover:-translate-y-0.5"
             style={{ animation: `fadeUp .3s ${i * 0.04}s both` }}
           >
             {/* Reactions this player sent float up out of their own chip. */}

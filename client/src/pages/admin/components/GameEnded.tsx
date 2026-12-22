@@ -2,16 +2,18 @@ import { ArrowLeft, Trophy } from 'lucide-react';
 import { useState } from 'react';
 import { Confetti } from '@/components/game/Confetti';
 import { FinalLeaderboard } from '@/components/game/LeaderboardList';
+import { SuperlativeAwardsGrid } from '@/components/game/PartyWidgets';
 import { Podium } from '@/components/game/Podium';
 import { QuizMakerPicker } from '@/components/game/QuizMakerPicker';
 import { MainContent, Subtitle } from '@/components/layout';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
-import type { FinalLeaderboardEntry } from '@/types';
+import type { FinalLeaderboardEntry, SuperlativeAward } from '@/types';
 
 interface Props {
   quizTitle?: string;
   leaderboard: FinalLeaderboardEntry[];
+  awards?: SuperlativeAward[];
   chooseQuizMaker?: boolean;
   onViewDetails: () => void;
   onDashboard: () => void;
@@ -20,6 +22,7 @@ interface Props {
 export function GameEnded({
   quizTitle,
   leaderboard,
+  awards,
   chooseQuizMaker,
   onViewDetails,
   onDashboard,
@@ -44,6 +47,8 @@ export function GameEnded({
           onSequenceEnd={() => setCelebrate(true)}
         />
       )}
+
+      {celebrate && <SuperlativeAwardsGrid awards={awards} />}
 
       {chooseQuizMaker && leaderboard.length > 0 && <QuizMakerPicker players={leaderboard} />}
 

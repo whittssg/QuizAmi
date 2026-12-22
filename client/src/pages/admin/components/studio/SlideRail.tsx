@@ -1,4 +1,4 @@
-import { GripVertical, Plus, X } from 'lucide-react';
+import { Copy, GripVertical, Plus, X } from 'lucide-react';
 import type { QuestionWithKey } from '@/helpers';
 import { isSlideType, quadColor } from '@/helpers';
 import { usePointerReorder } from '@/hooks/usePointerReorder';
@@ -11,6 +11,8 @@ interface Props {
   onSelect: (i: number) => void;
   onAdd: () => void;
   onRemove: (i: number) => void;
+  /** Duplicate a slide right after its current position. */
+  onDuplicate?: (i: number) => void;
   /** Move a slide from one position to another (drag handle / arrow keys). */
   onMove?: (from: number, to: number) => void;
   /** Vertical sidebar (desktop) or horizontal strip (mobile). */
@@ -24,6 +26,7 @@ export function SlideRail({
   onSelect,
   onAdd,
   onRemove,
+  onDuplicate,
   onMove,
   layout = 'vertical',
   className,
@@ -36,10 +39,10 @@ export function SlideRail({
   return (
     <aside
       className={cn(
-        'studio-scroll shrink-0 border-border bg-muted/20',
+        'studio-scroll shrink-0 border-border/60 bg-card/80 backdrop-blur-xl',
         horizontal
           ? 'flex w-full gap-2 overflow-x-auto border-b p-2'
-          : 'flex w-[210px] flex-col overflow-y-auto border-r p-3',
+          : 'flex w-[220px] flex-col overflow-y-auto border-r p-3',
         className,
       )}
     >
@@ -73,10 +76,10 @@ export function SlideRail({
                 type="button"
                 onClick={() => onSelect(i)}
                 className={cn(
-                  'w-full cursor-pointer rounded-xl border p-2.5 text-left transition-colors',
+                  'w-full cursor-pointer rounded-2xl border p-2.5 text-left transition-all',
                   i === active
-                    ? 'border-primary bg-primary/5'
-                    : 'border-border hover:border-muted-foreground/40',
+                    ? 'border-primary/70 bg-[var(--surface2)] shadow-[0_8px_20px_-8px_color-mix(in_oklch,var(--primary),transparent_45%)] ring-2 ring-primary/20'
+                    : 'border-border/60 bg-[var(--surface2)]/60 hover:border-border hover:bg-[var(--surface2)]',
                 )}
               >
                 <div className="mb-1.5 flex items-center justify-between">
@@ -125,6 +128,24 @@ export function SlideRail({
                   {...reorder.handleProps(i)}
                 >
                   <GripVertical className="size-3.5" />
+                </button>
+              )}
+              {onDuplicate && (
+                <button
+                  type="button"
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    onDuplicate(i);
+                  }}
+                  title="Duplicate slide"
+                  aria-label={`Duplicate slide ${i + 1}`}
+                  className={cn(
+                    'absolute -top-1.5 flex h-5 w-5 cursor-pointer items-center justify-center rounded-full border border-border bg-[var(--surface2)] text-muted-foreground shadow-xs hover:border-primary hover:text-primary',
+                    questions.length > 1 ? 'right-4' : '-right-1.5',
+                    horizontal ? 'opacity-100' : 'hidden group-hover:flex',
+                  )}
+                >
+                  <Copy className="size-2.5" />
                 </button>
               )}
               {questions.length > 1 && (

@@ -122,6 +122,7 @@ export async function initDb(): Promise<void> {
     `ALTER TABLE quizzes ADD COLUMN cover_image TEXT`,
     `ALTER TABLE questions ADD COLUMN tags TEXT`,
     `ALTER TABLE questions ADD COLUMN geo TEXT`,
+    `ALTER TABLE questions ADD COLUMN space_zoom_mode TEXT`,
     `ALTER TABLE users ADD COLUMN is_banned INTEGER NOT NULL DEFAULT 0`,
     `ALTER TABLE users ADD COLUMN play_display_name TEXT`,
     `ALTER TABLE users ADD COLUMN play_avatar TEXT`,
@@ -132,6 +133,17 @@ export async function initDb(): Promise<void> {
     `ALTER TABLE quizzes ADD COLUMN language TEXT NOT NULL DEFAULT 'fr'`,
     `ALTER TABLE sessions ADD COLUMN presentation_mode INTEGER NOT NULL DEFAULT 0`,
     `ALTER TABLE sessions ADD COLUMN choose_quiz_maker INTEGER NOT NULL DEFAULT 1`,
+    `ALTER TABLE sessions ADD COLUMN team_count INTEGER NOT NULL DEFAULT 0`,
+    `ALTER TABLE players ADD COLUMN team_index INTEGER`,
+    `ALTER TABLE questions ADD COLUMN image_reveal TEXT`,
+    `ALTER TABLE questions ADD COLUMN image_reveal_sec INTEGER`,
+    `ALTER TABLE questions ADD COLUMN image_reveal_tiles INTEGER`,
+    `ALTER TABLE questions ADD COLUMN image_reveal_intensity TEXT`,
+    `ALTER TABLE questions ADD COLUMN sound_effect TEXT`,
+    `ALTER TABLE quizzes ADD COLUMN theme TEXT`,
+    `ALTER TABLE quizzes ADD COLUMN bg_style TEXT`,
+    `ALTER TABLE quizzes ADD COLUMN bg_image TEXT`,
+    `ALTER TABLE quizzes ADD COLUMN ambient_effect TEXT`,
   ];
   for (const sql of columnMigrations) {
     try {

@@ -3,6 +3,7 @@ import {
   Circle,
   Diamond,
   Gauge,
+  Globe,
   Hexagon,
   Link2,
   ListChecks,
@@ -19,7 +20,16 @@ import {
   Trophy,
   Vote,
 } from 'lucide-react';
-import type { GeoPoint, ImportPayload, ImportQuestion, QuestionType } from '@/types';
+import type {
+  GeoPoint,
+  ImageRevealIntensity,
+  ImageRevealMode,
+  ImportPayload,
+  ImportQuestion,
+  QuestionSoundEffect,
+  QuestionType,
+  SpaceZoomMode,
+} from '@/types';
 export type QuestionWithKey = ImportQuestion & { _key: string };
 
 /**
@@ -44,13 +54,15 @@ export function optionLetter(index: number): string {
  * Color-Quadrants design system — index-mapped answer colors + geometric glyphs.
  * A/B/C/D → Red ▲ · Blue ◆ · Gold ● · Green ■. Wraps for >4 options.
  */
-export const QUAD_COLORS = ['#e2455a', '#2a7de1', '#f5a623', '#1f9d57', '#a855f7', '#0ea5e9'];
+export const QUAD_COLORS = ['#f43f5e', '#2563eb', '#f59e0b', '#10b981', '#8b5cf6', '#06b6d4'];
 export const QUAD_GLYPHS = ['▲', '◆', '●', '■', '★', '⬢'];
 /** lucide equivalents of QUAD_GLYPHS, index-matched. */
 export const QUAD_ICONS: LucideIcon[] = [Triangle, Diamond, Circle, Square, Star, Hexagon];
 
 export function quadColor(index: number): string {
-  return QUAD_COLORS[index % QUAD_COLORS.length];
+  const slot = index % 6;
+  const fallback = QUAD_COLORS[index % QUAD_COLORS.length];
+  return `var(--quad-${slot}, ${fallback})`;
 }
 
 export function quadGlyph(index: number): string {
@@ -159,6 +171,7 @@ export const QUESTION_TYPE_META: Record<QuestionType, { label: string; icon: Luc
   fill_blank: { label: 'Fill the Blank', icon: SquareDashed },
   ordering: { label: 'Put in Order', icon: ArrowUpDown },
   geo: { label: 'Locate on Map', icon: MapPin },
+  space_zoom: { label: 'Space Zoom', icon: Globe },
   matching: { label: 'Match Pairs', icon: Link2 },
   poll: { label: 'Poll (vote)', icon: Vote },
   title_slide: { label: 'Title Slide', icon: Presentation },
@@ -285,6 +298,16 @@ export function validateQuizQuestions(questions: ImportQuestion[]): string | nul
         return `Question ${i + 1}: click the correct location on the map`;
       }
     }
+    if (type === 'space_zoom') {
+      const hasGeo = q.geo && typeof q.geo.lat === 'number' && typeof q.geo.lng === 'number';
+      const hasImage = Boolean(q.imageUrl?.trim());
+      if (!hasGeo && !hasImage) {
+        return `Question ${i + 1}: click the target city location on the map (or set a space image / constellation)`;
+      }
+      if (q.options.length < 2 || q.options.some((o) => !o.trim())) {
+        return `Question ${i + 1}: add at least 2 city choices`;
+      }
+    }
     if (type === 'matching') {
       if (q.options.length < 2 || q.options.length > 6) {
         return `Question ${i + 1} needs 2-6 pairs`;
@@ -317,6 +340,11 @@ export function mapDbQuestionToImport(q: {
   base_score: number;
   time_sec: number;
   image_url?: string | null;
+  image_reveal?: ImageRevealMode | null;
+  image_reveal_sec?: number | null;
+  image_reveal_tiles?: number | null;
+  image_reveal_intensity?: ImageRevealIntensity | null;
+  sound_effect?: QuestionSoundEffect | null;
   explanation?: string | null;
   range_min?: number | null;
   range_max?: number | null;
@@ -326,6 +354,7 @@ export function mapDbQuestionToImport(q: {
   media_type?: 'audio' | 'video' | null;
   blanks?: string[][] | null;
   geo?: GeoPoint | null;
+  space_zoom_mode?: SpaceZoomMode | null;
   matches?: string[] | null;
   tags?: string[] | null;
 }): QuestionWithKey {
@@ -337,6 +366,11 @@ export function mapDbQuestionToImport(q: {
     baseScore: q.base_score,
     timeSec: q.time_sec,
     imageUrl: q.image_url ?? undefined,
+    imageReveal: q.image_reveal ?? undefined,
+    imageRevealSec: q.image_reveal_sec ?? undefined,
+    imageRevealTiles: q.image_reveal_tiles ?? undefined,
+    imageRevealIntensity: q.image_reveal_intensity ?? undefined,
+    soundEffect: q.sound_effect ?? undefined,
     explanation: q.explanation ?? undefined,
     rangeMin: q.range_min ?? undefined,
     rangeMax: q.range_max ?? undefined,
@@ -346,6 +380,7 @@ export function mapDbQuestionToImport(q: {
     mediaType: q.media_type ?? undefined,
     blanks: q.blanks ?? undefined,
     geo: q.geo ?? undefined,
+    spaceZoomMode: q.space_zoom_mode ?? undefined,
     matches: q.matches ?? undefined,
     tags: q.tags ?? undefined,
   });
@@ -353,9 +388,24 @@ export function mapDbQuestionToImport(q: {
 
 export type { ImportPayload };
 
-/** Base URL phones should use: the configured public URL, else this browser's origin. */
-export function publicBaseUrl(publicUrl: string): string {
-  return (publicUrl || window.location.origin).replace(/\/+$/, '');
+const LOOPBACK_HOSTS = new Set(['localhost', '127.0.0.1', '[::1]', '::1']);
+
+/**
+ * Base URL phones should use:
+ * 1. Explicit configured `publicUrl` (for hosted/production deployments).
+ * 2. When viewed on localhost/127.0.0.1 in dev or local hosting, swap the
+ *    hostname for the host PC's LAN IP so phones can scan the QR code and join.
+ * 3. Otherwise keep this browser's origin as-is.
+ */
+export function publicBaseUrl(publicUrl: string, lanIp?: string): string {
+  if (publicUrl) return publicUrl.replace(/\/+$/, '');
+  if (typeof window === 'undefined') return '';
+  const { protocol, hostname, port, origin } = window.location;
+  if (lanIp && LOOPBACK_HOSTS.has(hostname)) {
+    const portPart = port ? `:${port}` : '';
+    return `${protocol}//${lanIp}${portPart}`;
+  }
+  return origin.replace(/\/+$/, '');
 }
 
 /**

@@ -1,0 +1,1429 @@
+{
+  "source": "Quizz Movies & TV Pack",
+  "sourceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "questions": [
+    {
+      "category": "Movies & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "In Disney’s \"The Lion King\", what is the name of Simba’s father?",
+      "textFr": "Dans « Le Roi Lion » de Disney, comment s’appelle le père de Simba ?",
+      "correct": "Mufasa",
+      "incorrect": [
+        "Scar",
+        "Rafiki",
+        "Timon"
+      ],
+      "tags": [
+        "movies",
+        "disney",
+        "family",
+        "animation"
+      ],
+      "correctFr": "Moufasa",
+      "incorrectFr": [
+        "Cicatrice",
+        "Rafiki",
+        "Timon"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What kind of fish is Nemo in \"Finding Nemo\"?",
+      "textFr": "Quel type de poisson est Némo dans « Le Monde de Nemo » ?",
+      "correct": "Clownfish",
+      "incorrect": [
+        "Goldfish",
+        "Blue tang",
+        "Pufferfish"
+      ],
+      "tags": [
+        "movies",
+        "pixar",
+        "disney",
+        "family"
+      ],
+      "correctFr": "Poisson clown",
+      "incorrectFr": [
+        "Poisson rouge",
+        "Soie bleue",
+        "Poisson-globe"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "In \"Frozen\", what is the name of the friendly snowman?",
+      "textFr": "Dans « La Reine des neiges », comment s’appelle le bonhomme de neige ?",
+      "correct": "Olaf",
+      "incorrect": [
+        "Sven",
+        "Kristoff",
+        "Hans"
+      ],
+      "tags": [
+        "movies",
+        "disney",
+        "family",
+        "animation"
+      ],
+      "correctFr": "Olaf",
+      "incorrectFr": [
+        "Sven",
+        "Kristoff",
+        "Hans"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Who is Woody’s space-ranger best friend in \"Toy Story\"?",
+      "textFr": "Qui est le meilleur ami astronaute de Woody dans « Histoire de jouets » ?",
+      "correct": "Buzz Lightyear",
+      "incorrect": [
+        "Rex",
+        "Hamm",
+        "Slinky Dog"
+      ],
+      "tags": [
+        "movies",
+        "pixar",
+        "disney",
+        "family"
+      ],
+      "correctFr": "Buzz l'Éclair",
+      "incorrectFr": [
+        "Rex",
+        "Hamm",
+        "Chien Slinky"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the name of Harry Potter’s pet owl?",
+      "textFr": "Comment s’appelle la chouette de Harry Potter ?",
+      "correct": "Hedwig",
+      "incorrect": [
+        "Crookshanks",
+        "Scabbers",
+        "Fawkes"
+      ],
+      "tags": [
+        "movies",
+        "harry-potter",
+        "fantasy",
+        "family"
+      ],
+      "correctFr": "Hedwige",
+      "incorrectFr": [
+        "Pattenrond",
+        "Croûteurs",
+        "Fumseck"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "In \"Star Wars\", what color is Yoda’s lightsaber?",
+      "textFr": "Dans « Star Wars », de quelle couleur est le sabre laser de Yoda ?",
+      "correct": "Green",
+      "incorrect": [
+        "Blue",
+        "Red",
+        "Purple"
+      ],
+      "tags": [
+        "movies",
+        "star-wars",
+        "sci-fi"
+      ],
+      "correctFr": "Vert",
+      "incorrectFr": [
+        "Bleu",
+        "Rouge",
+        "Violet"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which superhero is known as the \"Friendly Neighborhood\" hero?",
+      "textFr": "Quel super-héros est surnommé le héros sympa du quartier ?",
+      "correct": "Spider-Man",
+      "incorrect": [
+        "Iron Man",
+        "Batman",
+        "Superman"
+      ],
+      "tags": [
+        "movies",
+        "marvel",
+        "superheroes"
+      ],
+      "correctFr": "Homme araignée",
+      "incorrectFr": [
+        "Homme de fer",
+        "Batman",
+        "Superman"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the name of Shrek’s talking donkey friend?",
+      "textFr": "Comment s’appelle l’âne qui parle, ami de Shrek ?",
+      "correct": "Donkey",
+      "incorrect": [
+        "Puss",
+        "Gingy",
+        "Pinocchio"
+      ],
+      "tags": [
+        "movies",
+        "dreamworks",
+        "family",
+        "animation"
+      ],
+      "correctFr": "Âne",
+      "incorrectFr": [
+        "Chat",
+        "Gineux",
+        "Pinocchio"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which yellow characters serve Gru in \"Despicable Me\"?",
+      "textFr": "Quels petits personnages jaunes servent Gru dans « Moi, moche et méchant » ?",
+      "correct": "Minions",
+      "incorrect": [
+        "Smurfs",
+        "Trolls",
+        "Gnomes"
+      ],
+      "tags": [
+        "movies",
+        "animation",
+        "family"
+      ],
+      "correctFr": "Minions",
+      "incorrectFr": [
+        "Schtroumpfs",
+        "Trolls",
+        "Gnomes"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "In \"The Wizard of Oz\", what color is the brick road Dorothy follows?",
+      "textFr": "Dans « Le Magicien d’Oz », de quelle couleur est la route que suit Dorothy ?",
+      "correct": "Yellow",
+      "incorrect": [
+        "Red",
+        "Gold",
+        "Silver"
+      ],
+      "tags": [
+        "movies",
+        "classics",
+        "family"
+      ],
+      "correctFr": "Jaune",
+      "incorrectFr": [
+        "Rouge",
+        "Or",
+        "Argent"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which animated movie features a rat named Remy who dreams of becoming a chef in Paris?",
+      "textFr": "Quel film d’animation met en scène Rémy, un rat rêvant de devenir chef à Paris ?",
+      "correct": "Ratatouille",
+      "incorrect": [
+        "Flushed Away",
+        "The Tale of Despereaux",
+        "Aristocats"
+      ],
+      "tags": [
+        "movies",
+        "pixar",
+        "food",
+        "family"
+      ],
+      "correctFr": "Ratatouille",
+      "incorrectFr": [
+        "Rincé",
+        "Le Conte de Despereaux",
+        "Aristochats"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the name of Batman’s home city?",
+      "textFr": "Comment s’appelle la ville où vit Batman ?",
+      "correct": "Gotham City",
+      "incorrect": [
+        "Metropolis",
+        "Star City",
+        "Central City"
+      ],
+      "tags": [
+        "movies",
+        "dc",
+        "superheroes"
+      ],
+      "correctFr": "Ville de Gotham",
+      "incorrectFr": [
+        "Métropole",
+        "Cité des étoiles",
+        "Centre-ville"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which classic Nintendo plumber got a blockbuster animated movie in 2023?",
+      "textFr": "Quel plombier célèbre de Nintendo a eu droit à un grand film d’animation en 2023 ?",
+      "correct": "Mario",
+      "incorrect": [
+        "Sonic",
+        "Link",
+        "Crash Bandicoot"
+      ],
+      "tags": [
+        "movies",
+        "gaming",
+        "family"
+      ],
+      "correctFr": "Mario",
+      "incorrectFr": [
+        "Sonique",
+        "Lien",
+        "Crash Bandicoot"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "In \"Moana\", what animal is her pet Heihei?",
+      "textFr": "Dans « Vaiana / Moana », quel animal est Heihei ?",
+      "correct": "Rooster",
+      "incorrect": [
+        "Pig",
+        "Turtle",
+        "Crab"
+      ],
+      "tags": [
+        "movies",
+        "disney",
+        "animals",
+        "family"
+      ],
+      "correctFr": "Coq",
+      "incorrectFr": [
+        "Cochon",
+        "Tortue",
+        "Crabe"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which giant green superhero transforms when he gets angry?",
+      "textFr": "Quel super-héros vert géant se transforme lorsqu’il est en colère ?",
+      "correct": "Hulk",
+      "incorrect": [
+        "Thor",
+        "Vision",
+        "Ant-Man"
+      ],
+      "tags": [
+        "movies",
+        "marvel",
+        "superheroes"
+      ],
+      "correctFr": "Hulk",
+      "incorrectFr": [
+        "Thor",
+        "Vision",
+        "L'homme fourmi"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the name of the famous sponge who lives in a pineapple under the sea?",
+      "textFr": "Comment s’appelle la célèbre éponge qui vit dans un ananas sous la mer ?",
+      "correct": "SpongeBob SquarePants",
+      "incorrect": [
+        "Patrick Star",
+        "Squidward",
+        "Mr. Krabs"
+      ],
+      "tags": [
+        "tv",
+        "animation",
+        "kids",
+        "family"
+      ],
+      "correctFr": "Bob l'éponge",
+      "incorrectFr": [
+        "Patrick Étoile",
+        "Calamar",
+        "M. Krabs"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which animated franchise follows a panda named Po who becomes a kung fu master?",
+      "textFr": "Quelle saga d’animation suit Po, un panda qui devient maître de kung-fu ?",
+      "correct": "Kung Fu Panda",
+      "incorrect": [
+        "Madagascar",
+        "Ice Age",
+        "Zootopia"
+      ],
+      "tags": [
+        "movies",
+        "dreamworks",
+        "family"
+      ],
+      "correctFr": "Kung Fu Panda",
+      "incorrectFr": [
+        "Madagascar",
+        "L'ère glaciaire",
+        "Zootopie"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "In \"Monsters, Inc.\", what is the name of the big blue furry monster?",
+      "textFr": "Dans « Monstres et Cie », comment s’appelle le grand monstre bleu poilu ?",
+      "correct": "Sulley",
+      "incorrect": [
+        "Mike Wazowski",
+        "Randall",
+        "Boo"
+      ],
+      "tags": [
+        "movies",
+        "pixar",
+        "family"
+      ],
+      "correctFr": "Sully",
+      "incorrectFr": [
+        "Mike Wazowski",
+        "Randall",
+        "Bouh"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the name of the lion in \"The Chronicles of Narnia\"?",
+      "textFr": "Comment s’appelle le lion dans « Le Monde de Narnia » ?",
+      "correct": "Aslan",
+      "incorrect": [
+        "Simba",
+        "Alex",
+        "Mufasa"
+      ],
+      "tags": [
+        "movies",
+        "fantasy",
+        "books",
+        "family"
+      ],
+      "correctFr": "Aslan",
+      "incorrectFr": [
+        "Simba",
+        "Alex",
+        "Moufasa"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which streaming series features Eleven and the Upside Down?",
+      "textFr": "Quelle série populaire met en scène Onze (Eleven) et le Monde à l’envers ?",
+      "correct": "Stranger Things",
+      "incorrect": [
+        "Wednesday",
+        "The Mandalorian",
+        "Dark"
+      ],
+      "tags": [
+        "tv",
+        "sci-fi",
+        "netflix"
+      ],
+      "correctFr": "Choses étranges",
+      "incorrectFr": [
+        "mercredi",
+        "Le Mandalorien",
+        "Sombre"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which ship famously sinks in James Cameron’s 1997 blockbuster romance?",
+      "textFr": "Quel célèbre navire fait naufrage dans le grand film de James Cameron de 1997 ?",
+      "correct": "Titanic",
+      "incorrect": [
+        "Britannic",
+        "Olympic",
+        "Poseidon"
+      ],
+      "tags": [
+        "movies",
+        "history",
+        "classics"
+      ],
+      "correctFr": "Titanic",
+      "incorrectFr": [
+        "britannique",
+        "olympique",
+        "Poséidon"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "In \"Jurassic Park\", what extinct creatures are brought back to life?",
+      "textFr": "Dans « Parc jurassique », quelles créatures disparues sont ramenées à la vie ?",
+      "correct": "Dinosaurs",
+      "incorrect": [
+        "Mammoths",
+        "Dragons",
+        "Saber-toothed tigers"
+      ],
+      "tags": [
+        "movies",
+        "sci-fi",
+        "dinosaurs"
+      ],
+      "correctFr": "Dinosaures",
+      "incorrectFr": [
+        "Mammouths",
+        "Dragons",
+        "Tigres à dents de sabre"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "Pixar is owned by The Walt Disney Company.",
+      "textFr": "Vrai ou faux : Pixar appartient à The Walt Disney Company.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "movies",
+        "pixar",
+        "disney"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "Darth Vader is Luke Skywalker’s brother.",
+      "textFr": "Vrai ou faux : Dark Vador est le frère de Luke Skywalker.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "movies",
+        "star-wars"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "Simba is a tiger in \"The Lion King\".",
+      "textFr": "Vrai ou faux : Simba est un tigre dans « Le Roi Lion ».",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "movies",
+        "disney",
+        "family"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the name of the school Harry Potter attends?",
+      "textFr": "Comment s’appelle l’école fréquentée par Harry Potter ?",
+      "correct": "Hogwarts",
+      "incorrect": [
+        "Beauxbatons",
+        "Durmstrang",
+        "Ilvermorny"
+      ],
+      "tags": [
+        "movies",
+        "harry-potter",
+        "fantasy"
+      ],
+      "correctFr": "Poudlard",
+      "incorrectFr": [
+        "Beauxbâtons",
+        "Durmstrang",
+        "Ilvermorny"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which four houses exist at Hogwarts?",
+      "textFr": "Quelles quatre maisons existent à Poudlard ?",
+      "correct": "Gryffindor, Slytherin, Ravenclaw, Hufflepuff",
+      "incorrect": [
+        "Gryffindor, Phoenix, Ravenclaw, Hufflepuff",
+        "Gryffindor, Slytherin, Falcon, Badger",
+        "Lion, Snake, Eagle, Wolf"
+      ],
+      "tags": [
+        "movies",
+        "harry-potter",
+        "fantasy"
+      ],
+      "correctFr": "Gryffondor, Serpentard, Serdaigle, Poufsouffle",
+      "incorrectFr": [
+        "Gryffondor, Phoenix, Serdaigle, Poufsouffle",
+        "Gryffondor, Serpentard, Faucon, Blaireau",
+        "Lion, serpent, aigle, loup"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Who directed \"E.T. the Extra-Terrestrial\" and \"Jurassic Park\"?",
+      "textFr": "Qui a réalisé « E.T. » et « Parc jurassique » ?",
+      "correct": "Steven Spielberg",
+      "incorrect": [
+        "George Lucas",
+        "James Cameron",
+        "Tim Burton"
+      ],
+      "tags": [
+        "movies",
+        "directors",
+        "classics"
+      ],
+      "correctFr": "Steven Spielberg",
+      "incorrectFr": [
+        "Georges Lucas",
+        "James Cameron",
+        "Tim Burton"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the name of the fictional African nation ruled by Black Panther?",
+      "textFr": "Comment s’appelle la nation africaine fictive dirigée par Black Panther ?",
+      "correct": "Wakanda",
+      "incorrect": [
+        "Zamunda",
+        "Genovia",
+        "Latveria"
+      ],
+      "tags": [
+        "movies",
+        "marvel",
+        "superheroes"
+      ],
+      "correctFr": "Wakanda",
+      "incorrectFr": [
+        "Zamunda",
+        "Génovie",
+        "Latvérie"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the name of the adorable green alien child in \"The Mandalorian\"?",
+      "textFr": "Comment s’appelle l’adorable enfant alien vert dans « The Mandalorian » ?",
+      "correct": "Grogu (Baby Yoda)",
+      "incorrect": [
+        "Yoda",
+        "Gizmo",
+        "E.T."
+      ],
+      "tags": [
+        "tv",
+        "star-wars",
+        "sci-fi"
+      ],
+      "correctFr": "Grogu (Bébé Yoda)",
+      "incorrectFr": [
+        "Yoda",
+        "Gizmo",
+        "E.T."
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "In \"Inside Out\", which emotion is represented by the color blue?",
+      "textFr": "Dans « Vice-Versa », quelle émotion est représentée en bleu ?",
+      "correct": "Sadness",
+      "incorrect": [
+        "Joy",
+        "Anger",
+        "Fear"
+      ],
+      "tags": [
+        "movies",
+        "pixar",
+        "family"
+      ],
+      "correctFr": "Tristesse",
+      "incorrectFr": [
+        "Joie",
+        "Colère",
+        "Peur"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the name of the robot left on Earth to clean up trash in a 2008 Pixar movie?",
+      "textFr": "Comment s’appelle le robot chargé de nettoyer la Terre dans un film Pixar de 2008 ?",
+      "correct": "WALL-E",
+      "incorrect": [
+        "EVE",
+        "R2-D2",
+        "Baymax"
+      ],
+      "tags": [
+        "movies",
+        "pixar",
+        "sci-fi",
+        "family"
+      ],
+      "correctFr": "WALL-E",
+      "incorrectFr": [
+        "EVEILLE",
+        "R2-D2",
+        "Baymax"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which animated movie is set during Mexico’s Day of the Dead (Día de los Muertos)?",
+      "textFr": "Quel film d’animation se déroule durant la Fête des morts au Mexique ?",
+      "correct": "Coco",
+      "incorrect": [
+        "Encanto",
+        "Luca",
+        "Soul"
+      ],
+      "tags": [
+        "movies",
+        "pixar",
+        "music",
+        "family"
+      ],
+      "correctFr": "Coco",
+      "incorrectFr": [
+        "Encanto",
+        "Luca",
+        "Âme"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "In Disney’s \"Encanto\", which family member do they famously \"not talk about\"?",
+      "textFr": "Dans « Encanto » de Disney, de quel membre de la famille ne parle-t-on pas ?",
+      "correct": "Bruno",
+      "incorrect": [
+        "Camilo",
+        "Felix",
+        "Antonio"
+      ],
+      "tags": [
+        "movies",
+        "disney",
+        "music",
+        "family"
+      ],
+      "correctFr": "Bruno",
+      "incorrectFr": [
+        "Camilo",
+        "Félix",
+        "Antoine"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the name of the fictional continent in \"Game of Thrones\"?",
+      "textFr": "Comment s’appelle le continent fictif de « Game of Thrones » ?",
+      "correct": "Westeros",
+      "incorrect": [
+        "Middle-earth",
+        "Narnia",
+        "Tamriel"
+      ],
+      "tags": [
+        "tv",
+        "fantasy"
+      ],
+      "correctFr": "Westeros",
+      "incorrectFr": [
+        "Terre du Milieu",
+        "Narnia",
+        "Tamriel"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Who composed the iconic music for \"Star Wars\", \"Harry Potter\", and \"Indiana Jones\"?",
+      "textFr": "Qui a composé les musiques célèbres de « Star Wars », « Harry Potter » et « Indiana Jones » ?",
+      "correct": "John Williams",
+      "incorrect": [
+        "Hans Zimmer",
+        "Danny Elfman",
+        "Howard Shore"
+      ],
+      "tags": [
+        "movies",
+        "music",
+        "composers"
+      ],
+      "correctFr": "John Williams",
+      "incorrectFr": [
+        "Hans Zimmer",
+        "Danny Elfman",
+        "Howard Shore"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which movie won the first-ever Academy Award for Best Animated Feature in 2002?",
+      "textFr": "Quel film a remporté le tout premier Oscar du meilleur film d’animation en 2002 ?",
+      "correct": "Shrek",
+      "incorrect": [
+        "Monsters, Inc.",
+        "Spirited Away",
+        "Finding Nemo"
+      ],
+      "tags": [
+        "movies",
+        "oscars",
+        "animation"
+      ],
+      "correctFr": "Shrek",
+      "incorrectFr": [
+        "Monstres, Inc.",
+        "Le voyage de Chihiro",
+        "Trouver Nemo"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the name of the coffee shop where the characters hang out in \"Friends\"?",
+      "textFr": "Comment s’appelle le café où se retrouvent les personnages dans « Friends » ?",
+      "correct": "Central Perk",
+      "incorrect": [
+        "Monk’s Café",
+        "Luke’s Diner",
+        "MacLaren’s"
+      ],
+      "tags": [
+        "tv",
+        "sitcoms",
+        "classics"
+      ],
+      "correctFr": "Avantage central",
+      "incorrectFr": [
+        "Café des moines",
+        "Le restaurant de Luke",
+        "MacLaren"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "In \"Back to the Future\", what speed must the DeLorean reach to travel through time?",
+      "textFr": "Dans « Retour vers le futur », quelle vitesse la DeLorean doit-elle atteindre pour voyager dans le temps ?",
+      "correct": "88 mph",
+      "incorrect": [
+        "75 mph",
+        "100 mph",
+        "65 mph"
+      ],
+      "tags": [
+        "movies",
+        "sci-fi",
+        "classics"
+      ],
+      "correctFr": "88 mph",
+      "incorrectFr": [
+        "75 mph",
+        "100 mph",
+        "65 mph"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which superhero wields the enchanted hammer Mjolnir?",
+      "textFr": "Quel super-héros manie le marteau enchanté Mjölnir ?",
+      "correct": "Thor",
+      "incorrect": [
+        "Captain America",
+        "Black Panther",
+        "Aquaman"
+      ],
+      "tags": [
+        "movies",
+        "marvel",
+        "superheroes"
+      ],
+      "correctFr": "Thor",
+      "incorrectFr": [
+        "Capitaine Amérique",
+        "Panthère noire",
+        "Aquaman"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the name of the dragon in \"How to Train Your Dragon\"?",
+      "textFr": "Comment s’appelle le dragon dans « Dragons » (How to Train Your Dragon) ?",
+      "correct": "Toothless (Krokmou)",
+      "incorrect": [
+        "Smaug",
+        "Mushu",
+        "Falkor"
+      ],
+      "tags": [
+        "movies",
+        "dreamworks",
+        "family"
+      ],
+      "correctFr": "Édenté (Krokmou)",
+      "incorrectFr": [
+        "Smaug",
+        "Mushu",
+        "Falkor"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "In \"The Lord of the Rings\", what is the name of the hobbit who carries the One Ring?",
+      "textFr": "Dans « Le Seigneur des anneaux », comment s’appelle le hobbit qui porte l’Anneau unique ?",
+      "correct": "Frodo Baggins",
+      "incorrect": [
+        "Bilbo Baggins",
+        "Samwise Gamgee",
+        "Peregrin Took"
+      ],
+      "tags": [
+        "movies",
+        "fantasy",
+        "classics"
+      ],
+      "correctFr": "Frodon Baggins",
+      "incorrectFr": [
+        "Bilbo Baggins",
+        "Samwise Gamegee",
+        "Peregrin a pris"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Japanese studio created \"Spirited Away\" and \"My Neighbor Totoro\"?",
+      "textFr": "Quel studio japonais a créé « Le Voyage de Chihiro » et « Mon voisin Totoro » ?",
+      "correct": "Studio Ghibli",
+      "incorrect": [
+        "Toei Animation",
+        "Kyoto Animation",
+        "Pixar"
+      ],
+      "tags": [
+        "movies",
+        "anime",
+        "japan"
+      ],
+      "correctFr": "Studio Ghibli",
+      "incorrectFr": [
+        "Toei Animation",
+        "Animations à Kyoto",
+        "Pixar"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which popular 2000s workplace sitcom is set at a paper company in Scranton, Pennsylvania?",
+      "textFr": "Quelle célèbre série comique des années 2000 se déroule dans une entreprise de papier à Scranton ?",
+      "correct": "The Office",
+      "incorrect": [
+        "Parks and Recreation",
+        "Brooklyn Nine-Nine",
+        "Friends"
+      ],
+      "tags": [
+        "tv",
+        "comedy"
+      ],
+      "correctFr": "Le bureau",
+      "incorrectFr": [
+        "Parcs et loisirs",
+        "Brooklyn neuf-neuf",
+        "Amis"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "In \"Zootopia\", what species is police officer Judy Hopps?",
+      "textFr": "Dans « Zootopie », de quelle espèce est l’agente Judy Hopps ?",
+      "correct": "Rabbit",
+      "incorrect": [
+        "Fox",
+        "Deer",
+        "Cat"
+      ],
+      "tags": [
+        "movies",
+        "disney",
+        "animals",
+        "family"
+      ],
+      "correctFr": "Lapin",
+      "incorrectFr": [
+        "Renard",
+        "Cerf",
+        "Chat"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which movie features a balloon-lifted house flying to Paradise Falls?",
+      "textFr": "Quel film met en scène une maison soulevée par des ballons vers les chutes du Paradis ?",
+      "correct": "Up (Là-haut)",
+      "incorrect": [
+        "Brave",
+        "Onward",
+        "Tangled"
+      ],
+      "tags": [
+        "movies",
+        "pixar",
+        "family"
+      ],
+      "correctFr": "Là-haut",
+      "incorrectFr": [
+        "Courageux",
+        "En avant",
+        "Emmêlé"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Who voiced the Genie in Disney’s 1992 animated movie \"Aladdin\"?",
+      "textFr": "Qui a prêté sa voix au Génie dans le film « Aladdin » de 1992 ?",
+      "correct": "Robin Williams",
+      "incorrect": [
+        "Eddie Murphy",
+        "Billy Crystal",
+        "Jim Carrey"
+      ],
+      "tags": [
+        "movies",
+        "disney",
+        "actors"
+      ],
+      "correctFr": "Robin Williams",
+      "incorrectFr": [
+        "Eddie Murphy",
+        "Billy Cristal",
+        "Jim Carrey"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "The first \"Toy Story\" (1995) was the first feature-length completely computer-animated film.",
+      "textFr": "Vrai ou faux : « Histoire de jouets » (1995) a été le premier long-métrage entièrement animé par ordinateur.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "movies",
+        "pixar",
+        "history"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "Superman’s weakness is green cheese.",
+      "textFr": "Vrai ou faux : La faiblesse de Superman est le fromage vert.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "movies",
+        "dc",
+        "superheroes"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "\"Spirited Away\" won the Academy Award for Best Animated Feature.",
+      "textFr": "Vrai ou faux : « Le Voyage de Chihiro » a remporté l’Oscar du meilleur film d’animation.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "movies",
+        "anime",
+        "oscars"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which movie won Best Picture at the 2020 Oscars, becoming the first non-English-language winner?",
+      "textFr": "Quel film a remporté l’Oscar du meilleur film en 2020, devenant le premier film non anglophone lauréat ?",
+      "correct": "Parasite",
+      "incorrect": [
+        "Roma",
+        "1917",
+        "Joker"
+      ],
+      "tags": [
+        "movies",
+        "oscars",
+        "history"
+      ],
+      "correctFr": "Parasite",
+      "incorrectFr": [
+        "Rome",
+        "1917",
+        "Joker"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which acclaimed Canadian director made \"Arrival\", \"Blade Runner 2049\", and \"Dune\"?",
+      "textFr": "Quel réalisateur québécois acclamé a signé « Premier Contact », « Blade Runner 2049 » et « Dune » ?",
+      "correct": "Denis Villeneuve",
+      "incorrect": [
+        "Xavier Dolan",
+        "James Cameron",
+        "David Cronenberg"
+      ],
+      "tags": [
+        "movies",
+        "quebec",
+        "canada",
+        "directors"
+      ],
+      "correctFr": "Denis Villeneuve",
+      "incorrectFr": [
+        "Xavier Dolan",
+        "James Cameron",
+        "David Cronenberg"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "In \"The Matrix\", which color pill lets Neo discover the truth?",
+      "textFr": "Dans « La Matrice », quelle pilule permet à Néo de découvrir la vérité ?",
+      "correct": "Red pill",
+      "incorrect": [
+        "Blue pill",
+        "Green pill",
+        "White pill"
+      ],
+      "tags": [
+        "movies",
+        "sci-fi",
+        "classics"
+      ],
+      "correctFr": "Pilule rouge",
+      "incorrectFr": [
+        "Pilule bleue",
+        "Pilule verte",
+        "Pilule blanche"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which 1994 film famously stars Tim Robbins and Morgan Freeman at a prison?",
+      "textFr": "Quel film culte de 1994 met en vedette Tim Robbins et Morgan Freeman dans une prison ?",
+      "correct": "The Shawshank Redemption",
+      "incorrect": [
+        "The Green Mile",
+        "Forrest Gump",
+        "Pulp Fiction"
+      ],
+      "tags": [
+        "movies",
+        "classics",
+        "drama"
+      ],
+      "correctFr": "La rédemption de Shawshank",
+      "incorrectFr": [
+        "La ligne verte",
+        "Forrest Gump",
+        "Pulp-Fiction"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which composer created the iconic soundtrack for \"Inception\", \"Interstellar\", and \"Gladiator\"?",
+      "textFr": "Quel compositeur a créé les bandes originales d’« Inception », « Interstellar » et « Gladiator » ?",
+      "correct": "Hans Zimmer",
+      "incorrect": [
+        "John Williams",
+        "Ennio Morricone",
+        "Ramin Djawadi"
+      ],
+      "tags": [
+        "movies",
+        "music",
+        "composers"
+      ],
+      "correctFr": "Hans Zimmer",
+      "incorrectFr": [
+        "John Williams",
+        "Ennio Morricone",
+        "Ramin Djawadi"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "In what year was the very first \"Star Wars\" movie released in theaters?",
+      "textFr": "En quelle année le tout premier film « Star Wars » est-il sorti en salle ?",
+      "correct": "1977",
+      "incorrect": [
+        "1975",
+        "1979",
+        "1980"
+      ],
+      "tags": [
+        "movies",
+        "star-wars",
+        "history"
+      ],
+      "correctFr": "1977",
+      "incorrectFr": [
+        "1975",
+        "1979",
+        "1980"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which fictional language was created by Marc Okrand for \"Star Trek\"?",
+      "textFr": "Quelle langue fictive a été créée par Marc Okrand pour « Star Trek » ?",
+      "correct": "Klingon",
+      "incorrect": [
+        "Elvish",
+        "Dothraki",
+        "Na’vi"
+      ],
+      "tags": [
+        "tv",
+        "sci-fi",
+        "language"
+      ],
+      "correctFr": "Klingon",
+      "incorrectFr": [
+        "Elfique",
+        "Dothraki",
+        "Na'vi"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which actress won the Academy Award for Best Actress for \"La La Land\"?",
+      "textFr": "Quelle actrice a remporté l’Oscar de la meilleure actrice pour « La La Land » ?",
+      "correct": "Emma Stone",
+      "incorrect": [
+        "Margot Robbie",
+        "Natalie Portman",
+        "Saoirse Ronan"
+      ],
+      "tags": [
+        "movies",
+        "oscars",
+        "actors"
+      ],
+      "correctFr": "Emma Pierre",
+      "incorrectFr": [
+        "Margot Robbie",
+        "Nathalie Portman",
+        "Saoirse Ronan"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "hard",
+      "type": "boolean",
+      "text": "Alfred Hitchcock never won a competitive Academy Award for Best Director.",
+      "textFr": "Vrai ou faux : Alfred Hitchcock n’a jamais remporté l’Oscar du meilleur réalisateur.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "movies",
+        "oscars",
+        "directors",
+        "history"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Movies & TV",
+      "difficulty": "hard",
+      "type": "boolean",
+      "text": "James Cameron was born in Ontario, Canada.",
+      "textFr": "Vrai ou faux : James Cameron est né en Ontario, au Canada.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "movies",
+        "canada",
+        "directors"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    }
+  ]
+}

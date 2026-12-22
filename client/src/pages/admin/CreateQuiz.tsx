@@ -189,24 +189,16 @@ export default function CreateQuiz() {
         <QuizStudio
           key={studioKey}
           mode="create"
+          autoRestoreDraft={studioKey > 0}
           saving={saving}
           error={jsonError}
           success={success}
           onSave={saveQuiz}
           onCancel={() => navigate(basePath)}
           onValidationError={setJsonError}
-          headerExtra={
-            <>
-              <Button type="button" variant="ghost" onClick={() => setMode('json')}>
-                <Braces className="size-4" /> JSON import
-              </Button>
-              <Button type="button" variant="ghost" onClick={() => setTranslationsOpen(true)}>
-                <Languages className="size-4" />
-                Translations
-                {stagedTranslations.length > 0 && ` (${stagedTranslations.length})`}
-              </Button>
-            </>
-          }
+          onImportJson={() => setMode('json')}
+          onOpenTranslations={() => setTranslationsOpen(true)}
+          translationsCount={stagedTranslations.length}
         />
         <TranslationsDialog
           open={translationsOpen}

@@ -9,7 +9,7 @@ import {
   saveAvatar,
 } from '@/components/AvatarPicker';
 import { Input } from '@/components/Input';
-import { AppLogo, AuthCard, PageCenter, Subtitle } from '@/components/layout';
+import { AppLogo, AuthCard, Subtitle } from '@/components/layout';
 import { Button } from '@/components/ui/button';
 import { useApp } from '@/context/AppContext';
 import { useAuth } from '@/context/AuthContext';
@@ -51,6 +51,23 @@ export default function Join() {
   const [error, setError] = useState('');
   const [joining, setJoining] = useState(false);
   const [step, setStep] = useState<'form' | 'avatar'>('form');
+
+  const resolvedLocale = locale === 'base' ? (baseLocale ?? 'en') : locale;
+  const isFr = resolvedLocale.toLowerCase().startsWith('fr');
+
+  useEffect(() => {
+    const cleaned = cleanPin(pinParam ?? '');
+    if (!cleaned || cleaned.length < 4) return;
+    apiFetch<{ baseLocale: string | null; locales: string[] }>(
+      `/api/play/sessions/${cleaned}/locales`,
+    )
+      .then(({ ok, data }) => {
+        if (!ok) return;
+        setAvailableLocales(data.locales);
+        setBaseLocale(data.baseLocale);
+      })
+      .catch(() => {});
+  }, [pinParam]);
 
   useEffect(() => {
     if (!user) return;
@@ -150,140 +167,213 @@ export default function Join() {
   }
 
   return (
-    <PageCenter className="min-h-screen bg-background">
-      <AuthCard maxWidth="lg" className="max-w-[420px]">
-        <div className="text-center mb-6">
-          <AppLogo>
-            {appName ? (
-              <>
-                {appName}{' '}
-                <span className="mt-1 flex items-center justify-center gap-1 text-[0.6em] font-normal text-muted-foreground opacity-85">
-                  by <Zap className="size-4" /> Quizz
-                </span>
-              </>
-            ) : (
-              <span className="inline-flex items-center gap-1">
-                <Zap className="size-4" /> Quizz
-              </span>
-            )}
+    <div className="relative flex min-h-dvh flex-1 flex-col justify-center overflow-hidden px-4 py-6 sm:items-center sm:p-6">
+      {/* Subtle warm living-room ambient glow */}
+      <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
+        <div className="absolute -top-24 -left-20 size-72 rounded-full bg-indigo-500/18 blur-3xl sm:size-96" />
+        <div className="absolute -right-20 -bottom-24 size-72 rounded-full bg-amber-400/16 blur-3xl sm:size-96" />
+      </div>
+
+      <div className="relative z-10 mx-auto flex w-full max-w-[430px] flex-col">
+        {/* Compact brand header above the card */}
+        <div className="mb-5 text-center sm:mb-6">
+          <div className="mx-auto mb-3 flex size-13 items-center justify-center rounded-2xl bg-primary text-primary-foreground shadow-[0_10px_28px_-8px_color-mix(in_oklch,var(--primary),transparent_25%)]">
+            <Zap className="size-6.5 fill-current" />
+          </div>
+          <AppLogo className="text-3xl font-black tracking-tight sm:text-4xl">
+            {appName || 'QuizAmi'}
           </AppLogo>
           {appSubtitle && step === 'form' && (
-            <p className="mt-2 text-base font-medium text-foreground">{appSubtitle}</p>
+            <p className="mt-1.5 text-sm font-semibold text-foreground/85">{appSubtitle}</p>
           )}
-          <Subtitle className="mt-2">
+          <Subtitle className="mt-1">
             {step === 'form'
-              ? `Enter a PIN to join${appName ? ` ${appName}` : ''}`
-              : 'Choose your avatar'}
+              ? pinParam
+                ? isFr
+                  ? 'Entrez votre nom pour rejoindre la partie'
+                  : 'Enter your name to join the game'
+                : isFr
+                  ? `Entrez un code PIN pour rejoindre${appName ? ` ${appName}` : ''}`
+                  : `Enter a PIN to join${appName ? ` ${appName}` : ''}`
+              : isFr
+                ? 'Choisissez votre avatar et rejoignez la partie'
+                : 'Pick your avatar and jump in'}
           </Subtitle>
         </div>
 
-        {error && <AppAlert variant="error">{error}</AppAlert>}
+        <AuthCard
+          maxWidth="lg"
+          className="max-w-none rounded-3xl border border-border/60 bg-[var(--surface2)]/95 shadow-[0_20px_50px_-16px_rgba(15,23,42,0.16)] backdrop-blur-xl"
+        >
+          {error && <AppAlert variant="error">{error}</AppAlert>}
 
-        {step === 'form' ? (
-          <form onSubmit={handleFormNext}>
-            <Input
-              id="pin"
-              label="Game PIN"
-              type="text"
-              inputMode="numeric"
-              maxLength={8}
-              placeholder="123456"
-              value={pin}
-              onChange={(e) => setPin(e.target.value)}
-              className="text-center text-[1.6rem] font-bold tracking-[0.12em]"
-              autoFocus={!pinParam}
-              required
-            />
-            <Input
-              id="username"
-              label="Your Name"
-              type="text"
-              maxLength={24}
-              placeholder="e.g. Alice"
-              value={username}
-              onChange={(e) => setUsername(e.target.value)}
-              autoFocus={!!pinParam}
-              required
-            />
-            <Button type="submit" variant="default" size="lg" className="mt-2 w-full">
-              <span className="inline-flex items-center gap-1.5">
-                Next: Pick Avatar <ArrowRight className="size-4" />
-              </span>
-            </Button>
-          </form>
-        ) : (
-          <div>
-            <div className="mb-6 flex items-center gap-3 rounded-lg border border-border bg-muted/50 px-3.5 py-2.5">
-              <AvatarDisplay avatar={avatar} size={40} />
-              <div className="flex-1">
-                <p className="text-base font-bold">{username}</p>
-                <p className="text-[0.78rem] text-muted-foreground">PIN: {pin}</p>
+          {step === 'form' ? (
+            <form onSubmit={handleFormNext} className="space-y-4">
+              {pinParam ? (
+                <div className="flex items-center justify-between rounded-xl border border-primary/25 bg-secondary/40 px-4 py-2.5">
+                  <div>
+                    <div className="text-[10px] font-semibold tracking-[0.18em] text-muted-foreground uppercase">
+                      {isFr ? 'Code PIN' : 'Game PIN'}
+                    </div>
+                    <div className="font-mono text-xl font-bold tracking-[0.18em] text-primary tabular-nums">
+                      {pin}
+                    </div>
+                  </div>
+                  <Button
+                    type="button"
+                    variant="ghost"
+                    size="sm"
+                    className="text-xs text-muted-foreground hover:text-foreground"
+                    onClick={() => navigate('/play')}
+                  >
+                    {isFr ? 'Changer' : 'Change'}
+                  </Button>
+                </div>
+              ) : (
+                <Input
+                  id="pin"
+                  label={isFr ? 'Code PIN' : 'Game PIN'}
+                  type="text"
+                  inputMode="numeric"
+                  maxLength={8}
+                  placeholder="123456"
+                  value={pin}
+                  onChange={(e) => setPin(e.target.value)}
+                  className="h-14 text-center font-mono text-[1.6rem] font-bold tracking-[0.15em]"
+                  noMargin
+                  required
+                />
+              )}
+
+              <Input
+                id="username"
+                label={isFr ? 'Votre nom' : 'Your Name'}
+                type="text"
+                maxLength={24}
+                placeholder={isFr ? 'ex. Alice' : 'e.g. Alice'}
+                value={username}
+                onChange={(e) => setUsername(e.target.value)}
+                className="h-12 text-base"
+                noMargin
+                required
+              />
+
+              {availableLocales.length > 0 && (
+                <div>
+                  <label
+                    htmlFor="join-locale"
+                    className="mb-1.5 block text-sm font-medium text-foreground"
+                  >
+                    {isFr ? 'Langue' : 'Language'}
+                  </label>
+                  <select
+                    id="join-locale"
+                    value={locale}
+                    onChange={(e) => setLocale(e.target.value)}
+                    className="h-10 w-full rounded-lg border border-border bg-[var(--surface2)] px-3 text-sm"
+                  >
+                    <option value="base">{baseLocale ? localeName(baseLocale) : 'Original'}</option>
+                    {availableLocales.map((code) => (
+                      <option key={code} value={code}>
+                        {localeName(code)}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+              )}
+
+              <Button
+                type="submit"
+                variant="default"
+                size="lg"
+                className="mt-1 h-12 w-full rounded-xl text-base font-semibold shadow-sm"
+              >
+                <span className="inline-flex items-center gap-1.5 whitespace-nowrap">
+                  {isFr ? 'Choisir un avatar' : 'Next: Pick Avatar'}{' '}
+                  <ArrowRight className="size-4 shrink-0" />
+                </span>
+              </Button>
+            </form>
+          ) : (
+            <div>
+              <div className="mb-5 flex items-center gap-3 rounded-xl border border-border bg-muted/50 px-3.5 py-2.5">
+                <AvatarDisplay avatar={avatar} size={40} />
+                <div className="min-w-0 flex-1">
+                  <p className="truncate text-base font-bold">{username}</p>
+                  <p className="text-[0.78rem] text-muted-foreground">PIN: {pin}</p>
+                </div>
+                <Button
+                  type="button"
+                  variant="ghost"
+                  size="sm"
+                  className="text-[0.78rem]"
+                  onClick={() => setStep('form')}
+                >
+                  {isFr ? 'Modifier' : 'Edit'}
+                </Button>
               </div>
+
+              <AvatarPicker
+                value={avatar}
+                onChange={(a) => {
+                  setAvatar(a);
+                  saveAvatar(a);
+                }}
+              />
+
+              <label htmlFor="locale" className="mt-4 block text-sm font-medium text-foreground">
+                {isFr ? 'Langue' : 'Language'}
+              </label>
+              <select
+                id="locale"
+                value={locale}
+                onChange={(e) => setLocale(e.target.value)}
+                className="mt-2 h-10 w-full rounded-lg border border-border bg-[var(--surface2)] px-3 text-sm"
+              >
+                <option value="base">{baseLocale ? localeName(baseLocale) : 'Original'}</option>
+                {availableLocales.map((code) => (
+                  <option key={code} value={code}>
+                    {localeName(code)}
+                  </option>
+                ))}
+              </select>
+              {availableLocales.length > 0 && (
+                <p className="mt-1.5 text-xs text-muted-foreground">
+                  {isFr
+                    ? 'Certaines questions peuvent s’afficher dans la langue d’origine du quiz si aucune traduction n’est disponible.'
+                    : "Some questions may show in the quiz's original language if not yet translated."}
+                </p>
+              )}
+
               <Button
                 type="button"
-                variant="ghost"
-                size="sm"
-                className="text-[0.78rem]"
-                onClick={() => setStep('form')}
+                variant="default"
+                size="lg"
+                className="mt-5 h-12 w-full rounded-xl text-base font-semibold shadow-sm"
+                onClick={handleJoin}
+                disabled={joining}
               >
-                Edit
+                {joining ? (
+                  isFr ? (
+                    'Connexion…'
+                  ) : (
+                    'Joining…'
+                  )
+                ) : (
+                  <span className="inline-flex items-center gap-1.5">
+                    {isFr ? 'Rejoindre la partie' : 'Join Game'} <ArrowRight className="size-4" />
+                  </span>
+                )}
               </Button>
             </div>
+          )}
+        </AuthCard>
 
-            <AvatarPicker
-              value={avatar}
-              onChange={(a) => {
-                setAvatar(a);
-                saveAvatar(a);
-              }}
-            />
-
-            <label htmlFor="locale" className="mt-4 block text-sm font-medium text-foreground">
-              Language
-            </label>
-            <select
-              id="locale"
-              value={locale}
-              onChange={(e) => setLocale(e.target.value)}
-              className="mt-2 w-full rounded-lg border border-border bg-transparent px-3 py-2 text-sm"
-            >
-              <option value="base">{baseLocale ? localeName(baseLocale) : 'Original'}</option>
-              {availableLocales.map((code) => (
-                <option key={code} value={code}>
-                  {localeName(code)}
-                </option>
-              ))}
-            </select>
-            {availableLocales.length > 0 && (
-              <p className="mt-1.5 text-xs text-muted-foreground">
-                Some questions may show in the quiz's original language if not yet translated.
-              </p>
-            )}
-
-            <Button
-              type="button"
-              variant="default"
-              size="lg"
-              className="mt-5 w-full"
-              onClick={handleJoin}
-              disabled={joining}
-            >
-              {joining ? (
-                'Joining…'
-              ) : (
-                <span className="inline-flex items-center gap-1.5">
-                  Join Game <ArrowRight className="size-4" />
-                </span>
-              )}
-            </Button>
-          </div>
-        )}
-
-        <p className="mt-4 text-center text-sm text-muted-foreground">
+        <p className="mt-5 text-center text-xs text-muted-foreground">
           {user ? (
             <>
-              Signed in as {user.username} · <a href="/u/my-games">My games</a> ·{' '}
-              <a href="/">Home</a>
+              Signed in as <strong className="text-foreground">{user.username}</strong> ·{' '}
+              <a href="/u/my-games">My games</a> · <a href="/">Home</a>
             </>
           ) : (
             <>
@@ -291,7 +381,7 @@ export default function Join() {
             </>
           )}
         </p>
-      </AuthCard>
-    </PageCenter>
+      </div>
+    </div>
   );
 }

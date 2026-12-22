@@ -1,0 +1,740 @@
+{
+  "source": "NASA / Wikimedia Commons & Built-in Star Catalog",
+  "sourceUrl": "https://commons.wikimedia.org",
+  "license": "Public Domain / CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "questions": [
+    {
+      "category": "Reverse Space Zoom",
+      "difficulty": "easy",
+      "type": "space_zoom",
+      "text": "Zooming out from Earth — which planet is this?",
+      "textFr": "En dézoomant depuis la Terre — quelle planète est-ce ?",
+      "correct": "Saturn",
+      "correctFr": "Saturne",
+      "incorrect": [
+        "Jupiter",
+        "Uranus",
+        "Neptune"
+      ],
+      "incorrectFr": [
+        "Jupiter",
+        "Uranus",
+        "Neptune"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Saturn_during_Equinox.jpg/1280px-Saturn_during_Equinox.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "spaceZoomMode": "speed",
+      "tags": [
+        "space",
+        "reverse-space-zoom",
+        "planet"
+      ]
+    },
+    {
+      "category": "Reverse Space Zoom",
+      "difficulty": "easy",
+      "type": "space_zoom",
+      "text": "Zooming out from Earth — which planet is this?",
+      "textFr": "En dézoomant depuis la Terre — quelle planète est-ce ?",
+      "correct": "Jupiter",
+      "correctFr": "Jupiter",
+      "incorrect": [
+        "Saturn",
+        "Venus",
+        "Mars"
+      ],
+      "incorrectFr": [
+        "Saturne",
+        "Vénus",
+        "Mars"
+      ],
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Jupiter_and_its_shrunken_Great_Red_Spot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "spaceZoomMode": "speed",
+      "tags": [
+        "space",
+        "reverse-space-zoom",
+        "planet"
+      ]
+    },
+    {
+      "category": "Reverse Space Zoom",
+      "difficulty": "easy",
+      "type": "space_zoom",
+      "text": "Zooming out from Earth — which planet is this?",
+      "textFr": "En dézoomant depuis la Terre — quelle planète est-ce ?",
+      "correct": "Mars",
+      "correctFr": "Mars",
+      "incorrect": [
+        "Mercury",
+        "Venus",
+        "Earth’s Moon"
+      ],
+      "incorrectFr": [
+        "Mercure",
+        "Vénus",
+        "La Lune"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png/1280px-Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "spaceZoomMode": "speed",
+      "tags": [
+        "space",
+        "reverse-space-zoom",
+        "planet"
+      ]
+    },
+    {
+      "category": "Reverse Space Zoom",
+      "difficulty": "medium",
+      "type": "space_zoom",
+      "text": "Zooming out from Earth — which planet is this?",
+      "textFr": "En dézoomant depuis la Terre — quelle planète est-ce ?",
+      "correct": "Neptune",
+      "correctFr": "Neptune",
+      "incorrect": [
+        "Uranus",
+        "Saturn",
+        "Earth"
+      ],
+      "incorrectFr": [
+        "Uranus",
+        "Saturne",
+        "Terre"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Neptune_Full.jpg/1280px-Neptune_Full.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "spaceZoomMode": "speed",
+      "tags": [
+        "space",
+        "reverse-space-zoom",
+        "planet"
+      ]
+    },
+    {
+      "category": "Reverse Space Zoom",
+      "difficulty": "medium",
+      "type": "space_zoom",
+      "text": "Zooming out from Earth — which planet is this?",
+      "textFr": "En dézoomant depuis la Terre — quelle planète est-ce ?",
+      "correct": "Uranus",
+      "correctFr": "Uranus",
+      "incorrect": [
+        "Neptune",
+        "Venus",
+        "Mercury"
+      ],
+      "incorrectFr": [
+        "Neptune",
+        "Vénus",
+        "Mercure"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Uranus2.jpg/1280px-Uranus2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "spaceZoomMode": "speed",
+      "tags": [
+        "space",
+        "reverse-space-zoom",
+        "planet"
+      ]
+    },
+    {
+      "category": "Reverse Space Zoom",
+      "difficulty": "medium",
+      "type": "space_zoom",
+      "text": "Zooming out from Earth — which planet is this?",
+      "textFr": "En dézoomant depuis la Terre — quelle planète est-ce ?",
+      "correct": "Venus",
+      "correctFr": "Vénus",
+      "incorrect": [
+        "Mercury",
+        "Mars",
+        "Titan"
+      ],
+      "incorrectFr": [
+        "Mercure",
+        "Mars",
+        "Titan"
+      ],
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Venus-real_color.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "spaceZoomMode": "speed",
+      "tags": [
+        "space",
+        "reverse-space-zoom",
+        "planet"
+      ]
+    },
+    {
+      "category": "Reverse Space Zoom",
+      "difficulty": "medium",
+      "type": "space_zoom",
+      "text": "Zooming out from Earth — which planet is this?",
+      "textFr": "En dézoomant depuis la Terre — quelle planète est-ce ?",
+      "correct": "Mercury",
+      "correctFr": "Mercure",
+      "incorrect": [
+        "The Moon",
+        "Pluto",
+        "Mars"
+      ],
+      "incorrectFr": [
+        "La Lune",
+        "Pluton",
+        "Mars"
+      ],
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Mercury_in_true_color.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "spaceZoomMode": "speed",
+      "tags": [
+        "space",
+        "reverse-space-zoom",
+        "planet"
+      ]
+    },
+    {
+      "category": "Reverse Space Zoom",
+      "difficulty": "medium",
+      "type": "space_zoom",
+      "text": "Zooming out from Earth — which galaxy is this?",
+      "textFr": "En dézoomant depuis la Terre — quelle galaxie est-ce ?",
+      "correct": "Andromeda Galaxy",
+      "correctFr": "Galaxie d’Andromède",
+      "incorrect": [
+        "Whirlpool Galaxy",
+        "Sombrero Galaxy",
+        "Milky Way"
+      ],
+      "incorrectFr": [
+        "Galaxie du Tourbillon",
+        "Galaxie du Sombrero",
+        "Voie lactée"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Andromeda_Galaxy_%28with_h-alpha%29.jpg/1280px-Andromeda_Galaxy_%28with_h-alpha%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "spaceZoomMode": "speed",
+      "tags": [
+        "space",
+        "reverse-space-zoom",
+        "galaxy"
+      ]
+    },
+    {
+      "category": "Reverse Space Zoom",
+      "difficulty": "hard",
+      "type": "space_zoom",
+      "text": "Zooming out from Earth — which galaxy is this?",
+      "textFr": "En dézoomant depuis la Terre — quelle galaxie est-ce ?",
+      "correct": "Whirlpool Galaxy (M51)",
+      "correctFr": "Galaxie du Tourbillon (M51)",
+      "incorrect": [
+        "Andromeda Galaxy",
+        "Sombrero Galaxy",
+        "Triangulum Galaxy"
+      ],
+      "incorrectFr": [
+        "Galaxie d’Andromède",
+        "Galaxie du Sombrero",
+        "Galaxie du Triangle"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/M51_Whirlpool_Galaxy.jpg/1280px-M51_Whirlpool_Galaxy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "spaceZoomMode": "first_correct",
+      "tags": [
+        "space",
+        "reverse-space-zoom",
+        "galaxy"
+      ]
+    },
+    {
+      "category": "Reverse Space Zoom",
+      "difficulty": "hard",
+      "type": "space_zoom",
+      "text": "Zooming out from Earth — which galaxy is this?",
+      "textFr": "En dézoomant depuis la Terre — quelle galaxie est-ce ?",
+      "correct": "Sombrero Galaxy (M104)",
+      "correctFr": "Galaxie du Sombrero (M104)",
+      "incorrect": [
+        "Whirlpool Galaxy",
+        "Andromeda Galaxy",
+        "Pinwheel Galaxy"
+      ],
+      "incorrectFr": [
+        "Galaxie du Tourbillon",
+        "Galaxie d’Andromède",
+        "Galaxie du Moulinet"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Sombrero_Galaxy_in_infrared_light_%28Hubble_Space_Telescope_and_Spitzer_Space_Telescope%29.jpg/1280px-Sombrero_Galaxy_in_infrared_light_%28Hubble_Space_Telescope_and_Spitzer_Space_Telescope%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "spaceZoomMode": "first_correct",
+      "tags": [
+        "space",
+        "reverse-space-zoom",
+        "galaxy"
+      ]
+    },
+    {
+      "category": "Reverse Space Zoom",
+      "difficulty": "hard",
+      "type": "space_zoom",
+      "text": "Zooming out from Earth — which nebula is this?",
+      "textFr": "En dézoomant depuis la Terre — quelle nébuleuse est-ce ?",
+      "correct": "Crab Nebula (M1)",
+      "correctFr": "Nébuleuse du Crabe (M1)",
+      "incorrect": [
+        "Orion Nebula",
+        "Ring Nebula",
+        "Horsehead Nebula"
+      ],
+      "incorrectFr": [
+        "Nébuleuse d’Orion",
+        "Nébuleuse de la Lyre",
+        "Nébuleuse de la Tête de Cheval"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Crab_Nebula.jpg/1280px-Crab_Nebula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "spaceZoomMode": "first_correct",
+      "tags": [
+        "space",
+        "reverse-space-zoom",
+        "nebula"
+      ]
+    },
+    {
+      "category": "Reverse Space Zoom",
+      "difficulty": "hard",
+      "type": "space_zoom",
+      "text": "Zooming out from Earth — which nebula is this?",
+      "textFr": "En dézoomant depuis la Terre — quelle nébuleuse est-ce ?",
+      "correct": "Orion Nebula (M42)",
+      "correctFr": "Nébuleuse d’Orion (M42)",
+      "incorrect": [
+        "Crab Nebula",
+        "Carina Nebula",
+        "Pleiades"
+      ],
+      "incorrectFr": [
+        "Nébuleuse du Crabe",
+        "Nébuleuse de la Carène",
+        "Pléiades"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg/1280px-Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "spaceZoomMode": "first_correct",
+      "tags": [
+        "space",
+        "reverse-space-zoom",
+        "nebula"
+      ]
+    },
+    {
+      "category": "Reverse Space Zoom",
+      "difficulty": "easy",
+      "type": "space_zoom",
+      "text": "Zooming out through the stars — which constellation is this?",
+      "textFr": "En dézoomant dans les étoiles — quelle constellation est-ce ?",
+      "correct": "Orion",
+      "correctFr": "Orion",
+      "incorrect": [
+        "Ursa Major",
+        "Taurus",
+        "Cygnus"
+      ],
+      "incorrectFr": [
+        "Grande Ourse",
+        "Taureau",
+        "Cygne"
+      ],
+      "imageUrl": "constellation:orion",
+      "spaceZoomMode": "speed",
+      "tags": [
+        "space",
+        "reverse-space-zoom",
+        "constellations"
+      ]
+    },
+    {
+      "category": "Reverse Space Zoom",
+      "difficulty": "easy",
+      "type": "space_zoom",
+      "text": "Zooming out through the stars — which constellation is this?",
+      "textFr": "En dézoomant dans les étoiles — quelle constellation est-ce ?",
+      "correct": "Ursa Major (Big Dipper)",
+      "correctFr": "Grande Ourse",
+      "incorrect": [
+        "Cassiopeia",
+        "Orion",
+        "Draco"
+      ],
+      "incorrectFr": [
+        "Cassiopée",
+        "Orion",
+        "Dragon"
+      ],
+      "imageUrl": "constellation:ursa_major",
+      "spaceZoomMode": "speed",
+      "tags": [
+        "space",
+        "reverse-space-zoom",
+        "constellations"
+      ]
+    },
+    {
+      "category": "Reverse Space Zoom",
+      "difficulty": "easy",
+      "type": "space_zoom",
+      "text": "Zooming out through the stars — which constellation is this?",
+      "textFr": "En dézoomant dans les étoiles — quelle constellation est-ce ?",
+      "correct": "Cassiopeia",
+      "correctFr": "Cassiopée",
+      "incorrect": [
+        "Orion",
+        "Lyra",
+        "Pegasus"
+      ],
+      "incorrectFr": [
+        "Orion",
+        "Lyre",
+        "Pégase"
+      ],
+      "imageUrl": "constellation:cassiopeia",
+      "spaceZoomMode": "speed",
+      "tags": [
+        "space",
+        "reverse-space-zoom",
+        "constellations"
+      ]
+    },
+    {
+      "category": "Reverse Space Zoom",
+      "difficulty": "medium",
+      "type": "space_zoom",
+      "text": "Zooming out through the stars — which constellation is this?",
+      "textFr": "En dézoomant dans les étoiles — quelle constellation est-ce ?",
+      "correct": "Southern Cross (Crux)",
+      "correctFr": "Croix du Sud",
+      "incorrect": [
+        "Cygnus",
+        "Aquila",
+        "Lyra"
+      ],
+      "incorrectFr": [
+        "Cygne",
+        "Aigle",
+        "Lyre"
+      ],
+      "imageUrl": "constellation:crux",
+      "spaceZoomMode": "speed",
+      "tags": [
+        "space",
+        "reverse-space-zoom",
+        "constellations"
+      ]
+    },
+    {
+      "category": "Reverse Space Zoom",
+      "difficulty": "medium",
+      "type": "space_zoom",
+      "text": "Zooming out through the stars — which constellation is this?",
+      "textFr": "En dézoomant dans les étoiles — quelle constellation est-ce ?",
+      "correct": "Cygnus (Northern Cross)",
+      "correctFr": "Cygne",
+      "incorrect": [
+        "Aquila",
+        "Scorpius",
+        "Orion"
+      ],
+      "incorrectFr": [
+        "Aigle",
+        "Scorpion",
+        "Orion"
+      ],
+      "imageUrl": "constellation:cygnus",
+      "spaceZoomMode": "speed",
+      "tags": [
+        "space",
+        "reverse-space-zoom",
+        "constellations"
+      ]
+    },
+    {
+      "category": "Reverse Space Zoom",
+      "difficulty": "medium",
+      "type": "space_zoom",
+      "text": "Zooming out through the stars — which constellation is this?",
+      "textFr": "En dézoomant dans les étoiles — quelle constellation est-ce ?",
+      "correct": "Scorpius",
+      "correctFr": "Scorpion",
+      "incorrect": [
+        "Leo",
+        "Draco",
+        "Taurus"
+      ],
+      "incorrectFr": [
+        "Lion",
+        "Dragon",
+        "Taureau"
+      ],
+      "imageUrl": "constellation:scorpius",
+      "spaceZoomMode": "speed",
+      "tags": [
+        "space",
+        "reverse-space-zoom",
+        "constellations"
+      ]
+    },
+    {
+      "category": "Reverse Space Zoom",
+      "difficulty": "medium",
+      "type": "space_zoom",
+      "text": "Zooming out through the stars — which constellation is this?",
+      "textFr": "En dézoomant dans les étoiles — quelle constellation est-ce ?",
+      "correct": "Leo",
+      "correctFr": "Lion",
+      "incorrect": [
+        "Scorpius",
+        "Pegasus",
+        "Ursa Major"
+      ],
+      "incorrectFr": [
+        "Scorpion",
+        "Pégase",
+        "Grande Ourse"
+      ],
+      "imageUrl": "constellation:leo",
+      "spaceZoomMode": "speed",
+      "tags": [
+        "space",
+        "reverse-space-zoom",
+        "constellations"
+      ]
+    },
+    {
+      "category": "Reverse Space Zoom",
+      "difficulty": "hard",
+      "type": "space_zoom",
+      "text": "Zooming out through the stars — which constellation is this?",
+      "textFr": "En dézoomant dans les étoiles — quelle constellation est-ce ?",
+      "correct": "Lyra",
+      "correctFr": "Lyre",
+      "incorrect": [
+        "Aquila",
+        "Cassiopeia",
+        "Crux"
+      ],
+      "incorrectFr": [
+        "Aigle",
+        "Cassiopée",
+        "Croix du Sud"
+      ],
+      "imageUrl": "constellation:lyra",
+      "spaceZoomMode": "first_correct",
+      "tags": [
+        "space",
+        "reverse-space-zoom",
+        "constellations"
+      ]
+    },
+    {
+      "category": "Reverse Space Zoom",
+      "difficulty": "hard",
+      "type": "space_zoom",
+      "text": "Zooming out through the stars — which constellation is this?",
+      "textFr": "En dézoomant dans les étoiles — quelle constellation est-ce ?",
+      "correct": "Pegasus",
+      "correctFr": "Pégase",
+      "incorrect": [
+        "Orion",
+        "Leo",
+        "Taurus"
+      ],
+      "incorrectFr": [
+        "Orion",
+        "Lion",
+        "Taureau"
+      ],
+      "imageUrl": "constellation:pegasus",
+      "spaceZoomMode": "first_correct",
+      "tags": [
+        "space",
+        "reverse-space-zoom",
+        "constellations"
+      ]
+    },
+    {
+      "category": "Reverse Space Zoom",
+      "difficulty": "hard",
+      "type": "space_zoom",
+      "text": "Zooming out through the stars — which constellation is this?",
+      "textFr": "En dézoomant dans les étoiles — quelle constellation est-ce ?",
+      "correct": "Taurus",
+      "correctFr": "Taureau",
+      "incorrect": [
+        "Orion",
+        "Draco",
+        "Scorpius"
+      ],
+      "incorrectFr": [
+        "Orion",
+        "Dragon",
+        "Scorpion"
+      ],
+      "imageUrl": "constellation:taurus",
+      "spaceZoomMode": "first_correct",
+      "tags": [
+        "space",
+        "reverse-space-zoom",
+        "constellations"
+      ]
+    },
+    {
+      "category": "Reverse Space Zoom",
+      "difficulty": "hard",
+      "type": "space_zoom",
+      "text": "Zooming out through the stars — which constellation is this?",
+      "textFr": "En dézoomant dans les étoiles — quelle constellation est-ce ?",
+      "correct": "Aquila (The Eagle)",
+      "correctFr": "Aigle",
+      "incorrect": [
+        "Cygnus",
+        "Lyra",
+        "Crux"
+      ],
+      "incorrectFr": [
+        "Cygne",
+        "Lyre",
+        "Croix du Sud"
+      ],
+      "imageUrl": "constellation:aquila",
+      "spaceZoomMode": "first_correct",
+      "tags": [
+        "space",
+        "reverse-space-zoom",
+        "constellations"
+      ]
+    },
+    {
+      "category": "Reverse Space Zoom",
+      "difficulty": "hard",
+      "type": "space_zoom",
+      "text": "Zooming out through the stars — which constellation is this?",
+      "textFr": "En dézoomant dans les étoiles — quelle constellation est-ce ?",
+      "correct": "Draco (The Dragon)",
+      "correctFr": "Dragon",
+      "incorrect": [
+        "Ursa Major",
+        "Scorpius",
+        "Cassiopeia"
+      ],
+      "incorrectFr": [
+        "Grande Ourse",
+        "Scorpion",
+        "Cassiopée"
+      ],
+      "imageUrl": "constellation:draco",
+      "spaceZoomMode": "first_correct",
+      "tags": [
+        "space",
+        "reverse-space-zoom",
+        "constellations"
+      ]
+    },
+    {
+      "category": "Reverse Space Zoom",
+      "difficulty": "easy",
+      "type": "space_zoom",
+      "text": "Launching into orbit — which famous spacecraft is this?",
+      "textFr": "En quittant la Terre vers l’orbite — quelle célèbre station spatiale est-ce ?",
+      "correct": "International Space Station (ISS)",
+      "correctFr": "Station spatiale internationale (SSI)",
+      "incorrect": [
+        "Mir Space Station",
+        "Tiangong Space Station",
+        "Skylab"
+      ],
+      "incorrectFr": [
+        "Station spatiale Mir",
+        "Station spatiale Tiangong",
+        "Skylab"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/STS-134_International_Space_Station_after_undocking.jpg/1280px-STS-134_International_Space_Station_after_undocking.jpg",
+      "spaceZoomMode": "speed",
+      "tags": [
+        "space",
+        "reverse-space-zoom",
+        "satellite",
+        "iss"
+      ]
+    },
+    {
+      "category": "Reverse Space Zoom",
+      "difficulty": "medium",
+      "type": "space_zoom",
+      "text": "Leaving Earth’s atmosphere — which iconic space telescope is this?",
+      "textFr": "En quittant l’atmosphère — quel célèbre télescope spatial est-ce ?",
+      "correct": "Hubble Space Telescope",
+      "correctFr": "Télescope spatial Hubble",
+      "incorrect": [
+        "James Webb Space Telescope",
+        "Kepler Telescope",
+        "Chandra Observatory"
+      ],
+      "incorrectFr": [
+        "Télescope spatial James-Webb",
+        "Télescope Kepler",
+        "Observatoire Chandra"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/HST-SM4.jpeg/1280px-HST-SM4.jpeg",
+      "spaceZoomMode": "speed",
+      "tags": [
+        "space",
+        "reverse-space-zoom",
+        "satellite",
+        "telescope"
+      ]
+    },
+    {
+      "category": "Reverse Space Zoom",
+      "difficulty": "medium",
+      "type": "space_zoom",
+      "text": "Flying out to the L2 point — which gold-mirrored space telescope is this?",
+      "textFr": "En route vers le point L2 — quel télescope spatial aux miroirs dorés est-ce ?",
+      "correct": "James Webb Space Telescope (JWST)",
+      "correctFr": "Télescope spatial James-Webb (JWST)",
+      "incorrect": [
+        "Hubble Space Telescope",
+        "Spitzer Telescope",
+        "Euclid Telescope"
+      ],
+      "incorrectFr": [
+        "Télescope spatial Hubble",
+        "Télescope Spitzer",
+        "Télescope Euclid"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/James_Webb_Space_Telescope_2009_top.jpg/1280px-James_Webb_Space_Telescope_2009_top.jpg",
+      "spaceZoomMode": "first_correct",
+      "tags": [
+        "space",
+        "reverse-space-zoom",
+        "satellite",
+        "telescope"
+      ]
+    },
+    {
+      "category": "Reverse Space Zoom",
+      "difficulty": "hard",
+      "type": "space_zoom",
+      "text": "Heading past the edge of the Solar System — which legendary space probe is this?",
+      "textFr": "Au-delà du système solaire — quelle légendaire sonde spatiale est-ce ?",
+      "correct": "Voyager 1",
+      "correctFr": "Voyager 1",
+      "incorrect": [
+        "Cassini",
+        "New Horizons",
+        "Juno"
+      ],
+      "incorrectFr": [
+        "Cassini",
+        "New Horizons",
+        "Juno"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Voyager_spacecraft_model.png/1280px-Voyager_spacecraft_model.png",
+      "spaceZoomMode": "first_correct",
+      "tags": [
+        "space",
+        "reverse-space-zoom",
+        "satellite",
+        "probe"
+      ]
+    }
+  ]
+}

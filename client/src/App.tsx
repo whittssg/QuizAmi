@@ -20,6 +20,7 @@ const PlaySessionDetail = lazy(() => import('./pages/user/PlaySessionDetail'));
 const Game = lazy(() => import('./pages/play/Game'));
 const Join = lazy(() => import('./pages/play/Join'));
 const Screen = lazy(() => import('./pages/screen/Screen'));
+const Showcase = lazy(() => import('./pages/Showcase'));
 
 function Loading() {
   return (
@@ -75,6 +76,14 @@ function guardedCreatorRoutes(base: '/admin' | '/u', Guard: typeof RequireSuperA
 export default function App() {
   return (
     <Routes>
+      <Route
+        path="/showcase"
+        element={
+          <Lazy>
+            <Showcase />
+          </Lazy>
+        }
+      />
       <Route
         path="/"
         element={

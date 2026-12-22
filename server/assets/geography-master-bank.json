@@ -1,0 +1,6055 @@
+{
+  "source": "Quizz Geography Pack (Québec & World)",
+  "sourceUrl": "https://www.openstreetmap.org",
+  "license": "ODbL / Public Domain",
+  "licenseUrl": "https://opendatacommons.org/licenses/odbl/",
+  "questions": [
+    {
+      "category": "Geography",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Which massive impact crater lake in Côte-Nord, Québec, is known as the \"Eye of Québec\"?",
+      "textFr": "Quel immense lac de cratère d’impact sur la Côte-Nord, au Québec, est surnommé « l’Œil du Québec » ?",
+      "correct": "Manicouagan Reservoir",
+      "incorrect": [
+        "Lake Mistassini",
+        "Lake Saint-Jean",
+        "Gouin Reservoir"
+      ],
+      "tags": [
+        "quebec",
+        "lakes",
+        "cote-nord",
+        "craters"
+      ],
+      "correctFr": "Réservoir Manicouagan",
+      "incorrectFr": [
+        "Lac Mistassini",
+        "Lac Saint-Jean",
+        "Réservoir Gouin"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Which Québec river is the deepest fjord in southern Québec and a hotspot for beluga whales?",
+      "textFr": "Quel fjord du Québec est l’un des plus profonds au monde à cette latitude et abrite des bélugas ?",
+      "correct": "Saguenay Fjord",
+      "incorrect": [
+        "St. Maurice Fjord",
+        "Chicoutimi Fjord",
+        "Baleine Fjord"
+      ],
+      "tags": [
+        "quebec",
+        "fjords",
+        "saguenay",
+        "st-lawrence"
+      ],
+      "correctFr": "Fjord du Saguenay",
+      "incorrectFr": [
+        "Fjord Saint-Maurice",
+        "Fjord Chicoutimi",
+        "Fjord Baleine"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Which archipelago in the Gulf of St. Lawrence belongs to Québec despite being closer to Prince Edward Island?",
+      "textFr": "Quel archipel du golfe du Saint-Laurent appartient au Québec bien qu’il soit plus près de l’Île-du-Prince-Édouard ?",
+      "correct": "Magdalen Islands (Îles de la Madeleine)",
+      "incorrect": [
+        "Anticosti Island",
+        "Île d’Orléans",
+        "Mingan Archipelago"
+      ],
+      "tags": [
+        "quebec",
+        "islands",
+        "gulf"
+      ],
+      "correctFr": "Îles-de-la-Madeleine",
+      "incorrectFr": [
+        "Île d'Anticosti",
+        "Île d'Orléans",
+        "Archipel de Mingan"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "text": "What is the highest peak in the entire province of Québec (located in the Torngat Mountains on the Labrador border)?",
+      "textFr": "Quel est le plus haut sommet de la province de Québec (dans les monts Torngat, à la frontière du Labrador) ?",
+      "correct": "Mont D’Iberville",
+      "incorrect": [
+        "Mont Jacques-Cartier",
+        "Mont Tremblant",
+        "Mont Washington"
+      ],
+      "tags": [
+        "quebec",
+        "mountains",
+        "extremes"
+      ],
+      "correctFr": "Mont D'Iberville",
+      "incorrectFr": [
+        "Mont Jacques-Cartier",
+        "Mont-Tremblant",
+        "Mont Washington"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Which Québec national park in the Gaspé Peninsula is home to the southernmost herd of woodland caribou in eastern Canada?",
+      "textFr": "Quel parc national de la Gaspésie abrite le troupeau de caribous des bois le plus au sud de l’est du Canada ?",
+      "correct": "Parc national de la Gaspésie",
+      "incorrect": [
+        "Parc national du Bic",
+        "Parc national de Forillon",
+        "Parc national des Grands-Jardins"
+      ],
+      "tags": [
+        "quebec",
+        "gaspesie",
+        "parks"
+      ],
+      "correctFr": "Parc national de la Gaspésie",
+      "incorrectFr": [
+        "Parc national du Bic",
+        "Parc national de Forillon",
+        "Parc national des Grands-Jardins"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "text": "What is the largest natural lake entirely within the province of Québec?",
+      "textFr": "Quel est le plus grand lac naturel entièrement situé au Québec ?",
+      "correct": "Lake Mistassini",
+      "incorrect": [
+        "Lake Saint-Jean",
+        "Lake Champlain",
+        "Lake Abitibi"
+      ],
+      "tags": [
+        "quebec",
+        "lakes",
+        "nord-du-quebec"
+      ],
+      "correctFr": "Lac Mistassini",
+      "incorrectFr": [
+        "Lac Saint-Jean",
+        "Lac Champlain",
+        "Lac Abitibi"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "text": "At which town does the Saguenay River dramatically empty into the St. Lawrence?",
+      "textFr": "À quelle ville la rivière Saguenay se jette-t-elle spectaculairement dans le fleuve Saint-Laurent ?",
+      "correct": "Tadoussac",
+      "incorrect": [
+        "Rivière-du-Loup",
+        "Baie-Comeau",
+        "La Malbaie"
+      ],
+      "tags": [
+        "quebec",
+        "rivers",
+        "charlevoix"
+      ],
+      "correctFr": "Tadoussac",
+      "incorrectFr": [
+        "Rivière-du-Loup",
+        "Baie-Comeau",
+        "La Malbaie"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Which island in the Gulf of St. Lawrence is larger than Prince Edward Island and known for its fossils and white-tailed deer?",
+      "textFr": "Quelle île du golfe du Saint-Laurent est plus grande que l’Île-du-Prince-Édouard et célèbre pour ses fossiles et ses cerfs ?",
+      "correct": "Anticosti Island",
+      "incorrect": [
+        "Île aux Coudres",
+        "Île Verte",
+        "Île Perrot"
+      ],
+      "tags": [
+        "quebec",
+        "islands",
+        "cote-nord"
+      ],
+      "correctFr": "Île d'Anticosti",
+      "incorrectFr": [
+        "Île aux Coudres",
+        "Île Verte",
+        "Île Perrot"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "text": "What is the name of the famous pierced limestone rock formation off the tip of the Gaspé Peninsula?",
+      "textFr": "Quel est le nom du célèbre rocher calcaire percé situé au bout de la péninsule gaspésienne ?",
+      "correct": "Percé Rock (Rocher Percé)",
+      "incorrect": [
+        "Bonaventure Arch",
+        "Cap-de-la-Madeleine",
+        "Mingan Monolith"
+      ],
+      "tags": [
+        "quebec",
+        "gaspesie",
+        "landmarks"
+      ],
+      "correctFr": "Rocher Percé (Rocher Percé)",
+      "incorrectFr": [
+        "Arche Bonaventure",
+        "Cap-de-la-Madeleine",
+        "Monolithe de Mingan"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Which Québec region is named after a giant 400-million-year-old meteorite impact crater near Baie-Saint-Paul?",
+      "textFr": "Quelle région du Québec abrite un immense cratère météoritique vieux d’environ 400 millions d’années près de Baie-Saint-Paul ?",
+      "correct": "Charlevoix",
+      "incorrect": [
+        "Beauce",
+        "Lanaudière",
+        "Bas-Saint-Laurent"
+      ],
+      "tags": [
+        "quebec",
+        "charlevoix",
+        "geology"
+      ],
+      "correctFr": "Charlevoix",
+      "incorrectFr": [
+        "Beauce",
+        "Lanaudière",
+        "Bas-Saint-Laurent"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Which country has the longest coastline in the world?",
+      "textFr": "Quel pays possède le plus long littoral du monde ?",
+      "correct": "Canada",
+      "incorrect": [
+        "Indonesia",
+        "Russia",
+        "Norway"
+      ],
+      "tags": [
+        "world",
+        "canada",
+        "coastlines"
+      ],
+      "correctFr": "Canada",
+      "incorrectFr": [
+        "Indonésie",
+        "Russie",
+        "Norvège"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Which landlocked country is surrounded entirely by two other landlocked countries (making it \"doubly landlocked\")?",
+      "textFr": "Quel pays enclavé est entièrement entouré de pays eux-mêmes enclavés (« doublement enclavé ») ?",
+      "correct": "Uzbekistan",
+      "incorrect": [
+        "Mongolia",
+        "Paraguay",
+        "Bolivia"
+      ],
+      "tags": [
+        "world",
+        "borders",
+        "asia"
+      ],
+      "correctFr": "Ouzbékistan",
+      "incorrectFr": [
+        "Mongolie",
+        "Paraguay",
+        "Bolivie"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "text": "What is the only sea on Earth with no land boundaries?",
+      "textFr": "Quelle est la seule mer sur Terre sans aucune frontière terrestre ?",
+      "correct": "Sargasso Sea",
+      "incorrect": [
+        "Coral Sea",
+        "Weddell Sea",
+        "Caspian Sea"
+      ],
+      "tags": [
+        "world",
+        "oceans",
+        "seas"
+      ],
+      "correctFr": "Mer des Sargasses",
+      "incorrectFr": [
+        "Mer de Corail",
+        "Mer de Weddell",
+        "Mer Caspienne"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Which African country has three official capital cities: Pretoria, Bloemfontein, and Cape Town?",
+      "textFr": "Quel pays d’Afrique possède trois capitales officielles : Pretoria, Bloemfontein et Le Cap ?",
+      "correct": "South Africa",
+      "incorrect": [
+        "Nigeria",
+        "Morocco",
+        "Kenya"
+      ],
+      "tags": [
+        "world",
+        "africa",
+        "capitals"
+      ],
+      "correctFr": "Afrique du Sud",
+      "incorrectFr": [
+        "Nigéria",
+        "Maroc",
+        "Kenya"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Which strait separates Spain from Morocco and connects the Atlantic Ocean to the Mediterranean Sea?",
+      "textFr": "Quel détroit sépare l’Espagne du Maroc et relie l’océan Atlantique à la mer Méditerranée ?",
+      "correct": "Strait of Gibraltar",
+      "incorrect": [
+        "Strait of Hormuz",
+        "Bosphorus Strait",
+        "Strait of Messina"
+      ],
+      "tags": [
+        "world",
+        "straits",
+        "europe",
+        "africa"
+      ],
+      "correctFr": "Détroit de Gibraltar",
+      "incorrectFr": [
+        "Détroit d'Ormuz",
+        "Détroit du Bosphore",
+        "Détroit de Messine"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Which river flows through the greatest number of countries (10)?",
+      "textFr": "Quel fleuve traverse le plus grand nombre de pays (10) ?",
+      "correct": "Danube",
+      "incorrect": [
+        "Nile",
+        "Amazon",
+        "Mekong"
+      ],
+      "tags": [
+        "world",
+        "rivers",
+        "europe"
+      ],
+      "correctFr": "Danube",
+      "incorrectFr": [
+        "Nil",
+        "Amazone",
+        "Mékong"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Which tiny territory sits at the southern end of the Arabian Peninsula and controls the narrow Strait of Hormuz?",
+      "textFr": "Quel pays possède l’enclave de Moussandam qui contrôle la rive sud du détroit d’Ormuz ?",
+      "correct": "Oman",
+      "incorrect": [
+        "Qatar",
+        "Bahrain",
+        "Kuwait"
+      ],
+      "tags": [
+        "world",
+        "middle-east",
+        "straits"
+      ],
+      "correctFr": "Oman",
+      "incorrectFr": [
+        "Qatar",
+        "Bahreïn",
+        "Koweït"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "text": "In which country would you find the Atacama Desert, the driest non-polar desert on Earth?",
+      "textFr": "Dans quel pays se trouve le désert d’Atacama, le désert non polaire le plus sec de la planète ?",
+      "correct": "Chile",
+      "incorrect": [
+        "Peru",
+        "Namibia",
+        "Australia"
+      ],
+      "tags": [
+        "world",
+        "deserts",
+        "south-america"
+      ],
+      "correctFr": "Chili",
+      "incorrectFr": [
+        "Pérou",
+        "Namibie",
+        "Australie"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Which French overseas department gives France its longest land border — with Brazil?",
+      "textFr": "Quel département d’outre-mer donne à la France sa plus longue frontière terrestre — avec le Brésil ?",
+      "correct": "French Guiana",
+      "incorrect": [
+        "Guadeloupe",
+        "Réunion",
+        "Mayotte"
+      ],
+      "tags": [
+        "world",
+        "france",
+        "borders",
+        "south-america"
+      ],
+      "correctFr": "Guyane française",
+      "incorrectFr": [
+        "Guadeloupe",
+        "Réunion",
+        "Mayotte"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Which Asian lake holds roughly 20% of the world’s unfrozen freshwater?",
+      "textFr": "Quel lac d’Asie contient environ 20 % de toute l’eau douce non gelée de la planète ?",
+      "correct": "Lake Baikal",
+      "incorrect": [
+        "Caspian Sea",
+        "Lake Balkhash",
+        "Issyk-Kul"
+      ],
+      "tags": [
+        "world",
+        "lakes",
+        "asia"
+      ],
+      "correctFr": "Lac Baïkal",
+      "incorrectFr": [
+        "Mer Caspienne",
+        "Lac Balkhach",
+        "Issyk-Koul"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "true_false",
+      "difficulty": "medium",
+      "text": "Montréal is built on an island in the St. Lawrence River.",
+      "textFr": "Montréal est construite sur une île du fleuve Saint-Laurent.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "quebec",
+        "montreal",
+        "islands"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "true_false",
+      "difficulty": "hard",
+      "text": "Québec City is the only fortified city north of Mexico whose original colonial walls still stand.",
+      "textFr": "La ville de Québec est la seule ville fortifiée au nord du Mexique dont les remparts coloniaux d’origine sont toujours debout.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "quebec",
+        "quebec-city",
+        "history"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "true_false",
+      "difficulty": "medium",
+      "text": "The province of Québec is larger in land area than France and Spain combined.",
+      "textFr": "La superficie du Québec est plus grande que celle de la France et de l’Espagne réunies.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "quebec",
+        "size",
+        "comparison"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "true_false",
+      "difficulty": "hard",
+      "text": "Lake Saint-Jean is a natural fjord formed directly by the Atlantic Ocean.",
+      "textFr": "Le lac Saint-Jean est un fjord naturel formé directement par l’océan Atlantique.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "quebec",
+        "saguenay",
+        "lakes"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "true_false",
+      "difficulty": "medium",
+      "text": "Québec shares a direct land border with four U.S. states: New York, Vermont, New Hampshire, and Maine.",
+      "textFr": "Le Québec partage une frontière terrestre avec quatre États américains : New York, le Vermont, le New Hampshire et le Maine.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "quebec",
+        "borders",
+        "usa"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "true_false",
+      "difficulty": "hard",
+      "text": "Mount Royal in Montréal is technically an extinct volcano.",
+      "textFr": "Le mont Royal à Montréal est en réalité un ancien volcan éteint.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "quebec",
+        "montreal",
+        "geology"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "true_false",
+      "difficulty": "medium",
+      "text": "Gatineau sits directly across the Ottawa River from Canada’s capital city, Ottawa.",
+      "textFr": "Gatineau se trouve juste en face d’Ottawa, de l’autre côté de la rivière des Outaouais.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "quebec",
+        "outaouais",
+        "rivers"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "true_false",
+      "difficulty": "hard",
+      "text": "The Magdalen Islands are in the Eastern Time Zone (same time as Montréal).",
+      "textFr": "Les Îles-de-la-Madeleine sont dans le fuseau horaire de l’Est (même heure que Montréal).",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "quebec",
+        "time-zones",
+        "islands"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "true_false",
+      "difficulty": "medium",
+      "text": "The St. Lawrence River flows from Lake Ontario northeast into the Atlantic Ocean.",
+      "textFr": "Le fleuve Saint-Laurent coule du lac Ontario vers le nord-est jusqu’à l’océan Atlantique.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "quebec",
+        "st-lawrence",
+        "rivers"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "true_false",
+      "difficulty": "hard",
+      "text": "Chibougamau is farther north than Québec City, yet farther south than Sept-Îles.",
+      "textFr": "Chibougamau est plus au nord que Québec, mais plus au sud que Sept-Îles.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "quebec",
+        "latitude",
+        "nord"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "true_false",
+      "difficulty": "medium",
+      "text": "Almost all of South America lies east of Miami, Florida.",
+      "textFr": "La quasi-totalité de l’Amérique du Sud se trouve à l’est de Miami, en Floride.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "world",
+        "longitude",
+        "americas"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "true_false",
+      "difficulty": "hard",
+      "text": "Rome, Italy, lies farther north than New York City.",
+      "textFr": "Rome, en Italie, est située plus au nord que New York.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "world",
+        "latitude",
+        "europe",
+        "usa"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "true_false",
+      "difficulty": "hard",
+      "text": "Alaska is both the westernmost AND the easternmost U.S. state.",
+      "textFr": "L’Alaska est à la fois l’État américain le plus à l’ouest ET le plus à l’est.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "world",
+        "usa",
+        "extremes"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "true_false",
+      "difficulty": "medium",
+      "text": "The Sahara Desert is the largest desert on Earth.",
+      "textFr": "Le Sahara est le plus grand désert de la planète.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "world",
+        "deserts",
+        "antarctica"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "true_false",
+      "difficulty": "hard",
+      "text": "Australia is wider than the diameter of the Moon.",
+      "textFr": "L’Australie est plus large que le diamètre de la Lune.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "world",
+        "australia",
+        "space"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "true_false",
+      "difficulty": "hard",
+      "text": "France spans more time zones than Russia.",
+      "textFr": "La France couvre plus de fuseaux horaires que la Russie.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "world",
+        "france",
+        "time-zones"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "true_false",
+      "difficulty": "medium",
+      "text": "The Equator passes through the African country of South Africa.",
+      "textFr": "L’équateur traverse l’Afrique du Sud.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "world",
+        "africa",
+        "equator"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "true_false",
+      "difficulty": "hard",
+      "text": "Canada shares a land border with Denmark (on Hans Island).",
+      "textFr": "Le Canada partage une frontière terrestre avec le Danemark (sur l’île Hans).",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "world",
+        "canada",
+        "borders"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "true_false",
+      "difficulty": "medium",
+      "text": "Greenland is farther north, south, east, AND west than Iceland.",
+      "textFr": "Le Groenland s’étend plus au nord, au sud, à l’est ET à l’ouest que l’Islande.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "world",
+        "arctic",
+        "islands"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "true_false",
+      "difficulty": "hard",
+      "text": "The Panama Canal runs strictly from east to west.",
+      "textFr": "Le canal de Panama va strictement d’est en ouest.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "world",
+        "americas",
+        "canals"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multi_select",
+      "difficulty": "medium",
+      "text": "Which of these provinces or territories share a land border with Québec?",
+      "textFr": "Lesquelles de ces provinces partagent une frontière terrestre avec le Québec ?",
+      "options": [
+        "Ontario",
+        "New Brunswick",
+        "Newfoundland and Labrador",
+        "Nova Scotia"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "tags": [
+        "quebec",
+        "borders",
+        "canada"
+      ],
+      "optionsFr": [
+        "Ontario",
+        "Nouveau-Brunswick",
+        "Terre-Neuve-et-Labrador",
+        "Nouvelle-Écosse"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multi_select",
+      "difficulty": "medium",
+      "text": "Which of these cities are located directly along the St. Lawrence River?",
+      "textFr": "Lesquelles de ces villes sont situées directement le long du fleuve Saint-Laurent ?",
+      "options": [
+        "Trois-Rivières",
+        "Rimouski",
+        "Sherbrooke",
+        "Sorel-Tracy"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        3
+      ],
+      "tags": [
+        "quebec",
+        "st-lawrence",
+        "cities"
+      ],
+      "optionsFr": [
+        "Trois-Rivières",
+        "Rimouski",
+        "Sherbrooke",
+        "Sorel Tracy"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multi_select",
+      "difficulty": "hard",
+      "text": "Which of these belong to the Monteregian Hills chain in southern Québec?",
+      "textFr": "Lesquelles font partie des collines Montérégiennes dans le sud du Québec ?",
+      "options": [
+        "Mont Royal",
+        "Mont Saint-Hilaire",
+        "Mont-Tremblant",
+        "Mont Saint-Bruno"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        3
+      ],
+      "tags": [
+        "quebec",
+        "geology",
+        "monteregie"
+      ],
+      "optionsFr": [
+        "Mont-Royal",
+        "Mont Saint-Hilaire",
+        "Mont-Tremblant",
+        "Mont Saint-Bruno"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multi_select",
+      "difficulty": "medium",
+      "text": "Which of these are official administrative regions of Québec?",
+      "textFr": "Lesquelles sont des régions administratives officielles du Québec ?",
+      "options": [
+        "Estrie",
+        "Mauricie",
+        "Acadie",
+        "Chaudière-Appalaches"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        3
+      ],
+      "tags": [
+        "quebec",
+        "regions"
+      ],
+      "optionsFr": [
+        "Estrie",
+        "Mauricie",
+        "Acadie",
+        "Chaudière-Appalaches"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multi_select",
+      "difficulty": "hard",
+      "text": "Which of these islands lie in the St. Lawrence River or Gulf of St. Lawrence?",
+      "textFr": "Lesquelles de ces îles se trouvent dans le fleuve ou le golfe du Saint-Laurent ?",
+      "options": [
+        "Île d’Orléans",
+        "Anticosti Island",
+        "Manitoulin Island",
+        "Île aux Coudres"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        3
+      ],
+      "tags": [
+        "quebec",
+        "islands",
+        "st-lawrence"
+      ],
+      "optionsFr": [
+        "Île d'Orléans",
+        "Île d'Anticosti",
+        "Île Manitoulin",
+        "Île aux Coudres"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multi_select",
+      "difficulty": "medium",
+      "text": "Which of these U.S. states border Québec?",
+      "textFr": "Lesquels de ces États américains bordent le Québec ?",
+      "options": [
+        "Vermont",
+        "Maine",
+        "Massachusetts",
+        "New York"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        3
+      ],
+      "tags": [
+        "quebec",
+        "borders",
+        "usa"
+      ],
+      "optionsFr": [
+        "Vermont",
+        "Maine",
+        "Massachusetts",
+        "New York"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multi_select",
+      "difficulty": "hard",
+      "text": "Which of these major rivers flow directly into the St. Lawrence River?",
+      "textFr": "Lesquelles de ces grandes rivières se jettent directement dans le fleuve Saint-Laurent ?",
+      "options": [
+        "Ottawa River",
+        "Saguenay River",
+        "Saint-Maurice River",
+        "Harricana River"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "tags": [
+        "quebec",
+        "rivers"
+      ],
+      "optionsFr": [
+        "Rivière des Outaouais",
+        "Rivière Saguenay",
+        "Rivière Saint-Maurice",
+        "Rivière Harricana"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multi_select",
+      "difficulty": "medium",
+      "text": "Which of these national parks are located in Québec?",
+      "textFr": "Lesquels de ces parcs nationaux sont situés au Québec ?",
+      "options": [
+        "Forillon",
+        "La Mauricie",
+        "Fundy",
+        "Mingan Archipelago"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        3
+      ],
+      "tags": [
+        "quebec",
+        "parks"
+      ],
+      "optionsFr": [
+        "Forillon",
+        "Mauricie",
+        "Fonds",
+        "Archipel de Mingan"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multi_select",
+      "difficulty": "hard",
+      "text": "Which of these towns are located on the Gaspé Peninsula?",
+      "textFr": "Lesquelles de ces villes se trouvent en Gaspésie ?",
+      "options": [
+        "Gaspé",
+        "Percé",
+        "Matane",
+        "Baie-Comeau"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "tags": [
+        "quebec",
+        "gaspesie"
+      ],
+      "optionsFr": [
+        "Gaspé",
+        "Percé",
+        "Matane",
+        "Baie-Comeau"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multi_select",
+      "difficulty": "medium",
+      "text": "Which of these cities are part of the Greater Montréal area (CMM)?",
+      "textFr": "Lesquelles de ces villes font partie de la Communauté métropolitaine de Montréal ?",
+      "options": [
+        "Laval",
+        "Longueuil",
+        "Terrebonne",
+        "Drummondville"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "tags": [
+        "quebec",
+        "montreal"
+      ],
+      "optionsFr": [
+        "Laval",
+        "Longueuil",
+        "Terrebonne",
+        "Drummondville"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multi_select",
+      "difficulty": "medium",
+      "text": "Which of these countries are completely landlocked?",
+      "textFr": "Lesquels de ces pays sont totalement enclavés (sans accès à la mer) ?",
+      "options": [
+        "Switzerland",
+        "Bolivia",
+        "Laos",
+        "Croatia"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "tags": [
+        "world",
+        "borders"
+      ],
+      "optionsFr": [
+        "Suisse",
+        "Bolivie",
+        "Laos",
+        "Croatie"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multi_select",
+      "difficulty": "hard",
+      "text": "Which of these countries cross the Equator?",
+      "textFr": "Lesquels de ces pays sont traversés par l’équateur ?",
+      "options": [
+        "Ecuador",
+        "Kenya",
+        "Indonesia",
+        "Peru"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "tags": [
+        "world",
+        "equator"
+      ],
+      "optionsFr": [
+        "Équateur",
+        "Kenya",
+        "Indonésie",
+        "Pérou"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multi_select",
+      "difficulty": "medium",
+      "text": "Which of these rivers flow into the Mediterranean Sea?",
+      "textFr": "Lesquels de ces fleuves se jettent dans la mer Méditerranée ?",
+      "options": [
+        "Nile",
+        "Rhône",
+        "Ebro",
+        "Danube"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "tags": [
+        "world",
+        "rivers",
+        "mediterranean"
+      ],
+      "optionsFr": [
+        "Nil",
+        "Rhône",
+        "Èbre",
+        "Danube"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multi_select",
+      "difficulty": "hard",
+      "text": "Which of these cities are national capitals?",
+      "textFr": "Lesquelles de ces villes sont des capitales nationales ?",
+      "options": [
+        "Canberra",
+        "Ottawa",
+        "Zurich",
+        "Brasília"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        3
+      ],
+      "tags": [
+        "world",
+        "capitals"
+      ],
+      "optionsFr": [
+        "Canberra",
+        "Ottawa",
+        "Zurich",
+        "Brasilia"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multi_select",
+      "difficulty": "medium",
+      "text": "Which of these countries border the Caspian Sea?",
+      "textFr": "Lesquels de ces pays bordent la mer Caspienne ?",
+      "options": [
+        "Kazakhstan",
+        "Iran",
+        "Azerbaijan",
+        "Georgia"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "tags": [
+        "world",
+        "asia",
+        "seas"
+      ],
+      "optionsFr": [
+        "Kazakhstan",
+        "L'Iran",
+        "Azerbaïdjan",
+        "Géorgie"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multi_select",
+      "difficulty": "hard",
+      "text": "Which of these islands are split between two different countries?",
+      "textFr": "Lesquelles de ces îles sont partagées entre deux pays ?",
+      "options": [
+        "Hispaniola",
+        "Ireland",
+        "New Guinea",
+        "Madagascar"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "tags": [
+        "world",
+        "islands",
+        "borders"
+      ],
+      "optionsFr": [
+        "Hispaniola",
+        "Irlande",
+        "Nouvelle-Guinée",
+        "Madagascar"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multi_select",
+      "difficulty": "medium",
+      "text": "Which of these mountain ranges lie in Europe?",
+      "textFr": "Lesquelles de ces chaînes de montagnes se trouvent en Europe ?",
+      "options": [
+        "Pyrenees",
+        "Carpathians",
+        "Apennines",
+        "Atlas"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "tags": [
+        "world",
+        "mountains",
+        "europe"
+      ],
+      "optionsFr": [
+        "Pyrénées",
+        "Carpates",
+        "Apennins",
+        "Atlas"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multi_select",
+      "difficulty": "hard",
+      "text": "Which of these countries have territory on BOTH sides of the Arctic Circle?",
+      "textFr": "Lesquels de ces pays possèdent des territoires au nord du cercle arctique ?",
+      "options": [
+        "Finland",
+        "Sweden",
+        "Iceland",
+        "Denmark (via Greenland)"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "tags": [
+        "world",
+        "arctic"
+      ],
+      "optionsFr": [
+        "Finlande",
+        "Suède",
+        "Islande",
+        "Danemark (via le Groenland)"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multi_select",
+      "difficulty": "medium",
+      "text": "Which of these deserts are located in Africa?",
+      "textFr": "Lesquels de ces déserts se trouvent en Afrique ?",
+      "options": [
+        "Sahara",
+        "Namib",
+        "Kalahari",
+        "Gobi"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "tags": [
+        "world",
+        "deserts",
+        "africa"
+      ],
+      "optionsFr": [
+        "Sahara",
+        "Namibie",
+        "Kalahari",
+        "Gobi"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multi_select",
+      "difficulty": "hard",
+      "text": "Which of these countries border Germany?",
+      "textFr": "Lesquels de ces pays partagent une frontière avec l’Allemagne ?",
+      "options": [
+        "Denmark",
+        "Poland",
+        "Czechia",
+        "Hungary"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "tags": [
+        "world",
+        "europe",
+        "borders"
+      ],
+      "optionsFr": [
+        "Danemark",
+        "Pologne",
+        "Tchéquie",
+        "Hongrie"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "closest_to",
+      "difficulty": "medium",
+      "text": "How many kilometres long is the St. Lawrence River (from Lake Ontario to the Gulf)?",
+      "textFr": "Quelle est la longueur du fleuve Saint-Laurent (du lac Ontario au golfe), en kilomètres ?",
+      "correct": "1197",
+      "rangeMin": 400,
+      "rangeMax": 2500,
+      "tags": [
+        "quebec",
+        "st-lawrence",
+        "rivers"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "closest_to",
+      "difficulty": "hard",
+      "text": "How high is Montmorency Falls near Québec City, in metres?",
+      "textFr": "Quelle est la hauteur de la chute Montmorency près de Québec, en mètres ?",
+      "correct": "83",
+      "rangeMin": 20,
+      "rangeMax": 200,
+      "tags": [
+        "quebec",
+        "quebec-city",
+        "waterfalls"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "closest_to",
+      "difficulty": "medium",
+      "text": "How many official administrative regions does Québec have?",
+      "textFr": "Combien de régions administratives officielles compte le Québec ?",
+      "correct": "17",
+      "rangeMin": 5,
+      "rangeMax": 35,
+      "tags": [
+        "quebec",
+        "regions"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "closest_to",
+      "difficulty": "hard",
+      "text": "What is the approximate driving distance in kilometres between Montréal and Gaspé?",
+      "textFr": "Quelle est la distance routière approximative entre Montréal et Gaspé, en kilomètres ?",
+      "correct": "930",
+      "rangeMin": 400,
+      "rangeMax": 1800,
+      "tags": [
+        "quebec",
+        "gaspesie",
+        "distance"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "closest_to",
+      "difficulty": "medium",
+      "text": "How tall is Mount Royal in Montréal above sea level, in metres?",
+      "textFr": "Quelle est l’altitude du mont Royal à Montréal, en mètres ?",
+      "correct": "233",
+      "rangeMin": 80,
+      "rangeMax": 600,
+      "tags": [
+        "quebec",
+        "montreal",
+        "elevation"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "closest_to",
+      "difficulty": "hard",
+      "text": "How long is the Daniel-Johnson Dam (Manic-5) crest in Québec, in metres?",
+      "textFr": "Quelle est la longueur de la crête du barrage Daniel-Johnson (Manic-5), en mètres ?",
+      "correct": "1314",
+      "rangeMin": 400,
+      "rangeMax": 3000,
+      "tags": [
+        "quebec",
+        "cote-nord",
+        "hydro"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "closest_to",
+      "difficulty": "hard",
+      "text": "What is the approximate maximum depth of the Saguenay Fjord, in metres?",
+      "textFr": "Quelle est la profondeur maximale approximative du fjord du Saguenay, en mètres ?",
+      "correct": "275",
+      "rangeMin": 50,
+      "rangeMax": 700,
+      "tags": [
+        "quebec",
+        "saguenay",
+        "depth"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "closest_to",
+      "difficulty": "medium",
+      "text": "How many kilometres long is the perimeter of Île d’Orléans?",
+      "textFr": "Quelle est la longueur approximative du tour de l’île d’Orléans, en kilomètres ?",
+      "correct": "67",
+      "rangeMin": 20,
+      "rangeMax": 150,
+      "tags": [
+        "quebec",
+        "quebec-city",
+        "islands"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "closest_to",
+      "difficulty": "hard",
+      "text": "What is the elevation of Mont D’Iberville, Québec’s highest peak, in metres?",
+      "textFr": "Quelle est l’altitude du mont D’Iberville, point culminant du Québec, en mètres ?",
+      "correct": "1652",
+      "rangeMin": 800,
+      "rangeMax": 3000,
+      "tags": [
+        "quebec",
+        "mountains",
+        "extremes"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "closest_to",
+      "difficulty": "medium",
+      "text": "What is the approximate straight-line distance between Montréal and Québec City, in km?",
+      "textFr": "Quelle est la distance à vol d’oiseau entre Montréal et Québec, en km ?",
+      "correct": "233",
+      "rangeMin": 100,
+      "rangeMax": 450,
+      "tags": [
+        "quebec",
+        "distance"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "closest_to",
+      "difficulty": "medium",
+      "text": "How deep is the Challenger Deep in the Mariana Trench, in metres?",
+      "textFr": "Quelle est la profondeur de Challenger Deep dans la fosse des Mariannes, en mètres ?",
+      "correct": "10929",
+      "rangeMin": 6000,
+      "rangeMax": 15000,
+      "tags": [
+        "world",
+        "oceans",
+        "extremes"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "closest_to",
+      "difficulty": "medium",
+      "text": "How many official time zones does France have (including overseas territories)?",
+      "textFr": "Combien de fuseaux horaires officiels la France possède-t-elle (outre-mer inclus) ?",
+      "correct": "12",
+      "rangeMin": 2,
+      "rangeMax": 24,
+      "tags": [
+        "world",
+        "france",
+        "time-zones"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "closest_to",
+      "difficulty": "hard",
+      "text": "How many land borders does China share with other countries?",
+      "textFr": "Avec combien de pays la Chine partage-t-elle une frontière terrestre ?",
+      "correct": "14",
+      "rangeMin": 5,
+      "rangeMax": 22,
+      "tags": [
+        "world",
+        "asia",
+        "borders"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "closest_to",
+      "difficulty": "medium",
+      "text": "What is the length of the Nile River in kilometres?",
+      "textFr": "Quelle est la longueur du Nil en kilomètres ?",
+      "correct": "6650",
+      "rangeMin": 3000,
+      "rangeMax": 9000,
+      "tags": [
+        "world",
+        "africa",
+        "rivers"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "closest_to",
+      "difficulty": "hard",
+      "text": "How tall is Mount Kilimanjaro in Tanzania, in metres?",
+      "textFr": "Quelle est l’altitude du mont Kilimandjaro en Tanzanie, en mètres ?",
+      "correct": "5895",
+      "rangeMin": 3000,
+      "rangeMax": 8000,
+      "tags": [
+        "world",
+        "africa",
+        "mountains"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "closest_to",
+      "difficulty": "medium",
+      "text": "How many sovereign countries are located in Africa?",
+      "textFr": "Combien de pays souverains compte l’Afrique ?",
+      "correct": "54",
+      "rangeMin": 25,
+      "rangeMax": 75,
+      "tags": [
+        "world",
+        "africa"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "closest_to",
+      "difficulty": "hard",
+      "text": "How wide is the Strait of Gibraltar at its narrowest point, in kilometres?",
+      "textFr": "Quelle est la largeur du détroit de Gibraltar à son point le plus étroit, en km ?",
+      "correct": "14",
+      "rangeMin": 2,
+      "rangeMax": 50,
+      "tags": [
+        "world",
+        "straits",
+        "europe"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "closest_to",
+      "difficulty": "medium",
+      "text": "What is the elevation of the Dead Sea shore (lowest land point on Earth), in metres below sea level (enter positive number)?",
+      "textFr": "À combien de mètres sous le niveau de la mer se trouve la rive de la mer Morte (nombre positif) ?",
+      "correct": "430",
+      "rangeMin": 100,
+      "rangeMax": 900,
+      "tags": [
+        "world",
+        "extremes",
+        "middle-east"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "closest_to",
+      "difficulty": "hard",
+      "text": "How long is the Canada–United States international border (including Alaska), in km?",
+      "textFr": "Quelle est la longueur de la frontière Canada–États-Unis (Alaska inclus), en km ?",
+      "correct": "8891",
+      "rangeMin": 4000,
+      "rangeMax": 12000,
+      "tags": [
+        "world",
+        "canada",
+        "usa",
+        "borders"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "closest_to",
+      "difficulty": "hard",
+      "text": "How many lakes are estimated to exist in Canada (answer in thousands — e.g. 2000 for 2 million)?",
+      "textFr": "Combien de lacs estime-t-on au Canada (répondez en milliers — ex. 2000 pour 2 millions) ?",
+      "correct": "2000",
+      "rangeMin": 500,
+      "rangeMax": 5000,
+      "tags": [
+        "world",
+        "canada",
+        "lakes"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "ordering",
+      "difficulty": "medium",
+      "text": "Order these Québec cities along the St. Lawrence River from WEST (upstream) to EAST (downstream).",
+      "textFr": "Placez ces villes du Québec le long du Saint-Laurent d’OUEST (amont) en EST (aval).",
+      "options": [
+        "Montréal",
+        "Trois-Rivières",
+        "Québec City",
+        "Rimouski"
+      ],
+      "tags": [
+        "quebec",
+        "st-lawrence",
+        "cities"
+      ],
+      "optionsFr": [
+        "Montréal",
+        "Trois-Rivières",
+        "Québec",
+        "Rimouski"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "ordering",
+      "difficulty": "medium",
+      "text": "Order these Québec cities from SOUTH to NORTH.",
+      "textFr": "Placez ces villes du Québec du SUD vers le NORD.",
+      "options": [
+        "Sherbrooke",
+        "Montréal",
+        "Saguenay",
+        "Sept-Îles"
+      ],
+      "tags": [
+        "quebec",
+        "latitude"
+      ],
+      "optionsFr": [
+        "Sherbrooke",
+        "Montréal",
+        "Saguenay",
+        "Sept-Îles"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "ordering",
+      "difficulty": "medium",
+      "text": "Order these Québec cities from LARGEST to SMALLEST population.",
+      "textFr": "Placez ces villes du Québec de la PLUS peuplée à la MOINS peuplée.",
+      "options": [
+        "Montréal",
+        "Québec City",
+        "Laval",
+        "Gatineau"
+      ],
+      "tags": [
+        "quebec",
+        "population"
+      ],
+      "optionsFr": [
+        "Montréal",
+        "Québec",
+        "Laval",
+        "Gatineau"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "ordering",
+      "difficulty": "hard",
+      "text": "Order these Québec regions from WEST to EAST.",
+      "textFr": "Placez ces régions du Québec d’OUEST en EST.",
+      "options": [
+        "Abitibi-Témiscamingue",
+        "Outaouais",
+        "Mauricie",
+        "Côte-Nord"
+      ],
+      "tags": [
+        "quebec",
+        "regions"
+      ],
+      "optionsFr": [
+        "Abitibi-Témiscamingue",
+        "Outaouais",
+        "Mauricie",
+        "Côte-Nord"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "ordering",
+      "difficulty": "hard",
+      "text": "Order these Québec islands from LARGEST to SMALLEST area.",
+      "textFr": "Placez ces îles du Québec de la PLUS grande à la PLUS petite superficie.",
+      "options": [
+        "Anticosti Island",
+        "Île de Montréal",
+        "Île Jésus (Laval)",
+        "Île d’Orléans"
+      ],
+      "tags": [
+        "quebec",
+        "islands"
+      ],
+      "optionsFr": [
+        "Île d'Anticosti",
+        "Île de Montréal",
+        "Île Jésus (Laval)",
+        "Île d'Orléans"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "ordering",
+      "difficulty": "hard",
+      "text": "Order these stops driving from Montréal toward Gaspé via Highway 20/132 (first to last).",
+      "textFr": "Placez ces arrêts sur la route de Montréal vers Gaspé (du premier au dernier).",
+      "options": [
+        "Drummondville",
+        "Lévis",
+        "Rivière-du-Loup",
+        "Matane"
+      ],
+      "tags": [
+        "quebec",
+        "roadtrip",
+        "gaspesie"
+      ],
+      "optionsFr": [
+        "Drummondville",
+        "Lévis",
+        "Rivière-du-Loup",
+        "Matane"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "ordering",
+      "difficulty": "medium",
+      "text": "Order these Québec peaks from TALLEST to SHORTEST.",
+      "textFr": "Placez ces sommets du Québec du PLUS haut au PLUS bas.",
+      "options": [
+        "Mont D’Iberville",
+        "Mont Jacques-Cartier",
+        "Mont-Tremblant",
+        "Mont Royal"
+      ],
+      "tags": [
+        "quebec",
+        "mountains"
+      ],
+      "optionsFr": [
+        "Mont D'Iberville",
+        "Mont Jacques-Cartier",
+        "Mont-Tremblant",
+        "Mont-Royal"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "ordering",
+      "difficulty": "hard",
+      "text": "Order these northern Québec communities from SOUTH to NORTH.",
+      "textFr": "Placez ces localités du nord du Québec du SUD vers le NORD.",
+      "options": [
+        "Chibougamau",
+        "Radisson",
+        "Kuujjuaq",
+        "Salluit"
+      ],
+      "tags": [
+        "quebec",
+        "nunavik",
+        "latitude"
+      ],
+      "optionsFr": [
+        "Chibougamau",
+        "Radisson",
+        "Kuujjuaq",
+        "Salluit"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "ordering",
+      "difficulty": "hard",
+      "text": "Order these tributaries joining the St. Lawrence from WEST to EAST.",
+      "textFr": "Placez ces affluents du Saint-Laurent d’OUEST en EST.",
+      "options": [
+        "Ottawa River",
+        "Richelieu River",
+        "Saint-Maurice River",
+        "Saguenay River"
+      ],
+      "tags": [
+        "quebec",
+        "rivers"
+      ],
+      "optionsFr": [
+        "Rivière des Outaouais",
+        "Rivière Richelieu",
+        "Rivière Saint-Maurice",
+        "Rivière Saguenay"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "ordering",
+      "difficulty": "medium",
+      "text": "Order these Laurentian/Charlevoix ski areas from WEST to EAST.",
+      "textFr": "Placez ces stations de ski du Québec d’OUEST en EST.",
+      "options": [
+        "Mont-Tremblant",
+        "Saint-Sauveur",
+        "Mont-Sainte-Anne",
+        "Le Massif de Charlevoix"
+      ],
+      "tags": [
+        "quebec",
+        "ski",
+        "charlevoix"
+      ],
+      "optionsFr": [
+        "Mont-Tremblant",
+        "Saint Sauveur",
+        "Mont Sainte-Anne",
+        "Le Massif de Charlevoix"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "ordering",
+      "difficulty": "medium",
+      "text": "Order these world capitals from NORTH to SOUTH.",
+      "textFr": "Placez ces capitales du NORD vers le SUD.",
+      "options": [
+        "Reykjavík",
+        "Stockholm",
+        "Rome",
+        "Cairo"
+      ],
+      "tags": [
+        "world",
+        "capitals",
+        "latitude"
+      ],
+      "optionsFr": [
+        "Reykjavik",
+        "Stockholm",
+        "Rome",
+        "Le Caire"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "ordering",
+      "difficulty": "medium",
+      "text": "Order these oceans from LARGEST to SMALLEST surface area.",
+      "textFr": "Placez ces océans du PLUS grand au PLUS petit.",
+      "options": [
+        "Pacific Ocean",
+        "Atlantic Ocean",
+        "Indian Ocean",
+        "Arctic Ocean"
+      ],
+      "tags": [
+        "world",
+        "oceans"
+      ],
+      "optionsFr": [
+        "Océan Pacifique",
+        "Océan Atlantique",
+        "Océan Indien",
+        "Océan Arctique"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "ordering",
+      "difficulty": "hard",
+      "text": "Order these European capitals from WEST to EAST.",
+      "textFr": "Placez ces capitales européennes d’OUEST en EST.",
+      "options": [
+        "Lisbon",
+        "Paris",
+        "Vienna",
+        "Kyiv"
+      ],
+      "tags": [
+        "world",
+        "europe",
+        "longitude"
+      ],
+      "optionsFr": [
+        "Lisbonne",
+        "Paris",
+        "Vienne",
+        "Kyiv"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "ordering",
+      "difficulty": "hard",
+      "text": "Order these countries from LARGEST to SMALLEST land area.",
+      "textFr": "Placez ces pays du PLUS grand au PLUS petit.",
+      "options": [
+        "Russia",
+        "Canada",
+        "United States",
+        "Brazil"
+      ],
+      "tags": [
+        "world",
+        "size"
+      ],
+      "optionsFr": [
+        "Russie",
+        "Canada",
+        "États-Unis",
+        "Brésil"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "ordering",
+      "difficulty": "hard",
+      "text": "Order these mountain peaks from HIGHEST to LOWEST elevation.",
+      "textFr": "Placez ces sommets du PLUS haut au PLUS bas.",
+      "options": [
+        "Mount Everest",
+        "Aconcagua",
+        "Denali",
+        "Kilimanjaro"
+      ],
+      "tags": [
+        "world",
+        "mountains"
+      ],
+      "optionsFr": [
+        "Mont Everest",
+        "Aconcagua",
+        "Denali",
+        "Kilimandjaro"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "ordering",
+      "difficulty": "medium",
+      "text": "Order these North American cities from WEST to EAST.",
+      "textFr": "Placez ces villes nord-américaines d’OUEST en EST.",
+      "options": [
+        "Vancouver",
+        "Denver",
+        "Chicago",
+        "Halifax"
+      ],
+      "tags": [
+        "world",
+        "north-america",
+        "longitude"
+      ],
+      "optionsFr": [
+        "Vancouver",
+        "Denver",
+        "Chicago",
+        "Halifax"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "ordering",
+      "difficulty": "hard",
+      "text": "Order these African countries from NORTH to SOUTH.",
+      "textFr": "Placez ces pays africains du NORD vers le SUD.",
+      "options": [
+        "Tunisia",
+        "Nigeria",
+        "Tanzania",
+        "South Africa"
+      ],
+      "tags": [
+        "world",
+        "africa",
+        "latitude"
+      ],
+      "optionsFr": [
+        "Tunisie",
+        "Nigéria",
+        "Tanzanie",
+        "Afrique du Sud"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "ordering",
+      "difficulty": "hard",
+      "text": "Order these rivers from LONGEST to SHORTEST.",
+      "textFr": "Placez ces fleuves du PLUS long au PLUS court.",
+      "options": [
+        "Nile",
+        "Amazon",
+        "Yangtze",
+        "Danube"
+      ],
+      "tags": [
+        "world",
+        "rivers"
+      ],
+      "optionsFr": [
+        "Nil",
+        "Amazone",
+        "Yangtsé",
+        "Danube"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "ordering",
+      "difficulty": "medium",
+      "text": "Order these South American capitals from NORTH to SOUTH.",
+      "textFr": "Placez ces capitales sud-américaines du NORD vers le SUD.",
+      "options": [
+        "Bogotá",
+        "Lima",
+        "Santiago",
+        "Ushuaia (southernmost city)"
+      ],
+      "tags": [
+        "world",
+        "south-america"
+      ],
+      "optionsFr": [
+        "Bogota",
+        "Lima",
+        "Saint-Jacques",
+        "Ushuaia (ville la plus au sud)"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "ordering",
+      "difficulty": "hard",
+      "text": "Order these major islands from LARGEST to SMALLEST.",
+      "textFr": "Placez ces grandes îles de la PLUS grande à la PLUS petite.",
+      "options": [
+        "Greenland",
+        "New Guinea",
+        "Borneo",
+        "Madagascar"
+      ],
+      "tags": [
+        "world",
+        "islands"
+      ],
+      "optionsFr": [
+        "Groenland",
+        "Nouvelle-Guinée",
+        "Bornéo",
+        "Madagascar"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "matching",
+      "difficulty": "medium",
+      "text": "Match each Québec city to its administrative region.",
+      "textFr": "Associez chaque ville du Québec à sa région administrative.",
+      "options": [
+        "Sherbrooke",
+        "Trois-Rivières",
+        "Rimouski",
+        "Baie-Comeau"
+      ],
+      "matches": [
+        "Estrie",
+        "Mauricie",
+        "Bas-Saint-Laurent",
+        "Côte-Nord"
+      ],
+      "tags": [
+        "quebec",
+        "regions"
+      ],
+      "optionsFr": [
+        "Sherbrooke",
+        "Trois-Rivières",
+        "Rimouski",
+        "Baie-Comeau"
+      ],
+      "matchesFr": [
+        "Estrie",
+        "Mauricie",
+        "Bas-Saint-Laurent",
+        "Côte-Nord"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "matching",
+      "difficulty": "medium",
+      "text": "Match each Québec landmark to the city or area where it stands.",
+      "textFr": "Associez chaque monument du Québec à sa ville ou région.",
+      "options": [
+        "Château Frontenac",
+        "Percé Rock",
+        "Olympic Stadium",
+        "Montmorency Falls"
+      ],
+      "matches": [
+        "Old Québec",
+        "Gaspé Peninsula",
+        "Montréal",
+        "Beauport / Québec"
+      ],
+      "tags": [
+        "quebec",
+        "landmarks"
+      ],
+      "optionsFr": [
+        "Château Frontenac",
+        "Rocher Percé",
+        "Stade olympique",
+        "Chute Montmorency"
+      ],
+      "matchesFr": [
+        "Vieux-Québec",
+        "Péninsule gaspésienne",
+        "Montréal",
+        "Beauport / Québec"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "matching",
+      "difficulty": "hard",
+      "text": "Match each Québec national park to its signature feature.",
+      "textFr": "Associez chaque parc national du Québec à sa particularité.",
+      "options": [
+        "Saguenay Fjord",
+        "Grands-Jardins",
+        "Bic",
+        "Mingan Archipelago"
+      ],
+      "matches": [
+        "Beluga whales & steep cliffs",
+        "Taiga & lichen forest",
+        "Harbour seals & coves",
+        "Limestone monoliths"
+      ],
+      "tags": [
+        "quebec",
+        "parks"
+      ],
+      "optionsFr": [
+        "Fjord du Saguenay",
+        "Grands-Jardins",
+        "Bic",
+        "Archipel de Mingan"
+      ],
+      "matchesFr": [
+        "Béluga et falaises abruptes",
+        "Taïga et forêt de lichens",
+        "Phoques communs et criques",
+        "Monolithes calcaires"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "matching",
+      "difficulty": "hard",
+      "text": "Match each Québec river to what it is famous for.",
+      "textFr": "Associez chaque rivière du Québec à sa caractéristique.",
+      "options": [
+        "Manicouagan",
+        "Richelieu",
+        "Outaouais",
+        "Saint-François"
+      ],
+      "matches": [
+        "Hydroelectric mega-dams",
+        "Links Lake Champlain to St. Lawrence",
+        "Forms border with Ontario",
+        "Flows through Sherbrooke"
+      ],
+      "tags": [
+        "quebec",
+        "rivers"
+      ],
+      "optionsFr": [
+        "Manicouagan",
+        "Richelieu",
+        "Outaouais",
+        "Saint-François"
+      ],
+      "matchesFr": [
+        "Mégabarrages hydroélectriques",
+        "Relie le lac Champlain au Saint-Laurent",
+        "Forme une frontière avec l'Ontario",
+        "Traverse Sherbrooke"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "matching",
+      "difficulty": "medium",
+      "text": "Match each Québec region to its well-known nickname or specialty.",
+      "textFr": "Associez chaque région du Québec à sa spécialité.",
+      "options": [
+        "Charlevoix",
+        "Saguenay–Lac-Saint-Jean",
+        "Beauce",
+        "Abitibi-Témiscamingue"
+      ],
+      "matches": [
+        "Crater & artisanal cheeses",
+        "Wild blueberries & tourtière",
+        "Maple syrup heartland",
+        "Gold mining & boreal forest"
+      ],
+      "tags": [
+        "quebec",
+        "culture",
+        "regions"
+      ],
+      "optionsFr": [
+        "Charlevoix",
+        "Saguenay–Lac-Saint-Jean",
+        "Beauce",
+        "Abitibi-Témiscamingue"
+      ],
+      "matchesFr": [
+        "Cratère et fromages artisanaux",
+        "Bleuets sauvages & tourtière",
+        "Le cœur du sirop d’érable",
+        "Mines d'or et forêt boréale"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "matching",
+      "difficulty": "hard",
+      "text": "Match each Montréal neighbourhood to its geographic feature.",
+      "textFr": "Associez chaque quartier de Montréal à sa caractéristique géographique.",
+      "options": [
+        "Plateau-Mont-Royal",
+        "Old Port",
+        "West Island",
+        "Verdun"
+      ],
+      "matches": [
+        "East slope of Mount Royal",
+        "Historic St. Lawrence waterfront",
+        "Edge of Lake Saint-Louis",
+        "St. Lawrence riverfront rapids"
+      ],
+      "tags": [
+        "quebec",
+        "montreal"
+      ],
+      "optionsFr": [
+        "Plateau-Mont-Royal",
+        "Vieux-Port",
+        "Ouest-de-l'Île",
+        "Verdun"
+      ],
+      "matchesFr": [
+        "Versant Est du Mont Royal",
+        "Bord de l'eau historique du Saint-Laurent",
+        "Bord du Lac Saint-Louis",
+        "Rapides riverains du Saint-Laurent"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "matching",
+      "difficulty": "medium",
+      "text": "Match each Québec island to where it is located.",
+      "textFr": "Associez chaque île du Québec à son emplacement.",
+      "options": [
+        "Île d’Orléans",
+        "Anticosti Island",
+        "Île aux Coudres",
+        "Île Saint-Bernard"
+      ],
+      "matches": [
+        "Just east of Québec City",
+        "Gulf of St. Lawrence",
+        "Offshore from Charlevoix",
+        "South shore near Châteauguay"
+      ],
+      "tags": [
+        "quebec",
+        "islands"
+      ],
+      "optionsFr": [
+        "Île d'Orléans",
+        "Île d'Anticosti",
+        "Île aux Coudres",
+        "Île Saint-Bernard"
+      ],
+      "matchesFr": [
+        "Juste à l'est de Québec",
+        "Golfe du Saint-Laurent",
+        "Au large de Charlevoix",
+        "Rive-sud près de Châteauguay"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "matching",
+      "difficulty": "hard",
+      "text": "Match each major Québec bridge to what it crosses.",
+      "textFr": "Associez chaque grand pont du Québec à ce qu’il traverse.",
+      "options": [
+        "Pont Jacques-Cartier",
+        "Pont Pierre-Laporte",
+        "Pont Laviolette",
+        "Pont Samuel-De Champlain"
+      ],
+      "matches": [
+        "Montréal to Longueuil",
+        "St. Lawrence at Québec City",
+        "St. Lawrence at Trois-Rivières",
+        "Montréal to Brossard"
+      ],
+      "tags": [
+        "quebec",
+        "bridges"
+      ],
+      "optionsFr": [
+        "Pont Jacques-Cartier",
+        "Pont Pierre-Laporte",
+        "Pont-Laviolette",
+        "Pont Samuel-De Champlain"
+      ],
+      "matchesFr": [
+        "Montréal à Longueuil",
+        "Saint-Laurent à Québec",
+        "Saint-Laurent à Trois-Rivières",
+        "Montréal à Brossard"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "matching",
+      "difficulty": "medium",
+      "text": "Match each Québec town to the neighbouring province or state it is closest to.",
+      "textFr": "Associez chaque ville du Québec à la province ou à l’État le plus proche.",
+      "options": [
+        "Gatineau",
+        "Magog",
+        "Témiscamingue-sur-le-Lac",
+        "Campbellton ferry (Pointe-à-la-Croix)"
+      ],
+      "matches": [
+        "Ontario",
+        "Vermont",
+        "Ontario (Nipissing)",
+        "New Brunswick"
+      ],
+      "tags": [
+        "quebec",
+        "borders"
+      ],
+      "optionsFr": [
+        "Gatineau",
+        "Magog",
+        "Témiscamingue-sur-le-Lac",
+        "Traversier de Campbellton (Pointe-à-la-Croix)"
+      ],
+      "matchesFr": [
+        "Ontario",
+        "Vermont",
+        "Ontario (Nipissing)",
+        "Nouveau-Brunswick"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "matching",
+      "difficulty": "hard",
+      "text": "Match each Indigenous nation/community in Québec to its region.",
+      "textFr": "Associez chaque communauté autochtone du Québec à sa région.",
+      "options": [
+        "Wendake",
+        "Kahnawake",
+        "Kuujjuaq",
+        "Chisasibi"
+      ],
+      "matches": [
+        "Near Québec City",
+        "South Shore of Montréal",
+        "Nunavik (Ungava Bay)",
+        "James Bay"
+      ],
+      "tags": [
+        "quebec",
+        "indigenous",
+        "regions"
+      ],
+      "optionsFr": [
+        "Wendaké",
+        "Kahnawake",
+        "Kuujjuaq",
+        "Chisasibi"
+      ],
+      "matchesFr": [
+        "Près de Québec",
+        "Rive-Sud de Montréal",
+        "Nunavik (baie d'Ungava)",
+        "Baie James"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "matching",
+      "difficulty": "medium",
+      "text": "Match each strait to the two bodies of water it connects.",
+      "textFr": "Associez chaque détroit aux deux étendues d’eau qu’il relie.",
+      "options": [
+        "Gibraltar",
+        "Bosphorus",
+        "Hormuz",
+        "Bering"
+      ],
+      "matches": [
+        "Atlantic & Mediterranean",
+        "Black Sea & Sea of Marmara",
+        "Persian Gulf & Gulf of Oman",
+        "Arctic & Pacific"
+      ],
+      "tags": [
+        "world",
+        "straits"
+      ],
+      "optionsFr": [
+        "Gibraltar",
+        "Bosphore",
+        "Ormuz",
+        "Béring"
+      ],
+      "matchesFr": [
+        "Atlantique et Méditerranée",
+        "Mer Noire et mer de Marmara",
+        "Golfe Persique et golfe d'Oman",
+        "Arctique et Pacifique"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "matching",
+      "difficulty": "medium",
+      "text": "Match each desert to its continent.",
+      "textFr": "Associez chaque désert à son continent.",
+      "options": [
+        "Atacama",
+        "Gobi",
+        "Kalahari",
+        "Great Victoria"
+      ],
+      "matches": [
+        "South America",
+        "Asia",
+        "Africa",
+        "Oceania"
+      ],
+      "tags": [
+        "world",
+        "deserts"
+      ],
+      "optionsFr": [
+        "Atacama",
+        "Gobi",
+        "Kalahari",
+        "Grande Victoria"
+      ],
+      "matchesFr": [
+        "Amérique du Sud",
+        "Asie",
+        "Afrique",
+        "Océanie"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "matching",
+      "difficulty": "hard",
+      "text": "Match each country to its non-obvious capital city.",
+      "textFr": "Associez chaque pays à sa capitale (parfois surprenante).",
+      "options": [
+        "Australia",
+        "Brazil",
+        "Turkey",
+        "Switzerland"
+      ],
+      "matches": [
+        "Canberra",
+        "Brasília",
+        "Ankara",
+        "Bern (de facto)"
+      ],
+      "tags": [
+        "world",
+        "capitals"
+      ],
+      "optionsFr": [
+        "Australie",
+        "Brésil",
+        "Turquie",
+        "Suisse"
+      ],
+      "matchesFr": [
+        "Canberra",
+        "Brasilia",
+        "Ankara",
+        "Berne (de facto)"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "matching",
+      "difficulty": "medium",
+      "text": "Match each famous river to the city built on its banks.",
+      "textFr": "Associez chaque fleuve célèbre à la ville traversée.",
+      "options": [
+        "Seine",
+        "Thames",
+        "Danube",
+        "Tagus"
+      ],
+      "matches": [
+        "Paris",
+        "London",
+        "Budapest",
+        "Lisbon"
+      ],
+      "tags": [
+        "world",
+        "rivers",
+        "europe"
+      ],
+      "optionsFr": [
+        "Seine",
+        "Tamise",
+        "Danube",
+        "Tage"
+      ],
+      "matchesFr": [
+        "Paris",
+        "Londres",
+        "Budapest",
+        "Lisbonne"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "matching",
+      "difficulty": "hard",
+      "text": "Match each mountain range to the continent where it rises.",
+      "textFr": "Associez chaque chaîne de montagnes à son continent.",
+      "options": [
+        "Andes",
+        "Urals",
+        "Atlas",
+        "Southern Alps"
+      ],
+      "matches": [
+        "South America",
+        "Europe / Asia border",
+        "Africa",
+        "Oceania (New Zealand)"
+      ],
+      "tags": [
+        "world",
+        "mountains"
+      ],
+      "optionsFr": [
+        "Andes",
+        "Oural",
+        "Atlas",
+        "Alpes du Sud"
+      ],
+      "matchesFr": [
+        "Amérique du Sud",
+        "Frontière Europe / Asie",
+        "Afrique",
+        "Océanie (Nouvelle-Zélande)"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "matching",
+      "difficulty": "hard",
+      "text": "Match each major island to the country that governs it.",
+      "textFr": "Associez chaque grande île au pays qui la gouverne.",
+      "options": [
+        "Sardinia",
+        "Corsica",
+        "Tasmania",
+        "Hokkaido"
+      ],
+      "matches": [
+        "Italy",
+        "France",
+        "Australia",
+        "Japan"
+      ],
+      "tags": [
+        "world",
+        "islands"
+      ],
+      "optionsFr": [
+        "Sardaigne",
+        "Corse",
+        "Tasmanie",
+        "Hokkaidō"
+      ],
+      "matchesFr": [
+        "Italie",
+        "France",
+        "Australie",
+        "Japon"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "matching",
+      "difficulty": "medium",
+      "text": "Match each canal to the waterways it links.",
+      "textFr": "Associez chaque canal aux mers ou océans qu’il relie.",
+      "options": [
+        "Suez Canal",
+        "Panama Canal",
+        "Corinth Canal",
+        "Kiel Canal"
+      ],
+      "matches": [
+        "Mediterranean & Red Sea",
+        "Atlantic & Pacific",
+        "Aegean & Ionian Seas",
+        "North Sea & Baltic Sea"
+      ],
+      "tags": [
+        "world",
+        "canals"
+      ],
+      "optionsFr": [
+        "Canal de Suez",
+        "Canal de Panama",
+        "Canal de Corinthe",
+        "Canal de Kiel"
+      ],
+      "matchesFr": [
+        "Méditerranée et Mer Rouge",
+        "Atlantique et Pacifique",
+        "Mers Égée et Ionienne",
+        "Mer du Nord et mer Baltique"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "matching",
+      "difficulty": "hard",
+      "text": "Match each lake to its continent.",
+      "textFr": "Associez chaque lac à son continent.",
+      "options": [
+        "Lake Titicaca",
+        "Lake Victoria",
+        "Lake Baikal",
+        "Great Bear Lake"
+      ],
+      "matches": [
+        "South America",
+        "Africa",
+        "Asia",
+        "North America"
+      ],
+      "tags": [
+        "world",
+        "lakes"
+      ],
+      "optionsFr": [
+        "Lac Titicaca",
+        "Lac Victoria",
+        "Lac Baïkal",
+        "Grand lac de l'Ours"
+      ],
+      "matchesFr": [
+        "Amérique du Sud",
+        "Afrique",
+        "Asie",
+        "Amérique du Nord"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "matching",
+      "difficulty": "medium",
+      "text": "Match each peninsula to its region.",
+      "textFr": "Associez chaque péninsule à sa région.",
+      "options": [
+        "Yucatán",
+        "Iberian",
+        "Arabian",
+        "Kamchatka"
+      ],
+      "matches": [
+        "Mexico / Central America",
+        "Spain & Portugal",
+        "Middle East",
+        "Far Eastern Russia"
+      ],
+      "tags": [
+        "world",
+        "peninsulas"
+      ],
+      "optionsFr": [
+        "Yucatán",
+        "Ibérique",
+        "arabe",
+        "Kamtchatka"
+      ],
+      "matchesFr": [
+        "Mexique / Amérique Centrale",
+        "Espagne et Portugal",
+        "Moyen-Orient",
+        "Russie extrême-orientale"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "matching",
+      "difficulty": "hard",
+      "text": "Match each microstate to the country (or countries) surrounding it.",
+      "textFr": "Associez chaque micro-État aux pays qui l’entourent.",
+      "options": [
+        "San Marino",
+        "Andorra",
+        "Lesotho",
+        "Liechtenstein"
+      ],
+      "matches": [
+        "Italy",
+        "France & Spain",
+        "South Africa",
+        "Switzerland & Austria"
+      ],
+      "tags": [
+        "world",
+        "microstates"
+      ],
+      "optionsFr": [
+        "Saint-Marin",
+        "Andorre",
+        "Lesotho",
+        "Liechtenstein"
+      ],
+      "matchesFr": [
+        "Italie",
+        "France et Espagne",
+        "Afrique du Sud",
+        "Suisse et Autriche"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "geo",
+      "difficulty": "easy",
+      "text": "Pin Old Québec / Château Frontenac.",
+      "textFr": "Placez votre épingle sur le Vieux-Québec / Château Frontenac.",
+      "geo": {
+        "lat": 46.8123,
+        "lng": -71.2049
+      },
+      "tags": [
+        "quebec",
+        "quebec-city"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "geo",
+      "difficulty": "easy",
+      "text": "Pin Mont Royal in Montréal.",
+      "textFr": "Placez votre épingle sur le mont Royal à Montréal.",
+      "geo": {
+        "lat": 45.5048,
+        "lng": -73.5878
+      },
+      "tags": [
+        "quebec",
+        "montreal"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "geo",
+      "difficulty": "medium",
+      "text": "Pin Percé Rock at the tip of the Gaspé Peninsula.",
+      "textFr": "Placez votre épingle sur le rocher Percé en Gaspésie.",
+      "geo": {
+        "lat": 48.5245,
+        "lng": -64.1986
+      },
+      "tags": [
+        "quebec",
+        "gaspesie"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "geo",
+      "difficulty": "medium",
+      "text": "Pin Tadoussac, where the Saguenay meets the St. Lawrence.",
+      "textFr": "Placez votre épingle sur Tadoussac, à l’embouchure du Saguenay.",
+      "geo": {
+        "lat": 48.1444,
+        "lng": -69.7145
+      },
+      "tags": [
+        "quebec",
+        "saguenay"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "geo",
+      "difficulty": "hard",
+      "text": "Pin the Manicouagan Reservoir (\"Eye of Québec\").",
+      "textFr": "Placez votre épingle sur le réservoir Manicouagan (« l’Œil du Québec »).",
+      "geo": {
+        "lat": 51.3833,
+        "lng": -68.7
+      },
+      "tags": [
+        "quebec",
+        "cote-nord"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "geo",
+      "difficulty": "medium",
+      "text": "Pin Sherbrooke in the Eastern Townships (Estrie).",
+      "textFr": "Placez votre épingle sur Sherbrooke en Estrie.",
+      "geo": {
+        "lat": 45.4042,
+        "lng": -71.8929
+      },
+      "tags": [
+        "quebec",
+        "estrie"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "geo",
+      "difficulty": "medium",
+      "text": "Pin Trois-Rivières on the north shore of the St. Lawrence.",
+      "textFr": "Placez votre épingle sur Trois-Rivières sur la rive nord.",
+      "geo": {
+        "lat": 46.3432,
+        "lng": -72.5419
+      },
+      "tags": [
+        "quebec",
+        "mauricie"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "geo",
+      "difficulty": "hard",
+      "text": "Pin the Magdalen Islands (Îles de la Madeleine).",
+      "textFr": "Placez votre épingle sur les Îles-de-la-Madeleine.",
+      "geo": {
+        "lat": 47.3833,
+        "lng": -61.85
+      },
+      "tags": [
+        "quebec",
+        "islands"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "geo",
+      "difficulty": "hard",
+      "text": "Pin Lake Saint-Jean (Saguenay–Lac-Saint-Jean).",
+      "textFr": "Placez votre épingle sur le lac Saint-Jean.",
+      "geo": {
+        "lat": 48.5833,
+        "lng": -72.0167
+      },
+      "tags": [
+        "quebec",
+        "saguenay"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "geo",
+      "difficulty": "hard",
+      "text": "Pin Gatineau across the river from Ottawa.",
+      "textFr": "Placez votre épingle sur Gatineau en face d’Ottawa.",
+      "geo": {
+        "lat": 45.4765,
+        "lng": -75.7013
+      },
+      "tags": [
+        "quebec",
+        "outaouais"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "geo",
+      "difficulty": "medium",
+      "text": "Pin Reykjavík, Iceland.",
+      "textFr": "Placez votre épingle sur Reykjavík, en Islande.",
+      "geo": {
+        "lat": 64.1466,
+        "lng": -21.9426
+      },
+      "tags": [
+        "world",
+        "europe"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "geo",
+      "difficulty": "medium",
+      "text": "Pin Cape Town, South Africa.",
+      "textFr": "Placez votre épingle sur Le Cap, en Afrique du Sud.",
+      "geo": {
+        "lat": -33.9249,
+        "lng": 18.4241
+      },
+      "tags": [
+        "world",
+        "africa"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "geo",
+      "difficulty": "hard",
+      "text": "Pin the Strait of Gibraltar.",
+      "textFr": "Placez votre épingle sur le détroit de Gibraltar.",
+      "geo": {
+        "lat": 35.98,
+        "lng": -5.58
+      },
+      "tags": [
+        "world",
+        "straits"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "geo",
+      "difficulty": "medium",
+      "text": "Pin Machu Picchu in Peru.",
+      "textFr": "Placez votre épingle sur le Machu Picchu au Pérou.",
+      "geo": {
+        "lat": -13.1631,
+        "lng": -72.545
+      },
+      "tags": [
+        "world",
+        "south-america"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "geo",
+      "difficulty": "hard",
+      "text": "Pin Lake Baikal in Siberia.",
+      "textFr": "Placez votre épingle sur le lac Baïkal en Sibérie.",
+      "geo": {
+        "lat": 53.5587,
+        "lng": 108.165
+      },
+      "tags": [
+        "world",
+        "asia",
+        "lakes"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "geo",
+      "difficulty": "medium",
+      "text": "Pin Auckland, New Zealand.",
+      "textFr": "Placez votre épingle sur Auckland, en Nouvelle-Zélande.",
+      "geo": {
+        "lat": -36.8509,
+        "lng": 174.7645
+      },
+      "tags": [
+        "world",
+        "oceania"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "geo",
+      "difficulty": "hard",
+      "text": "Pin the Panama Canal.",
+      "textFr": "Placez votre épingle sur le canal de Panama.",
+      "geo": {
+        "lat": 9.08,
+        "lng": -79.68
+      },
+      "tags": [
+        "world",
+        "canals"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "geo",
+      "difficulty": "hard",
+      "text": "Pin Dubrovnik on the Adriatic coast of Croatia.",
+      "textFr": "Placez votre épingle sur Dubrovnik, en Croatie.",
+      "geo": {
+        "lat": 42.6507,
+        "lng": 18.0944
+      },
+      "tags": [
+        "world",
+        "europe"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "geo",
+      "difficulty": "medium",
+      "text": "Pin the Nile Delta in Egypt.",
+      "textFr": "Placez votre épingle sur le delta du Nil en Égypte.",
+      "geo": {
+        "lat": 30.8,
+        "lng": 31.1
+      },
+      "tags": [
+        "world",
+        "africa"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "geo",
+      "difficulty": "hard",
+      "text": "Pin Anchorage, Alaska.",
+      "textFr": "Placez votre épingle sur Anchorage, en Alaska.",
+      "geo": {
+        "lat": 61.2181,
+        "lng": -149.9003
+      },
+      "tags": [
+        "world",
+        "usa"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "space_zoom",
+      "difficulty": "easy",
+      "text": "Zooming in from space — which Québec city is this?",
+      "textFr": "Zoom depuis l’espace — quelle ville du Québec est-ce ?",
+      "correct": "Montréal",
+      "incorrect": [
+        "Laval",
+        "Longueuil",
+        "Trois-Rivières"
+      ],
+      "geo": {
+        "lat": 45.5017,
+        "lng": -73.5673
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "quebec",
+        "space-zoom",
+        "montreal"
+      ],
+      "correctFr": "Montréal",
+      "incorrectFr": [
+        "Laval",
+        "Longueuil",
+        "Trois-Rivières"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "space_zoom",
+      "difficulty": "easy",
+      "text": "Zooming in from space — which Québec city is this?",
+      "textFr": "Zoom depuis l’espace — quelle ville du Québec est-ce ?",
+      "correct": "Québec City",
+      "incorrect": [
+        "Lévis",
+        "Sherbrooke",
+        "Rimouski"
+      ],
+      "geo": {
+        "lat": 46.8139,
+        "lng": -71.208
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "quebec",
+        "space-zoom",
+        "quebec-city"
+      ],
+      "correctFr": "Québec",
+      "incorrectFr": [
+        "Lévis",
+        "Sherbrooke",
+        "Rimouski"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "space_zoom",
+      "difficulty": "medium",
+      "text": "Zooming in from space — which Québec city is this?",
+      "textFr": "Zoom depuis l’espace — quelle ville du Québec est-ce ?",
+      "correct": "Trois-Rivières",
+      "incorrect": [
+        "Sorel-Tracy",
+        "Drummondville",
+        "Shawinigan"
+      ],
+      "geo": {
+        "lat": 46.3432,
+        "lng": -72.5419
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "quebec",
+        "space-zoom",
+        "mauricie"
+      ],
+      "correctFr": "Trois-Rivières",
+      "incorrectFr": [
+        "Sorel Tracy",
+        "Drummondville",
+        "Shawinigan"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "space_zoom",
+      "difficulty": "medium",
+      "text": "Zooming in from space — which Québec city is this?",
+      "textFr": "Zoom depuis l’espace — quelle ville du Québec est-ce ?",
+      "correct": "Sherbrooke",
+      "incorrect": [
+        "Granby",
+        "Magog",
+        "Saint-Hyacinthe"
+      ],
+      "geo": {
+        "lat": 45.4042,
+        "lng": -71.8929
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "quebec",
+        "space-zoom",
+        "estrie"
+      ],
+      "correctFr": "Sherbrooke",
+      "incorrectFr": [
+        "Granby",
+        "Magog",
+        "Saint-Hyacinthe"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "space_zoom",
+      "difficulty": "medium",
+      "text": "Zooming in from space — which Québec city is this?",
+      "textFr": "Zoom depuis l’espace — quelle ville du Québec est-ce ?",
+      "correct": "Saguenay (Chicoutimi)",
+      "incorrect": [
+        "Alma",
+        "Baie-Comeau",
+        "La Malbaie"
+      ],
+      "geo": {
+        "lat": 48.4279,
+        "lng": -71.0685
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "quebec",
+        "space-zoom",
+        "saguenay"
+      ],
+      "correctFr": "Saguenay (Chicoutimi)",
+      "incorrectFr": [
+        "Alma",
+        "Baie-Comeau",
+        "La Malbaie"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "space_zoom",
+      "difficulty": "hard",
+      "text": "Zooming in from space — which Québec coastal town is this?",
+      "textFr": "Zoom depuis l’espace — quelle ville côtière du Québec est-ce ?",
+      "correct": "Sept-Îles",
+      "incorrect": [
+        "Baie-Comeau",
+        "Matane",
+        "Gaspé"
+      ],
+      "geo": {
+        "lat": 50.2169,
+        "lng": -66.382
+      },
+      "spaceZoomMode": "first_correct",
+      "tags": [
+        "quebec",
+        "space-zoom",
+        "cote-nord"
+      ],
+      "correctFr": "Sept-Îles",
+      "incorrectFr": [
+        "Baie-Comeau",
+        "Matane",
+        "Gaspé"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "space_zoom",
+      "difficulty": "hard",
+      "text": "Zooming in from space — which Gaspésie town is this?",
+      "textFr": "Zoom depuis l’espace — quelle ville de Gaspésie est-ce ?",
+      "correct": "Gaspé",
+      "incorrect": [
+        "Percé",
+        "Matane",
+        "Rivière-du-Loup"
+      ],
+      "geo": {
+        "lat": 48.8316,
+        "lng": -64.4869
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "quebec",
+        "space-zoom",
+        "gaspesie"
+      ],
+      "correctFr": "Gaspé",
+      "incorrectFr": [
+        "Percé",
+        "Matane",
+        "Rivière-du-Loup"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "space_zoom",
+      "difficulty": "hard",
+      "text": "Zooming in from space — which Québec city is this?",
+      "textFr": "Zoom depuis l’espace — quelle ville du Québec est-ce ?",
+      "correct": "Rimouski",
+      "incorrect": [
+        "Rivière-du-Loup",
+        "Baie-Saint-Paul",
+        "La Tuque"
+      ],
+      "geo": {
+        "lat": 48.449,
+        "lng": -68.524
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "quebec",
+        "space-zoom",
+        "bas-saint-laurent"
+      ],
+      "correctFr": "Rimouski",
+      "incorrectFr": [
+        "Rivière-du-Loup",
+        "Baie-Saint-Paul",
+        "La Tuque"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "space_zoom",
+      "difficulty": "hard",
+      "text": "Zooming in from space — which Québec town is this?",
+      "textFr": "Zoom depuis l’espace — quelle ville du Québec est-ce ?",
+      "correct": "Tadoussac",
+      "incorrect": [
+        "Baie-Saint-Paul",
+        "La Malbaie",
+        "Les Escoumins"
+      ],
+      "geo": {
+        "lat": 48.1444,
+        "lng": -69.7145
+      },
+      "spaceZoomMode": "first_correct",
+      "tags": [
+        "quebec",
+        "space-zoom",
+        "charlevoix"
+      ],
+      "correctFr": "Tadoussac",
+      "incorrectFr": [
+        "Baie-Saint-Paul",
+        "La Malbaie",
+        "Les Escoumins"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "space_zoom",
+      "difficulty": "medium",
+      "text": "Zooming in from space — which Québec city is this?",
+      "textFr": "Zoom depuis l’espace — quelle ville du Québec est-ce ?",
+      "correct": "Gatineau",
+      "incorrect": [
+        "Ottawa",
+        "Saint-Jérôme",
+        "Laval"
+      ],
+      "geo": {
+        "lat": 45.4765,
+        "lng": -75.7013
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "quebec",
+        "space-zoom",
+        "outaouais"
+      ],
+      "correctFr": "Gatineau",
+      "incorrectFr": [
+        "Ottawa",
+        "Saint-Jérôme",
+        "Laval"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "space_zoom",
+      "difficulty": "easy",
+      "text": "Zooming in from space — which world city is this?",
+      "textFr": "Zoom depuis l’espace — quelle ville du monde est-ce ?",
+      "correct": "Paris",
+      "incorrect": [
+        "London",
+        "Brussels",
+        "Madrid"
+      ],
+      "geo": {
+        "lat": 48.8566,
+        "lng": 2.3522
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "world",
+        "space-zoom",
+        "europe"
+      ],
+      "correctFr": "Paris",
+      "incorrectFr": [
+        "Londres",
+        "Bruxelles",
+        "Madrid"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "space_zoom",
+      "difficulty": "medium",
+      "text": "Zooming in from space — which world city is this?",
+      "textFr": "Zoom depuis l’espace — quelle ville du monde est-ce ?",
+      "correct": "Vancouver",
+      "incorrect": [
+        "Seattle",
+        "Victoria",
+        "San Francisco"
+      ],
+      "geo": {
+        "lat": 49.2827,
+        "lng": -123.1207
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "world",
+        "space-zoom",
+        "canada"
+      ],
+      "correctFr": "Vancouver",
+      "incorrectFr": [
+        "Seattle",
+        "Victoria",
+        "San Francisco"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "space_zoom",
+      "difficulty": "medium",
+      "text": "Zooming in from space — which world city is this?",
+      "textFr": "Zoom depuis l’espace — quelle ville du monde est-ce ?",
+      "correct": "Lisbon",
+      "incorrect": [
+        "Porto",
+        "Barcelona",
+        "Casablanca"
+      ],
+      "geo": {
+        "lat": 38.7223,
+        "lng": -9.1393
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "world",
+        "space-zoom",
+        "europe"
+      ],
+      "correctFr": "Lisbonne",
+      "incorrectFr": [
+        "Porto",
+        "Barcelone",
+        "Casablanca"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "space_zoom",
+      "difficulty": "hard",
+      "text": "Zooming in from space — which world city is this?",
+      "textFr": "Zoom depuis l’espace — quelle ville du monde est-ce ?",
+      "correct": "Cape Town",
+      "incorrect": [
+        "Durban",
+        "Maputo",
+        "Perth"
+      ],
+      "geo": {
+        "lat": -33.9249,
+        "lng": 18.4241
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "world",
+        "space-zoom",
+        "africa"
+      ],
+      "correctFr": "Le Cap",
+      "incorrectFr": [
+        "Durban",
+        "Maputo",
+        "Perth"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "space_zoom",
+      "difficulty": "medium",
+      "text": "Zooming in from space — which world city is this?",
+      "textFr": "Zoom depuis l’espace — quelle ville du monde est-ce ?",
+      "correct": "Hong Kong",
+      "incorrect": [
+        "Singapore",
+        "Taipei",
+        "Shanghai"
+      ],
+      "geo": {
+        "lat": 22.3193,
+        "lng": 114.1694
+      },
+      "spaceZoomMode": "first_correct",
+      "tags": [
+        "world",
+        "space-zoom",
+        "asia"
+      ],
+      "correctFr": "Hong Kong",
+      "incorrectFr": [
+        "Singapour",
+        "Taïpei",
+        "Shanghai"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "space_zoom",
+      "difficulty": "hard",
+      "text": "Zooming in from space — which world city is this?",
+      "textFr": "Zoom depuis l’espace — quelle ville du monde est-ce ?",
+      "correct": "Athens",
+      "incorrect": [
+        "Istanbul",
+        "Rome",
+        "Naples"
+      ],
+      "geo": {
+        "lat": 37.9838,
+        "lng": 23.7275
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "world",
+        "space-zoom",
+        "europe"
+      ],
+      "correctFr": "Athènes",
+      "incorrectFr": [
+        "Istanbul",
+        "Rome",
+        "Naples"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "space_zoom",
+      "difficulty": "medium",
+      "text": "Zooming in from space — which world city is this?",
+      "textFr": "Zoom depuis l’espace — quelle ville du monde est-ce ?",
+      "correct": "Buenos Aires",
+      "incorrect": [
+        "Montevideo",
+        "Rio de Janeiro",
+        "Santiago"
+      ],
+      "geo": {
+        "lat": -34.6037,
+        "lng": -58.3816
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "world",
+        "space-zoom",
+        "south-america"
+      ],
+      "correctFr": "Buenos Aires",
+      "incorrectFr": [
+        "Montevidéo",
+        "Rio de Janeiro",
+        "Saint-Jacques"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "space_zoom",
+      "difficulty": "hard",
+      "text": "Zooming in from space — which world city is this?",
+      "textFr": "Zoom depuis l’espace — quelle ville du monde est-ce ?",
+      "correct": "Stockholm",
+      "incorrect": [
+        "Oslo",
+        "Helsinki",
+        "Copenhagen"
+      ],
+      "geo": {
+        "lat": 59.3293,
+        "lng": 18.0686
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "world",
+        "space-zoom",
+        "europe"
+      ],
+      "correctFr": "Stockholm",
+      "incorrectFr": [
+        "Oslo",
+        "Helsinki",
+        "Copenhague"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "space_zoom",
+      "difficulty": "hard",
+      "text": "Zooming in from space — which world city is this?",
+      "textFr": "Zoom depuis l’espace — quelle ville du monde est-ce ?",
+      "correct": "Bangkok",
+      "incorrect": [
+        "Manila",
+        "Jakarta",
+        "Ho Chi Minh City"
+      ],
+      "geo": {
+        "lat": 13.7563,
+        "lng": 100.5018
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "world",
+        "space-zoom",
+        "asia"
+      ],
+      "correctFr": "Bangkok",
+      "incorrectFr": [
+        "Manille",
+        "Djakarta",
+        "Hô Chi Minh-Ville"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "space_zoom",
+      "difficulty": "medium",
+      "text": "Zooming in from space — which world city is this?",
+      "textFr": "Zoom depuis l’espace — quelle ville du monde est-ce ?",
+      "correct": "Halifax",
+      "incorrect": [
+        "St. John’s",
+        "Boston",
+        "Moncton"
+      ],
+      "geo": {
+        "lat": 44.6488,
+        "lng": -63.5752
+      },
+      "spaceZoomMode": "first_correct",
+      "tags": [
+        "world",
+        "space-zoom",
+        "canada"
+      ],
+      "correctFr": "Halifax",
+      "incorrectFr": [
+        "Saint-Jean",
+        "Boston",
+        "Moncton"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "text": "What is the capital city of the United States?",
+      "textFr": "Quelle est la capitale des États-Unis ?",
+      "correct": "Washington, D.C.",
+      "incorrect": [
+        "New York City",
+        "Los Angeles",
+        "Philadelphia"
+      ],
+      "tags": [
+        "usa",
+        "capitals"
+      ],
+      "correctFr": "Washington, D.C.",
+      "incorrectFr": [
+        "New York",
+        "Los Angeles",
+        "Philadelphie"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Which U.S. state is famous for its sunshine, theme parks, and the Everglades?",
+      "textFr": "Quel État américain est célèbre pour son soleil, ses parcs d’attractions et les Everglades ?",
+      "correct": "Florida",
+      "incorrect": [
+        "Texas",
+        "Georgia",
+        "California"
+      ],
+      "tags": [
+        "usa",
+        "states"
+      ],
+      "correctFr": "Floride",
+      "incorrectFr": [
+        "Texas",
+        "Géorgie",
+        "Californie"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Which river forms the Grand Canyon in Arizona?",
+      "textFr": "Quel fleuve a creusé le Grand Canyon en Arizona ?",
+      "correct": "Colorado River",
+      "incorrect": [
+        "Missouri River",
+        "Rio Grande",
+        "Columbia River"
+      ],
+      "tags": [
+        "usa",
+        "rivers",
+        "landmarks"
+      ],
+      "correctFr": "Fleuve Colorado",
+      "incorrectFr": [
+        "Rivière Missouri",
+        "Rio Grande",
+        "Fleuve Columbia"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Which mountain range forms a natural border between France and Spain?",
+      "textFr": "Quelle chaîne de montagnes forme une frontière naturelle entre la France et l’Espagne ?",
+      "correct": "Pyrenees",
+      "incorrect": [
+        "Alps",
+        "Vosges",
+        "Jura"
+      ],
+      "tags": [
+        "france",
+        "mountains",
+        "borders"
+      ],
+      "correctFr": "Pyrénées",
+      "incorrectFr": [
+        "Alpes",
+        "Vosges",
+        "Jura"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Which famous river flows right through the center of Paris?",
+      "textFr": "Quel célèbre fleuve traverse le cœur de Paris ?",
+      "correct": "Seine",
+      "incorrect": [
+        "Loire",
+        "Rhône",
+        "Garonne"
+      ],
+      "tags": [
+        "france",
+        "rivers",
+        "paris"
+      ],
+      "correctFr": "Seine",
+      "incorrectFr": [
+        "Loire",
+        "Rhône",
+        "Garonne"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Which French region is world-famous for its lavender fields, Mediterranean coast, and Marseille?",
+      "textFr": "Quelle région française est célèbre pour ses champs de lavande, la Méditerranée et Marseille ?",
+      "correct": "Provence-Alpes-Côte d’Azur",
+      "incorrect": [
+        "Brittany",
+        "Normandy",
+        "Alsace"
+      ],
+      "tags": [
+        "france",
+        "regions"
+      ],
+      "correctFr": "Provence-Alpes-Côte d'Azur",
+      "incorrectFr": [
+        "Bretagne",
+        "Normandie",
+        "Alsacienne"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "text": "What is the capital city of Scotland?",
+      "textFr": "Quelle est la capitale de l’Écosse ?",
+      "correct": "Edinburgh",
+      "incorrect": [
+        "Glasgow",
+        "Aberdeen",
+        "Belfast"
+      ],
+      "tags": [
+        "uk",
+        "scotland",
+        "capitals"
+      ],
+      "correctFr": "Édimbourg",
+      "incorrectFr": [
+        "Glasgow",
+        "Aberdeen",
+        "Belfast"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Which body of water separates England from France?",
+      "textFr": "Quel bras de mer sépare l’Angleterre de la France ?",
+      "correct": "English Channel (La Manche)",
+      "incorrect": [
+        "North Sea",
+        "Irish Sea",
+        "Baltic Sea"
+      ],
+      "tags": [
+        "uk",
+        "france",
+        "seas"
+      ],
+      "correctFr": "Manche (La Manche)",
+      "incorrectFr": [
+        "Mer du Nord",
+        "Mer d'Irlande",
+        "Mer Baltique"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "text": "What is the highest mountain peak in the United Kingdom?",
+      "textFr": "Quel est le plus haut sommet du Royaume-Uni ?",
+      "correct": "Ben Nevis",
+      "incorrect": [
+        "Snowdon",
+        "Scafell Pike",
+        "Slieve Donard"
+      ],
+      "tags": [
+        "uk",
+        "mountains",
+        "scotland"
+      ],
+      "correctFr": "Ben Névis",
+      "incorrectFr": [
+        "Snowdon",
+        "Brochet d'échafaudage",
+        "Slieve Donard"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "text": "What is the capital city of Canada?",
+      "textFr": "Quelle est la capitale du Canada ?",
+      "correct": "Ottawa",
+      "incorrect": [
+        "Toronto",
+        "Montréal",
+        "Vancouver"
+      ],
+      "tags": [
+        "canada",
+        "capitals"
+      ],
+      "correctFr": "Ottawa",
+      "incorrectFr": [
+        "Toronto",
+        "Montréal",
+        "Vancouver"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Which Canadian province is home to Banff National Park and the Rocky Mountains?",
+      "textFr": "Quelle province canadienne abrite le parc national Banff et les Rocheuses ?",
+      "correct": "Alberta",
+      "incorrect": [
+        "Manitoba",
+        "Saskatchewan",
+        "Ontario"
+      ],
+      "tags": [
+        "canada",
+        "parks",
+        "mountains"
+      ],
+      "correctFr": "Alberta",
+      "incorrectFr": [
+        "Manitoba",
+        "Saskatchewan",
+        "Ontario"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Which Bay in eastern Canada has the highest tides in the world?",
+      "textFr": "Quelle baie de l’est du Canada possède les plus grandes marées au monde ?",
+      "correct": "Bay of Fundy",
+      "incorrect": [
+        "Hudson Bay",
+        "James Bay",
+        "Georgian Bay"
+      ],
+      "tags": [
+        "canada",
+        "oceans",
+        "extremes"
+      ],
+      "correctFr": "Baie de Fundy",
+      "incorrectFr": [
+        "Baie d'Hudson",
+        "Baie James",
+        "Baie Georgienne"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "true_false",
+      "difficulty": "easy",
+      "text": "Texas is the largest U.S. state by land area.",
+      "textFr": "Le Texas est le plus grand État américain par superficie.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "usa",
+        "states"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "true_false",
+      "difficulty": "easy",
+      "text": "New York City is the capital of New York State.",
+      "textFr": "New York est la capitale de l’État de New York.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "usa",
+        "capitals"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "true_false",
+      "difficulty": "medium",
+      "text": "The Mississippi River empties into the Gulf of Mexico.",
+      "textFr": "Le fleuve Mississippi se jette dans le golfe du Mexique.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "usa",
+        "rivers"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "true_false",
+      "difficulty": "easy",
+      "text": "Mont Blanc is the highest peak in France and the Alps.",
+      "textFr": "Le mont Blanc est le plus haut sommet de France et des Alpes.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "france",
+        "mountains"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "true_false",
+      "difficulty": "easy",
+      "text": "France shares a land border with Italy, Spain, and Germany.",
+      "textFr": "La France partage une frontière terrestre avec l’Italie, l’Espagne et l’Allemagne.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "france",
+        "borders"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "true_false",
+      "difficulty": "medium",
+      "text": "Corsica is a French island located in the Atlantic Ocean.",
+      "textFr": "La Corse est une île française située dans l’océan Atlantique.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "france",
+        "islands"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "true_false",
+      "difficulty": "easy",
+      "text": "The River Thames flows through London.",
+      "textFr": "La Tamise traverse la ville de Londres.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "uk",
+        "rivers",
+        "london"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "true_false",
+      "difficulty": "easy",
+      "text": "The Republic of Ireland is part of the United Kingdom.",
+      "textFr": "La république d’Irlande fait partie du Royaume-Uni.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "uk",
+        "borders"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "true_false",
+      "difficulty": "medium",
+      "text": "Wales has its own capital city, Cardiff.",
+      "textFr": "Le pays de Galles a sa propre capitale, Cardiff.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "uk",
+        "wales",
+        "capitals"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "true_false",
+      "difficulty": "easy",
+      "text": "Canada is the second-largest country in the world by total area.",
+      "textFr": "Le Canada est le deuxième plus grand pays du monde par superficie totale.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "canada",
+        "size"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "true_false",
+      "difficulty": "easy",
+      "text": "Toronto is the capital of Ontario.",
+      "textFr": "Toronto est la capitale de l’Ontario.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "canada",
+        "ontario",
+        "capitals"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "true_false",
+      "difficulty": "medium",
+      "text": "Prince Edward Island is connected to mainland Canada by the Confederation Bridge.",
+      "textFr": "L’Île-du-Prince-Édouard est reliée au continent par le pont de la Confédération.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "canada",
+        "islands",
+        "bridges"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multi_select",
+      "difficulty": "easy",
+      "text": "Which of these U.S. states border the Pacific Ocean?",
+      "textFr": "Lesquels de ces États américains bordent l’océan Pacifique ?",
+      "options": [
+        "California",
+        "Oregon",
+        "Washington",
+        "Arizona"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "tags": [
+        "usa",
+        "oceans"
+      ],
+      "optionsFr": [
+        "Californie",
+        "Oregon",
+        "Washington",
+        "Arizona"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multi_select",
+      "difficulty": "easy",
+      "text": "Which of these cities are located in Texas?",
+      "textFr": "Lesquelles de ces villes se trouvent au Texas ?",
+      "options": [
+        "Austin",
+        "Dallas",
+        "Houston",
+        "Phoenix"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "tags": [
+        "usa",
+        "cities"
+      ],
+      "optionsFr": [
+        "Austin",
+        "Dallas",
+        "Houston",
+        "Phénix"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multi_select",
+      "difficulty": "medium",
+      "text": "Which of these U.S. states border Canada?",
+      "textFr": "Lesquels de ces États américains ont une frontière avec le Canada ?",
+      "options": [
+        "Maine",
+        "Michigan",
+        "Montana",
+        "Colorado"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "tags": [
+        "usa",
+        "canada",
+        "borders"
+      ],
+      "optionsFr": [
+        "Maine",
+        "Michigan",
+        "Montana",
+        "Colorado"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multi_select",
+      "difficulty": "easy",
+      "text": "Which of these major cities are in France?",
+      "textFr": "Lesquelles de ces grandes villes se trouvent en France ?",
+      "options": [
+        "Lyon",
+        "Marseille",
+        "Bordeaux",
+        "Geneva"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "tags": [
+        "france",
+        "cities"
+      ],
+      "optionsFr": [
+        "Lyon",
+        "Marseille",
+        "Bordeaux",
+        "Genève"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multi_select",
+      "difficulty": "medium",
+      "text": "Which of these countries share a land border with France (metropolitan)?",
+      "textFr": "Lesquels de ces pays partagent une frontière avec la France métropolitaine ?",
+      "options": [
+        "Belgium",
+        "Switzerland",
+        "Italy",
+        "Portugal"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "tags": [
+        "france",
+        "borders"
+      ],
+      "optionsFr": [
+        "Belgique",
+        "Suisse",
+        "Italie",
+        "Portugal"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multi_select",
+      "difficulty": "medium",
+      "text": "Which of these are major rivers in France?",
+      "textFr": "Lesquels sont de grands fleuves de France ?",
+      "options": [
+        "Loire",
+        "Rhône",
+        "Garonne",
+        "Thames"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "tags": [
+        "france",
+        "rivers"
+      ],
+      "optionsFr": [
+        "Loire",
+        "Rhône",
+        "Garonne",
+        "Tamise"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multi_select",
+      "difficulty": "easy",
+      "text": "Which of these nations are part of the United Kingdom?",
+      "textFr": "Lesquelles de ces nations font partie du Royaume-Uni ?",
+      "options": [
+        "England",
+        "Scotland",
+        "Wales",
+        "Iceland"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "tags": [
+        "uk",
+        "regions"
+      ],
+      "optionsFr": [
+        "Angleterre",
+        "Ecosse",
+        "Pays de Galles",
+        "Islande"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multi_select",
+      "difficulty": "easy",
+      "text": "Which of these cities are located in England?",
+      "textFr": "Lesquelles de ces villes sont en Angleterre ?",
+      "options": [
+        "Manchester",
+        "Liverpool",
+        "Birmingham",
+        "Cardiff"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "tags": [
+        "uk",
+        "england",
+        "cities"
+      ],
+      "optionsFr": [
+        "Manchester",
+        "Liverpool",
+        "Birmingham",
+        "Cardiff"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multi_select",
+      "difficulty": "medium",
+      "text": "Which of these seas or oceans surround Great Britain?",
+      "textFr": "Lesquelles de ces mers ou océans entourent la Grande-Bretagne ?",
+      "options": [
+        "North Sea",
+        "Irish Sea",
+        "English Channel",
+        "Mediterranean Sea"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "tags": [
+        "uk",
+        "seas"
+      ],
+      "optionsFr": [
+        "Mer du Nord",
+        "Mer d'Irlande",
+        "Manche anglaise",
+        "Mer Méditerranée"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multi_select",
+      "difficulty": "easy",
+      "text": "Which of these are Canadian provinces in Atlantic Canada?",
+      "textFr": "Lesquelles de ces provinces font partie du Canada atlantique ?",
+      "options": [
+        "Nova Scotia",
+        "New Brunswick",
+        "Prince Edward Island",
+        "Manitoba"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "tags": [
+        "canada",
+        "provinces"
+      ],
+      "optionsFr": [
+        "Nouvelle-Écosse",
+        "Nouveau-Brunswick",
+        "Île-du-Prince-Édouard",
+        "Manitoba"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multi_select",
+      "difficulty": "easy",
+      "text": "Which of these are official territories of Canada?",
+      "textFr": "Lesquels sont des territoires officiels du Canada ?",
+      "options": [
+        "Yukon",
+        "Northwest Territories",
+        "Nunavut",
+        "Labrador"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "tags": [
+        "canada",
+        "territories"
+      ],
+      "optionsFr": [
+        "Yukon",
+        "Territoires du Nord-Ouest",
+        "Nunavut",
+        "Labrador"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "multi_select",
+      "difficulty": "medium",
+      "text": "Which of these Great Lakes border Canada?",
+      "textFr": "Lesquels de ces Grands Lacs bordent le Canada ?",
+      "options": [
+        "Lake Ontario",
+        "Lake Erie",
+        "Lake Huron",
+        "Great Salt Lake"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "tags": [
+        "canada",
+        "lakes"
+      ],
+      "optionsFr": [
+        "Lac Ontario",
+        "Lac Érié",
+        "Lac Huron",
+        "Grand Lac Salé"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "closest_to",
+      "difficulty": "easy",
+      "text": "How many states make up the United States?",
+      "textFr": "Combien d’États composent les États-Unis ?",
+      "correct": "50",
+      "rangeMin": 30,
+      "rangeMax": 70,
+      "tags": [
+        "usa",
+        "states"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "closest_to",
+      "difficulty": "easy",
+      "text": "How tall is the Statue of Liberty (including its pedestal), in metres?",
+      "textFr": "Quelle est la hauteur de la statue de la Liberté (avec son socle), en mètres ?",
+      "correct": "93",
+      "rangeMin": 30,
+      "rangeMax": 180,
+      "tags": [
+        "usa",
+        "landmarks"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "closest_to",
+      "difficulty": "medium",
+      "text": "How tall is Denali, the highest peak in North America (Alaska), in metres?",
+      "textFr": "Quelle est l’altitude du mont Denali (plus haut sommet d’Amérique du Nord), en mètres ?",
+      "correct": "6190",
+      "rangeMin": 3500,
+      "rangeMax": 8500,
+      "tags": [
+        "usa",
+        "mountains"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "closest_to",
+      "difficulty": "easy",
+      "text": "How tall is the Eiffel Tower in Paris (to the tip of its antenna), in metres?",
+      "textFr": "Quelle est la hauteur de la tour Eiffel à Paris (antenne incluse), en mètres ?",
+      "correct": "330",
+      "rangeMin": 150,
+      "rangeMax": 500,
+      "tags": [
+        "france",
+        "paris",
+        "landmarks"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "closest_to",
+      "difficulty": "medium",
+      "text": "How long is the Loire River, the longest river in France, in kilometres?",
+      "textFr": "Quelle est la longueur de la Loire, le plus long fleuve de France, en km ?",
+      "correct": "1006",
+      "rangeMin": 400,
+      "rangeMax": 1800,
+      "tags": [
+        "france",
+        "rivers"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "closest_to",
+      "difficulty": "medium",
+      "text": "How tall is Mont Blanc in the French Alps, in metres?",
+      "textFr": "Quelle est l’altitude du mont Blanc dans les Alpes françaises, en mètres ?",
+      "correct": "4806",
+      "rangeMin": 2500,
+      "rangeMax": 7000,
+      "tags": [
+        "france",
+        "mountains"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "closest_to",
+      "difficulty": "easy",
+      "text": "How long is the Channel Tunnel between England and France, in kilometres?",
+      "textFr": "Quelle est la longueur du tunnel sous la Manche (entre l’Angleterre et la France), en km ?",
+      "correct": "50",
+      "rangeMin": 15,
+      "rangeMax": 120,
+      "tags": [
+        "uk",
+        "france",
+        "tunnels"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "closest_to",
+      "difficulty": "medium",
+      "text": "How tall is Ben Nevis, the highest mountain in the UK, in metres?",
+      "textFr": "Quelle est l’altitude du Ben Nevis, plus haut sommet du Royaume-Uni, en mètres ?",
+      "correct": "1345",
+      "rangeMin": 600,
+      "rangeMax": 3000,
+      "tags": [
+        "uk",
+        "mountains"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "closest_to",
+      "difficulty": "medium",
+      "text": "How long is the River Severn, the longest river in Great Britain, in kilometres?",
+      "textFr": "Quelle est la longueur de la Severn, plus long fleuve de Grande-Bretagne, en km ?",
+      "correct": "354",
+      "rangeMin": 120,
+      "rangeMax": 750,
+      "tags": [
+        "uk",
+        "rivers"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "closest_to",
+      "difficulty": "easy",
+      "text": "How many provinces does Canada have (excluding the 3 territories)?",
+      "textFr": "Combien de provinces compte le Canada (sans les 3 territoires) ?",
+      "correct": "10",
+      "rangeMin": 4,
+      "rangeMax": 20,
+      "tags": [
+        "canada",
+        "provinces"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "closest_to",
+      "difficulty": "easy",
+      "text": "How tall is the CN Tower in Toronto, in metres?",
+      "textFr": "Quelle est la hauteur de la tour CN à Toronto, en mètres ?",
+      "correct": "553",
+      "rangeMin": 250,
+      "rangeMax": 900,
+      "tags": [
+        "canada",
+        "toronto",
+        "landmarks"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "closest_to",
+      "difficulty": "medium",
+      "text": "How long is the Trans-Canada Highway from Victoria to St. John’s, in km?",
+      "textFr": "Quelle est la longueur de la route Transcanadienne (de Victoria à St. John’s), en km ?",
+      "correct": "7821",
+      "rangeMin": 4000,
+      "rangeMax": 11000,
+      "tags": [
+        "canada",
+        "highways"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "ordering",
+      "difficulty": "easy",
+      "text": "Order these U.S. cities from WEST to EAST.",
+      "textFr": "Placez ces villes américaines d’OUEST en EST.",
+      "options": [
+        "Los Angeles",
+        "Denver",
+        "Chicago",
+        "New York City"
+      ],
+      "tags": [
+        "usa",
+        "longitude"
+      ],
+      "optionsFr": [
+        "Los Angeles",
+        "Denver",
+        "Chicago",
+        "New York"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "ordering",
+      "difficulty": "easy",
+      "text": "Order these U.S. cities from NORTH to SOUTH.",
+      "textFr": "Placez ces villes américaines du NORD vers le SUD.",
+      "options": [
+        "Seattle",
+        "San Francisco",
+        "Las Vegas",
+        "Miami"
+      ],
+      "tags": [
+        "usa",
+        "latitude"
+      ],
+      "optionsFr": [
+        "Seattle",
+        "San Francisco",
+        "Las Vegas",
+        "Miami"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "ordering",
+      "difficulty": "medium",
+      "text": "Order these U.S. states from LARGEST to SMALLEST area.",
+      "textFr": "Placez ces États américains du PLUS grand au PLUS petit.",
+      "options": [
+        "Alaska",
+        "Texas",
+        "California",
+        "Rhode Island"
+      ],
+      "tags": [
+        "usa",
+        "size"
+      ],
+      "optionsFr": [
+        "Alaska",
+        "Texas",
+        "Californie",
+        "Rhode-Île"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "ordering",
+      "difficulty": "easy",
+      "text": "Order these French cities from NORTH to SOUTH.",
+      "textFr": "Placez ces villes françaises du NORD vers le SUD.",
+      "options": [
+        "Lille",
+        "Paris",
+        "Lyon",
+        "Marseille"
+      ],
+      "tags": [
+        "france",
+        "latitude"
+      ],
+      "optionsFr": [
+        "Lille",
+        "Paris",
+        "Lyon",
+        "Marseille"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "ordering",
+      "difficulty": "easy",
+      "text": "Order these French cities from WEST to EAST.",
+      "textFr": "Placez ces villes françaises d’OUEST en EST.",
+      "options": [
+        "Brest",
+        "Nantes",
+        "Paris",
+        "Strasbourg"
+      ],
+      "tags": [
+        "france",
+        "longitude"
+      ],
+      "optionsFr": [
+        "Brest",
+        "Nantes",
+        "Paris",
+        "Strasbourg"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "ordering",
+      "difficulty": "medium",
+      "text": "Order these French rivers from LONGEST to SHORTEST.",
+      "textFr": "Placez ces fleuves français du PLUS long au PLUS court.",
+      "options": [
+        "Loire",
+        "Rhône",
+        "Seine",
+        "Garonne"
+      ],
+      "tags": [
+        "france",
+        "rivers"
+      ],
+      "optionsFr": [
+        "Loire",
+        "Rhône",
+        "Seine",
+        "Garonne"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "ordering",
+      "difficulty": "easy",
+      "text": "Order these UK cities from NORTH to SOUTH.",
+      "textFr": "Placez ces villes britanniques du NORD vers le SUD.",
+      "options": [
+        "Aberdeen",
+        "Edinburgh",
+        "Manchester",
+        "London"
+      ],
+      "tags": [
+        "uk",
+        "latitude"
+      ],
+      "optionsFr": [
+        "Aberdeen",
+        "Édimbourg",
+        "Manchester",
+        "Londres"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "ordering",
+      "difficulty": "medium",
+      "text": "Order these UK cities from WEST to EAST.",
+      "textFr": "Placez ces villes britanniques d’OUEST en EST.",
+      "options": [
+        "Belfast",
+        "Cardiff",
+        "Oxford",
+        "Norwich"
+      ],
+      "tags": [
+        "uk",
+        "longitude"
+      ],
+      "optionsFr": [
+        "Belfast",
+        "Cardiff",
+        "Oxford",
+        "Norwich"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "ordering",
+      "difficulty": "medium",
+      "text": "Order the four UK nations from LARGEST to SMALLEST population.",
+      "textFr": "Placez les quatre nations du Royaume-Uni de la PLUS peuplée à la MOINS peuplée.",
+      "options": [
+        "England",
+        "Scotland",
+        "Wales",
+        "Northern Ireland"
+      ],
+      "tags": [
+        "uk",
+        "population"
+      ],
+      "optionsFr": [
+        "Angleterre",
+        "Ecosse",
+        "Pays de Galles",
+        "Irlande du Nord"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "ordering",
+      "difficulty": "easy",
+      "text": "Order these Canadian provinces from WEST to EAST.",
+      "textFr": "Placez ces provinces canadiennes d’OUEST en EST.",
+      "options": [
+        "British Columbia",
+        "Alberta",
+        "Ontario",
+        "Québec"
+      ],
+      "tags": [
+        "canada",
+        "provinces"
+      ],
+      "optionsFr": [
+        "Colombie-Britannique",
+        "Alberta",
+        "Ontario",
+        "Québec"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "ordering",
+      "difficulty": "easy",
+      "text": "Order these Canadian cities from WEST to EAST.",
+      "textFr": "Placez ces villes canadiennes d’OUEST en EST.",
+      "options": [
+        "Vancouver",
+        "Calgary",
+        "Winnipeg",
+        "Halifax"
+      ],
+      "tags": [
+        "canada",
+        "cities"
+      ],
+      "optionsFr": [
+        "Vancouver",
+        "Calgary",
+        "Winnipeg",
+        "Halifax"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "ordering",
+      "difficulty": "medium",
+      "text": "Order these Canadian provincial capitals from SOUTH to NORTH.",
+      "textFr": "Placez ces capitales provinciales canadiennes du SUD vers le NORD.",
+      "options": [
+        "Toronto",
+        "Halifax",
+        "Winnipeg",
+        "Edmonton"
+      ],
+      "tags": [
+        "canada",
+        "capitals",
+        "latitude"
+      ],
+      "optionsFr": [
+        "Toronto",
+        "Halifax",
+        "Winnipeg",
+        "Edmonton"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "matching",
+      "difficulty": "easy",
+      "text": "Match each U.S. landmark to its state.",
+      "textFr": "Associez chaque monument américain à son État.",
+      "options": [
+        "Golden Gate Bridge",
+        "Statue of Liberty",
+        "Grand Canyon",
+        "Mount Rushmore"
+      ],
+      "matches": [
+        "California",
+        "New York",
+        "Arizona",
+        "South Dakota"
+      ],
+      "tags": [
+        "usa",
+        "landmarks"
+      ],
+      "optionsFr": [
+        "Pont du Golden Gate",
+        "Statue de la Liberté",
+        "Grand Canyon",
+        "Mont Rushmore"
+      ],
+      "matchesFr": [
+        "Californie",
+        "New York",
+        "Arizona",
+        "Dakota du Sud"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "matching",
+      "difficulty": "easy",
+      "text": "Match each U.S. state to its capital city.",
+      "textFr": "Associez chaque État américain à sa capitale.",
+      "options": [
+        "Texas",
+        "California",
+        "Florida",
+        "Colorado"
+      ],
+      "matches": [
+        "Austin",
+        "Sacramento",
+        "Tallahassee",
+        "Denver"
+      ],
+      "tags": [
+        "usa",
+        "capitals"
+      ],
+      "optionsFr": [
+        "Texas",
+        "Californie",
+        "Floride",
+        "Colorado"
+      ],
+      "matchesFr": [
+        "Austin",
+        "Sacramento",
+        "Tallahassee",
+        "Denver"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "matching",
+      "difficulty": "medium",
+      "text": "Match each U.S. city to its famous nickname.",
+      "textFr": "Associez chaque ville américaine à son surnom.",
+      "options": [
+        "New York City",
+        "Chicago",
+        "Las Vegas",
+        "Seattle"
+      ],
+      "matches": [
+        "The Big Apple",
+        "The Windy City",
+        "Sin City",
+        "The Emerald City"
+      ],
+      "tags": [
+        "usa",
+        "culture"
+      ],
+      "optionsFr": [
+        "New York",
+        "Chicago",
+        "Las Vegas",
+        "Seattle"
+      ],
+      "matchesFr": [
+        "La grosse pomme",
+        "La ville venteuse",
+        "Ville du péché",
+        "La Cité d'Émeraude"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "matching",
+      "difficulty": "easy",
+      "text": "Match each French landmark to its city or region.",
+      "textFr": "Associez chaque monument français à sa ville ou région.",
+      "options": [
+        "Eiffel Tower",
+        "Mont-Saint-Michel",
+        "Palace of Versailles",
+        "Pont du Gard"
+      ],
+      "matches": [
+        "Paris",
+        "Normandy",
+        "Île-de-France",
+        "Occitanie"
+      ],
+      "tags": [
+        "france",
+        "landmarks"
+      ],
+      "optionsFr": [
+        "Tour Eiffel",
+        "Mont Saint Michel",
+        "Château de Versailles",
+        "Pont du Gard"
+      ],
+      "matchesFr": [
+        "Paris",
+        "Normandie",
+        "Île-de-France",
+        "Occitanie"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "matching",
+      "difficulty": "easy",
+      "text": "Match each French city to the region it belongs to.",
+      "textFr": "Associez chaque ville française à sa région.",
+      "options": [
+        "Rennes",
+        "Bordeaux",
+        "Strasbourg",
+        "Nice"
+      ],
+      "matches": [
+        "Brittany",
+        "Nouvelle-Aquitaine",
+        "Grand Est",
+        "Provence-Alpes-Côte d’Azur"
+      ],
+      "tags": [
+        "france",
+        "regions"
+      ],
+      "optionsFr": [
+        "Rennes",
+        "Bordeaux",
+        "Strasbourg",
+        "Agréable"
+      ],
+      "matchesFr": [
+        "Bretagne",
+        "Nouvelle-Aquitaine",
+        "Grand Est",
+        "Provence-Alpes-Côte d'Azur"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "matching",
+      "difficulty": "medium",
+      "text": "Match each French river to a famous city along it.",
+      "textFr": "Associez chaque fleuve français à une ville qu’il traverse.",
+      "options": [
+        "Seine",
+        "Loire",
+        "Garonne",
+        "Rhône"
+      ],
+      "matches": [
+        "Paris",
+        "Nantes",
+        "Bordeaux",
+        "Lyon"
+      ],
+      "tags": [
+        "france",
+        "rivers"
+      ],
+      "optionsFr": [
+        "Seine",
+        "Loire",
+        "Garonne",
+        "Rhône"
+      ],
+      "matchesFr": [
+        "Paris",
+        "Nantes",
+        "Bordeaux",
+        "Lyon"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "matching",
+      "difficulty": "easy",
+      "text": "Match each UK nation to its capital city.",
+      "textFr": "Associez chaque nation du Royaume-Uni à sa capitale.",
+      "options": [
+        "England",
+        "Scotland",
+        "Wales",
+        "Northern Ireland"
+      ],
+      "matches": [
+        "London",
+        "Edinburgh",
+        "Cardiff",
+        "Belfast"
+      ],
+      "tags": [
+        "uk",
+        "capitals"
+      ],
+      "optionsFr": [
+        "Angleterre",
+        "Ecosse",
+        "Pays de Galles",
+        "Irlande du Nord"
+      ],
+      "matchesFr": [
+        "Londres",
+        "Édimbourg",
+        "Cardiff",
+        "Belfast"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "matching",
+      "difficulty": "easy",
+      "text": "Match each UK landmark to its location.",
+      "textFr": "Associez chaque monument britannique à son lieu.",
+      "options": [
+        "Big Ben",
+        "Stonehenge",
+        "Loch Ness",
+        "Giant’s Causeway"
+      ],
+      "matches": [
+        "London",
+        "Wiltshire, England",
+        "Scottish Highlands",
+        "Northern Ireland"
+      ],
+      "tags": [
+        "uk",
+        "landmarks"
+      ],
+      "optionsFr": [
+        "Grand Ben",
+        "Stonehenge",
+        "Loch Ness",
+        "La Chaussée des Géants"
+      ],
+      "matchesFr": [
+        "Londres",
+        "Wiltshire, Angleterre",
+        "Highlands écossais",
+        "Irlande du Nord"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "matching",
+      "difficulty": "medium",
+      "text": "Match each UK city to the nation it is in.",
+      "textFr": "Associez chaque ville britannique à sa nation.",
+      "options": [
+        "Glasgow",
+        "Swansea",
+        "Liverpool",
+        "Derry"
+      ],
+      "matches": [
+        "Scotland",
+        "Wales",
+        "England",
+        "Northern Ireland"
+      ],
+      "tags": [
+        "uk",
+        "cities"
+      ],
+      "optionsFr": [
+        "Glasgow",
+        "Swansea",
+        "Liverpool",
+        "Derry"
+      ],
+      "matchesFr": [
+        "Ecosse",
+        "Pays de Galles",
+        "Angleterre",
+        "Irlande du Nord"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "matching",
+      "difficulty": "easy",
+      "text": "Match each Canadian province to its capital city.",
+      "textFr": "Associez chaque province canadienne à sa capitale.",
+      "options": [
+        "Québec",
+        "Ontario",
+        "British Columbia",
+        "Nova Scotia"
+      ],
+      "matches": [
+        "Québec City",
+        "Toronto",
+        "Victoria",
+        "Halifax"
+      ],
+      "tags": [
+        "canada",
+        "capitals"
+      ],
+      "optionsFr": [
+        "Québec",
+        "Ontario",
+        "Colombie-Britannique",
+        "Nouvelle-Écosse"
+      ],
+      "matchesFr": [
+        "Québec",
+        "Toronto",
+        "Victoria",
+        "Halifax"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "matching",
+      "difficulty": "easy",
+      "text": "Match each Canadian landmark to its province.",
+      "textFr": "Associez chaque site canadien à sa province.",
+      "options": [
+        "CN Tower",
+        "Lake Louise",
+        "Percé Rock",
+        "Peggy’s Cove"
+      ],
+      "matches": [
+        "Ontario",
+        "Alberta",
+        "Québec",
+        "Nova Scotia"
+      ],
+      "tags": [
+        "canada",
+        "landmarks"
+      ],
+      "optionsFr": [
+        "Tour CN",
+        "Lac Louise",
+        "Rocher Percé",
+        "L'anse de Peggy"
+      ],
+      "matchesFr": [
+        "Ontario",
+        "Alberta",
+        "Québec",
+        "Nouvelle-Écosse"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "matching",
+      "difficulty": "medium",
+      "text": "Match each Canadian city to its province or territory.",
+      "textFr": "Associez chaque ville canadienne à sa province ou son territoire.",
+      "options": [
+        "Saskatoon",
+        "Moncton",
+        "Whitehorse",
+        "Iqaluit"
+      ],
+      "matches": [
+        "Saskatchewan",
+        "New Brunswick",
+        "Yukon",
+        "Nunavut"
+      ],
+      "tags": [
+        "canada",
+        "cities"
+      ],
+      "optionsFr": [
+        "Saskatoon",
+        "Moncton",
+        "Cheval Blanc",
+        "Iqaluit"
+      ],
+      "matchesFr": [
+        "Saskatchewan",
+        "Nouveau-Brunswick",
+        "Yukon",
+        "Nunavut"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "geo",
+      "difficulty": "easy",
+      "text": "Pin Miami, Florida.",
+      "textFr": "Placez votre épingle sur Miami, en Floride.",
+      "geo": {
+        "lat": 25.7617,
+        "lng": -80.1918
+      },
+      "tags": [
+        "usa",
+        "cities"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "geo",
+      "difficulty": "easy",
+      "text": "Pin Las Vegas, Nevada.",
+      "textFr": "Placez votre épingle sur Las Vegas, au Nevada.",
+      "geo": {
+        "lat": 36.1699,
+        "lng": -115.1398
+      },
+      "tags": [
+        "usa",
+        "cities"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "geo",
+      "difficulty": "medium",
+      "text": "Pin the Grand Canyon in Arizona.",
+      "textFr": "Placez votre épingle sur le Grand Canyon en Arizona.",
+      "geo": {
+        "lat": 36.1069,
+        "lng": -112.1129
+      },
+      "tags": [
+        "usa",
+        "landmarks"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "geo",
+      "difficulty": "easy",
+      "text": "Pin Paris, France.",
+      "textFr": "Placez votre épingle sur Paris, en France.",
+      "geo": {
+        "lat": 48.8566,
+        "lng": 2.3522
+      },
+      "tags": [
+        "france",
+        "paris"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "geo",
+      "difficulty": "easy",
+      "text": "Pin Marseille on the Mediterranean coast of France.",
+      "textFr": "Placez votre épingle sur Marseille, en France.",
+      "geo": {
+        "lat": 43.2965,
+        "lng": 5.3698
+      },
+      "tags": [
+        "france",
+        "cities"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "geo",
+      "difficulty": "medium",
+      "text": "Pin Mont-Saint-Michel in Normandy, France.",
+      "textFr": "Placez votre épingle sur le Mont-Saint-Michel en Normandie.",
+      "geo": {
+        "lat": 48.6361,
+        "lng": -1.5115
+      },
+      "tags": [
+        "france",
+        "landmarks"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "geo",
+      "difficulty": "easy",
+      "text": "Pin London, England.",
+      "textFr": "Placez votre épingle sur Londres, en Angleterre.",
+      "geo": {
+        "lat": 51.5072,
+        "lng": -0.1276
+      },
+      "tags": [
+        "uk",
+        "london"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "geo",
+      "difficulty": "medium",
+      "text": "Pin Edinburgh, Scotland.",
+      "textFr": "Placez votre épingle sur Édimbourg, en Écosse.",
+      "geo": {
+        "lat": 55.9533,
+        "lng": -3.1883
+      },
+      "tags": [
+        "uk",
+        "scotland"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "geo",
+      "difficulty": "medium",
+      "text": "Pin Stonehenge in southern England.",
+      "textFr": "Placez votre épingle sur Stonehenge, en Angleterre.",
+      "geo": {
+        "lat": 51.1789,
+        "lng": -1.8262
+      },
+      "tags": [
+        "uk",
+        "landmarks"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "geo",
+      "difficulty": "easy",
+      "text": "Pin Toronto, Ontario.",
+      "textFr": "Placez votre épingle sur Toronto, en Ontario.",
+      "geo": {
+        "lat": 43.6532,
+        "lng": -79.3832
+      },
+      "tags": [
+        "canada",
+        "ontario"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "geo",
+      "difficulty": "easy",
+      "text": "Pin Niagara Falls on the Canada–US border.",
+      "textFr": "Placez votre épingle sur les chutes du Niagara.",
+      "geo": {
+        "lat": 43.0896,
+        "lng": -79.0849
+      },
+      "tags": [
+        "canada",
+        "usa",
+        "landmarks"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "geo",
+      "difficulty": "medium",
+      "text": "Pin Banff National Park in Alberta.",
+      "textFr": "Placez votre épingle sur le parc national Banff en Alberta.",
+      "geo": {
+        "lat": 51.1784,
+        "lng": -115.5708
+      },
+      "tags": [
+        "canada",
+        "alberta",
+        "parks"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "space_zoom",
+      "difficulty": "easy",
+      "text": "Zooming in from space — which U.S. city is this?",
+      "textFr": "Zoom depuis l’espace — quelle ville américaine est-ce ?",
+      "correct": "Miami",
+      "incorrect": [
+        "Tampa",
+        "New Orleans",
+        "Honolulu"
+      ],
+      "geo": {
+        "lat": 25.7617,
+        "lng": -80.1918
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "usa",
+        "space-zoom"
+      ],
+      "correctFr": "Miami",
+      "incorrectFr": [
+        "Tampa",
+        "La Nouvelle-Orléans",
+        "Honolulu"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "space_zoom",
+      "difficulty": "easy",
+      "text": "Zooming in from space — which French city is this?",
+      "textFr": "Zoom depuis l’espace — quelle ville française est-ce ?",
+      "correct": "Marseille",
+      "incorrect": [
+        "Nice",
+        "Toulon",
+        "Montpellier"
+      ],
+      "geo": {
+        "lat": 43.2965,
+        "lng": 5.3698
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "france",
+        "space-zoom"
+      ],
+      "correctFr": "Marseille",
+      "incorrectFr": [
+        "Agréable",
+        "Toulon",
+        "Montpellier"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "space_zoom",
+      "difficulty": "medium",
+      "text": "Zooming in from space — which French Riviera city is this?",
+      "textFr": "Zoom depuis l’espace — quelle ville de la Côte d’Azur est-ce ?",
+      "correct": "Nice",
+      "incorrect": [
+        "Cannes",
+        "Genoa",
+        "Marseille"
+      ],
+      "geo": {
+        "lat": 43.7102,
+        "lng": 7.262
+      },
+      "spaceZoomMode": "first_correct",
+      "tags": [
+        "france",
+        "space-zoom"
+      ],
+      "correctFr": "Agréable",
+      "incorrectFr": [
+        "Cannes",
+        "Gênes",
+        "Marseille"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "space_zoom",
+      "difficulty": "easy",
+      "text": "Zooming in from space — which UK city is this?",
+      "textFr": "Zoom depuis l’espace — quelle ville britannique est-ce ?",
+      "correct": "London",
+      "incorrect": [
+        "Bristol",
+        "Birmingham",
+        "Dublin"
+      ],
+      "geo": {
+        "lat": 51.5072,
+        "lng": -0.1276
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "uk",
+        "space-zoom"
+      ],
+      "correctFr": "Londres",
+      "incorrectFr": [
+        "Bristol",
+        "Birmingham",
+        "Dublin"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "space_zoom",
+      "difficulty": "medium",
+      "text": "Zooming in from space — which Scottish city is this?",
+      "textFr": "Zoom depuis l’espace — quelle ville écossaise est-ce ?",
+      "correct": "Edinburgh",
+      "incorrect": [
+        "Glasgow",
+        "Aberdeen",
+        "Dundee"
+      ],
+      "geo": {
+        "lat": 55.9533,
+        "lng": -3.1883
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "uk",
+        "space-zoom"
+      ],
+      "correctFr": "Édimbourg",
+      "incorrectFr": [
+        "Glasgow",
+        "Aberdeen",
+        "Dundee"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "space_zoom",
+      "difficulty": "medium",
+      "text": "Zooming in from space — which UK port city is this?",
+      "textFr": "Zoom depuis l’espace — quelle ville portuaire britannique est-ce ?",
+      "correct": "Liverpool",
+      "incorrect": [
+        "Manchester",
+        "Belfast",
+        "Cardiff"
+      ],
+      "geo": {
+        "lat": 53.4084,
+        "lng": -2.9916
+      },
+      "spaceZoomMode": "first_correct",
+      "tags": [
+        "uk",
+        "space-zoom"
+      ],
+      "correctFr": "Liverpool",
+      "incorrectFr": [
+        "Manchester",
+        "Belfast",
+        "Cardiff"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "space_zoom",
+      "difficulty": "easy",
+      "text": "Zooming in from space — which Canadian city is this?",
+      "textFr": "Zoom depuis l’espace — quelle ville canadienne est-ce ?",
+      "correct": "Toronto",
+      "incorrect": [
+        "Hamilton",
+        "Ottawa",
+        "Chicago"
+      ],
+      "geo": {
+        "lat": 43.6532,
+        "lng": -79.3832
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "canada",
+        "space-zoom"
+      ],
+      "correctFr": "Toronto",
+      "incorrectFr": [
+        "Hamilton",
+        "Ottawa",
+        "Chicago"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "space_zoom",
+      "difficulty": "medium",
+      "text": "Zooming in from space — which Canadian island capital is this?",
+      "textFr": "Zoom depuis l’espace — quelle capitale provinciale insulaire canadienne est-ce ?",
+      "correct": "Victoria",
+      "incorrect": [
+        "Vancouver",
+        "Nanaimo",
+        "Seattle"
+      ],
+      "geo": {
+        "lat": 48.4284,
+        "lng": -123.3656
+      },
+      "spaceZoomMode": "first_correct",
+      "tags": [
+        "canada",
+        "space-zoom"
+      ],
+      "correctFr": "Victoria",
+      "incorrectFr": [
+        "Vancouver",
+        "Nanaïmo",
+        "Seattle"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "space_zoom",
+      "difficulty": "easy",
+      "text": "Zooming in from space — which U.S. city is this?",
+      "textFr": "Zoom depuis l’espace — quelle ville américaine est-ce ?",
+      "correct": "Chicago",
+      "incorrect": [
+        "Detroit",
+        "Milwaukee",
+        "Toronto"
+      ],
+      "geo": {
+        "lat": 41.8781,
+        "lng": -87.6298
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "usa",
+        "space-zoom"
+      ],
+      "correctFr": "Chicago",
+      "incorrectFr": [
+        "Détroit",
+        "Milwaukee",
+        "Toronto"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "space_zoom",
+      "difficulty": "medium",
+      "text": "Zooming in from space — which U.S. city is this?",
+      "textFr": "Zoom depuis l’espace — quelle ville américaine est-ce ?",
+      "correct": "New Orleans",
+      "incorrect": [
+        "Houston",
+        "Charleston",
+        "Mobile"
+      ],
+      "geo": {
+        "lat": 29.9511,
+        "lng": -90.0715
+      },
+      "spaceZoomMode": "first_correct",
+      "tags": [
+        "usa",
+        "space-zoom"
+      ],
+      "correctFr": "La Nouvelle-Orléans",
+      "incorrectFr": [
+        "Houston",
+        "Charleston",
+        "Mobile"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "space_zoom",
+      "difficulty": "medium",
+      "text": "Zooming in from space — which French city is this?",
+      "textFr": "Zoom depuis l’espace — quelle ville française est-ce ?",
+      "correct": "Bordeaux",
+      "incorrect": [
+        "Toulouse",
+        "Nantes",
+        "Lyon"
+      ],
+      "geo": {
+        "lat": 44.8378,
+        "lng": -0.5792
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "france",
+        "space-zoom"
+      ],
+      "correctFr": "Bordeaux",
+      "incorrectFr": [
+        "Toulouse",
+        "Nantes",
+        "Lyon"
+      ]
+    },
+    {
+      "category": "Geography",
+      "type": "space_zoom",
+      "difficulty": "medium",
+      "text": "Zooming in from space — which Canadian city is this?",
+      "textFr": "Zoom depuis l’espace — quelle ville canadienne est-ce ?",
+      "correct": "Calgary",
+      "incorrect": [
+        "Edmonton",
+        "Winnipeg",
+        "Regina"
+      ],
+      "geo": {
+        "lat": 51.0447,
+        "lng": -114.0719
+      },
+      "spaceZoomMode": "speed",
+      "tags": [
+        "canada",
+        "space-zoom"
+      ],
+      "correctFr": "Calgary",
+      "incorrectFr": [
+        "Edmonton",
+        "Winnipeg",
+        "Régina"
+      ]
+    }
+  ]
+}

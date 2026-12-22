@@ -1,4 +1,5 @@
 import { db } from '../db';
+import { lookupBankTranslation } from '../routes/questionBank';
 import type { DbQuestion, TranslationRow } from '../types';
 
 /** locale → order_index → translation row */
@@ -38,12 +39,19 @@ export function localizeDbQuestion(
 ): DbQuestion {
   if (!locale || locale === 'base') return q;
   const row = translations.get(locale)?.get(orderIndex);
-  if (!row || row.question_type !== q.question_type) return q;
-  return {
-    ...q,
-    text: row.text,
-    options: row.options,
-    matches: row.matches ?? q.matches,
-    explanation: row.explanation ?? q.explanation,
-  };
+  if (row && row.question_type === q.question_type) {
+    return {
+      ...q,
+      text: row.text,
+      options: row.options,
+      matches: row.matches ?? q.matches,
+      explanation: row.explanation ?? q.explanation,
+    };
+  }
+  // Fallback: automatic EN <-> FR lookup for questions imported from bilingual Question Bank packs.
+  const bankText = lookupBankTranslation(q.text, locale);
+  if (bankText) {
+    return { ...q, text: bankText };
+  }
+  return q;
 }

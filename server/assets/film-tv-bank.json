@@ -1,0 +1,2264 @@
+{
+  "source": "Quizz Film & TV Shows Pack (EN/FR)",
+  "sourceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "questions": [
+    {
+      "category": "Film & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which director made Jurassic Park, E.T., and Jaws?",
+      "textFr": "Quel réalisateur a signé Jurassic Park, E.T. et Les Dents de la mer ?",
+      "correct": "Steven Spielberg",
+      "incorrect": [
+        "James Cameron",
+        "George Lucas",
+        "Ridley Scott"
+      ],
+      "tags": [
+        "film",
+        "directors",
+        "classic"
+      ],
+      "correctFr": "Steven Spielberg",
+      "incorrectFr": [
+        "James Cameron",
+        "Georges Lucas",
+        "Ridley Scott"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which animated studio produced Toy Story, Finding Nemo, and Inside Out?",
+      "textFr": "Quel studio d’animation a produit Toy Story, Le Monde de Nemo et Vice-Versa ?",
+      "correct": "Pixar",
+      "incorrect": [
+        "DreamWorks",
+        "Illumination",
+        "Studio Ghibli"
+      ],
+      "tags": [
+        "film",
+        "animation",
+        "pixar"
+      ],
+      "correctFr": "Pixar",
+      "incorrectFr": [
+        "Travaux de rêve",
+        "Éclairage",
+        "Studio Ghibli"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the name of the coffee shop where the main characters hang out in Friends?",
+      "textFr": "Comment s’appelle le café où se retrouvent les personnages de Friends ?",
+      "correct": "Central Perk",
+      "incorrect": [
+        "Luke’s Diner",
+        "Monk’s Café",
+        "Café Nervosa"
+      ],
+      "tags": [
+        "tv",
+        "sitcom",
+        "friends"
+      ],
+      "correctFr": "Avantage central",
+      "incorrectFr": [
+        "Le restaurant de Luke",
+        "Café des moines",
+        "Café Nervosa"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "In The Matrix, which pill lets Neo see the truth of the real world?",
+      "textFr": "Dans Matrix, quelle pilule permet à Neo de découvrir la vérité sur le monde réel ?",
+      "correct": "Red pill",
+      "incorrect": [
+        "Blue pill",
+        "Green pill",
+        "Silver pill"
+      ],
+      "tags": [
+        "film",
+        "sci-fi",
+        "classic"
+      ],
+      "correctFr": "Pilule rouge",
+      "incorrectFr": [
+        "Pilule bleue",
+        "Pilule verte",
+        "Pilule d'argent"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which chemistry teacher turns to making meth in Breaking Bad?",
+      "textFr": "Quel professeur de chimie devient fabricant de drogue dans Breaking Bad ?",
+      "correct": "Walter White",
+      "incorrect": [
+        "Jesse Pinkman",
+        "Saul Goodman",
+        "Hank Schrader"
+      ],
+      "tags": [
+        "tv",
+        "drama",
+        "breaking-bad"
+      ],
+      "correctFr": "Walter Blanc",
+      "incorrectFr": [
+        "Jesse Pinkman",
+        "Saul Goodman",
+        "Hank Schrader"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which film won the first-ever Best Picture Oscar for a non-English-language movie?",
+      "textFr": "Quel film a été le premier film non anglophone à remporter l’Oscar du meilleur film ?",
+      "correct": "Parasite",
+      "incorrect": [
+        "Roma",
+        "Crouching Tiger, Hidden Dragon",
+        "Amélie"
+      ],
+      "tags": [
+        "film",
+        "oscars",
+        "world"
+      ],
+      "correctFr": "Parasite",
+      "incorrectFr": [
+        "Rome",
+        "Tigre accroupi, dragon caché",
+        "Amélie"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "In The Office (US), what is the name of the paper company?",
+      "textFr": "Dans The Office (version US), comment s’appelle l’entreprise de papier ?",
+      "correct": "Dunder Mifflin",
+      "incorrect": [
+        "Sabre Corp",
+        "Vance Refrigeration",
+        "Sterling Cooper"
+      ],
+      "tags": [
+        "tv",
+        "comedy",
+        "the-office"
+      ],
+      "correctFr": "Dunder Mifflin",
+      "incorrectFr": [
+        "Sabre Corp.",
+        "Réfrigération Vance",
+        "Sterling Cooper"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which Japanese studio created Spirited Away and My Neighbor Totoro?",
+      "textFr": "Quel studio japonais a créé Le Voyage de Chihiro et Mon voisin Totoro ?",
+      "correct": "Studio Ghibli",
+      "incorrect": [
+        "Toei Animation",
+        "Kyoto Animation",
+        "Madhouse"
+      ],
+      "tags": [
+        "film",
+        "animation",
+        "anime"
+      ],
+      "correctFr": "Studio Ghibli",
+      "incorrectFr": [
+        "Toei Animation",
+        "Animations à Kyoto",
+        "Maison de fous"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which iconic sci-fi series features the starship USS Enterprise?",
+      "textFr": "Quelle célèbre série de science-fiction met en scène le vaisseau USS Enterprise ?",
+      "correct": "Star Trek",
+      "incorrect": [
+        "Star Wars",
+        "Battlestar Galactica",
+        "The Expanse"
+      ],
+      "tags": [
+        "tv",
+        "sci-fi",
+        "classic"
+      ],
+      "correctFr": "Star Trek",
+      "incorrectFr": [
+        "Guerres des étoiles",
+        "Battlestar Galactica",
+        "L'étendue"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What is the fictional town where Stranger Things takes place?",
+      "textFr": "Comment s’appelle la ville fictive où se déroule Stranger Things ?",
+      "correct": "Hawkins",
+      "incorrect": [
+        "Derry",
+        "Twin Peaks",
+        "Stars Hollow"
+      ],
+      "tags": [
+        "tv",
+        "netflix",
+        "sci-fi"
+      ],
+      "correctFr": "Hawkins",
+      "incorrectFr": [
+        "Derry",
+        "Pics jumeaux",
+        "Étoiles creuses"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Who directed Titanic and Avatar?",
+      "textFr": "Qui a réalisé Titanic et Avatar ?",
+      "correct": "James Cameron",
+      "incorrect": [
+        "Christopher Nolan",
+        "Peter Jackson",
+        "Denis Villeneuve"
+      ],
+      "tags": [
+        "film",
+        "directors",
+        "canada"
+      ],
+      "correctFr": "James Cameron",
+      "incorrectFr": [
+        "Christophe Nolan",
+        "Peter Jackson",
+        "Denis Villeneuve"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Québec-born director made Arrival, Blade Runner 2049, and Dune?",
+      "textFr": "Quel réalisateur québécois a signé Premier Contact, Blade Runner 2049 et Dune ?",
+      "correct": "Denis Villeneuve",
+      "incorrect": [
+        "Xavier Dolan",
+        "Jean-Marc Vallée",
+        "James Cameron"
+      ],
+      "tags": [
+        "film",
+        "directors",
+        "quebec",
+        "sci-fi"
+      ],
+      "correctFr": "Denis Villeneuve",
+      "incorrectFr": [
+        "Xavier Dolan",
+        "Jean-Marc Vallée",
+        "James Cameron"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which HBO drama follows the Roy family competing for control of Waystar Royco?",
+      "textFr": "Quelle série dramatique de HBO suit la famille Roy et le groupe Waystar Royco ?",
+      "correct": "Succession",
+      "incorrect": [
+        "Billions",
+        "Mad Men",
+        "The Sopranos"
+      ],
+      "tags": [
+        "tv",
+        "hbo",
+        "drama"
+      ],
+      "correctFr": "Succession",
+      "incorrectFr": [
+        "Des milliards",
+        "Des hommes fous",
+        "Les Soprano"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which 1994 Tarantino film weaves together stories of Vincent Vega, Jules Winnfield, and Marsellus Wallace?",
+      "textFr": "Quel film de Tarantino sorti en 1994 croise les destins de Vincent Vega et Jules Winnfield ?",
+      "correct": "Pulp Fiction",
+      "incorrect": [
+        "Reservoir Dogs",
+        "Jackie Brown",
+        "True Romance"
+      ],
+      "tags": [
+        "film",
+        "90s",
+        "classic"
+      ],
+      "correctFr": "Pulp-Fiction",
+      "incorrectFr": [
+        "Chiens de réservoir",
+        "Jackie Brun",
+        "Vrai roman"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Who plays Eleven in Stranger Things?",
+      "textFr": "Quelle actrice joue Onze (Eleven) dans Stranger Things ?",
+      "correct": "Millie Bobby Brown",
+      "incorrect": [
+        "Sadie Sink",
+        "Natalia Dyer",
+        "Jenna Ortega"
+      ],
+      "tags": [
+        "tv",
+        "netflix",
+        "actors"
+      ],
+      "correctFr": "Millie Bobby Brun",
+      "incorrectFr": [
+        "Sadie Évier",
+        "Natalia Dyer",
+        "Jenna Ortega"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "What is the name of the fictional continent where most of Game of Thrones takes place?",
+      "textFr": "Comment s’appelle le continent fictif où se déroule la majorité de Game of Thrones ?",
+      "correct": "Westeros",
+      "incorrect": [
+        "Middle-earth",
+        "Narnia",
+        "Essos"
+      ],
+      "tags": [
+        "tv",
+        "fantasy",
+        "hbo"
+      ],
+      "correctFr": "Westeros",
+      "incorrectFr": [
+        "Terre du Milieu",
+        "Narnia",
+        "Essos"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which film won Best Picture at the Oscars in 2024?",
+      "textFr": "Quel film a remporté l’Oscar du meilleur film en 2024 ?",
+      "correct": "Oppenheimer",
+      "incorrect": [
+        "Barbie",
+        "Poor Things",
+        "Killers of the Flower Moon"
+      ],
+      "tags": [
+        "film",
+        "oscars",
+        "modern"
+      ],
+      "correctFr": "Oppenheimer",
+      "incorrectFr": [
+        "Barbie",
+        "Pauvres choses",
+        "Tueurs de la Lune des Fleurs"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "In Severance, what company do the employees work for?",
+      "textFr": "Dans la série Severance, pour quelle entreprise travaillent les employés ?",
+      "correct": "Lumon Industries",
+      "incorrect": [
+        "Cyberdyne Systems",
+        "InGen",
+        "Tyrell Corporation"
+      ],
+      "tags": [
+        "tv",
+        "sci-fi",
+        "modern"
+      ],
+      "correctFr": "Lumon Industries",
+      "incorrectFr": [
+        "Systèmes Cyberdyne",
+        "InGen",
+        "Tyrell Corporation"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which classic Hitchcock film features the famous shower scene at the Bates Motel?",
+      "textFr": "Quel classique d’Alfred Hitchcock comprend la célèbre scène de la douche au Bates Motel ?",
+      "correct": "Psycho",
+      "incorrect": [
+        "Vertigo",
+        "Rear Window",
+        "The Birds"
+      ],
+      "tags": [
+        "film",
+        "thriller",
+        "classic"
+      ],
+      "correctFr": "Psycho",
+      "incorrectFr": [
+        "Vertige",
+        "Lunette arrière",
+        "Les oiseaux"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which British sci-fi series follows a Time Lord who travels in a blue police box?",
+      "textFr": "Quelle série britannique de science-fiction suit un Seigneur du Temps voyageant dans une cabine de police bleue ?",
+      "correct": "Doctor Who",
+      "incorrect": [
+        "Sherlock",
+        "Black Mirror",
+        "Torchwood"
+      ],
+      "tags": [
+        "tv",
+        "sci-fi",
+        "uk"
+      ],
+      "correctFr": "Docteur Who",
+      "incorrectFr": [
+        "Sherlock",
+        "Miroir noir",
+        "Bois de torche"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Who composed the iconic score for Star Wars, Jaws, and Harry Potter?",
+      "textFr": "Qui a composé les musiques emblématiques de Star Wars, Les Dents de la mer et Harry Potter ?",
+      "correct": "John Williams",
+      "incorrect": [
+        "Hans Zimmer",
+        "Ennio Morricone",
+        "Howard Shore"
+      ],
+      "tags": [
+        "film",
+        "music",
+        "composers"
+      ],
+      "correctFr": "John Williams",
+      "incorrectFr": [
+        "Hans Zimmer",
+        "Ennio Morricone",
+        "Howard Shore"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which South Korean Netflix thriller revolves around deadly childhood games for a cash prize?",
+      "textFr": "Quel thriller sud-coréen de Netflix met en scène des jeux d’enfants mortels pour une énorme somme ?",
+      "correct": "Squid Game",
+      "incorrect": [
+        "All of Us Are Dead",
+        "Alice in Borderland",
+        "Kingdom"
+      ],
+      "tags": [
+        "tv",
+        "netflix",
+        "world"
+      ],
+      "correctFr": "Jeu de calmar",
+      "incorrectFr": [
+        "Nous sommes tous morts",
+        "Alice au pays frontalier",
+        "Royaume"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "In The Lord of the Rings, where must the One Ring be destroyed?",
+      "textFr": "Dans Le Seigneur des anneaux, où l’Anneau unique doit-il être détruit ?",
+      "correct": "Mount Doom",
+      "incorrect": [
+        "Helm’s Deep",
+        "Minas Tirith",
+        "Rivendell"
+      ],
+      "tags": [
+        "film",
+        "fantasy",
+        "lotr"
+      ],
+      "correctFr": "Mont Destin",
+      "incorrectFr": [
+        "Le Gouffre de Helm",
+        "Minas Tirith",
+        "Fondcombe"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which comedy series stars Jason Sudeikis as an optimistic American football coach hired to manage a British soccer team?",
+      "textFr": "Dans quelle comédie Jason Sudeikis joue-t-il un coach américain optimiste recruté pour une équipe de soccer anglaise ?",
+      "correct": "Ted Lasso",
+      "incorrect": [
+        "Schitt’s Creek",
+        "Brooklyn Nine-Nine",
+        "Abbott Elementary"
+      ],
+      "tags": [
+        "tv",
+        "comedy",
+        "modern"
+      ],
+      "correctFr": "Ted Lasso",
+      "incorrectFr": [
+        "Ruisseau Schitt",
+        "Brooklyn neuf-neuf",
+        "École primaire Abbott"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which 1941 film directed by Orson Welles opens with the dying word 'Rosebud'?",
+      "textFr": "Quel film de 1941 réalisé par Orson Welles s’ouvre sur le mot « Rosebud » ?",
+      "correct": "Citizen Kane",
+      "incorrect": [
+        "Casablanca",
+        "The Third Man",
+        "Sunset Boulevard"
+      ],
+      "tags": [
+        "film",
+        "classic",
+        "history"
+      ],
+      "correctFr": "Citoyen Kane",
+      "incorrectFr": [
+        "Casablanca",
+        "Le troisième homme",
+        "Boulevard du Coucher du Soleil"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which creator wrote and directed Twin Peaks?",
+      "textFr": "Quel cinéaste a co-créé et réalisé la série culte Twin Peaks ?",
+      "correct": "David Lynch",
+      "incorrect": [
+        "David Fincher",
+        "Stanley Kubrick",
+        "Joel Coen"
+      ],
+      "tags": [
+        "tv",
+        "mystery",
+        "directors"
+      ],
+      "correctFr": "David Lynch",
+      "incorrectFr": [
+        "David Fincher",
+        "Stanley Kubrick",
+        "Joël Coen"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Who directed the 1968 sci-fi masterpiece 2001: A Space Odyssey?",
+      "textFr": "Qui a réalisé le chef-d’œuvre de science-fiction 2001, l’Odyssée de l’espace ?",
+      "correct": "Stanley Kubrick",
+      "incorrect": [
+        "Ridley Scott",
+        "George Lucas",
+        "Andrei Tarkovsky"
+      ],
+      "tags": [
+        "film",
+        "sci-fi",
+        "directors"
+      ],
+      "correctFr": "Stanley Kubrick",
+      "incorrectFr": [
+        "Ridley Scott",
+        "Georges Lucas",
+        "Andreï Tarkovski"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which anthology series created by Charlie Brooker explores the dark side of technology?",
+      "textFr": "Quelle série d’anthologie créée par Charlie Brooker explore les dérives de la technologie ?",
+      "correct": "Black Mirror",
+      "incorrect": [
+        "The Twilight Zone",
+        "Westworld",
+        "Mr. Robot"
+      ],
+      "tags": [
+        "tv",
+        "sci-fi",
+        "uk"
+      ],
+      "correctFr": "Miroir noir",
+      "incorrectFr": [
+        "La zone crépusculaire",
+        "Monde occidental",
+        "Monsieur Robot"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which 2014 film by Christopher Nolan uses a real black-hole simulation named Gargantua?",
+      "textFr": "Quel film de Christopher Nolan sorti en 2014 met en scène le trou noir Gargantua ?",
+      "correct": "Interstellar",
+      "incorrect": [
+        "Inception",
+        "Gravity",
+        "Tenet"
+      ],
+      "tags": [
+        "film",
+        "sci-fi",
+        "nolan"
+      ],
+      "correctFr": "Interstellaire",
+      "incorrectFr": [
+        "Création",
+        "La gravité",
+        "Principe"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "What is the name of Tony Soprano’s therapist in The Sopranos?",
+      "textFr": "Comment s’appelle la thérapeute de Tony Soprano dans la série Les Soprano ?",
+      "correct": "Dr. Jennifer Melfi",
+      "incorrect": [
+        "Dr. Wendy Rhoades",
+        "Dr. Lilianne",
+        "Dr. Grace"
+      ],
+      "tags": [
+        "tv",
+        "hbo",
+        "classic"
+      ],
+      "correctFr": "Dre Jennifer Melfi",
+      "incorrectFr": [
+        "Dr Wendy Rhoades",
+        "Dr Lilianne",
+        "Dr Grace"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which acclaimed 2020 Canadian comedy swept all four major comedy acting Emmys in a single year?",
+      "textFr": "Quelle comédie canadienne a raflé les quatre grands prix d’interprétation comique aux Emmy Awards la même année ?",
+      "correct": "Schitt’s Creek",
+      "incorrect": [
+        "Kim’s Convenience",
+        "Letterkenny",
+        "Trailer Park Boys"
+      ],
+      "tags": [
+        "tv",
+        "canada",
+        "comedy",
+        "awards"
+      ],
+      "correctFr": "Ruisseau Schitt",
+      "incorrectFr": [
+        "La commodité de Kim",
+        "Letterkenny",
+        "Garçons du parc à roulottes"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Which Japanese director made Seven Samurai and Rashomon?",
+      "textFr": "Quel réalisateur japonais a signé Les Sept Samouraïs et Rashōmon ?",
+      "correct": "Akira Kurosawa",
+      "incorrect": [
+        "Yasujirō Ozu",
+        "Hayao Miyazaki",
+        "Bong Joon-ho"
+      ],
+      "tags": [
+        "film",
+        "classic",
+        "world",
+        "directors"
+      ],
+      "correctFr": "Akira Kurosawa",
+      "incorrectFr": [
+        "Yasujirō Ozu",
+        "Hayao Miyazaki",
+        "Bong Joon-ho"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "The Simpsons is the longest-running American animated TV series.",
+      "textFr": "Les Simpson est la série animée américaine ayant duré le plus longtemps.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "tv",
+        "animation",
+        "records"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "In Star Wars, Darth Vader says the exact line 'Luke, I am your father.'",
+      "textFr": "Dans Star Wars, Dark Vador prononce exactement la phrase « Luke, je suis ton père ».",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "film",
+        "star-wars",
+        "trivia"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "easy",
+      "type": "boolean",
+      "text": "The Lord of the Rings trilogy was primarily filmed in New Zealand.",
+      "textFr": "La trilogie du Seigneur des anneaux a principalement été tournée en Nouvelle-Zélande.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "film",
+        "lotr",
+        "geography"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "Parasite is a South Korean film directed by Bong Joon-ho.",
+      "textFr": "Parasite est un film sud-coréen réalisé par Bong Joon-ho.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "film",
+        "world",
+        "oscars"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "Better Call Saul is a sequel set after the events of Breaking Bad (strictly, with no prequel story).",
+      "textFr": "Better Call Saul se déroule uniquement après les événements de Breaking Bad, sans intrigue antérieure.",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "tv",
+        "breaking-bad",
+        "drama"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "boolean",
+      "text": "Spirited Away won the Academy Award for Best Animated Feature.",
+      "textFr": "Le Voyage de Chihiro a remporté l’Oscar du meilleur film d’animation.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "film",
+        "anime",
+        "oscars"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "hard",
+      "type": "boolean",
+      "text": "The Godfather Part II was the first sequel ever to win Best Picture at the Oscars.",
+      "textFr": "Le Parrain 2 a été la première suite de l’histoire à remporter l’Oscar du meilleur film.",
+      "correct": "True",
+      "incorrect": [
+        "False"
+      ],
+      "tags": [
+        "film",
+        "oscars",
+        "classic"
+      ],
+      "correctFr": "Vrai",
+      "incorrectFr": [
+        "Faux"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "hard",
+      "type": "boolean",
+      "text": "The original Star Wars trilogy was filmed and released in chronological episode order (I, II, III first).",
+      "textFr": "La trilogie originale de Star Wars est sortie au cinéma dans l’ordre chronologique des épisodes (I, II, III en premier).",
+      "correct": "False",
+      "incorrect": [
+        "True"
+      ],
+      "tags": [
+        "film",
+        "star-wars"
+      ],
+      "correctFr": "Faux",
+      "incorrectFr": [
+        "Vrai"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "easy",
+      "type": "ordering",
+      "text": "Put the original Star Wars trilogy films in release order (earliest first).",
+      "textFr": "Placez les films de la trilogie originale Star Wars par ordre de sortie (du plus ancien au plus récent).",
+      "options": [
+        "A New Hope",
+        "The Empire Strikes Back",
+        "Return of the Jedi"
+      ],
+      "tags": [
+        "film",
+        "star-wars",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Un nouvel espoir",
+        "L'Empire contre-attaque",
+        "Le retour du Jedi"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these Christopher Nolan films in chronological order of release (oldest first).",
+      "textFr": "Placez ces films de Christopher Nolan par ordre chronologique de sortie (du plus ancien au plus récent).",
+      "options": [
+        "Memento",
+        "Inception",
+        "Interstellar",
+        "Oppenheimer"
+      ],
+      "tags": [
+        "film",
+        "directors",
+        "nolan",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Souvenir",
+        "Création",
+        "Interstellaire",
+        "Oppenheimer"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these Pixar classics in chronological order of release (oldest first).",
+      "textFr": "Placez ces classiques de Pixar par ordre chronologique de sortie (du plus ancien au plus récent).",
+      "options": [
+        "Toy Story",
+        "Finding Nemo",
+        "Up",
+        "Inside Out"
+      ],
+      "tags": [
+        "film",
+        "pixar",
+        "animation",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Histoire de jouets",
+        "Trouver Nemo",
+        "Vers le haut",
+        "À l’envers"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these hit TV dramas in chronological order of premiere (earliest first).",
+      "textFr": "Placez ces grandes séries dramatiques par ordre chronologique de première diffusion (de la plus ancienne à la plus récente).",
+      "options": [
+        "The Sopranos",
+        "Breaking Bad",
+        "Game of Thrones",
+        "Stranger Things"
+      ],
+      "tags": [
+        "tv",
+        "drama",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Les Soprano",
+        "Briser le mal",
+        "Jeu des trônes",
+        "Choses étranges"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "hard",
+      "type": "ordering",
+      "text": "Put these Best Picture Oscar winners in chronological order (earliest first).",
+      "textFr": "Placez ces films lauréats de l’Oscar du meilleur film par ordre chronologique (du plus ancien au plus récent).",
+      "options": [
+        "The Godfather",
+        "Titanic",
+        "Parasite",
+        "Oppenheimer"
+      ],
+      "tags": [
+        "film",
+        "oscars",
+        "history",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Le parrain",
+        "Titanic",
+        "Parasite",
+        "Oppenheimer"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "hard",
+      "type": "ordering",
+      "text": "Put these Denis Villeneuve films in chronological order of release (oldest first).",
+      "textFr": "Placez ces films de Denis Villeneuve par ordre chronologique de sortie (du plus ancien au plus récent).",
+      "options": [
+        "Incendies",
+        "Prisoners",
+        "Arrival",
+        "Dune"
+      ],
+      "tags": [
+        "film",
+        "directors",
+        "quebec",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Incendies",
+        "Prisonniers",
+        "Arrivée",
+        "Dunes"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "easy",
+      "type": "matching",
+      "text": "Match each iconic director to one of their famous films.",
+      "textFr": "Associez chaque réalisateur emblématique à l’un de ses films célèbres.",
+      "options": [
+        "Steven Spielberg",
+        "James Cameron",
+        "Christopher Nolan",
+        "Quentin Tarantino"
+      ],
+      "matches": [
+        "Jurassic Park",
+        "Titanic",
+        "Inception",
+        "Pulp Fiction"
+      ],
+      "tags": [
+        "film",
+        "directors",
+        "matching"
+      ],
+      "optionsFr": [
+        "Steven Spielberg",
+        "James Cameron",
+        "Christophe Nolan",
+        "Quentin Tarantino"
+      ],
+      "matchesFr": [
+        "Parc Jurassique",
+        "Titanic",
+        "Création",
+        "Pulp-Fiction"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "easy",
+      "type": "matching",
+      "text": "Match each famous fictional location to its TV show.",
+      "textFr": "Associez chaque lieu fictif célèbre à sa série télé.",
+      "options": [
+        "Central Perk",
+        "Dunder Mifflin",
+        "Hawkins",
+        "Westeros"
+      ],
+      "matches": [
+        "Friends",
+        "The Office",
+        "Stranger Things",
+        "Game of Thrones"
+      ],
+      "tags": [
+        "tv",
+        "matching"
+      ],
+      "optionsFr": [
+        "Avantage central",
+        "Dunder Mifflin",
+        "Hawkins",
+        "Westeros"
+      ],
+      "matchesFr": [
+        "Amis",
+        "Le bureau",
+        "Choses étranges",
+        "Jeu des trônes"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each film composer to a franchise they famously scored.",
+      "textFr": "Associez chaque compositeur de cinéma à une franchise célèbre.",
+      "options": [
+        "John Williams",
+        "Howard Shore",
+        "Hans Zimmer",
+        "Joe Hisaishi"
+      ],
+      "matches": [
+        "Star Wars",
+        "The Lord of the Rings",
+        "Interstellar",
+        "Spirited Away"
+      ],
+      "tags": [
+        "film",
+        "music",
+        "matching"
+      ],
+      "optionsFr": [
+        "John Williams",
+        "Howard Shore",
+        "Hans Zimmer",
+        "Joe Hisaishi"
+      ],
+      "matchesFr": [
+        "Guerres des étoiles",
+        "Le Seigneur des Anneaux",
+        "Interstellaire",
+        "Le voyage de Chihiro"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each main character to their hit TV series.",
+      "textFr": "Associez chaque personnage principal à sa série à succès.",
+      "options": [
+        "Walter White",
+        "Tony Soprano",
+        "Don Draper",
+        "Ted Lasso"
+      ],
+      "matches": [
+        "Breaking Bad",
+        "The Sopranos",
+        "Mad Men",
+        "Ted Lasso"
+      ],
+      "tags": [
+        "tv",
+        "matching"
+      ],
+      "optionsFr": [
+        "Walter Blanc",
+        "Tony Soprano",
+        "Don Draper",
+        "Ted Lasso"
+      ],
+      "matchesFr": [
+        "Briser le mal",
+        "Les Soprano",
+        "Des hommes fous",
+        "Ted Lasso"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each animated film to its studio.",
+      "textFr": "Associez chaque film d’animation à son studio.",
+      "options": [
+        "Toy Story",
+        "Shrek",
+        "Spirited Away",
+        "Despicable Me"
+      ],
+      "matches": [
+        "Pixar",
+        "DreamWorks",
+        "Studio Ghibli",
+        "Illumination"
+      ],
+      "tags": [
+        "film",
+        "animation",
+        "matching"
+      ],
+      "optionsFr": [
+        "Histoire de jouets",
+        "Shrek",
+        "Le voyage de Chihiro",
+        "Moi, méprisable"
+      ],
+      "matchesFr": [
+        "Pixar",
+        "Travaux de rêve",
+        "Studio Ghibli",
+        "Éclairage"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "hard",
+      "type": "matching",
+      "text": "Match each acclaimed non-English film or series to its country of origin.",
+      "textFr": "Associez chaque œuvre internationale acclamée à son pays d’origine.",
+      "options": [
+        "Parasite",
+        "Amélie",
+        "Dark",
+        "City of God"
+      ],
+      "matches": [
+        "South Korea",
+        "France",
+        "Germany",
+        "Brazil"
+      ],
+      "tags": [
+        "film",
+        "tv",
+        "world",
+        "matching"
+      ],
+      "optionsFr": [
+        "Parasite",
+        "Amélie",
+        "Sombre",
+        "Cité de Dieu"
+      ],
+      "matchesFr": [
+        "Corée du Sud",
+        "France",
+        "Allemagne",
+        "Brésil"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "easy",
+      "type": "closest_to",
+      "text": "In what year was the original Jurassic Park released in theaters?",
+      "textFr": "En quelle année le premier film Jurassic Park est-il sorti au cinéma ?",
+      "correct": "1993",
+      "rangeMin": 1985,
+      "rangeMax": 2005,
+      "tags": [
+        "film",
+        "classic",
+        "closest"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "easy",
+      "type": "closest_to",
+      "text": "In what year did the very first episode of Friends air?",
+      "textFr": "En quelle année le tout premier épisode de Friends a-t-il été diffusé ?",
+      "correct": "1994",
+      "rangeMin": 1985,
+      "rangeMax": 2005,
+      "tags": [
+        "tv",
+        "friends",
+        "closest"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "In what year was the first Star Wars movie (A New Hope) released?",
+      "textFr": "En quelle année le premier film Star Wars est-il sorti en salle ?",
+      "correct": "1977",
+      "rangeMin": 1968,
+      "rangeMax": 1988,
+      "tags": [
+        "film",
+        "star-wars",
+        "closest"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "How many seasons of Breaking Bad were produced?",
+      "textFr": "Combien de saisons de Breaking Bad ont été produites ?",
+      "correct": "5",
+      "rangeMin": 2,
+      "rangeMax": 10,
+      "tags": [
+        "tv",
+        "breaking-bad",
+        "closest"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "hard",
+      "type": "closest_to",
+      "text": "In what year was the very first Academy Awards (Oscars) ceremony held?",
+      "textFr": "En quelle année a eu lieu la toute première cérémonie des Oscars ?",
+      "correct": "1929",
+      "rangeMin": 1910,
+      "rangeMax": 1950,
+      "tags": [
+        "film",
+        "oscars",
+        "history",
+        "closest"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "easy",
+      "type": "geo",
+      "text": "Where is Hollywood (Los Angeles), the historic capital of American cinema?",
+      "textFr": "Où se trouve Hollywood (Los Angeles), capitale historique du cinéma américain ?",
+      "geo": {
+        "lat": 34.0928,
+        "lng": -118.3287
+      },
+      "tags": [
+        "film",
+        "usa",
+        "map"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Where is Cannes, home to the world-famous film festival?",
+      "textFr": "Où se trouve Cannes, célèbre pour son festival international du film ?",
+      "geo": {
+        "lat": 43.5528,
+        "lng": 7.0174
+      },
+      "tags": [
+        "film",
+        "festivals",
+        "france",
+        "map"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Where is Wellington, New Zealand, home to Wētā Workshop (The Lord of the Rings)?",
+      "textFr": "Où se trouve Wellington, en Nouvelle-Zélande, fief des studios Wētā (Le Seigneur des anneaux) ?",
+      "geo": {
+        "lat": -41.2865,
+        "lng": 174.7762
+      },
+      "tags": [
+        "film",
+        "lotr",
+        "map"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Name this world-famous hillside landmark in Los Angeles.",
+      "textFr": "Nommez ce célèbre symbole sur les collines de Los Angeles.",
+      "correct": "Hollywood Sign",
+      "incorrect": [
+        "Griffith Observatory",
+        "Beverly Hills Arch",
+        "Sunset Strip"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Hollywood_sign_%288485145044%29.jpg/960px-Hollywood_sign_%288485145044%29.jpg",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "film",
+        "landmarks",
+        "usa"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "soundEffect": "heartbeat",
+      "correctFr": "Panneau Hollywood",
+      "incorrectFr": [
+        "Observatoire Griffith",
+        "Arche de Beverly Hills",
+        "Bande de coucher de soleil"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which famous European film festival is hosted inside this building?",
+      "textFr": "Quel célèbre festival européen du cinéma se tient dans ce bâtiment ?",
+      "correct": "Cannes Film Festival",
+      "incorrect": [
+        "Venice Film Festival",
+        "Berlinale",
+        "Toronto (TIFF)"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Cannes_Palais_des_Festivals_et_des_Congr%C3%A8s.jpg/960px-Cannes_Palais_des_Festivals_et_des_Congr%C3%A8s.jpg",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "film",
+        "festivals",
+        "france"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 4,
+      "correctFr": "Festival de Cannes",
+      "incorrectFr": [
+        "Festival du Film de Venise",
+        "Berlinale",
+        "Toronto (TIFF)"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What classic 35mm cinema machine is pictured here?",
+      "textFr": "Quelle machine de cinéma classique 35 mm est illustrée ici ?",
+      "correct": "Film projector",
+      "incorrect": [
+        "Telecine scanner",
+        "Optical printer",
+        "Dubbing console"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Projecteur_cin%C3%A9matographique_35mm.jpg/960px-Projecteur_cin%C3%A9matographique_35mm.jpg",
+      "tags": [
+        "picture",
+        "film",
+        "history",
+        "tech"
+      ],
+      "correctFr": "Projecteur de cinéma",
+      "incorrectFr": [
+        "Scanner télécinéma",
+        "Imprimante optique",
+        "Console de doublage"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What analog photographic strip format dominated cinema for a century?",
+      "textFr": "Quel format de pellicule analogique a dominé le cinéma pendant un siècle ?",
+      "correct": "35 mm film",
+      "incorrect": [
+        "VHS tape",
+        "Betamax",
+        "Blu-ray"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/35mm_movie_negative.jpg/960px-35mm_movie_negative.jpg",
+      "tags": [
+        "picture",
+        "reveal",
+        "zoom",
+        "film",
+        "tech"
+      ],
+      "imageReveal": "zoom",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Film 35 mm",
+      "incorrectFr": [
+        "Cassette VHS",
+        "Bétamax",
+        "Blu-ray"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which Los Angeles venue hosts the annual Academy Awards (Oscars)?",
+      "textFr": "Quelle salle de Los Angeles accueille chaque année la cérémonie des Oscars ?",
+      "correct": "Dolby Theatre",
+      "incorrect": [
+        "Chinese Theatre",
+        "Madison Square Garden",
+        "Radio City Music Hall"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Dolby_Theater_%28September_2025%29.jpg/960px-Dolby_Theater_%28September_2025%29.jpg",
+      "tags": [
+        "picture",
+        "reveal",
+        "blur",
+        "film",
+        "oscars",
+        "usa"
+      ],
+      "imageReveal": "blur",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Théâtre Dolby",
+      "incorrectFr": [
+        "Théâtre chinois",
+        "Madison Square Garden",
+        "Salle de musique de la ville de Radio"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Which giant ultra-high-resolution cinema camera format is shown here?",
+      "textFr": "Quel format géant de caméra de cinéma très haute résolution est illustré ici ?",
+      "correct": "IMAX camera",
+      "incorrect": [
+        "8 mm home camera",
+        "CCTV camera",
+        "VHS camcorder"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/IMAX_camera_1.jpg/960px-IMAX_camera_1.jpg",
+      "tags": [
+        "picture",
+        "film",
+        "tech"
+      ],
+      "correctFr": "Caméra IMAX",
+      "incorrectFr": [
+        "Caméra domestique 8 mm",
+        "Caméra de vidéosurveillance",
+        "Caméscope VHS"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What visual-effects studio technique is demonstrated in this image?",
+      "textFr": "Quelle technique d’effets visuels en studio est illustrée ici ?",
+      "correct": "Chroma key (green screen)",
+      "incorrect": [
+        "Stop-motion",
+        "Rotoscoping",
+        "Dolly zoom"
+      ],
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Green_screens_compare_with_Iman_Crosson_20110524.png",
+      "tags": [
+        "picture",
+        "film",
+        "vfx"
+      ],
+      "correctFr": "Incrustation Chroma (écran vert)",
+      "incorrectFr": [
+        "Stop-motion",
+        "Rotoscopie",
+        "Zoom sur chariot"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "What nostalgic outdoor cinema format is pictured here?",
+      "textFr": "Quel format nostalgique de cinéma en plein air est illustré ici ?",
+      "correct": "Drive-in theater",
+      "incorrect": [
+        "Nickelodeon",
+        "IMAX dome",
+        "Amphitheater"
+      ],
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/Autokino.jpg",
+      "tags": [
+        "picture",
+        "reveal",
+        "tiles",
+        "film",
+        "history"
+      ],
+      "imageReveal": "tiles",
+      "imageRevealSec": 15,
+      "imageRevealTiles": 4,
+      "correctFr": "Cinéma drive-in",
+      "incorrectFr": [
+        "Nickelodeon",
+        "Dôme IMAX",
+        "Amphithéâtre"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Name this historic Hollywood cinema famous for celebrity handprints in cement.",
+      "textFr": "Nommez ce cinéma historique d’Hollywood célèbre pour les empreintes de stars dans le ciment.",
+      "correct": "TCL / Grauman’s Chinese Theatre",
+      "incorrect": [
+        "El Capitan Theatre",
+        "Roxy Theatre",
+        "Cinerama Dome"
+      ],
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Grauman%27s_Chinese_Theatre%2C_by_Carol_Highsmith_fixed_%26_straightened.jpg/960px-Grauman%27s_Chinese_Theatre%2C_by_Carol_Highsmith_fixed_%26_straightened.jpg",
+      "tags": [
+        "picture",
+        "film",
+        "landmarks",
+        "usa"
+      ],
+      "correctFr": "TCL / Théâtre chinois de Grauman",
+      "incorrectFr": [
+        "Théâtre El Capitan",
+        "Théâtre Roxy",
+        "Dôme Cinérama"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "hard",
+      "type": "multiple",
+      "text": "Name this 19th-century spinning pre-cinema animation toy.",
+      "textFr": "Nommez ce jouet d’animation rotatif du XIXe siècle précurseur du cinéma.",
+      "correct": "Zoetrope",
+      "incorrect": [
+        "Kaleidoscope",
+        "Camera obscura",
+        "Magic lantern"
+      ],
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/Zoetrope.jpg",
+      "tags": [
+        "picture",
+        "reveal",
+        "zoom",
+        "film",
+        "animation",
+        "history"
+      ],
+      "imageReveal": "zoom",
+      "imageRevealSec": 15,
+      "imageRevealIntensity": "intense",
+      "correctFr": "Zootrope",
+      "incorrectFr": [
+        "Kaléidoscope",
+        "Chambre obscure",
+        "Lanterne magique"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Listen to this triumphant brass fanfare — which movie franchise does it open?",
+      "textFr": "Écoutez cette fanfare triomphale — quelle saga cinématographique ouvre-t-elle ?",
+      "correct": "Star Wars",
+      "incorrect": [
+        "Star Trek",
+        "Superman",
+        "Indiana Jones"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=54hoKbTWon4",
+      "mediaType": "audio",
+      "tags": [
+        "audio",
+        "film",
+        "star-wars",
+        "music"
+      ],
+      "soundEffect": "drumroll",
+      "correctFr": "Guerres des étoiles",
+      "incorrectFr": [
+        "Star Trek",
+        "Superman",
+        "Indiana Jones"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which blockbuster adventure film is famous for this soaring John Williams theme?",
+      "textFr": "Quel film d’aventure culte est célèbre pour ce thème grandiose de John Williams ?",
+      "correct": "Jurassic Park",
+      "incorrect": [
+        "E.T.",
+        "Avatar",
+        "Hook"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=-NqaupGcCpw",
+      "mediaType": "audio",
+      "tags": [
+        "audio",
+        "film",
+        "music"
+      ],
+      "correctFr": "Parc Jurassique",
+      "incorrectFr": [
+        "E.T.",
+        "avatar",
+        "Crochet"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Identify the film series introduced by this magical celesta melody (\"Hedwig’s Theme\").",
+      "textFr": "Identifiez la saga introduite par cette mélodie magique (« Hedwig’s Theme »).",
+      "correct": "Harry Potter",
+      "incorrect": [
+        "The Chronicles of Narnia",
+        "The Lord of the Rings",
+        "Alice in Wonderland"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=wtHra9tFISY",
+      "mediaType": "audio",
+      "tags": [
+        "audio",
+        "film",
+        "music",
+        "fantasy"
+      ],
+      "correctFr": "Harry Potter",
+      "incorrectFr": [
+        "Les Chroniques de Narnia",
+        "Le Seigneur des Anneaux",
+        "Alice au pays des merveilles"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which 1975 thriller made these two alternating notes famous worldwide?",
+      "textFr": "Quel thriller de 1975 a rendu ces deux notes menaçantes célèbres dans le monde entier ?",
+      "correct": "Jaws",
+      "incorrect": [
+        "Psycho",
+        "Jurassic Park",
+        "Alien"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=E-sX2Y0W8l0",
+      "mediaType": "audio",
+      "tags": [
+        "audio",
+        "film",
+        "music",
+        "thriller"
+      ],
+      "correctFr": "Mâchoires",
+      "incorrectFr": [
+        "Psycho",
+        "Parc Jurassique",
+        "Extraterrestre"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "multiple",
+      "text": "Name the heroic film series featuring \"The Raiders March\".",
+      "textFr": "Nommez la saga d’aventure célèbre pour « The Raiders March ».",
+      "correct": "Indiana Jones",
+      "incorrect": [
+        "The Mummy",
+        "National Treasure",
+        "Star Wars"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=IgncJgSbbck",
+      "mediaType": "audio",
+      "tags": [
+        "audio",
+        "film",
+        "music"
+      ],
+      "correctFr": "Indiana Jones",
+      "incorrectFr": [
+        "La Momie",
+        "Trésor national",
+        "Guerres des étoiles"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "easy",
+      "type": "multiple",
+      "text": "Which legendary spy franchise is instantly recognized by this surf-guitar riff?",
+      "textFr": "Quelle légendaire franchise d’espionnage reconnaît-on instantanément à ce riff de guitare ?",
+      "correct": "James Bond (007)",
+      "incorrect": [
+        "Mission: Impossible",
+        "Bourne Identity",
+        "Kingsman"
+      ],
+      "mediaUrl": "https://www.youtube.com/watch?v=U9FzgsF2T-s",
+      "mediaType": "audio",
+      "tags": [
+        "audio",
+        "film",
+        "music"
+      ],
+      "correctFr": "James Bond (007)",
+      "incorrectFr": [
+        "Mission : Impossible",
+        "Identité de Bourne",
+        "Roi"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "easy",
+      "type": "geo",
+      "text": "Where is Albuquerque, New Mexico — setting of Breaking Bad?",
+      "textFr": "Où se trouve Albuquerque, au Nouveau-Mexique — décor de Breaking Bad ?",
+      "geo": {
+        "lat": 35.0844,
+        "lng": -106.6504
+      },
+      "tags": [
+        "tv",
+        "breaking-bad",
+        "map"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Where is Scranton, Pennsylvania — setting of The Office (US)?",
+      "textFr": "Où se trouve Scranton, en Pennsylvanie — décor de The Office (US) ?",
+      "geo": {
+        "lat": 41.409,
+        "lng": -75.6624
+      },
+      "tags": [
+        "tv",
+        "the-office",
+        "map"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Where is Venice, Italy — home of the world’s oldest film festival?",
+      "textFr": "Où se trouve Venise, en Italie — hôte du plus ancien festival de cinéma au monde ?",
+      "geo": {
+        "lat": 45.4408,
+        "lng": 12.3155
+      },
+      "tags": [
+        "film",
+        "festivals",
+        "map"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "geo",
+      "text": "Where is Toronto, home to the Toronto International Film Festival (TIFF)?",
+      "textFr": "Où se trouve Toronto, hôte du Festival international du film de Toronto (TIFF) ?",
+      "geo": {
+        "lat": 43.6532,
+        "lng": -79.3832
+      },
+      "tags": [
+        "film",
+        "canada",
+        "festivals",
+        "map"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "hard",
+      "type": "geo",
+      "text": "Where is Mumbai, India — home of the Bollywood film industry?",
+      "textFr": "Où se trouve Mumbai (Bombay), en Inde — cœur de l’industrie Bollywood ?",
+      "geo": {
+        "lat": 19.076,
+        "lng": 72.8777
+      },
+      "tags": [
+        "film",
+        "world",
+        "map"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "easy",
+      "type": "ordering",
+      "text": "Put the three The Lord of the Rings films in release order (earliest first).",
+      "textFr": "Placez les trois films du Seigneur des anneaux par ordre de sortie.",
+      "options": [
+        "The Fellowship of the Ring",
+        "The Two Towers",
+        "The Return of the King"
+      ],
+      "tags": [
+        "film",
+        "lotr",
+        "ordering"
+      ],
+      "optionsFr": [
+        "La Communauté de l'Anneau",
+        "Les deux tours",
+        "Le retour du roi"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these James Cameron blockbusters in chronological order of release (oldest first).",
+      "textFr": "Placez ces grands films de James Cameron par ordre chronologique de sortie.",
+      "options": [
+        "The Terminator",
+        "Aliens",
+        "Titanic",
+        "Avatar"
+      ],
+      "tags": [
+        "film",
+        "directors",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Le terminateur",
+        "Extraterrestres",
+        "Titanic",
+        "avatar"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these home-video formats in chronological order of mainstream release (oldest first).",
+      "textFr": "Placez ces formats vidéo grand public par ordre chronologique de sortie.",
+      "options": [
+        "VHS",
+        "DVD",
+        "Blu-ray",
+        "Streaming (Netflix)"
+      ],
+      "tags": [
+        "film",
+        "tech",
+        "ordering"
+      ],
+      "optionsFr": [
+        "VHS",
+        "DVD",
+        "Blu-ray",
+        "Diffusion (Netflix)"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "hard",
+      "type": "ordering",
+      "text": "Put these acclaimed animated films in chronological order of release (oldest first).",
+      "textFr": "Placez ces films d’animation acclamés par ordre chronologique de sortie.",
+      "options": [
+        "The Lion King",
+        "Spirited Away",
+        "WALL·E",
+        "Spider-Man: Into the Spider-Verse"
+      ],
+      "tags": [
+        "film",
+        "animation",
+        "ordering"
+      ],
+      "optionsFr": [
+        "Le Roi Lion",
+        "Le voyage de Chihiro",
+        "WALL·E",
+        "Spider-Man : dans le Spider-Verse"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "easy",
+      "type": "matching",
+      "text": "Match each iconic movie quote to its film.",
+      "textFr": "Associez chaque réplique culte à son film.",
+      "options": [
+        "\"May the Force be with you.\"",
+        "\"I’ll be back.\"",
+        "\"Life is like a box of chocolates.\"",
+        "\"To infinity and beyond!\""
+      ],
+      "matches": [
+        "Star Wars",
+        "The Terminator",
+        "Forrest Gump",
+        "Toy Story"
+      ],
+      "tags": [
+        "film",
+        "quotes",
+        "matching"
+      ],
+      "optionsFr": [
+        "\"Que la Force soit avec toi.\"",
+        "\"Je reviendrai.\"",
+        "\"La vie est comme une boîte de chocolats.\"",
+        "\"À l'infini et au-delà!\""
+      ],
+      "matchesFr": [
+        "Guerres des étoiles",
+        "Le terminateur",
+        "Forrest Gump",
+        "Histoire de jouets"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each TV show to its original network or streaming platform.",
+      "textFr": "Associez chaque série à sa chaîne ou plateforme d’origine.",
+      "options": [
+        "Stranger Things",
+        "Succession",
+        "Severance",
+        "The Mandalorian"
+      ],
+      "matches": [
+        "Netflix",
+        "HBO",
+        "Apple TV+",
+        "Disney+"
+      ],
+      "tags": [
+        "tv",
+        "matching"
+      ],
+      "optionsFr": [
+        "Choses étranges",
+        "Succession",
+        "Indemnité de départ",
+        "Le Mandalorien"
+      ],
+      "matchesFr": [
+        "Netflix",
+        "HBO",
+        "Apple TV+",
+        "Disney+"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each film festival to its famous top prize.",
+      "textFr": "Associez chaque festival de cinéma à sa prestigieuse récompense.",
+      "options": [
+        "Cannes",
+        "Venice",
+        "Berlinale",
+        "Oscars"
+      ],
+      "matches": [
+        "Palme d’Or",
+        "Golden Lion",
+        "Golden Bear",
+        "Academy Award"
+      ],
+      "tags": [
+        "film",
+        "awards",
+        "matching"
+      ],
+      "optionsFr": [
+        "Cannes",
+        "Venise",
+        "Berlinale",
+        "Oscars"
+      ],
+      "matchesFr": [
+        "Palme d'Or",
+        "Lion d'or",
+        "Ours d'or",
+        "Oscar"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "hard",
+      "type": "matching",
+      "text": "Match each director to their frequent lead actor collaborator.",
+      "textFr": "Associez chaque réalisateur à l’un de ses acteurs fétiches.",
+      "options": [
+        "Martin Scorsese",
+        "Tim Burton",
+        "Christopher Nolan",
+        "Quentin Tarantino"
+      ],
+      "matches": [
+        "Robert De Niro",
+        "Johnny Depp",
+        "Cillian Murphy",
+        "Samuel L. Jackson"
+      ],
+      "tags": [
+        "film",
+        "directors",
+        "matching"
+      ],
+      "optionsFr": [
+        "Martin Scorsese",
+        "Tim Burton",
+        "Christophe Nolan",
+        "Quentin Tarantino"
+      ],
+      "matchesFr": [
+        "Robert De Niro",
+        "Johnny Depp",
+        "Cillian Murphy",
+        "Samuel L.Jackson"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "easy",
+      "type": "closest_to",
+      "text": "In what year did Titanic hit movie theaters?",
+      "textFr": "En quelle année le film Titanic est-il sorti au cinéma ?",
+      "correct": "1997",
+      "rangeMin": 1988,
+      "rangeMax": 2006,
+      "tags": [
+        "film",
+        "classic",
+        "closest"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "In what year did The Matrix release in theaters?",
+      "textFr": "En quelle année Matrix est-il sorti au cinéma ?",
+      "correct": "1999",
+      "rangeMin": 1990,
+      "rangeMax": 2008,
+      "tags": [
+        "film",
+        "sci-fi",
+        "closest"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "How many seasons of Game of Thrones were aired on HBO?",
+      "textFr": "Combien de saisons de Game of Thrones ont été diffusées sur HBO ?",
+      "correct": "8",
+      "rangeMin": 4,
+      "rangeMax": 14,
+      "tags": [
+        "tv",
+        "hbo",
+        "closest"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "In what year did the very first episode of The Simpsons air as a full series?",
+      "textFr": "En quelle année le premier épisode de la série Les Simpson a-t-il été diffusé ?",
+      "correct": "1989",
+      "rangeMin": 1978,
+      "rangeMax": 1999,
+      "tags": [
+        "tv",
+        "animation",
+        "closest"
+      ]
+    },
+    {
+      "category": "Film & TV",
+      "difficulty": "hard",
+      "type": "closest_to",
+      "text": "At how many frames per second (fps) is traditional cinema film shot?",
+      "textFr": "À combien d’images par seconde (ips) le cinéma traditionnel est-il tourné ?",
+      "correct": "24",
+      "rangeMin": 12,
+      "rangeMax": 60,
+      "tags": [
+        "film",
+        "tech",
+        "closest"
+      ]
+    }
+  ]
+}

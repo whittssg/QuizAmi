@@ -259,6 +259,7 @@ const QUIZ_IMPORT_SCHEMA_OBJECT = {
             'fill_blank',
             'ordering',
             'geo',
+            'space_zoom',
             'matching',
             'poll',
             'title_slide',
@@ -275,6 +276,17 @@ const QUIZ_IMPORT_SCHEMA_OBJECT = {
         },
         timeSec: { type: 'integer', default: 20, description: 'Seconds to answer' },
         imageUrl: { type: 'string', description: 'Question image URL' },
+        imageReveal: {
+          type: 'string',
+          enum: ['blur', 'tiles', 'zoom'],
+          description:
+            'Optional progressive image reveal during the timer (blur: de-blur, tiles: 4x4 grid clears one by one, zoom: pulls back from a zoomed-in detail)',
+        },
+        imageRevealSec: {
+          type: 'integer',
+          description:
+            'Optional seconds for the progressive reveal to finish (1-120). Defaults to the full question timeSec.',
+        },
         explanation: {
           type: 'string',
           description: 'Shown on the results screen after reveal; title_slide: the body text',
@@ -326,9 +338,9 @@ export const QUIZ_IMPORT_SCHEMA = JSON.stringify(QUIZ_IMPORT_SCHEMA_OBJECT, null
 export const QUIZ_IMPORT_EXAMPLE_JSON = QUIZ_IMPORT_JSON;
 
 /** AI task instructions only. */
-const QUIZ_IMPORT_AI_INSTRUCTIONS = `I am building a quiz for Quizz (a Kahoot-style multiplayer quiz app).
+const QUIZ_IMPORT_AI_INSTRUCTIONS = `I am building a quiz for QuizAmi (a Kahoot-style multiplayer quiz app).
 
-Generate a complete quiz as JSON that matches the Quizz import schema exactly.
+Generate a complete quiz as JSON that matches the QuizAmi import schema exactly.
 
 How to decide what to ask:
 • If I attach or paste source material (document, PDF, lecture notes, slides, article, or any other media), extract questions from that content.
@@ -336,7 +348,7 @@ How to decide what to ask:
 
 Requirements:
 1. Output ONLY valid JSON — no markdown code fences, no commentary before or after.
-2. Use the exact field names and question types from the Quizz JSON schema below.
+2. Use the exact field names and question types from the QuizAmi JSON schema below.
 3. Include a clear title and description for the quiz lobby.
 3b. Set "language" to the locale code you're writing the questions in (default "fr" for French; use "en" if I ask for English, etc.).
 4. Add an explanation on each question (shown after the answer is revealed).

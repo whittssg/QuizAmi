@@ -1,0 +1,1236 @@
+{
+  "source": "Quizz Interactive Pack (EN/FR)",
+  "sourceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "questions": [
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "ordering",
+      "text": "Put these Québec City events in chronological order (oldest first).",
+      "textFr": "Placez ces événements de Québec en ordre chronologique (du plus ancien au plus récent).",
+      "options": [
+        "Champlain founds Québec",
+        "Battle of the Plains of Abraham",
+        "Château Frontenac opens",
+        "Old Québec named UNESCO site"
+      ],
+      "tags": [
+        "ordering",
+        "quebec-city",
+        "history"
+      ],
+      "optionsFr": [
+        "Champlain fonde le Québec",
+        "Bataille des plaines d'Abraham",
+        "Ouverture du Château Frontenac",
+        "Le Vieux-Québec nommé site de l'UNESCO"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these Québec City landmarks in order from west to east along the St. Lawrence.",
+      "textFr": "Placez ces lieux de Québec d’ouest en est le long du Saint-Laurent.",
+      "options": [
+        "Québec Bridge",
+        "Plains of Abraham",
+        "Château Frontenac",
+        "Montmorency Falls"
+      ],
+      "tags": [
+        "ordering",
+        "quebec-city",
+        "geography"
+      ],
+      "optionsFr": [
+        "Pont de Québec",
+        "Plaines d'Abraham",
+        "Château Frontenac",
+        "Chute Montmorency"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these Québec City bridges/openings in chronological order (oldest first).",
+      "textFr": "Placez ces constructions de Québec en ordre chronologique.",
+      "options": [
+        "Old Québec Funicular",
+        "Québec Bridge opens",
+        "Île d’Orléans Bridge opens",
+        "Pierre Laporte Bridge opens"
+      ],
+      "tags": [
+        "ordering",
+        "quebec-city",
+        "bridges",
+        "history"
+      ],
+      "optionsFr": [
+        "Funiculaire du Vieux-Québec",
+        "Ouverture du pont de Québec",
+        "Ouverture du pont de l’Île d’Orléans",
+        "Ouverture du pont Pierre-Laporte"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "ordering",
+      "text": "Put these Québec City mayors in chronological order (earliest first).",
+      "textFr": "Placez ces maires de Québec en ordre chronologique.",
+      "options": [
+        "Gilles Lamontagne",
+        "Jean Pelletier",
+        "Jean-Paul L’Allier",
+        "Régis Labeaume"
+      ],
+      "tags": [
+        "ordering",
+        "quebec-city",
+        "politics",
+        "mayors"
+      ],
+      "optionsFr": [
+        "Gilles Lamontagne",
+        "Jean Pelletier",
+        "Jean-Paul L'Allier",
+        "Régis Labeaume"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "matching",
+      "text": "Match each Québec City landmark to what it is.",
+      "textFr": "Associez chaque lieu de Québec à ce qu’il représente.",
+      "options": [
+        "Château Frontenac",
+        "Montmorency Falls",
+        "La Citadelle",
+        "Bonhomme Carnaval"
+      ],
+      "matches": [
+        "Iconic hotel",
+        "83m waterfall",
+        "Star fortress",
+        "Winter mascot"
+      ],
+      "tags": [
+        "matching",
+        "quebec-city",
+        "landmarks"
+      ],
+      "optionsFr": [
+        "Château Frontenac",
+        "Chute Montmorency",
+        "La Citadelle",
+        "Bonhomme Carnaval"
+      ],
+      "matchesFr": [
+        "Hôtel emblématique",
+        "Cascade de 83 m",
+        "Forteresse étoilée",
+        "Mascotte d'hiver"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each Québec City neighborhood/area to a highlight.",
+      "textFr": "Associez chaque quartier de Québec à un élément marquant.",
+      "options": [
+        "Old Québec",
+        "Saint-Roch",
+        "Sainte-Foy",
+        "Montcalm"
+      ],
+      "matches": [
+        "Terrasse Dufferin",
+        "Tech & cafés",
+        "Université Laval",
+        "Avenue Cartier"
+      ],
+      "tags": [
+        "matching",
+        "quebec-city",
+        "neighborhoods"
+      ],
+      "optionsFr": [
+        "Vieux-Québec",
+        "Saint Roch",
+        "Sainte Foy",
+        "Montcalm"
+      ],
+      "matchesFr": [
+        "Terrasse Dufferin",
+        "Tech et cafés",
+        "Université Laval",
+        "Avenue Cartier"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each classic Québec food to its description.",
+      "textFr": "Associez chaque plat québécois à sa description.",
+      "options": [
+        "Poutine",
+        "Tourtière",
+        "Pouding chômeur",
+        "Tire d’érable"
+      ],
+      "matches": [
+        "Fries, curds & gravy",
+        "Savory meat pie",
+        "Cake in maple sauce",
+        "Maple taffy on snow"
+      ],
+      "tags": [
+        "matching",
+        "quebec",
+        "food"
+      ],
+      "optionsFr": [
+        "Poutine",
+        "Tourtière",
+        "Pouding Chômeur",
+        "Tire d'érable"
+      ],
+      "matchesFr": [
+        "Frites, caillé et sauce",
+        "Tourte à la viande salée",
+        "Gâteau à la sauce à l'érable",
+        "Tire d'érable sur la neige"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "matching",
+      "text": "Match each Québec City historical figure to their contribution.",
+      "textFr": "Associez chaque figure historique de Québec à sa contribution.",
+      "options": [
+        "Samuel de Champlain",
+        "Bruce Price",
+        "Eugène-Étienne Taché",
+        "Marie de l’Incarnation"
+      ],
+      "matches": [
+        "Founded Québec (1608)",
+        "Designed Château Frontenac",
+        "Designed Parliament Building",
+        "Founded Ursuline school (1639)"
+      ],
+      "tags": [
+        "matching",
+        "quebec-city",
+        "history"
+      ],
+      "optionsFr": [
+        "Samuel de Champlain",
+        "Bruce Prix",
+        "Eugène-Étienne Taché",
+        "Marie de l'Incarnation"
+      ],
+      "matchesFr": [
+        "Fondation de Québec (1608)",
+        "Conçu par le Château Frontenac",
+        "Bâtiment du Parlement conçu",
+        "Fondation de l'école des Ursulines (1639)"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "closest_to",
+      "text": "In what year was Québec City founded by Samuel de Champlain?",
+      "textFr": "En quelle année Samuel de Champlain a-t-il fondé la ville de Québec ?",
+      "correct": "1608",
+      "rangeMin": 1500,
+      "rangeMax": 1750,
+      "tags": [
+        "closest_to",
+        "quebec-city",
+        "history"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "easy",
+      "type": "closest_to",
+      "text": "How tall is Montmorency Falls in metres?",
+      "textFr": "Quelle est la hauteur de la chute Montmorency en mètres ?",
+      "correct": "83",
+      "rangeMin": 20,
+      "rangeMax": 150,
+      "tags": [
+        "closest_to",
+        "quebec-city",
+        "nature",
+        "waterfalls"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "In what year did the Château Frontenac officially open?",
+      "textFr": "En quelle année le Château Frontenac a-t-il ouvert ses portes ?",
+      "correct": "1893",
+      "rangeMin": 1800,
+      "rangeMax": 1950,
+      "tags": [
+        "closest_to",
+        "quebec-city",
+        "chateau-frontenac",
+        "history"
+      ]
+    },
+    {
+      "category": "Québec & Québec City",
+      "difficulty": "hard",
+      "type": "closest_to",
+      "text": "What is the main central span of the Québec Bridge in metres?",
+      "textFr": "Quelle est la portée principale du pont de Québec en mètres ?",
+      "correct": "549",
+      "rangeMin": 200,
+      "rangeMax": 900,
+      "tags": [
+        "closest_to",
+        "quebec-city",
+        "bridges",
+        "engineering"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "ordering",
+      "text": "Put these Canadian cities in order from west to east.",
+      "textFr": "Placez ces villes canadiennes d’ouest en est.",
+      "options": [
+        "Vancouver",
+        "Calgary",
+        "Toronto",
+        "Halifax"
+      ],
+      "tags": [
+        "ordering",
+        "canada",
+        "geography",
+        "cities"
+      ],
+      "optionsFr": [
+        "Vancouver",
+        "Calgary",
+        "Toronto",
+        "Halifax"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these Canadian provinces in order by when they joined Confederation (earliest first).",
+      "textFr": "Placez ces provinces canadiennes selon leur entrée dans la Confédération.",
+      "options": [
+        "Ontario",
+        "British Columbia",
+        "Alberta",
+        "Newfoundland"
+      ],
+      "tags": [
+        "ordering",
+        "canada",
+        "history",
+        "confederation"
+      ],
+      "optionsFr": [
+        "Ontario",
+        "Colombie-Britannique",
+        "Alberta",
+        "Terre-Neuve"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these Canadian Olympic hostings in chronological order.",
+      "textFr": "Placez ces Jeux olympiques au Canada en ordre chronologique.",
+      "options": [
+        "Montréal",
+        "Calgary",
+        "Vancouver"
+      ],
+      "tags": [
+        "ordering",
+        "canada",
+        "olympics",
+        "sports"
+      ],
+      "optionsFr": [
+        "Montréal",
+        "Calgary",
+        "Vancouver"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "hard",
+      "type": "ordering",
+      "text": "Put these Canadian milestones in chronological order.",
+      "textFr": "Placez ces événements canadiens en ordre chronologique.",
+      "options": [
+        "Confederation",
+        "Insulin discovered",
+        "Maple Leaf flag adopted",
+        "Nunavut created"
+      ],
+      "tags": [
+        "ordering",
+        "canada",
+        "history"
+      ],
+      "optionsFr": [
+        "Confédération",
+        "L'insuline découverte",
+        "Adoption du drapeau unifolié",
+        "Création du Nunavut"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "matching",
+      "text": "Match each Canadian province to its capital city.",
+      "textFr": "Associez chaque province canadienne à sa capitale.",
+      "options": [
+        "Ontario",
+        "Québec",
+        "Alberta",
+        "Nova Scotia"
+      ],
+      "matches": [
+        "Toronto",
+        "Québec City",
+        "Edmonton",
+        "Halifax"
+      ],
+      "tags": [
+        "matching",
+        "canada",
+        "provinces",
+        "capitals"
+      ],
+      "optionsFr": [
+        "Ontario",
+        "Québec",
+        "Alberta",
+        "Nouvelle-Écosse"
+      ],
+      "matchesFr": [
+        "Toronto",
+        "Québec",
+        "Edmonton",
+        "Halifax"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "matching",
+      "text": "Match each Canadian coin to what appears on it.",
+      "textFr": "Associez chaque pièce canadienne à son symbole.",
+      "options": [
+        "Nickel (5¢)",
+        "Dime (10¢)",
+        "Quarter (25¢)",
+        "Toonie ($2)"
+      ],
+      "matches": [
+        "Beaver",
+        "Bluenose schooner",
+        "Caribou",
+        "Polar bear"
+      ],
+      "tags": [
+        "matching",
+        "canada",
+        "currency",
+        "symbols"
+      ],
+      "optionsFr": [
+        "Nickel (5¢)",
+        "Dix cents (10 ¢)",
+        "Quart (25¢)",
+        "2 dollars (2 $)"
+      ],
+      "matchesFr": [
+        "Castor",
+        "Goélette Bluenose",
+        "Caribou",
+        "Ours polaire"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each Canadian territory to its capital city.",
+      "textFr": "Associez chaque territoire canadien à sa capitale.",
+      "options": [
+        "Yukon",
+        "Northwest Territories",
+        "Nunavut"
+      ],
+      "matches": [
+        "Whitehorse",
+        "Yellowknife",
+        "Iqaluit"
+      ],
+      "tags": [
+        "matching",
+        "canada",
+        "territories",
+        "capitals"
+      ],
+      "optionsFr": [
+        "Yukon",
+        "Territoires du Nord-Ouest",
+        "Nunavut"
+      ],
+      "matchesFr": [
+        "Cheval Blanc",
+        "Couteau jaune",
+        "Iqaluit"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "hard",
+      "type": "matching",
+      "text": "Match each Canadian Prime Minister to a milestone.",
+      "textFr": "Associez chaque premier ministre canadien à un jalon historique.",
+      "options": [
+        "Sir John A. Macdonald",
+        "Lester B. Pearson",
+        "Pierre E. Trudeau",
+        "Kim Campbell"
+      ],
+      "matches": [
+        "First Prime Minister",
+        "Nobel Peace Prize (1957)",
+        "Charter of Rights (1982)",
+        "First female PM (1993)"
+      ],
+      "tags": [
+        "matching",
+        "canada",
+        "history",
+        "politics"
+      ],
+      "optionsFr": [
+        "Sir John A. Macdonald",
+        "Lester B. Pearson",
+        "Pierre E. Trudeau",
+        "Kim Campbell"
+      ],
+      "matchesFr": [
+        "Premier Premier ministre",
+        "Prix Nobel de la paix (1957)",
+        "Charte des droits (1982)",
+        "Première femme PM (1993)"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "easy",
+      "type": "closest_to",
+      "text": "In what year did Canadian Confederation take place?",
+      "textFr": "En quelle année la Confédération canadienne a-t-elle eu lieu ?",
+      "correct": "1867",
+      "rangeMin": 1800,
+      "rangeMax": 1920,
+      "tags": [
+        "closest_to",
+        "canada",
+        "history"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "How tall is the CN Tower in Toronto (in metres)?",
+      "textFr": "Quelle est la hauteur de la Tour CN à Toronto en mètres ?",
+      "correct": "553",
+      "rangeMin": 300,
+      "rangeMax": 800,
+      "tags": [
+        "closest_to",
+        "canada",
+        "toronto",
+        "landmarks"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "In what year did Canada adopt its red-and-white Maple Leaf flag?",
+      "textFr": "En quelle année le Canada a-t-il adopté son drapeau actuel à feuille d’érable ?",
+      "correct": "1965",
+      "rangeMin": 1920,
+      "rangeMax": 1990,
+      "tags": [
+        "closest_to",
+        "canada",
+        "flags",
+        "history"
+      ]
+    },
+    {
+      "category": "Canada",
+      "difficulty": "hard",
+      "type": "closest_to",
+      "text": "How long is the Confederation Bridge (in kilometres, rounded)?",
+      "textFr": "Quelle est la longueur du pont de la Confédération en kilomètres (arrondie) ?",
+      "correct": "13",
+      "rangeMin": 3,
+      "rangeMax": 30,
+      "tags": [
+        "closest_to",
+        "canada",
+        "bridges",
+        "maritimes"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "ordering",
+      "text": "Put these U.S. cities in order from west to east.",
+      "textFr": "Placez ces villes américaines d’ouest en est.",
+      "options": [
+        "Los Angeles",
+        "Denver",
+        "Chicago",
+        "New York City"
+      ],
+      "tags": [
+        "ordering",
+        "usa",
+        "geography",
+        "cities"
+      ],
+      "optionsFr": [
+        "Los Angeles",
+        "Denver",
+        "Chicago",
+        "New York"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these U.S. historical events in chronological order.",
+      "textFr": "Placez ces événements américains en ordre chronologique.",
+      "options": [
+        "Declaration of Independence",
+        "Louisiana Purchase",
+        "Civil War begins",
+        "Apollo 11 Moon landing"
+      ],
+      "tags": [
+        "ordering",
+        "usa",
+        "history"
+      ],
+      "optionsFr": [
+        "Déclaration d'indépendance",
+        "Achat en Louisiane",
+        "La guerre civile commence",
+        "Atterrissage sur la Lune d'Apollo 11"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these U.S. states in order from smallest to largest land area.",
+      "textFr": "Placez ces États américains de la plus petite à la plus grande superficie.",
+      "options": [
+        "Rhode Island",
+        "Florida",
+        "Texas",
+        "Alaska"
+      ],
+      "tags": [
+        "ordering",
+        "usa",
+        "states",
+        "geography"
+      ],
+      "optionsFr": [
+        "Rhode-Île",
+        "Floride",
+        "Texas",
+        "Alaska"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "hard",
+      "type": "ordering",
+      "text": "Put these U.S. presidents in chronological order (earliest first).",
+      "textFr": "Placez ces présidents américains en ordre chronologique.",
+      "options": [
+        "George Washington",
+        "Abraham Lincoln",
+        "Theodore Roosevelt",
+        "Franklin D. Roosevelt"
+      ],
+      "tags": [
+        "ordering",
+        "usa",
+        "presidents",
+        "history"
+      ],
+      "optionsFr": [
+        "Georges Washington",
+        "Abraham Lincoln",
+        "Théodore Roosevelt",
+        "Franklin D. Roosevelt"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "matching",
+      "text": "Match each U.S. state to its capital city.",
+      "textFr": "Associez chaque État américain à sa capitale.",
+      "options": [
+        "California",
+        "Texas",
+        "New York",
+        "Illinois"
+      ],
+      "matches": [
+        "Sacramento",
+        "Austin",
+        "Albany",
+        "Springfield"
+      ],
+      "tags": [
+        "matching",
+        "usa",
+        "states",
+        "capitals"
+      ],
+      "optionsFr": [
+        "Californie",
+        "Texas",
+        "New York",
+        "Illinois"
+      ],
+      "matchesFr": [
+        "Sacramento",
+        "Austin",
+        "Albanie",
+        "Springfield"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "matching",
+      "text": "Match each U.S. city to its famous nickname.",
+      "textFr": "Associez chaque ville américaine à son surnom.",
+      "options": [
+        "Chicago",
+        "New York City",
+        "Nashville",
+        "Detroit"
+      ],
+      "matches": [
+        "The Windy City",
+        "The Big Apple",
+        "Music City",
+        "Motor City"
+      ],
+      "tags": [
+        "matching",
+        "usa",
+        "cities",
+        "nicknames"
+      ],
+      "optionsFr": [
+        "Chicago",
+        "New York",
+        "Nashville",
+        "Détroit"
+      ],
+      "matchesFr": [
+        "La ville venteuse",
+        "La grosse pomme",
+        "Ville de la musique",
+        "Ville automobile"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each U.S. landmark to the state/district where it sits.",
+      "textFr": "Associez chaque monument américain à son État ou district.",
+      "options": [
+        "Statue of Liberty",
+        "Grand Canyon",
+        "Mount Rushmore",
+        "Golden Gate Bridge"
+      ],
+      "matches": [
+        "New York",
+        "Arizona",
+        "South Dakota",
+        "California"
+      ],
+      "tags": [
+        "matching",
+        "usa",
+        "landmarks"
+      ],
+      "optionsFr": [
+        "Statue de la Liberté",
+        "Grand Canyon",
+        "Mont Rushmore",
+        "Pont du Golden Gate"
+      ],
+      "matchesFr": [
+        "New York",
+        "Arizona",
+        "Dakota du Sud",
+        "Californie"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "hard",
+      "type": "matching",
+      "text": "Match each U.S. bill denomination to the person on it.",
+      "textFr": "Associez chaque billet américain au personnage qui y figure.",
+      "options": [
+        "$1 bill",
+        "$5 bill",
+        "$10 bill",
+        "$100 bill"
+      ],
+      "matches": [
+        "George Washington",
+        "Abraham Lincoln",
+        "Alexander Hamilton",
+        "Benjamin Franklin"
+      ],
+      "tags": [
+        "matching",
+        "usa",
+        "currency",
+        "history"
+      ],
+      "optionsFr": [
+        "facture de 1$",
+        "billet de 5 $",
+        "billet de 10 $",
+        "billet de 100 $"
+      ],
+      "matchesFr": [
+        "Georges Washington",
+        "Abraham Lincoln",
+        "Alexandre Hamilton",
+        "Benjamin Franklin"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "easy",
+      "type": "closest_to",
+      "text": "How many stars are on the flag of the United States?",
+      "textFr": "Combien d’étoiles compte le drapeau des États-Unis ?",
+      "correct": "50",
+      "rangeMin": 10,
+      "rangeMax": 60,
+      "tags": [
+        "closest_to",
+        "usa",
+        "flags",
+        "symbols"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "In what year did humans first land on the Moon (Apollo 11)?",
+      "textFr": "En quelle année les premiers humains se sont-ils posés sur la Lune (Apollo 11) ?",
+      "correct": "1969",
+      "rangeMin": 1950,
+      "rangeMax": 1985,
+      "tags": [
+        "closest_to",
+        "usa",
+        "space",
+        "history"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "How tall is the Empire State Building to its roof (in metres, rounded)?",
+      "textFr": "Quelle est la hauteur de l’Empire State Building jusqu’au toit en mètres ?",
+      "correct": "381",
+      "rangeMin": 200,
+      "rangeMax": 550,
+      "tags": [
+        "closest_to",
+        "usa",
+        "new-york",
+        "architecture"
+      ]
+    },
+    {
+      "category": "USA",
+      "difficulty": "hard",
+      "type": "closest_to",
+      "text": "In what year was the Statue of Liberty dedicated in New York Harbor?",
+      "textFr": "En quelle année la statue de la Liberté a-t-elle été inaugurée à New York ?",
+      "correct": "1886",
+      "rangeMin": 1840,
+      "rangeMax": 1920,
+      "tags": [
+        "closest_to",
+        "usa",
+        "new-york",
+        "history"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "ordering",
+      "text": "Put these European capitals in order from west to east.",
+      "textFr": "Placez ces capitales européennes d’ouest en est.",
+      "options": [
+        "Lisbon",
+        "Paris",
+        "Berlin",
+        "Athens"
+      ],
+      "tags": [
+        "ordering",
+        "europe",
+        "capitals",
+        "geography"
+      ],
+      "optionsFr": [
+        "Lisbonne",
+        "Paris",
+        "Berlin",
+        "Athènes"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these European landmarks in order by when they were built (oldest first).",
+      "textFr": "Placez ces monuments européens selon leur époque de construction.",
+      "options": [
+        "Colosseum",
+        "Leaning Tower of Pisa",
+        "Eiffel Tower",
+        "Channel Tunnel"
+      ],
+      "tags": [
+        "ordering",
+        "europe",
+        "history",
+        "landmarks"
+      ],
+      "optionsFr": [
+        "Colisée",
+        "Tour penchée de Pise",
+        "Tour Eiffel",
+        "Tunnel sous la Manche"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "ordering",
+      "text": "Put these European rivers in order from shortest to longest.",
+      "textFr": "Placez ces fleuves européens du plus court au plus long.",
+      "options": [
+        "Thames",
+        "Rhine",
+        "Danube",
+        "Volga"
+      ],
+      "tags": [
+        "ordering",
+        "europe",
+        "rivers",
+        "geography"
+      ],
+      "optionsFr": [
+        "Tamise",
+        "Rhin",
+        "Danube",
+        "Volga"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "hard",
+      "type": "ordering",
+      "text": "Put these modern European milestones in chronological order.",
+      "textFr": "Placez ces jalons modernes de l’Europe en ordre chronologique.",
+      "options": [
+        "Treaty of Rome",
+        "Berlin Wall falls",
+        "Maastricht Treaty",
+        "Euro banknotes circulate"
+      ],
+      "tags": [
+        "ordering",
+        "europe",
+        "eu",
+        "history"
+      ],
+      "optionsFr": [
+        "Traité de Rome",
+        "Le mur de Berlin tombe",
+        "Traité de Maastricht",
+        "Les billets en euros circulent"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "matching",
+      "text": "Match each European country to its capital city.",
+      "textFr": "Associez chaque pays européen à sa capitale.",
+      "options": [
+        "France",
+        "Germany",
+        "Spain",
+        "Italy"
+      ],
+      "matches": [
+        "Paris",
+        "Berlin",
+        "Madrid",
+        "Rome"
+      ],
+      "tags": [
+        "matching",
+        "europe",
+        "capitals"
+      ],
+      "optionsFr": [
+        "France",
+        "Allemagne",
+        "Espagne",
+        "Italie"
+      ],
+      "matchesFr": [
+        "Paris",
+        "Berlin",
+        "Madrid",
+        "Rome"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each European landmark to its city.",
+      "textFr": "Associez chaque monument européen à sa ville.",
+      "options": [
+        "Sagrada Família",
+        "Brandenburg Gate",
+        "Acropolis",
+        "Big Ben"
+      ],
+      "matches": [
+        "Barcelona",
+        "Berlin",
+        "Athens",
+        "London"
+      ],
+      "tags": [
+        "matching",
+        "europe",
+        "landmarks"
+      ],
+      "optionsFr": [
+        "Sagrada Familia",
+        "Porte de Brandebourg",
+        "Acropole",
+        "Grand Ben"
+      ],
+      "matchesFr": [
+        "Barcelone",
+        "Berlin",
+        "Athènes",
+        "Londres"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "matching",
+      "text": "Match each European country to a famous cultural export.",
+      "textFr": "Associez chaque pays européen à un symbole culturel.",
+      "options": [
+        "Denmark",
+        "Switzerland",
+        "Sweden",
+        "Belgium"
+      ],
+      "matches": [
+        "LEGO",
+        "Watches & Alps",
+        "IKEA",
+        "Waffles & chocolate"
+      ],
+      "tags": [
+        "matching",
+        "europe",
+        "culture"
+      ],
+      "optionsFr": [
+        "Danemark",
+        "Suisse",
+        "Suède",
+        "Belgique"
+      ],
+      "matchesFr": [
+        "LEGO",
+        "Montres & Alpes",
+        "IKEA",
+        "Gaufres & chocolat"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "hard",
+      "type": "matching",
+      "text": "Match each Baltic/Central country to its capital.",
+      "textFr": "Associez chaque pays balte ou d’Europe centrale à sa capitale.",
+      "options": [
+        "Estonia",
+        "Latvia",
+        "Lithuania",
+        "Slovenia"
+      ],
+      "matches": [
+        "Tallinn",
+        "Riga",
+        "Vilnius",
+        "Ljubljana"
+      ],
+      "tags": [
+        "matching",
+        "europe",
+        "capitals",
+        "baltic"
+      ],
+      "optionsFr": [
+        "Estonie",
+        "Lettonie",
+        "Lituanie",
+        "Slovénie"
+      ],
+      "matchesFr": [
+        "Tallinn",
+        "Riga",
+        "Vilnius",
+        "Ljubljana"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "easy",
+      "type": "closest_to",
+      "text": "How tall is the Eiffel Tower including its antenna (in metres, rounded)?",
+      "textFr": "Quelle est la hauteur de la tour Eiffel avec son antenne en mètres (arrondie) ?",
+      "correct": "330",
+      "rangeMin": 150,
+      "rangeMax": 500,
+      "tags": [
+        "closest_to",
+        "europe",
+        "france",
+        "landmarks"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "In what year did the Berlin Wall fall?",
+      "textFr": "En quelle année le mur de Berlin est-il tombé ?",
+      "correct": "1989",
+      "rangeMin": 1970,
+      "rangeMax": 2005,
+      "tags": [
+        "closest_to",
+        "europe",
+        "germany",
+        "history"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "medium",
+      "type": "closest_to",
+      "text": "How tall is Mont Blanc in metres (rounded)?",
+      "textFr": "Quelle est l’altitude du mont Blanc en mètres (arrondie) ?",
+      "correct": "4808",
+      "rangeMin": 3000,
+      "rangeMax": 6500,
+      "tags": [
+        "closest_to",
+        "europe",
+        "mountains",
+        "france"
+      ]
+    },
+    {
+      "category": "Europe",
+      "difficulty": "hard",
+      "type": "closest_to",
+      "text": "In what year did Euro banknotes and coins enter physical circulation?",
+      "textFr": "En quelle année les billets et pièces en euros sont-ils entrés en circulation ?",
+      "correct": "2002",
+      "rangeMin": 1990,
+      "rangeMax": 2012,
+      "tags": [
+        "closest_to",
+        "europe",
+        "eu",
+        "currency"
+      ]
+    }
+  ]
+}
